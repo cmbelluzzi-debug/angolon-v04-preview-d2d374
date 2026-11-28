@@ -1,0 +1,240 @@
+{
+ "id": "B-COMM-02",
+ "title": "Tell, Describe, Present",
+ "subtitle": "Give a short talk and describe clearly",
+ "pathways": [
+  "A"
+ ],
+ "age": "9–adult",
+ "cefr": "A1–C1+",
+ "minutes": 40,
+ "hero": "hero_welcome.svg",
+ "objective": "Plan and give a short talk with a clear beginning, middle and end, and describe a person, place or object in English.",
+ "prior": [
+  "Basic adjectives",
+  "Lesson B-COMM-01 (ordering and asking) is useful"
+ ],
+ "sections": [
+  {
+   "type": "text",
+   "title": "Why it matters",
+   "body": "A short presentation has three parts: say what you will talk about, give two or three points, then finish with one sentence. Describe with size, colour, place and opinion: 'It is a small, blue bag on the chair. I like it because …'. Slow and clear is better than fast and messy.",
+   "id": "s1",
+   "narration": "Why it matters. A short presentation has three parts: say what you will talk about, give two or three points, then finish with one sentence. Describe with size, colour, place and opinion: 'It is a small, blue bag on the chair. I like it because …'. Slow and clear is better than fast and messy."
+  },
+  {
+   "type": "interactive",
+   "title": "Talk planner",
+   "component": "spec-demo",
+   "props": {
+    "spec": "JS widget: three boxes (Opening, Two points, Ending) with phrase banks. A 60-second timer. Optional speechSynthesis to read the student's typed notes (fallback: silent). Export notes as text. No recording upload.",
+    "needs_new_component": true,
+    "fallback": "Run as a paper or whiteboard activity."
+   },
+   "body": "Fill the three boxes. Practise with the timer. Speak, do not only read.",
+   "id": "s2",
+   "narration": "Talk planner. Fill the three boxes. Practise with the timer. Speak, do not only read."
+  },
+  {
+   "type": "steps",
+   "title": "One-minute talk",
+   "safety": "Practise with classmates only. Do not record or upload talks without clear consent. Do not use private family information as examples.",
+   "steps": [
+    "Choose a topic you know (a hobby, a place, an object).",
+    "Write an opening: 'Today I will talk about …'.",
+    "Write two points and one example each.",
+    "Write an ending: 'That is why … / Thank you.'",
+    "Practise once sitting down, then once standing.",
+    "Give the talk to a partner (1 minute).",
+    "Give one kind comment: 'I liked …'."
+   ],
+   "id": "s3",
+   "narration": "One-minute talk. Choose a topic you know (a hobby, a place, an object). Write an opening: 'Today I will talk about …'. Write two points and one example each. Write an ending: 'That is why … / Thank you.' Practise once sitting down, then once standing. Give the talk to a partner (1 minute). Give one kind comment: 'I liked …'."
+  },
+  {
+   "type": "text",
+   "title": "Choose your level",
+   "body": "A1: Describe an object with 4 words: size, colour, place. | A2: Give a 30-second talk from a 3-line plan. | B1: Give a 1-minute talk with two points and an example. | B2: Give a 2-minute talk and handle one question. | C1+: Give a structured talk with signposting, an anecdote and a precise ending.",
+   "id": "s4",
+   "narration": "Choose your level. A1: Describe an object with 4 words: size, colour, place. | A2: Give a 30-second talk from a 3-line plan. | B1: Give a 1-minute talk with two points and an example. | B2: Give a 2-minute talk and handle one question. | C1+: Give a structured talk with signposting, an anecdote and a precise ending.",
+   "levels": {
+    "A1": "Describe an object with 4 words: size, colour, place.",
+    "A2": "Give a 30-second talk from a 3-line plan.",
+    "B1": "Give a 1-minute talk with two points and an example.",
+    "B2": "Give a 2-minute talk and handle one question.",
+    "C1+": "Give a structured talk with signposting, an anecdote and a precise ending."
+   }
+  },
+  {
+   "type": "speak",
+   "title": "Say it in English",
+   "prompts": [
+    "Today I will talk about …",
+    "My first point is …",
+    "That is why … Thank you."
+   ],
+   "id": "s5",
+   "narration": "Say it in English. Today I will talk about … My first point is … That is why … Thank you."
+  }
+ ],
+ "vocab": [
+  {
+   "en": "present",
+   "hu": "előad",
+   "definition": "speak to people about a topic",
+   "example": "I will present my hobby."
+  },
+  {
+   "en": "describe",
+   "hu": "leír",
+   "definition": "say what something is like",
+   "example": "Describe the bag."
+  },
+  {
+   "en": "opening",
+   "hu": "bevezetés",
+   "definition": "the first lines of a talk",
+   "example": "A clear opening helps."
+  },
+  {
+   "en": "point",
+   "hu": "pont / érv",
+   "definition": "one idea in the middle",
+   "example": "My first point is practice."
+  },
+  {
+   "en": "ending",
+   "hu": "zárás",
+   "definition": "the last line",
+   "example": "A short ending is enough."
+  },
+  {
+   "en": "clear",
+   "hu": "érthető / tiszta",
+   "definition": "easy to understand",
+   "example": "Speak slowly and clearly."
+  },
+  {
+   "en": "example",
+   "hu": "példa",
+   "definition": "something that shows your idea",
+   "example": "Give one example."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A short talk needs…",
+   "options": [
+    "an opening, points and an ending",
+    "only a joke",
+    "only a title"
+   ],
+   "answer": 0,
+   "explain": "Three parts keep the listener with you."
+  },
+  {
+   "q": "A good opening is…",
+   "options": [
+    "Today I will talk about …",
+    "Guess what I think.",
+    "…"
+   ],
+   "answer": 0,
+   "explain": "Tell the topic first."
+  },
+  {
+   "q": "'Describe' means…",
+   "options": [
+    "say what something is like",
+    "run fast",
+    "count money"
+   ],
+   "answer": 0,
+   "explain": "describe = leír."
+  },
+  {
+   "q": "Better speaking is usually…",
+   "options": [
+    "slow and clear",
+    "as fast as possible",
+    "very quiet"
+   ],
+   "answer": 0,
+   "explain": "Clarity beats speed."
+  },
+  {
+   "q": "A kind comment starts with…",
+   "options": [
+    "I liked …",
+    "That was bad.",
+    "Why are you here?"
+   ],
+   "answer": 0,
+   "explain": "Start with something positive."
+  },
+  {
+   "q": "Complete: 'My first _____ is practice.'",
+   "options": [
+    "point",
+    "points",
+    "pointing"
+   ],
+   "answer": 0,
+   "explain": "point = one idea."
+  },
+  {
+   "q": "'Example' in Hungarian?",
+   "options": [
+    "példa",
+    "zárás",
+    "téma"
+   ],
+   "answer": 0,
+   "explain": "example = példa."
+  }
+ ],
+ "teacher": [
+  "Model a 45-second talk first.",
+  "Praise communication, not a perfect accent.",
+  "Optional audio only with consent; delete afterwards.",
+  "Link to B-COMM-01 phrases for asking a speaker to repeat."
+ ],
+ "student": [
+  "Predict first, then test.",
+  "Do the activity at your level (A1 to C1+).",
+  "Explain what you did in English."
+ ],
+ "exercises": [
+  "Plan and give a 1-minute talk with opening, two points and an ending."
+ ],
+ "speaking": [
+  "Today I will talk about …",
+  "My first point is …",
+  "That is why … Thank you."
+ ],
+ "competence": "Student presents a short, structured talk and describes with detail in English.",
+ "badges": [
+  "short-presenter"
+ ],
+ "challenge": "Answer two audience questions after the talk.",
+ "followup": [],
+ "connections": [
+  "Angolon Words",
+  "AngolOn Plus practice library"
+ ],
+ "nat": [
+  "Idegen nyelv (English)"
+ ],
+ "safety": "Practise with classmates only. Do not record or upload talks without clear consent. Do not use private family information as examples.",
+ "audio": {},
+ "sources": [],
+ "i18n_key": "lesson.B-COMM-02",
+ "hu_help": {
+  "goal": "Cél: rövid, érthető előadás: eleje, közepe, vége, és pontos leírás.",
+  "steps": "Lépések: téma → bevezetés → két pont példával → zárás → gyakorlás időre → páros előadás.",
+  "tip": "Tipp: lassan és tisztán. A kedves visszajelzés: „I liked …”. Felvételt csak engedéllyel."
+ },
+ "status": "DRAFT v1 – new, not yet reviewed by a teacher; audio not generated; interactive demo needs component 'spec-demo' (see props.spec).",
+ "methodology": "Habit over Duty: 10–15 minute repeatable routine; learn through English; Hungarian only as support.",
+ "draft": true
+}

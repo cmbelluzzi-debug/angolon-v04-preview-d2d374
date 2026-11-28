@@ -1,0 +1,242 @@
+{
+ "id": "B-AI-02",
+ "title": "Make It, Credit It: Digital Creation",
+ "subtitle": "Create a poster with clear prompts and honest credits",
+ "pathways": [
+  "D",
+  "A"
+ ],
+ "age": "9–adult",
+ "cefr": "A2–C1+",
+ "minutes": 45,
+ "hero": "hero_ai.svg",
+ "objective": "Write a clear image or layout prompt, make a simple digital poster, and add an honest credit line about what is yours and what is generated or copied.",
+ "prior": [
+  "Lesson B-AI-01 (prompts and checking) is useful"
+ ],
+ "sections": [
+  {
+   "type": "text",
+   "title": "Why it matters",
+   "body": "You can use digital tools to make a poster, a comic panel or a simple illustration. A good prompt names the subject, style and details. If a tool or another person helped, say so. Do not claim someone else's picture as your own. Do not put real classmates' photos into a generator without permission.",
+   "id": "s1",
+   "narration": "Why it matters. You can use digital tools to make a poster, a comic panel or a simple illustration. A good prompt names the subject, style and details. If a tool or another person helped, say so. Do not claim someone else's picture as your own. Do not put real classmates' photos into a generator without permission."
+  },
+  {
+   "type": "interactive",
+   "title": "Poster brief builder",
+   "component": "spec-demo",
+   "props": {
+    "spec": "JS widget: fields for Subject, Style, Audience, Text on poster. Builds a prompt preview. A credit-line template: 'Made by [name]. Images: [drawn / generated / from a free source].' No image API; student draws on paper or uses a school-approved tool offline. Checkbox: 'I did not use a classmate's photo.'",
+    "needs_new_component": true,
+    "fallback": "Run as a paper or whiteboard activity."
+   },
+   "body": "Fill the brief. Copy the prompt. Write a credit line before you start making.",
+   "id": "s2",
+   "narration": "Poster brief builder. Fill the brief. Copy the prompt. Write a credit line before you start making."
+  },
+  {
+   "type": "steps",
+   "title": "One honest poster",
+   "safety": "Do not upload student photos or names to public generators. Do not copy a whole artwork and call it yours. Use school-approved tools with an adult. No paid APIs required for this lesson.",
+   "steps": [
+    "Choose a classroom topic (safety, reading habit, sports day).",
+    "Write a prompt: subject, style, three details.",
+    "Add the poster text in English (max 8 words).",
+    "Make a first draft on paper or a school computer (no personal photos).",
+    "Write a credit line: what you made, what a tool made, what you copied.",
+    "Ask a partner: is the message clear?",
+    "Improve one thing and show the teacher."
+   ],
+   "id": "s3",
+   "narration": "One honest poster. Choose a classroom topic (safety, reading habit, sports day). Write a prompt: subject, style, three details. Add the poster text in English (max 8 words). Make a first draft on paper or a school computer (no personal photos). Write a credit line: what you made, what a tool made, what you copied. Ask a partner: is the message clear? Improve one thing and show the teacher."
+  },
+  {
+   "type": "text",
+   "title": "Choose your level",
+   "body": "A1: Copy a 4-word poster and a one-line credit. | A2: Write a prompt with 3 details and a credit sentence. | B1: Explain the message and the credit choices to a partner. | B2: Compare two posters: clarity, honesty and audience. | C1+: Write a short rationale: prompt strategy, ethical credit, and what you would not generate.",
+   "id": "s4",
+   "narration": "Choose your level. A1: Copy a 4-word poster and a one-line credit. | A2: Write a prompt with 3 details and a credit sentence. | B1: Explain the message and the credit choices to a partner. | B2: Compare two posters: clarity, honesty and audience. | C1+: Write a short rationale: prompt strategy, ethical credit, and what you would not generate.",
+   "levels": {
+    "A1": "Copy a 4-word poster and a one-line credit.",
+    "A2": "Write a prompt with 3 details and a credit sentence.",
+    "B1": "Explain the message and the credit choices to a partner.",
+    "B2": "Compare two posters: clarity, honesty and audience.",
+    "C1+": "Write a short rationale: prompt strategy, ethical credit, and what you would not generate."
+   }
+  },
+  {
+   "type": "speak",
+   "title": "Say it in English",
+   "prompts": [
+    "My poster is for …",
+    "The prompt is …",
+    "This part is mine / generated / copied."
+   ],
+   "id": "s5",
+   "narration": "Say it in English. My poster is for … The prompt is … This part is mine / generated / copied."
+  }
+ ],
+ "vocab": [
+  {
+   "en": "create",
+   "hu": "alkot",
+   "definition": "to make something new",
+   "example": "I create a poster."
+  },
+  {
+   "en": "credit",
+   "hu": "kredit / feltüntetés",
+   "definition": "saying who made or helped with the work",
+   "example": "Add a credit line."
+  },
+  {
+   "en": "original",
+   "hu": "eredeti",
+   "definition": "made by you, not copied",
+   "example": "This drawing is original."
+  },
+  {
+   "en": "style",
+   "hu": "stílus",
+   "definition": "the look of a picture or text",
+   "example": "The style is simple and bold."
+  },
+  {
+   "en": "audience",
+   "hu": "közönség",
+   "definition": "the people who will see it",
+   "example": "The audience is year 5."
+  },
+  {
+   "en": "generate",
+   "hu": "előállít / generál",
+   "definition": "when a tool makes an image or text",
+   "example": "The tool can generate a sketch."
+  },
+  {
+   "en": "permission",
+   "hu": "engedély",
+   "definition": "yes, you may use it",
+   "example": "I need permission to use a photo."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A credit line tells…",
+   "options": [
+    "who made or helped with the work",
+    "the price only",
+    "a secret password"
+   ],
+   "answer": 0,
+   "explain": "Credit is honest about sources."
+  },
+  {
+   "q": "You should not…",
+   "options": [
+    "upload a classmate's photo without permission",
+    "write a short prompt",
+    "draw on paper"
+   ],
+   "answer": 0,
+   "explain": "Photos of people need permission."
+  },
+  {
+   "q": "A useful image prompt names…",
+   "options": [
+    "subject, style and details",
+    "only a colour",
+    "nothing"
+   ],
+   "answer": 0,
+   "explain": "Clear prompts are specific."
+  },
+  {
+   "q": "'Audience' means…",
+   "options": [
+    "the people who will see it",
+    "the printer",
+    "the teacher only"
+   ],
+   "answer": 0,
+   "explain": "audience = közönség."
+  },
+  {
+   "q": "If a tool generated part of the poster, you…",
+   "options": [
+    "say so in the credit",
+    "hide it",
+    "delete the file"
+   ],
+   "answer": 0,
+   "explain": "Be honest about generated parts."
+  },
+  {
+   "q": "Complete: 'I need _____ to use this photo.'",
+   "options": [
+    "permission",
+    "permitted",
+    "permitting"
+   ],
+   "answer": 0,
+   "explain": "need + noun."
+  },
+  {
+   "q": "Copying a whole artwork and calling it yours is…",
+   "options": [
+    "not allowed",
+    "clever",
+    "required"
+   ],
+   "answer": 0,
+   "explain": "That is dishonest."
+  }
+ ],
+ "teacher": [
+  "Offer paper as the default so no account is needed.",
+  "If a school tool is used, a teacher signs in, not the students.",
+  "Collect consent before any photo work; this lesson can stay illustration-only.",
+  "Remind: generated images can copy styles; credit and do not sell them as fully original."
+ ],
+ "student": [
+  "Predict first, then test.",
+  "Do the activity at your level (A1 to C1+).",
+  "Explain what you did in English."
+ ],
+ "exercises": [
+  "Finish a poster with 8 words or fewer, a clear message, and a credit line."
+ ],
+ "speaking": [
+  "My poster is for …",
+  "The prompt is …",
+  "This part is mine / generated / copied."
+ ],
+ "competence": "Student writes a specific prompt and an honest credit line in English.",
+ "badges": [
+  "honest-maker"
+ ],
+ "challenge": "Write a 4-rule class poster: Prompt clearly. Check facts. Credit sources. Protect photos.",
+ "followup": [],
+ "connections": [
+  "Angolon Words",
+  "AngolOn Plus practice library"
+ ],
+ "nat": [
+  "Digitális kultúra",
+  "Vizuális kultúra",
+  "Idegen nyelv (English)"
+ ],
+ "safety": "Do not upload student photos or names to public generators. Do not copy a whole artwork and call it yours. Use school-approved tools with an adult. No paid APIs required for this lesson.",
+ "audio": {},
+ "sources": [],
+ "i18n_key": "lesson.B-AI-02",
+ "hu_help": {
+  "goal": "Cél: digitális (vagy papír) plakát készítése tiszta utasítással és őszinte forrásmegjelöléssel.",
+  "steps": "Lépések: téma → prompt → rövid angol szöveg → vázlat → kredit sor → javítás.",
+  "tip": "Tipp: osztálytárs fotóját ne töltsd fel. Amit a gép csinált, azt írd oda."
+ },
+ "status": "DRAFT v1 – new, not yet reviewed by a teacher; audio not generated; interactive demo needs component 'spec-demo' (see props.spec).",
+ "methodology": "Habit over Duty: 10–15 minute repeatable routine; learn through English; Hungarian only as support.",
+ "draft": true
+}

@@ -1,0 +1,243 @@
+{
+ "id": "B-LIFE-02",
+ "title": "Pack, Plan, Be Ready",
+ "subtitle": "Pack a bag for a day out and check what you need",
+ "pathways": [
+  "C",
+  "A"
+ ],
+ "age": "9–adult",
+ "cefr": "A1–C1+",
+ "minutes": 40,
+ "hero": "hero_maintenance.svg",
+ "objective": "Make a packing list, explain choices in English, and check a bag before leaving.",
+ "prior": [
+  "Basic classroom objects",
+  "Lesson B-LIFE-01 (habits) is useful"
+ ],
+ "sections": [
+  {
+   "type": "text",
+   "title": "Why it matters",
+   "body": "A good plan is a list. Before a trip, a sports day or an overnight stay, write what you need: clothes, water, a ticket, a charged phone, a snack. Check the bag against the list. Leave valuable things at home if you do not need them.",
+   "id": "s1",
+   "narration": "Why it matters. A good plan is a list. Before a trip, a sports day or an overnight stay, write what you need: clothes, water, a ticket, a charged phone, a snack. Check the bag against the list. Leave valuable things at home if you do not need them."
+  },
+  {
+   "type": "interactive",
+   "title": "Packing checklist",
+   "component": "spec-demo",
+   "props": {
+    "spec": "JS widget: student picks a trip type (school day, sports, rain, overnight). A checklist of 12 items appears; student ticks what to take and what to leave. Warn if water or a ticket is missing; warn if a bank card or a large amount of play 'cash' is packed for a child trip. Save list in localStorage only.",
+    "needs_new_component": true,
+    "fallback": "Run as a paper or whiteboard activity."
+   },
+   "body": "Choose the trip. Tick what you need. What did you forget?",
+   "id": "s2",
+   "narration": "Packing checklist. Choose the trip. Tick what you need. What did you forget?"
+  },
+  {
+   "type": "steps",
+   "title": "My trip list",
+   "safety": "Do not pack real bank cards, large amounts of money, medicines that are not yours, or other people's things. Teachers keep a first-aid kit; students do not practise real first aid in this lesson.",
+   "steps": [
+    "Choose a trip (school day, sports practice, or a rainy walk).",
+    "Write a list of 8 items.",
+    "Pack a real bag or a classroom box from the list.",
+    "Check each item: 'I have … / I need …'.",
+    "Remove one thing you do not need and say why.",
+    "Add a backup plan: 'If it rains, I will …'.",
+    "Tell a partner your list in English."
+   ],
+   "id": "s3",
+   "narration": "My trip list. Choose a trip (school day, sports practice, or a rainy walk). Write a list of 8 items. Pack a real bag or a classroom box from the list. Check each item: 'I have … / I need …'. Remove one thing you do not need and say why. Add a backup plan: 'If it rains, I will …'. Tell a partner your list in English."
+  },
+  {
+   "type": "text",
+   "title": "Choose your level",
+   "body": "A1: 'I need water. I have a coat.' | A2: Write 8 items with a/an and 'I need / I have'. | B1: Explain 3 choices with because and a backup plan. | B2: Write a packing paragraph for two different trips and compare. | C1+: Write a short advisory text: essential vs optional items, risk, and a responsible backup plan.",
+   "id": "s4",
+   "narration": "Choose your level. A1: 'I need water. I have a coat.' | A2: Write 8 items with a/an and 'I need / I have'. | B1: Explain 3 choices with because and a backup plan. | B2: Write a packing paragraph for two different trips and compare. | C1+: Write a short advisory text: essential vs optional items, risk, and a responsible backup plan.",
+   "levels": {
+    "A1": "'I need water. I have a coat.'",
+    "A2": "Write 8 items with a/an and 'I need / I have'.",
+    "B1": "Explain 3 choices with because and a backup plan.",
+    "B2": "Write a packing paragraph for two different trips and compare.",
+    "C1+": "Write a short advisory text: essential vs optional items, risk, and a responsible backup plan."
+   }
+  },
+  {
+   "type": "speak",
+   "title": "Say it in English",
+   "prompts": [
+    "I need … because …",
+    "I will leave … at home.",
+    "If it rains, I will …"
+   ],
+   "id": "s5",
+   "narration": "Say it in English. I need … because … I will leave … at home. If it rains, I will …"
+  }
+ ],
+ "vocab": [
+  {
+   "en": "pack",
+   "hu": "becsomagol",
+   "definition": "put things in a bag",
+   "example": "I pack my bag at night."
+  },
+  {
+   "en": "list",
+   "hu": "lista",
+   "definition": "things written down to remember",
+   "example": "Check the list."
+  },
+  {
+   "en": "need",
+   "hu": "szüksége van",
+   "definition": "you must have it",
+   "example": "I need water."
+  },
+  {
+   "en": "leave",
+   "hu": "otthagy",
+   "definition": "not take with you",
+   "example": "Leave the tablet at home."
+  },
+  {
+   "en": "charge",
+   "hu": "feltölt",
+   "definition": "put power into a battery",
+   "example": "Charge the phone."
+  },
+  {
+   "en": "ticket",
+   "hu": "jegy",
+   "definition": "paper or pass to travel or enter",
+   "example": "I have my ticket."
+  },
+  {
+   "en": "backup plan",
+   "hu": "tartalék terv",
+   "definition": "what you do if something goes wrong",
+   "example": "My backup plan is a raincoat."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A packing list helps you…",
+   "options": [
+    "remember what you need",
+    "spend more money",
+    "hide things"
+   ],
+   "answer": 0,
+   "explain": "A list reduces forgotten items."
+  },
+  {
+   "q": "What should you usually take on a long walk?",
+   "options": [
+    "water",
+    "a bank card of a parent without asking",
+    "someone else's medicine"
+   ],
+   "answer": 0,
+   "explain": "Water is essential; do not take other people's cards or medicine."
+  },
+  {
+   "q": "'Charge' means…",
+   "options": [
+    "put power into a battery",
+    "run fast",
+    "open a door"
+   ],
+   "answer": 0,
+   "explain": "Charge the phone before you go."
+  },
+  {
+   "q": "A backup plan is…",
+   "options": [
+    "what you do if something goes wrong",
+    "a second bag only",
+    "a joke"
+   ],
+   "answer": 0,
+   "explain": "Backup plan = tartalék terv."
+  },
+  {
+   "q": "Complete: 'I _____ my bag at night.'",
+   "options": [
+    "pack",
+    "packs",
+    "packing"
+   ],
+   "answer": 0,
+   "explain": "I + base verb."
+  },
+  {
+   "q": "Before you leave, you should…",
+   "options": [
+    "check the bag against the list",
+    "run without looking",
+    "take everything in the house"
+   ],
+   "answer": 0,
+   "explain": "Check the list."
+  },
+  {
+   "q": "Leave at home things that are…",
+   "options": [
+    "not needed and easy to lose",
+    "water",
+    "your ticket"
+   ],
+   "answer": 0,
+   "explain": "Valuables stay home if unused."
+  }
+ ],
+ "teacher": [
+  "Use a classroom 'bag station' with safe everyday objects.",
+  "Do not discuss family wealth or expensive gadgets.",
+  "No real first-aid practice or medicine handling in this lesson.",
+  "Link to B-LIFE-01: packing can be a tiny evening habit."
+ ],
+ "student": [
+  "Predict first, then test.",
+  "Do the activity at your level (A1 to C1+).",
+  "Explain what you did in English."
+ ],
+ "exercises": [
+  "Write an 8-item list, pack and check it, and say a backup plan."
+ ],
+ "speaking": [
+  "I need … because …",
+  "I will leave … at home.",
+  "If it rains, I will …"
+ ],
+ "competence": "Student produces a packing list and explains choices in English.",
+ "badges": [
+  "ready-planner"
+ ],
+ "challenge": "Make a reusable checklist poster for the class door.",
+ "followup": [],
+ "connections": [
+  "Angolon Words",
+  "AngolOn Plus practice library"
+ ],
+ "nat": [
+  "Technika és tervezés",
+  "Egészségfejlesztés",
+  "Idegen nyelv (English)"
+ ],
+ "safety": "Do not pack real bank cards, large amounts of money, medicines that are not yours, or other people's things. Teachers keep a first-aid kit; students do not practise real first aid in this lesson.",
+ "audio": {},
+ "sources": [],
+ "i18n_key": "lesson.B-LIFE-02",
+ "hu_help": {
+  "goal": "Cél: csomagolási lista készítése és ellenőrzése egy napra.",
+  "steps": "Lépések: út típusa → 8 tétel → csomagolás → ellenőrzés → felesleges kivesz → tartalék terv.",
+  "tip": "Tipp: vizet vigyél, idegen gyógyszert és bankkártyát ne. Este is készülhetsz – ez is szokás."
+ },
+ "status": "DRAFT v1 – new, not yet reviewed by a teacher; audio not generated; interactive demo needs component 'spec-demo' (see props.spec).",
+ "methodology": "Habit over Duty: 10–15 minute repeatable routine; learn through English; Hungarian only as support.",
+ "draft": true
+}

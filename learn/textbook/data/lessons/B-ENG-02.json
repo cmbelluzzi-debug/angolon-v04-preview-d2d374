@@ -1,0 +1,243 @@
+{
+ "id": "B-ENG-02",
+ "title": "From Idea to Print: Layers and Supports",
+ "subtitle": "Plan a simple 3D print and check the slicer preview",
+ "pathways": [
+  "B",
+  "A"
+ ],
+ "age": "9–adult",
+ "cefr": "A1–C1+",
+ "minutes": 45,
+ "hero": "hero_lever.svg",
+ "objective": "Name the main 3D-printing steps, choose layer height and supports for a simple model, and explain a failed print in English.",
+ "prior": [
+  "Basic shapes",
+  "Lesson B-ENG-01 is useful but not required"
+ ],
+ "sections": [
+  {
+   "type": "text",
+   "title": "Why it matters",
+   "body": "A 3D printer builds an object in thin layers. First you design or choose a model. Then a slicer program cuts the model into layers and writes a path for the printer. Supports hold up overhangs that would otherwise fall. Always watch the first layers with an adult.",
+   "id": "s1",
+   "narration": "Why it matters. A 3D printer builds an object in thin layers. First you design or choose a model. Then a slicer program cuts the model into layers and writes a path for the printer. Supports hold up overhangs that would otherwise fall. Always watch the first layers with an adult."
+  },
+  {
+   "type": "interactive",
+   "title": "Slicer preview cards",
+   "component": "spec-demo",
+   "props": {
+    "spec": "JS widget: student chooses a model (cube, hook, hollow cup), layer height (0.1 / 0.2 / 0.3 mm) and supports on/off. Show a simple side-view of layers and warn if an overhang needs supports. No real printer connection. Label: 'Demo only – not a real slicer.'",
+    "needs_new_component": true,
+    "fallback": "Run as a paper or whiteboard activity."
+   },
+   "body": "Choose a model, a layer height and supports. Look at the preview. Will this print stand up?",
+   "id": "s2",
+   "narration": "Slicer preview cards. Choose a model, a layer height and supports. Look at the preview. Will this print stand up?"
+  },
+  {
+   "type": "steps",
+   "title": "Print plan card",
+   "safety": "Educational demonstration only. A 3D printer is hot and moving. Use it only with a trained adult. Do not change firmware, electrical parts or paid filament settings. Untested print files must be labelled 'not physically tested'.",
+   "steps": [
+    "Choose a simple model (a cube or a hook).",
+    "Predict: does it need supports?",
+    "Open a slicer with a teacher, or use the preview cards.",
+    "Check layer height and bed temperature from a teacher card (do not invent settings).",
+    "Watch the first layer with an adult. Do not touch the hot nozzle.",
+    "If the print fails, write: 'It failed because …'.",
+    "Write one improvement for the next try."
+   ],
+   "id": "s3",
+   "narration": "Print plan card. Choose a simple model (a cube or a hook). Predict: does it need supports? Open a slicer with a teacher, or use the preview cards. Check layer height and bed temperature from a teacher card (do not invent settings). Watch the first layer with an adult. Do not touch the hot nozzle. If the print fails, write: 'It failed because …'. Write one improvement for the next try."
+  },
+  {
+   "type": "text",
+   "title": "Choose your level",
+   "body": "A1: Name: layer, bed, nozzle. Say 'hot / not hot'. | A2: Write 4 steps: model, slice, print, check. | B1: Explain why a hook needs supports, using because. | B2: Compare two layer heights: time vs detail. | C1+: Write a short process review: predict, observe, diagnose a fail, propose a safer next test.",
+   "id": "s4",
+   "narration": "Choose your level. A1: Name: layer, bed, nozzle. Say 'hot / not hot'. | A2: Write 4 steps: model, slice, print, check. | B1: Explain why a hook needs supports, using because. | B2: Compare two layer heights: time vs detail. | C1+: Write a short process review: predict, observe, diagnose a fail, propose a safer next test.",
+   "levels": {
+    "A1": "Name: layer, bed, nozzle. Say 'hot / not hot'.",
+    "A2": "Write 4 steps: model, slice, print, check.",
+    "B1": "Explain why a hook needs supports, using because.",
+    "B2": "Compare two layer heights: time vs detail.",
+    "C1+": "Write a short process review: predict, observe, diagnose a fail, propose a safer next test."
+   }
+  },
+  {
+   "type": "speak",
+   "title": "Say it in English",
+   "prompts": [
+    "This model needs supports because …",
+    "The first layer must …",
+    "The print failed because …"
+   ],
+   "id": "s5",
+   "narration": "Say it in English. This model needs supports because … The first layer must … The print failed because …"
+  }
+ ],
+ "vocab": [
+  {
+   "en": "layer",
+   "hu": "réteg",
+   "definition": "one thin slice of a print",
+   "example": "The printer adds one layer."
+  },
+  {
+   "en": "slicer",
+   "hu": "szeletelő program",
+   "definition": "software that prepares a model for printing",
+   "example": "The slicer shows the layers."
+  },
+  {
+   "en": "support",
+   "hu": "támasz",
+   "definition": "extra material that holds up an overhang",
+   "example": "This hook needs supports."
+  },
+  {
+   "en": "overhang",
+   "hu": "túlnyúlás",
+   "definition": "a part that hangs in the air",
+   "example": "A big overhang can fall."
+  },
+  {
+   "en": "nozzle",
+   "hu": "fúvóka",
+   "definition": "the hot tip that puts down plastic",
+   "example": "Never touch the nozzle."
+  },
+  {
+   "en": "bed",
+   "hu": "asztal / nyomóágy",
+   "definition": "the flat plate the print sits on",
+   "example": "The first layer sticks to the bed."
+  },
+  {
+   "en": "fail",
+   "hu": "sikertelen / elromlik",
+   "definition": "does not work as planned",
+   "example": "The print failed."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 3D printer builds an object…",
+   "options": [
+    "in thin layers",
+    "all at once",
+    "only in one colour"
+   ],
+   "answer": 0,
+   "explain": "Fused filament printers add one layer at a time."
+  },
+  {
+   "q": "Supports are for…",
+   "options": [
+    "overhangs",
+    "making it heavier only",
+    "cooling the room"
+   ],
+   "answer": 0,
+   "explain": "Supports hold up parts that hang in the air."
+  },
+  {
+   "q": "Who may touch a hot nozzle?",
+   "options": [
+    "nobody – wait and use an adult",
+    "any student",
+    "a younger sibling"
+   ],
+   "answer": 0,
+   "explain": "The nozzle is dangerously hot."
+  },
+  {
+   "q": "A slicer…",
+   "options": [
+    "prepares the model for the printer",
+    "paints the model",
+    "cuts paper"
+   ],
+   "answer": 0,
+   "explain": "The slicer writes the toolpath."
+  },
+  {
+   "q": "Thinner layers usually mean…",
+   "options": [
+    "more detail and more time",
+    "always a worse print",
+    "no heat"
+   ],
+   "answer": 0,
+   "explain": "Finer layers take longer."
+  },
+  {
+   "q": "'Overhang' in Hungarian?",
+   "options": [
+    "túlnyúlás",
+    "réteg",
+    "asztal"
+   ],
+   "answer": 0,
+   "explain": "overhang = túlnyúlás."
+  },
+  {
+   "q": "If a print fails, first…",
+   "options": [
+    "describe what happened and stop safely",
+    "hit the printer",
+    "hide the result"
+   ],
+   "answer": 0,
+   "explain": "Observe, then improve with a teacher."
+  }
+ ],
+ "teacher": [
+  "Use a teacher-prepared model and known-good settings; do not invent temperatures.",
+  "One adult watches the first layer; students stay behind a line.",
+  "Label any new model 'not physically tested' until a real print succeeds.",
+  "Link back to B-ENG-01 (strong shapes) when talking about overhangs and braces."
+ ],
+ "student": [
+  "Predict first, then test.",
+  "Do the activity at your level (A1 to C1+).",
+  "Explain what you did in English."
+ ],
+ "exercises": [
+  "Fill a one-page plan: model, supports yes/no, layer height, safety rules, and a sentence about a possible failure."
+ ],
+ "speaking": [
+  "This model needs supports because …",
+  "The first layer must …",
+  "The print failed because …"
+ ],
+ "competence": "Student names the print steps and explains supports and safety in English.",
+ "badges": [
+  "print-planner"
+ ],
+ "challenge": "Redesign a hook so it needs fewer supports, and explain why.",
+ "followup": [],
+ "connections": [
+  "Angolon Words",
+  "AngolOn Plus practice library"
+ ],
+ "nat": [
+  "Technika és tervezés",
+  "Digitális kultúra",
+  "Idegen nyelv (English)"
+ ],
+ "safety": "Educational demonstration only. A 3D printer is hot and moving. Use it only with a trained adult. Do not change firmware, electrical parts or paid filament settings. Untested print files must be labelled 'not physically tested'.",
+ "audio": {},
+ "sources": [],
+ "i18n_key": "lesson.B-ENG-02",
+ "hu_help": {
+  "goal": "Cél: a 3D-nyomtatás lépéseinek megértése: modell, szeletelés, támasz, első réteg.",
+  "steps": "Lépések: modell → támasz tippelése → szeletelő nézet → felnőttel első réteg → hiba leírása angolul.",
+  "tip": "Tipp: a fúvóka forró. Csak felnőttel. A bemutató nem helyettesíti a valódi szeletelőt."
+ },
+ "status": "DRAFT v1 – new, not yet reviewed by a teacher; audio not generated; interactive demo needs component 'spec-demo' (see props.spec).",
+ "methodology": "Habit over Duty: 10–15 minute repeatable routine; learn through English; Hungarian only as support.",
+ "draft": true
+}

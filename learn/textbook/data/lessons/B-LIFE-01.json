@@ -1,0 +1,241 @@
+{
+ "id": "B-LIFE-01",
+ "title": "My Daily Habit Planner",
+ "subtitle": "Plan a 10-minute habit and keep a streak",
+ "pathways": [
+  "C",
+  "A"
+ ],
+ "age": "9–adult",
+ "cefr": "A1–C1+",
+ "minutes": 40,
+ "hero": "hero_maintenance.svg",
+ "objective": "Design one small daily habit, plan when and where to do it, and describe it in English using time expressions.",
+ "prior": [
+  "Telling the time"
+ ],
+ "sections": [
+  {
+   "type": "text",
+   "title": "Why it matters",
+   "body": "Big goals are hard. Small habits are easy. Habit over Duty means: do something small at the same time every day, and the habit grows. Ten minutes of English every day is better than two hours once a week.",
+   "id": "s1",
+   "narration": "Why it matters. Big goals are hard. Small habits are easy. Habit over Duty means: do something small at the same time every day, and the habit grows. Ten minutes of English every day is better than two hours once a week."
+  },
+  {
+   "type": "interactive",
+   "title": "Habit streak tracker",
+   "component": "spec-demo",
+   "props": {
+    "spec": "JS widget: student types habit + time; 7 checkboxes (Mon–Sun) stored in localStorage; streak counter; message 'Missed a day? Restart small, do 2 minutes.' No data leaves the device.",
+    "needs_new_component": true,
+    "fallback": "Run as a paper or whiteboard activity."
+   },
+   "body": "Type your habit and time. Tick each day you do it. Watch your streak grow.",
+   "id": "s2",
+   "narration": "Habit streak tracker. Type your habit and time. Tick each day you do it. Watch your streak grow."
+  },
+  {
+   "type": "steps",
+   "title": "7-day habit plan",
+   "safety": "Choose healthy, safe habits. Do not skip sleep or meals for a habit.",
+   "steps": [
+    "Choose one habit (English, reading, stretching, tidy desk).",
+    "Make it tiny: 2 to 10 minutes.",
+    "Choose a trigger: 'After breakfast I …'.",
+    "Choose a place and put the things you need there.",
+    "Write the plan in English: 'I will … at … in …'.",
+    "Do it for 7 days and tick the tracker.",
+    "On day 7 say what was easy and what was hard."
+   ],
+   "id": "s3",
+   "narration": "7-day habit plan. Choose one habit (English, reading, stretching, tidy desk). Make it tiny: 2 to 10 minutes. Choose a trigger: 'After breakfast I …'. Choose a place and put the things you need there. Write the plan in English: 'I will … at … in …'. Do it for 7 days and tick the tracker. On day 7 say what was easy and what was hard."
+  },
+  {
+   "type": "text",
+   "title": "Choose your level",
+   "body": "A1: 'I read at 7. I read in my room.' | A2: 'After dinner I will practise ten words.' | B1: Explain why small habits work, using because / so. | B2: Give advice to a friend: 'If I were you, I would …'. | C1+: Reflect in writing on a week of data; analyse obstacles and propose adjustments.",
+   "id": "s4",
+   "narration": "Choose your level. A1: 'I read at 7. I read in my room.' | A2: 'After dinner I will practise ten words.' | B1: Explain why small habits work, using because / so. | B2: Give advice to a friend: 'If I were you, I would …'. | C1+: Reflect in writing on a week of data; analyse obstacles and propose adjustments.",
+   "levels": {
+    "A1": "'I read at 7. I read in my room.'",
+    "A2": "'After dinner I will practise ten words.'",
+    "B1": "Explain why small habits work, using because / so.",
+    "B2": "Give advice to a friend: 'If I were you, I would …'.",
+    "C1+": "Reflect in writing on a week of data; analyse obstacles and propose adjustments."
+   }
+  },
+  {
+   "type": "speak",
+   "title": "Say it in English",
+   "prompts": [
+    "My habit is …",
+    "I do it at … in …",
+    "This week was … because …"
+   ],
+   "id": "s5",
+   "narration": "Say it in English. My habit is … I do it at … in … This week was … because …"
+  }
+ ],
+ "vocab": [
+  {
+   "en": "habit",
+   "hu": "szokás",
+   "definition": "something you do regularly",
+   "example": "Brushing teeth is a habit."
+  },
+  {
+   "en": "routine",
+   "hu": "rutin",
+   "definition": "your usual order of actions",
+   "example": "My morning routine is short."
+  },
+  {
+   "en": "trigger",
+   "hu": "kiváltó jel",
+   "definition": "something that reminds you to start",
+   "example": "Breakfast is my trigger."
+  },
+  {
+   "en": "streak",
+   "hu": "sorozat",
+   "definition": "days in a row",
+   "example": "My streak is five days."
+  },
+  {
+   "en": "goal",
+   "hu": "cél",
+   "definition": "what you want to achieve",
+   "example": "My goal is ten words."
+  },
+  {
+   "en": "tiny",
+   "hu": "apró",
+   "definition": "very small",
+   "example": "Start with a tiny step."
+  },
+  {
+   "en": "remind",
+   "hu": "emlékeztet",
+   "definition": "to help you remember",
+   "example": "The alarm reminds me."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Habit over Duty means…",
+   "options": [
+    "small regular actions",
+    "one huge effort",
+    "never rest"
+   ],
+   "answer": 0,
+   "explain": "Regular small steps build habits."
+  },
+  {
+   "q": "What is a trigger?",
+   "options": [
+    "a reminder to start",
+    "a prize",
+    "a test"
+   ],
+   "answer": 0,
+   "explain": "Trigger = kiváltó jel."
+  },
+  {
+   "q": "Best size for a new habit?",
+   "options": [
+    "tiny",
+    "huge",
+    "impossible"
+   ],
+   "answer": 0,
+   "explain": "Tiny habits are easy to repeat."
+  },
+  {
+   "q": "Complete: 'After breakfast I _____ ten words.'",
+   "options": [
+    "read",
+    "reads",
+    "reading"
+   ],
+   "answer": 0,
+   "explain": "After + subject + verb."
+  },
+  {
+   "q": "You miss a day. What next?",
+   "options": [
+    "restart small",
+    "quit forever",
+    "blame yourself"
+   ],
+   "answer": 0,
+   "explain": "A missed day is normal; restart."
+  },
+  {
+   "q": "'Streak' in Hungarian?",
+   "options": [
+    "sorozat",
+    "szokás",
+    "cél"
+   ],
+   "answer": 0,
+   "explain": "streak = sorozat."
+  },
+  {
+   "q": "Where should you put your habit materials?",
+   "options": [
+    "where you will see them",
+    "in a locked box",
+    "in another town"
+   ],
+   "answer": 0,
+   "explain": "Visible = easier to start."
+  }
+ ],
+ "teacher": [
+  "Do the first 2 minutes of the habit together in class.",
+  "Praise effort, not perfection.",
+  "Never compare streaks publicly; keep trackers private.",
+  "Check wellbeing: no habit should replace sleep, meals or play."
+ ],
+ "student": [
+  "Predict first, then test.",
+  "Do the activity at your level (A1 to C1+).",
+  "Explain what you did in English."
+ ],
+ "exercises": [
+  "Write the plan sentence and complete the 7-day tracker."
+ ],
+ "speaking": [
+  "My habit is …",
+  "I do it at … in …",
+  "This week was … because …"
+ ],
+ "competence": "Student states a habit plan in English with time and place.",
+ "badges": [
+  "habit-builder"
+ ],
+ "challenge": "Help a friend design a habit; give advice with 'you could …'.",
+ "followup": [],
+ "connections": [
+  "Angolon Words",
+  "AngolOn Plus practice library"
+ ],
+ "nat": [
+  "Egészségfejlesztés",
+  "Idegen nyelv (English)"
+ ],
+ "safety": "Choose healthy, safe habits. Do not skip sleep or meals for a habit.",
+ "audio": {},
+ "sources": [],
+ "i18n_key": "lesson.B-LIFE-01",
+ "hu_help": {
+  "goal": "Cél: egy apró napi szokás megtervezése. A módszer: Szokás a kötelesség helyett – kicsi, napi, ugyanabban az időben.",
+  "steps": "Lépések: szokás → kiváltó jel → hely → angol mondat → 7 napos jelölő.",
+  "tip": "Tipp: ha kihagysz egy napot, kezdd újra 2 percel. Nem kudarc."
+ },
+ "status": "DRAFT v1 – new, not yet reviewed by a teacher; audio not generated; interactive demo needs component 'spec-demo' (see props.spec).",
+ "methodology": "Habit over Duty: 10–15 minute repeatable routine; learn through English; Hungarian only as support.",
+ "draft": true
+}

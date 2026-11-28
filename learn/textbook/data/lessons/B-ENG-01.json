@@ -1,0 +1,243 @@
+{
+ "id": "B-ENG-01",
+ "title": "Strong Shapes: Why Triangles Hold",
+ "subtitle": "Build and test bridges and brackets",
+ "pathways": [
+  "B",
+  "A"
+ ],
+ "age": "9–adult",
+ "cefr": "A1–C1+",
+ "minutes": 45,
+ "hero": "hero_lever.svg",
+ "objective": "Explain why triangles make structures strong, predict which truss carries more weight, and test a printed or paper model.",
+ "prior": [
+  "Counting",
+  "Basic shapes"
+ ],
+ "sections": [
+  {
+   "type": "text",
+   "title": "Why it matters",
+   "body": "Look at a bridge, a crane or a bicycle frame. You can see triangles. A square can fold into a diamond when you push it. A triangle cannot change shape. This is why engineers use triangles to make things strong and light.",
+   "id": "s1",
+   "narration": "Why it matters. Look at a bridge, a crane or a bicycle frame. You can see triangles. A square can fold into a diamond when you push it. A triangle cannot change shape. This is why engineers use triangles to make things strong and light."
+  },
+  {
+   "type": "interactive",
+   "title": "Push the frame",
+   "component": "spec-demo",
+   "props": {
+    "spec": "Canvas demo: draw a square frame and a triangle frame with draggable pins. Student drags a corner; the square collapses, the triangle stays rigid. Show text 'rigid' / 'not rigid'. Add toggle for a diagonal brace on the square.",
+    "needs_new_component": true,
+    "fallback": "Run as a paper or whiteboard activity."
+   },
+   "body": "Push the corner of each frame. Which one keeps its shape? Add a diagonal brace to the square and try again.",
+   "id": "s2",
+   "narration": "Push the frame. Push the corner of each frame. Which one keeps its shape? Add a diagonal brace to the square and try again."
+  },
+  {
+   "type": "steps",
+   "title": "Build a coin-bridge",
+   "safety": "Use card and paper fasteners or blunt scissors with an adult. Printed models are classroom demonstrations, not load-bearing parts.",
+   "steps": [
+    "Cut 4 strips of card and join the corners with paper fasteners to make a square.",
+    "Push the corner. Say: 'It is not rigid.'",
+    "Add one diagonal strip to make two triangles.",
+    "Push again. Say: 'It is rigid.'",
+    "Build a bridge between two books using strips. Predict how many coins it holds.",
+    "Test with coins one by one. Write the real number.",
+    "Improve the design and test again."
+   ],
+   "id": "s3",
+   "narration": "Build a coin-bridge. Cut 4 strips of card and join the corners with paper fasteners to make a square. Push the corner. Say: 'It is not rigid.' Add one diagonal strip to make two triangles. Push again. Say: 'It is rigid.' Build a bridge between two books using strips. Predict how many coins it holds. Test with coins one by one. Write the real number. Improve the design and test again."
+  },
+  {
+   "type": "text",
+   "title": "Choose your level",
+   "body": "A1: Name shapes: triangle, square. Say 'rigid / not rigid'. | A2: Write 3 sentences: 'The triangle is rigid because …'. | B1: Explain truss design with because/so. Record results in a table. | B2: Compare two designs using ratio load : strips. | C1+: Write a short engineering report: hypothesis, method, result, improvement.",
+   "id": "s4",
+   "narration": "Choose your level. A1: Name shapes: triangle, square. Say 'rigid / not rigid'. | A2: Write 3 sentences: 'The triangle is rigid because …'. | B1: Explain truss design with because/so. Record results in a table. | B2: Compare two designs using ratio load : strips. | C1+: Write a short engineering report: hypothesis, method, result, improvement.",
+   "levels": {
+    "A1": "Name shapes: triangle, square. Say 'rigid / not rigid'.",
+    "A2": "Write 3 sentences: 'The triangle is rigid because …'.",
+    "B1": "Explain truss design with because/so. Record results in a table.",
+    "B2": "Compare two designs using ratio load : strips.",
+    "C1+": "Write a short engineering report: hypothesis, method, result, improvement."
+   }
+  },
+  {
+   "type": "speak",
+   "title": "Say it in English",
+   "prompts": [
+    "A triangle is … because …",
+    "My bridge holds … coins.",
+    "I will improve it by …"
+   ],
+   "id": "s5",
+   "narration": "Say it in English. A triangle is … because … My bridge holds … coins. I will improve it by …"
+  }
+ ],
+ "vocab": [
+  {
+   "en": "triangle",
+   "hu": "háromszög",
+   "definition": "a shape with three sides",
+   "example": "A triangle is rigid."
+  },
+  {
+   "en": "rigid",
+   "hu": "merev",
+   "definition": "does not change shape",
+   "example": "The frame is rigid."
+  },
+  {
+   "en": "brace",
+   "hu": "merevítő",
+   "definition": "a strip that makes a frame stronger",
+   "example": "Add a brace."
+  },
+  {
+   "en": "bridge",
+   "hu": "híd",
+   "definition": "a structure to cross a river or road",
+   "example": "The bridge is long."
+  },
+  {
+   "en": "load",
+   "hu": "terhelés",
+   "definition": "the weight a structure carries",
+   "example": "The load is ten coins."
+  },
+  {
+   "en": "strong",
+   "hu": "erős",
+   "definition": "hard to break",
+   "example": "Steel is strong."
+  },
+  {
+   "en": "test",
+   "hu": "tesztel / próba",
+   "definition": "to check if something works",
+   "example": "We test the model."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which shape is rigid?",
+   "options": [
+    "square",
+    "triangle",
+    "circle"
+   ],
+   "answer": 1,
+   "explain": "Three sides cannot change angle without changing a side length."
+  },
+  {
+   "q": "What does a brace do?",
+   "options": [
+    "makes a frame more rigid",
+    "makes it heavier only",
+    "colours it"
+   ],
+   "answer": 0,
+   "explain": "A diagonal brace makes triangles."
+  },
+  {
+   "q": "'Load' means…",
+   "options": [
+    "the weight carried",
+    "the colour",
+    "the length"
+   ],
+   "answer": 0,
+   "explain": "Load = terhelés."
+  },
+  {
+   "q": "Why do engineers test models?",
+   "options": [
+    "to find problems before building the real thing",
+    "to waste time",
+    "to make noise"
+   ],
+   "answer": 0,
+   "explain": "Testing is cheaper than failing in real life."
+  },
+  {
+   "q": "A square frame has one diagonal brace. How many triangles?",
+   "options": [
+    "1",
+    "2",
+    "4"
+   ],
+   "answer": 1,
+   "explain": "A diagonal cuts a square into two triangles."
+  },
+  {
+   "q": "Predict, then test is…",
+   "options": [
+    "guessing",
+    "a fair way to learn",
+    "only for adults"
+   ],
+   "answer": 1,
+   "explain": "We compare prediction and result."
+  },
+  {
+   "q": "Which is better for a long, light bridge?",
+   "options": [
+    "a truss made of triangles",
+    "one flat card",
+    "a ball"
+   ],
+   "answer": 0,
+   "explain": "A truss spreads the load."
+  }
+ ],
+ "teacher": [
+  "Bring card strips, paper fasteners, coins.",
+  "Always ask for a prediction before every test.",
+  "Pair work: builder and tester swap roles.",
+  "Models in the printable library that are untested in class: mark 'not physically tested' until you have run them."
+ ],
+ "student": [
+  "Predict first, then test.",
+  "Do the activity at your level (A1 to C1+).",
+  "Explain what you did in English."
+ ],
+ "exercises": [
+  "Build a bridge from 10 strips that spans 20 cm. Record prediction vs result."
+ ],
+ "speaking": [
+  "A triangle is … because …",
+  "My bridge holds … coins.",
+  "I will improve it by …"
+ ],
+ "competence": "Student explains rigidity in English and tests a design with a prediction.",
+ "badges": [
+  "maker-engineer"
+ ],
+ "challenge": "Use fewer strips than your partner but carry more coins.",
+ "followup": [],
+ "connections": [
+  "Angolon Words",
+  "AngolOn Plus practice library"
+ ],
+ "nat": [
+  "Technika és tervezés",
+  "Idegen nyelv (English)",
+  "Matematika"
+ ],
+ "safety": "Use card and paper fasteners or blunt scissors with an adult. Printed models are classroom demonstrations, not load-bearing parts.",
+ "audio": {},
+ "sources": [],
+ "i18n_key": "lesson.B-ENG-01",
+ "hu_help": {
+  "goal": "Cél: megérteni, miért erősek a háromszögek. Angolul tanulunk, magyarul csak segítünk.",
+  "steps": "Lépések: 1) négyzet keret – nem merev, 2) átló – merev, 3) híd építése és teszt.",
+  "tip": "Tipp: előbb tippelj (hány érme?), aztán mérj. A hibából is tanulunk."
+ },
+ "status": "DRAFT v1 – new, not yet reviewed by a teacher; audio not generated; interactive demo needs component 'spec-demo' (see props.spec).",
+ "methodology": "Habit over Duty: 10–15 minute repeatable routine; learn through English; Hungarian only as support.",
+ "draft": true
+}

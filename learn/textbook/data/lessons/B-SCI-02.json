@@ -1,0 +1,243 @@
+{
+ "id": "B-SCI-02",
+ "title": "Measure Twice: Units, Scale and Graphs",
+ "subtitle": "Measure carefully, convert units and show the data",
+ "pathways": [
+  "G",
+  "A"
+ ],
+ "age": "9–adult",
+ "cefr": "A1–C1+",
+ "minutes": 45,
+ "hero": "hero_measure.svg",
+ "objective": "Measure length and time with the correct unit, convert centimetres and metres, and present results in a table and a simple graph.",
+ "prior": [
+  "Using a ruler",
+  "Lesson B-SCI-01 (fair tests) is useful"
+ ],
+ "sections": [
+  {
+   "type": "text",
+   "title": "Why it matters",
+   "body": "Careful measurement makes science and maths honest. Choose the right tool and the right unit: centimetres for a book, metres for a room, seconds for a short race. Write the unit every time. A scale on a graph must be even, so the picture of the numbers is fair.",
+   "id": "s1",
+   "narration": "Why it matters. Careful measurement makes science and maths honest. Choose the right tool and the right unit: centimetres for a book, metres for a room, seconds for a short race. Write the unit every time. A scale on a graph must be even, so the picture of the numbers is fair."
+  },
+  {
+   "type": "interactive",
+   "title": "Unit and scale checker",
+   "component": "spec-demo",
+   "props": {
+    "spec": "JS widget: student measures on-screen objects with a draggable ruler (px mapped to cm). Then places 5 given lengths on a number line / bar graph and chooses a scale (1 square = 1 cm or 5 cm). The tool flags missing units and uneven scales. Offline only.",
+    "needs_new_component": true,
+    "fallback": "Run as a paper or whiteboard activity."
+   },
+   "body": "Measure the objects. Put the numbers on the graph. Is the scale even? Did you write the unit?",
+   "id": "s2",
+   "narration": "Unit and scale checker. Measure the objects. Put the numbers on the graph. Is the scale even? Did you write the unit?"
+  },
+  {
+   "type": "steps",
+   "title": "Measure-and-graph sheet",
+   "safety": "Use safe classroom objects only. Do not climb to measure high shelves. Do not use glass thermometers in this lesson.",
+   "steps": [
+    "Measure three classroom objects in centimetres. Write the unit.",
+    "Convert one length to metres (100 cm = 1 m).",
+    "Measure a short walk or a desk-to-door time in seconds (3 repeats).",
+    "Make a table with units in the heading.",
+    "Draw a bar graph with an even scale.",
+    "Check a partner's graph: are the bars fair?",
+    "Write: 'I am sure / not sure because …'."
+   ],
+   "id": "s3",
+   "narration": "Measure-and-graph sheet. Measure three classroom objects in centimetres. Write the unit. Convert one length to metres (100 cm = 1 m). Measure a short walk or a desk-to-door time in seconds (3 repeats). Make a table with units in the heading. Draw a bar graph with an even scale. Check a partner's graph: are the bars fair? Write: 'I am sure / not sure because …'."
+  },
+  {
+   "type": "text",
+   "title": "Choose your level",
+   "body": "A1: Measure and say: 'It is 10 centimetres.' | A2: Fill a 3-row table with units and one conversion. | B1: Draw a labelled bar graph and write a 3-sentence comment. | B2: Discuss scale choice and sources of error. | C1+: Write a methods paragraph: tools, units, repeats, limitations.",
+   "id": "s4",
+   "narration": "Choose your level. A1: Measure and say: 'It is 10 centimetres.' | A2: Fill a 3-row table with units and one conversion. | B1: Draw a labelled bar graph and write a 3-sentence comment. | B2: Discuss scale choice and sources of error. | C1+: Write a methods paragraph: tools, units, repeats, limitations.",
+   "levels": {
+    "A1": "Measure and say: 'It is 10 centimetres.'",
+    "A2": "Fill a 3-row table with units and one conversion.",
+    "B1": "Draw a labelled bar graph and write a 3-sentence comment.",
+    "B2": "Discuss scale choice and sources of error.",
+    "C1+": "Write a methods paragraph: tools, units, repeats, limitations."
+   }
+  },
+  {
+   "type": "speak",
+   "title": "Say it in English",
+   "prompts": [
+    "It is … centimetres.",
+    "One metre is … centimetres.",
+    "The scale is … because …"
+   ],
+   "id": "s5",
+   "narration": "Say it in English. It is … centimetres. One metre is … centimetres. The scale is … because …"
+  }
+ ],
+ "vocab": [
+  {
+   "en": "measure",
+   "hu": "mér",
+   "definition": "find the size or amount",
+   "example": "Measure the book."
+  },
+  {
+   "en": "unit",
+   "hu": "mértékegység",
+   "definition": "cm, m, s, and so on",
+   "example": "Write the unit."
+  },
+  {
+   "en": "centimetre",
+   "hu": "centiméter",
+   "definition": "a small unit of length",
+   "example": "The pencil is 15 centimetres."
+  },
+  {
+   "en": "metre",
+   "hu": "méter",
+   "definition": "100 centimetres",
+   "example": "The room is 6 metres long."
+  },
+  {
+   "en": "scale",
+   "hu": "skála",
+   "definition": "how much one square stands for",
+   "example": "The scale is 1 square = 5 cm."
+  },
+  {
+   "en": "accurate",
+   "hu": "pontos",
+   "definition": "close to the true value",
+   "example": "Be accurate."
+  },
+  {
+   "en": "table",
+   "hu": "táblázat",
+   "definition": "rows and columns of numbers",
+   "example": "Put the results in a table."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "100 centimetres is…",
+   "options": [
+    "1 metre",
+    "10 metres",
+    "1 kilometre"
+   ],
+   "answer": 0,
+   "explain": "100 cm = 1 m."
+  },
+  {
+   "q": "You should write…",
+   "options": [
+    "the number and the unit",
+    "only the number",
+    "only a picture"
+   ],
+   "answer": 0,
+   "explain": "Units make numbers meaningful."
+  },
+  {
+   "q": "An even scale means…",
+   "options": [
+    "each square stands for the same amount",
+    "random gaps",
+    "no numbers"
+   ],
+   "answer": 0,
+   "explain": "Even scales keep graphs fair."
+  },
+  {
+   "q": "'Accurate' means…",
+   "options": [
+    "close to the true value",
+    "very colourful",
+    "fast only"
+   ],
+   "answer": 0,
+   "explain": "accurate = pontos."
+  },
+  {
+   "q": "Why repeat a time measurement?",
+   "options": [
+    "to be more reliable",
+    "to waste time",
+    "because the clock is secret"
+   ],
+   "answer": 0,
+   "explain": "Repeats reduce chance error."
+  },
+  {
+   "q": "Which tool for a book?",
+   "options": [
+    "a ruler in centimetres",
+    "a calendar",
+    "a bank card"
+   ],
+   "answer": 0,
+   "explain": "Match the tool to the size."
+  },
+  {
+   "q": "A heading 'length' is better as…",
+   "options": [
+    "length (cm)",
+    "length",
+    "stuff"
+   ],
+   "answer": 0,
+   "explain": "Put the unit in the heading."
+  }
+ ],
+ "teacher": [
+  "Calibrate any on-screen ruler as a demo, then use real rulers for the recorded measurements.",
+  "Collect 3 repeats as in B-SCI-01.",
+  "Help A1 students with unit words only; B2+ discuss error and scale choice.",
+  "No student body measurements (height/weight) without a clear educational reason and care; use objects instead."
+ ],
+ "student": [
+  "Predict first, then test.",
+  "Do the activity at your level (A1 to C1+).",
+  "Explain what you did in English."
+ ],
+ "exercises": [
+  "Complete a table of 3 object lengths and one converted metre value, plus a bar graph with a labelled even scale."
+ ],
+ "speaking": [
+  "It is … centimetres.",
+  "One metre is … centimetres.",
+  "The scale is … because …"
+ ],
+ "competence": "Student measures with units, converts cm to m, and draws a fair graph.",
+ "badges": [
+  "careful-measurer"
+ ],
+ "challenge": "Write a short note on possible measurement error and how to reduce it.",
+ "followup": [],
+ "connections": [
+  "Angolon Words",
+  "AngolOn Plus practice library"
+ ],
+ "nat": [
+  "Matematika",
+  "Természettudomány",
+  "Idegen nyelv (English)"
+ ],
+ "safety": "Use safe classroom objects only. Do not climb to measure high shelves. Do not use glass thermometers in this lesson.",
+ "audio": {},
+ "sources": [],
+ "i18n_key": "lesson.B-SCI-02",
+ "hu_help": {
+  "goal": "Cél: pontos mérés, mértékegység és egyenletes skála.",
+  "steps": "Lépések: 3 tárgy cm-ben → átváltás méterre → idő 3× → táblázat → oszlopdiagram.",
+  "tip": "Tipp: mindig írd ki a mértékegységet. A skála legyen egyenletes."
+ },
+ "status": "DRAFT v1 – new, not yet reviewed by a teacher; audio not generated; interactive demo needs component 'spec-demo' (see props.spec).",
+ "methodology": "Habit over Duty: 10–15 minute repeatable routine; learn through English; Hungarian only as support.",
+ "draft": true
+}

@@ -1,0 +1,242 @@
+{
+ "id": "B-STORY-01",
+ "title": "Hero, Problem, Solution",
+ "subtitle": "Design a story and a character card",
+ "pathways": [
+  "E",
+  "A"
+ ],
+ "age": "9–adult",
+ "cefr": "A1–C1+",
+ "minutes": 45,
+ "hero": "hero_seven.svg",
+ "objective": "Plan a short story with a hero, a problem and a solution, and design a character card.",
+ "prior": [
+  "Simple past (A2+)"
+ ],
+ "sections": [
+  {
+   "type": "text",
+   "title": "Why it matters",
+   "body": "Every story needs a hero, a problem and a solution. The hero wants something. A problem stops the hero. The hero tries, fails, tries again, and finds a solution. Good stories show feelings and make choices.",
+   "id": "s1",
+   "narration": "Why it matters. Every story needs a hero, a problem and a solution. The hero wants something. A problem stops the hero. The hero tries, fails, tries again, and finds a solution. Good stories show feelings and make choices."
+  },
+  {
+   "type": "interactive",
+   "title": "Story builder cards",
+   "component": "spec-demo",
+   "props": {
+    "spec": "JS widget: three drawers (Hero, Place, Problem) with 8 cards each; 'Shuffle' picks one of each; textarea for the first sentence; word counter; export as text. Offline.",
+    "needs_new_component": true,
+    "fallback": "Run as a paper or whiteboard activity."
+   },
+   "body": "Shuffle cards. Make one sentence: 'Once there was …'.",
+   "id": "s2",
+   "narration": "Story builder cards. Shuffle cards. Make one sentence: 'Once there was …'."
+  },
+  {
+   "type": "steps",
+   "title": "My story and card",
+   "safety": "Do not use real classmates' names or photos without permission.",
+   "steps": [
+    "Pick a hero (name, age, one strong point, one weakness).",
+    "Pick a place.",
+    "Choose a problem.",
+    "Write 3 tries: first, then, finally.",
+    "Write the solution and what the hero learned.",
+    "Draw a character card with 3 facts.",
+    "Read your story to a partner."
+   ],
+   "id": "s3",
+   "narration": "My story and card. Pick a hero (name, age, one strong point, one weakness). Pick a place. Choose a problem. Write 3 tries: first, then, finally. Write the solution and what the hero learned. Draw a character card with 3 facts. Read your story to a partner."
+  },
+  {
+   "type": "text",
+   "title": "Choose your level",
+   "body": "A1: 5 words and a picture: 'The hero. Big. Sad.' | A2: 5 sentences with first/then/finally. | B1: Paragraphs with past tense and feelings. | B2: Add dialogue and a twist. | C1+: Write a polished short story with narrative voice and theme.",
+   "id": "s4",
+   "narration": "Choose your level. A1: 5 words and a picture: 'The hero. Big. Sad.' | A2: 5 sentences with first/then/finally. | B1: Paragraphs with past tense and feelings. | B2: Add dialogue and a twist. | C1+: Write a polished short story with narrative voice and theme.",
+   "levels": {
+    "A1": "5 words and a picture: 'The hero. Big. Sad.'",
+    "A2": "5 sentences with first/then/finally.",
+    "B1": "Paragraphs with past tense and feelings.",
+    "B2": "Add dialogue and a twist.",
+    "C1+": "Write a polished short story with narrative voice and theme."
+   }
+  },
+  {
+   "type": "speak",
+   "title": "Say it in English",
+   "prompts": [
+    "The hero wants …",
+    "The problem is …",
+    "Finally, …"
+   ],
+   "id": "s5",
+   "narration": "Say it in English. The hero wants … The problem is … Finally, …"
+  }
+ ],
+ "vocab": [
+  {
+   "en": "hero",
+   "hu": "hős",
+   "definition": "the main character",
+   "example": "The hero is brave."
+  },
+  {
+   "en": "problem",
+   "hu": "probléma",
+   "definition": "what stops the hero",
+   "example": "The problem is a storm."
+  },
+  {
+   "en": "solution",
+   "hu": "megoldás",
+   "definition": "how the problem ends",
+   "example": "The solution is a plan."
+  },
+  {
+   "en": "character",
+   "hu": "szereplő",
+   "definition": "a person in a story",
+   "example": "This character is funny."
+  },
+  {
+   "en": "setting",
+   "hu": "helyszín",
+   "definition": "where the story happens",
+   "example": "The setting is a forest."
+  },
+  {
+   "en": "feeling",
+   "hu": "érzés",
+   "definition": "happy, sad, afraid…",
+   "example": "She has a good feeling."
+  },
+  {
+   "en": "finally",
+   "hu": "végül",
+   "definition": "at the end",
+   "example": "Finally, he wins."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A story needs…",
+   "options": [
+    "hero, problem, solution",
+    "only a title",
+    "only pictures"
+   ],
+   "answer": 0,
+   "explain": "These are the core parts."
+  },
+  {
+   "q": "'Setting' means…",
+   "options": [
+    "where the story happens",
+    "a character",
+    "the end"
+   ],
+   "answer": 0,
+   "explain": "Setting = helyszín."
+  },
+  {
+   "q": "Order words:",
+   "options": [
+    "first, then, finally",
+    "finally, first, then",
+    "then, finally, first"
+   ],
+   "answer": 0,
+   "explain": "Sequence words."
+  },
+  {
+   "q": "'Hero' in Hungarian?",
+   "options": [
+    "hős",
+    "szereplő",
+    "helyszín"
+   ],
+   "answer": 0,
+   "explain": "hero = hős."
+  },
+  {
+   "q": "Good stories show…",
+   "options": [
+    "feelings and choices",
+    "only facts",
+    "nothing"
+   ],
+   "answer": 0,
+   "explain": "Feelings make stories alive."
+  },
+  {
+   "q": "Complete: 'The hero _____ a plan.'",
+   "options": [
+    "makes",
+    "make",
+    "making"
+   ],
+   "answer": 0,
+   "explain": "3rd person -s."
+  },
+  {
+   "q": "Character cards help…",
+   "options": [
+    "remember facts about a character",
+    "hide the story",
+    "replace reading"
+   ],
+   "answer": 0,
+   "explain": "They organise ideas."
+  }
+ ],
+ "teacher": [
+  "Share a model story first.",
+  "Allow drawing for A1 and writing for B2+.",
+  "Display stories without grades first; give kind feedback.",
+  "Link to existing narration/character-card components."
+ ],
+ "student": [
+  "Predict first, then test.",
+  "Do the activity at your level (A1 to C1+).",
+  "Explain what you did in English."
+ ],
+ "exercises": [
+  "Write 6–10 sentences and complete the card."
+ ],
+ "speaking": [
+  "The hero wants …",
+  "The problem is …",
+  "Finally, …"
+ ],
+ "competence": "Student tells a story with a clear problem and solution in English.",
+ "badges": [
+  "storyteller"
+ ],
+ "challenge": "Write a sequel in which the hero helps someone else.",
+ "followup": [],
+ "connections": [
+  "Angolon Words",
+  "AngolOn Plus practice library"
+ ],
+ "nat": [
+  "Magyar nyelv és irodalom (kapcsolat)",
+  "Idegen nyelv (English)",
+  "Vizuális kultúra"
+ ],
+ "safety": "Do not use real classmates' names or photos without permission.",
+ "audio": {},
+ "sources": [],
+ "i18n_key": "lesson.B-STORY-01",
+ "hu_help": {
+  "goal": "Cél: történet tervezése: hős, probléma, megoldás.",
+  "steps": "Lépések: hős → helyszín → probléma → 3 próbálkozás → megoldás → karakterkártya.",
+  "tip": "Tipp: a hős is hibázik – ettől lesz érdekes."
+ },
+ "status": "DRAFT v1 – new, not yet reviewed by a teacher; audio not generated; interactive demo needs component 'spec-demo' (see props.spec).",
+ "methodology": "Habit over Duty: 10–15 minute repeatable routine; learn through English; Hungarian only as support.",
+ "draft": true
+}

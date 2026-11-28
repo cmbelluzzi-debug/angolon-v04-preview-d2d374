@@ -14,7 +14,7 @@
     return h('div',{class:'card link lcard',onclick:()=>location.hash='#/lesson/'+m.id},
       h('img',{src:'assets/illustrations/'+m.hero,alt:''}),
       h('div',{class:'meta'}, m.id+' · '+m.minutes+' min · '+m.cefr+(done?' · ✅':'')),
-      h('h3',{}, m.title), h('div',{class:'meta'}, m.subtitle), h('div',{}, AP.tags(m.pathways)));
+      h('h3',{}, m.title), m.draft? h('div',{class:'draft-tag'}, AP.t('draft.tag','New · Draft lesson · demo unfinished')):null, h('div',{class:'meta'}, m.subtitle), h('div',{}, AP.tags(m.pathways)));
   }
   function home(){
     const c = D().curriculum; const root = app(); root.innerHTML='';
@@ -65,7 +65,7 @@
     box.append(h('h3',{}, '🗣 '+AP.t('show.speaking','Speaking')), h('ul',{}, L.speaking.map(x=>h('li',{},x))));
     box.append(h('h3',{}, '✏️ '+AP.t('show.practice','Practice')), h('ul',{}, L.exercises.map(x=>h('li',{},x))));
     box.append(h('h3',{}, '🚀 '+AP.t('show.challenge','Challenge')), h('p',{}, L.challenge));
-    box.append(h('h3',{}, '🏅 '+AP.t('show.badges','Badges')), h('div',{class:'badge-grid'}, L.badges.map(id => { const b = D().curriculum.badges.find(x=>x.id===id); return h('div',{class:'badge'}, h('img',{src:b.svg,alt:b.title}), h('div',{}, h('b',{},b.title)), h('div',{class:'meta'}, b.requirement)); })));
+    box.append(h('h3',{}, '🏅 '+AP.t('show.badges','Badges')), h('div',{class:'badge-grid'}, L.badges.map(id => D().curriculum.badges.find(x=>x.id===id)).filter(Boolean).map(b => { return h('div',{class:'badge'}, h('img',{src:b.svg,alt:b.title}), h('div',{}, h('b',{},b.title)), h('div',{class:'meta'}, b.requirement)); })));
     box.append(h('h3',{}, '➡️ '+AP.t('show.next','Next')), h('ul',{}, L.followup.map(x=>h('li',{},x))));
     box.append(h('button',{class:'btn',onclick:()=>{ const p=AP.state.get('progress',{}); p[L.id]=Object.assign(p[L.id]||{}, {done:true, date:new Date().toISOString().slice(0,10)}); AP.state.set('progress',p); AP.emit&&AP.emit('lesson:complete',{lesson:L.id,badges:L.badges}); AP.audio.play('audio/ui/challenge.mp3','Here is your challenge. Plan it, make it and show it.','Challenge'); location.hash='#/portal'; }}, '✓ '+AP.t('lesson.markdone','Mark lesson complete')));
     return box;
@@ -91,7 +91,7 @@
     let i = Math.max(0, Math.min(pages.length-1, parseInt(n||'0',10)||0));
     const mode = AP.state.get('mode','student');
     root.append(h('p',{}, h('a',{href:'#/'},'← '+AP.t('nav.home','Home'))));
-    root.append(h('div',{class:'lesson-head'}, h('div',{}, h('div',{class:'meta'}, L.id+' · '+L.age+' · '+L.cefr+' · '+L.minutes+' min'), h('h1',{style:'margin:.1em 0'}, L.title), h('div',{class:'meta'},L.subtitle), HU() && (AP_HU.lessons[L.id]||{}).t ? huLine(AP_HU.lessons[L.id].t+' · '+AP_HU.lessons[L.id].st) : null, h('div',{}, AP.tags(L.pathways)),
+    root.append(h('div',{class:'lesson-head'}, h('div',{}, h('div',{class:'meta'}, L.id+' · '+L.age+' · '+L.cefr+' · '+L.minutes+' min'), h('h1',{style:'margin:.1em 0'}, L.title), L.draft? h('div',{class:'draft-tag'}, AP.t('draft.lesson','Draft lesson (Expansion Pack) · teacher review pending · no narration audio yet')):null, h('div',{class:'meta'},L.subtitle), HU() && (AP_HU.lessons[L.id]||{}).t ? huLine(AP_HU.lessons[L.id].t+' · '+AP_HU.lessons[L.id].st) : null, h('div',{}, AP.tags(L.pathways)),
       h('div',{class:'objective',style:'margin-top:10px'}, AP.playBtn(L.audio.intro, L.title+'. '+L.objective, L.title), ' ', h('b',{},AP.t('lesson.goal','Goal')+': '), L.objective, HU() && (AP_HU.lessons[L.id]||{}).o ? huLine(AP_HU.lessons[L.id].o) : null)), h('img',{src:'assets/illustrations/'+L.hero,alt:''})));
     const tabs = h('div',{class:'tabs'}, h('button',{class: mode==='student'?'on':'', onclick:()=>{AP.state.set('mode','student'); lesson(id,i);}}, '🎒 '+AP.t('tab.lesson','Lesson')), h('button',{class: mode==='teacher'?'on':'', onclick:()=>{AP.state.set('mode','teacher'); lesson(id,i);}}, '👩‍🏫 '+AP.t('tab.teacher','Teacher')), h('button',{onclick:()=>printView(L)}, '🖨 '+AP.t('tab.print','Print / PDF')));
     root.append(tabs);
@@ -121,13 +121,13 @@
   AP.download = download;
   function library(){
     const root = app(); root.innerHTML=''; root.append(h('h1',{},'🎧 '+AP.t('library.title','Library — audio, models and badges')));
-    const w = h('div',{}); root.append(w); AP.mount('library', w, {});
+    const w = h('div',{}); root.append(w); AP.mount('library', w, {}); if (AP.libraryExtra) AP.libraryExtra(root);
   }
   function portal(){ const root = app(); root.innerHTML=''; const w = h('div',{}); root.append(w); AP.mount('portal-demo', w, {}); }
   function route(){
     const hash = location.hash || '#/'; setNav(hash); AP.audio && AP.audio.stop();
     const [, page, a, b] = hash.split('/');
-    if (page==='lesson') lesson(a, b); else if (page==='pathway') pathway(a); else if (page==='words') words(); else if (page==='portal') portal(); else if (page==='library') library(); else home();
+    if (page==='lesson') lesson(a, b); else if (page==='pathway') pathway(a); else if (page==='words') words(); else if (page==='portal') portal(); else if (page==='library') library(); else if (AP.routes && AP.routes[page]) AP.routes[page](a,b); else home();
     window.scrollTo(0,0);
   }
   document.addEventListener('DOMContentLoaded', () => {

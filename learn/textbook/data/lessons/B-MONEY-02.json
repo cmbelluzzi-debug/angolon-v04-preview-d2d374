@@ -1,0 +1,243 @@
+{
+ "id": "B-MONEY-02",
+ "title": "Save, Spend, Share",
+ "subtitle": "Make a simple weekly money plan",
+ "pathways": [
+  "F",
+  "A"
+ ],
+ "age": "9–adult",
+ "cefr": "A2–C1+",
+ "minutes": 45,
+ "hero": "hero_price.svg",
+ "objective": "Split pretend weekly money into save, spend and share, and explain the plan in English.",
+ "prior": [
+  "Addition and subtraction",
+  "Lesson B-MONEY-01 (price, cost, profit) is useful"
+ ],
+ "sections": [
+  {
+   "type": "text",
+   "title": "Why it matters",
+   "body": "After you earn or receive money, you can split it. Save some for later. Spend some on needs first, then wants. Share some if you choose to give. A simple rule, such as 50–30–20, is a starting point, not a law. We use play money only.",
+   "id": "s1",
+   "narration": "Why it matters. After you earn or receive money, you can split it. Save some for later. Spend some on needs first, then wants. Share some if you choose to give. A simple rule, such as 50–30–20, is a starting point, not a law. We use play money only."
+  },
+  {
+   "type": "interactive",
+   "title": "Split-the-pot planner",
+   "component": "spec-demo",
+   "props": {
+    "spec": "JS widget: input weekly play-money amount. Three sliders: save, spend, share (must add to 100%). Show amounts. Toggle Needs vs Wants on the spend list. No real payments, no bank details, no interest-rate claims presented as personal advice.",
+    "needs_new_component": true,
+    "fallback": "Run as a paper or whiteboard activity."
+   },
+   "body": "Move the sliders. Do save, spend and share add to 100%? Which spend items are needs?",
+   "id": "s2",
+   "narration": "Split-the-pot planner. Move the sliders. Do save, spend and share add to 100%? Which spend items are needs?"
+  },
+  {
+   "type": "steps",
+   "title": "Weekly split plan",
+   "safety": "Play money only. Do not ask for real family income, bank logins or card numbers. This is education, not personal financial advice.",
+   "steps": [
+    "Start with 2000 play-forints for one week.",
+    "List 3 needs and 2 wants.",
+    "Choose percentages for save, spend and share (they must add to 100%).",
+    "Calculate the three amounts.",
+    "Role-play a choice: a want appears mid-week. What do you do?",
+    "Write one sentence: 'I save … because …'.",
+    "Check the plan with a partner."
+   ],
+   "id": "s3",
+   "narration": "Weekly split plan. Start with 2000 play-forints for one week. List 3 needs and 2 wants. Choose percentages for save, spend and share (they must add to 100%). Calculate the three amounts. Role-play a choice: a want appears mid-week. What do you do? Write one sentence: 'I save … because …'. Check the plan with a partner."
+  },
+  {
+   "type": "text",
+   "title": "Choose your level",
+   "body": "A1: Say: 'I save 5. I spend 10.' with play coins. | A2: Calculate 10%, 20%, 50% of 2000 and label save/spend/share. | B1: Write a week plan with needs vs wants and because. | B2: Compare two splits and argue for one. | C1+: Write a short commentary on trade-offs, goals and why this is education, not advice.",
+   "id": "s4",
+   "narration": "Choose your level. A1: Say: 'I save 5. I spend 10.' with play coins. | A2: Calculate 10%, 20%, 50% of 2000 and label save/spend/share. | B1: Write a week plan with needs vs wants and because. | B2: Compare two splits and argue for one. | C1+: Write a short commentary on trade-offs, goals and why this is education, not advice.",
+   "levels": {
+    "A1": "Say: 'I save 5. I spend 10.' with play coins.",
+    "A2": "Calculate 10%, 20%, 50% of 2000 and label save/spend/share.",
+    "B1": "Write a week plan with needs vs wants and because.",
+    "B2": "Compare two splits and argue for one.",
+    "C1+": "Write a short commentary on trade-offs, goals and why this is education, not advice."
+   }
+  },
+  {
+   "type": "speak",
+   "title": "Say it in English",
+   "prompts": [
+    "I save … because …",
+    "This is a need / a want.",
+    "If I want something mid-week, I will …"
+   ],
+   "id": "s5",
+   "narration": "Say it in English. I save … because … This is a need / a want. If I want something mid-week, I will …"
+  }
+ ],
+ "vocab": [
+  {
+   "en": "save",
+   "hu": "megtakarít",
+   "definition": "keep money for later",
+   "example": "I save 400 forints."
+  },
+  {
+   "en": "spend",
+   "hu": "elkölteni",
+   "definition": "use money to buy something",
+   "example": "I spend on food first."
+  },
+  {
+   "en": "share",
+   "hu": "megoszt / adakozik",
+   "definition": "give some money to help",
+   "example": "I share a little."
+  },
+  {
+   "en": "need",
+   "hu": "szükséglet",
+   "definition": "something you must have",
+   "example": "Water is a need."
+  },
+  {
+   "en": "want",
+   "hu": "vágy / nem szükséges dolog",
+   "definition": "something nice but not necessary",
+   "example": "A new game is a want."
+  },
+  {
+   "en": "budget",
+   "hu": "költségvetés",
+   "definition": "a plan for money",
+   "example": "This is my weekly budget."
+  },
+  {
+   "en": "percentage",
+   "hu": "százalék",
+   "definition": "a part of 100",
+   "example": "I save 20 percent."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Needs come…",
+   "options": [
+    "before wants in a careful plan",
+    "after every want",
+    "never"
+   ],
+   "answer": 0,
+   "explain": "Needs first keeps you safe."
+  },
+  {
+   "q": "2000 and 20% saved is…",
+   "options": [
+    "400",
+    "200",
+    "2000"
+   ],
+   "answer": 0,
+   "explain": "20% of 2000 is 400."
+  },
+  {
+   "q": "Save, spend and share should add to…",
+   "options": [
+    "100%",
+    "20%",
+    "0%"
+   ],
+   "answer": 0,
+   "explain": "The whole pot is 100%."
+  },
+  {
+   "q": "A want is…",
+   "options": [
+    "nice but not necessary",
+    "always more important than food",
+    "a tax"
+   ],
+   "answer": 0,
+   "explain": "want = vágy, not a need."
+  },
+  {
+   "q": "'Percentage' in Hungarian?",
+   "options": [
+    "százalék",
+    "költségvetés",
+    "nyereség"
+   ],
+   "answer": 0,
+   "explain": "percentage = százalék."
+  },
+  {
+   "q": "We use in class…",
+   "options": [
+    "play money",
+    "real bank cards",
+    "passwords"
+   ],
+   "answer": 0,
+   "explain": "Never use real payment data."
+  },
+  {
+   "q": "If a mid-week want appears, a careful plan is to…",
+   "options": [
+    "check the budget first",
+    "spend all the savings at once",
+    "borrow a card"
+   ],
+   "answer": 0,
+   "explain": "Pause and check the plan."
+  }
+ ],
+ "teacher": [
+  "Keep all numbers fictional and the same for everyone, so families are not compared.",
+  "Do not present any split as the only correct rule.",
+  "No real fundraising collection in this lesson without school approval.",
+  "Link to B-MONEY-01: profit can feed a save–spend–share plan."
+ ],
+ "student": [
+  "Predict first, then test.",
+  "Do the activity at your level (A1 to C1+).",
+  "Explain what you did in English."
+ ],
+ "exercises": [
+  "Write a one-page plan: 2000 play-forints, three percentages, needs vs wants, and a reason for saving."
+ ],
+ "speaking": [
+  "I save … because …",
+  "This is a need / a want.",
+  "If I want something mid-week, I will …"
+ ],
+ "competence": "Student calculates a save–spend–share split and explains it in English.",
+ "badges": [
+  "careful-budgeter"
+ ],
+ "challenge": "Adapt the plan for a 4-week savings goal and show the table.",
+ "followup": [],
+ "connections": [
+  "Angolon Words",
+  "AngolOn Plus practice library"
+ ],
+ "nat": [
+  "Pénzügyi kultúra",
+  "Matematika",
+  "Idegen nyelv (English)"
+ ],
+ "safety": "Play money only. Do not ask for real family income, bank logins or card numbers. This is education, not personal financial advice.",
+ "audio": {},
+ "sources": [],
+ "i18n_key": "lesson.B-MONEY-02",
+ "hu_help": {
+  "goal": "Cél: heti játékpénz felosztása: megtakarít, költ, megoszt.",
+  "steps": "Lépések: 2000 játékforint → szükség / vágy → százalékok (100%) → számolás → váratlan vágy szerepjáték.",
+  "tip": "Tipp: előbb a szükségletek. Csak játékpénz. Ez tananyag, nem személyes tanács."
+ },
+ "status": "DRAFT v1 – new, not yet reviewed by a teacher; audio not generated; interactive demo needs component 'spec-demo' (see props.spec).",
+ "methodology": "Habit over Duty: 10–15 minute repeatable routine; learn through English; Hungarian only as support.",
+ "draft": true
+}

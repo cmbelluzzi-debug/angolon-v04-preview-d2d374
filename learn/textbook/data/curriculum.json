@@ -403,6 +403,256 @@
     "team-builder"
    ],
    "file": "data/lessons/AP-X-01.json"
+  },
+  {
+   "id": "B-AI-01",
+   "title": "Prompts and Checking: Using AI Wisely",
+   "subtitle": "Ask clearly, check facts, create with care",
+   "pathways": [
+    "D",
+    "A"
+   ],
+   "age": "9–adult",
+   "cefr": "A2–C1+",
+   "minutes": 45,
+   "hero": "hero_ai.svg",
+   "badges": [
+    "ai-checker"
+   ],
+   "file": "data/lessons/B-AI-01.json",
+   "draft": true
+  },
+  {
+   "id": "B-AI-02",
+   "title": "Make It, Credit It: Digital Creation",
+   "subtitle": "Create a poster with clear prompts and honest credits",
+   "pathways": [
+    "D",
+    "A"
+   ],
+   "age": "9–adult",
+   "cefr": "A2–C1+",
+   "minutes": 45,
+   "hero": "hero_ai.svg",
+   "badges": [
+    "honest-maker"
+   ],
+   "file": "data/lessons/B-AI-02.json",
+   "draft": true
+  },
+  {
+   "id": "B-COMM-01",
+   "title": "Ordering, Asking and Helping",
+   "subtitle": "Real-life English conversations",
+   "pathways": [
+    "A"
+   ],
+   "age": "9–adult",
+   "cefr": "A1–C1+",
+   "minutes": 40,
+   "hero": "hero_welcome.svg",
+   "badges": [
+    "confident-speaker"
+   ],
+   "file": "data/lessons/B-COMM-01.json",
+   "draft": true
+  },
+  {
+   "id": "B-COMM-02",
+   "title": "Tell, Describe, Present",
+   "subtitle": "Give a short talk and describe clearly",
+   "pathways": [
+    "A"
+   ],
+   "age": "9–adult",
+   "cefr": "A1–C1+",
+   "minutes": 40,
+   "hero": "hero_welcome.svg",
+   "badges": [
+    "short-presenter"
+   ],
+   "file": "data/lessons/B-COMM-02.json",
+   "draft": true
+  },
+  {
+   "id": "B-ENG-01",
+   "title": "Strong Shapes: Why Triangles Hold",
+   "subtitle": "Build and test bridges and brackets",
+   "pathways": [
+    "B",
+    "A"
+   ],
+   "age": "9–adult",
+   "cefr": "A1–C1+",
+   "minutes": 45,
+   "hero": "hero_lever.svg",
+   "badges": [
+    "maker-engineer"
+   ],
+   "file": "data/lessons/B-ENG-01.json",
+   "draft": true
+  },
+  {
+   "id": "B-ENG-02",
+   "title": "From Idea to Print: Layers and Supports",
+   "subtitle": "Plan a simple 3D print and check the slicer preview",
+   "pathways": [
+    "B",
+    "A"
+   ],
+   "age": "9–adult",
+   "cefr": "A1–C1+",
+   "minutes": 45,
+   "hero": "hero_lever.svg",
+   "badges": [
+    "print-planner"
+   ],
+   "file": "data/lessons/B-ENG-02.json",
+   "draft": true
+  },
+  {
+   "id": "B-LIFE-01",
+   "title": "My Daily Habit Planner",
+   "subtitle": "Plan a 10-minute habit and keep a streak",
+   "pathways": [
+    "C",
+    "A"
+   ],
+   "age": "9–adult",
+   "cefr": "A1–C1+",
+   "minutes": 40,
+   "hero": "hero_maintenance.svg",
+   "badges": [
+    "habit-builder"
+   ],
+   "file": "data/lessons/B-LIFE-01.json",
+   "draft": true
+  },
+  {
+   "id": "B-LIFE-02",
+   "title": "Pack, Plan, Be Ready",
+   "subtitle": "Pack a bag for a day out and check what you need",
+   "pathways": [
+    "C",
+    "A"
+   ],
+   "age": "9–adult",
+   "cefr": "A1–C1+",
+   "minutes": 40,
+   "hero": "hero_maintenance.svg",
+   "badges": [
+    "ready-planner"
+   ],
+   "file": "data/lessons/B-LIFE-02.json",
+   "draft": true
+  },
+  {
+   "id": "B-MONEY-01",
+   "title": "Mini Market: Price, Cost and Profit",
+   "subtitle": "Run a pretend stall and learn money basics",
+   "pathways": [
+    "F",
+    "A"
+   ],
+   "age": "9–adult",
+   "cefr": "A2–C1+",
+   "minutes": 45,
+   "hero": "hero_price.svg",
+   "badges": [
+    "mini-entrepreneur"
+   ],
+   "file": "data/lessons/B-MONEY-01.json",
+   "draft": true
+  },
+  {
+   "id": "B-MONEY-02",
+   "title": "Save, Spend, Share",
+   "subtitle": "Make a simple weekly money plan",
+   "pathways": [
+    "F",
+    "A"
+   ],
+   "age": "9–adult",
+   "cefr": "A2–C1+",
+   "minutes": 45,
+   "hero": "hero_price.svg",
+   "badges": [
+    "careful-budgeter"
+   ],
+   "file": "data/lessons/B-MONEY-02.json",
+   "draft": true
+  },
+  {
+   "id": "B-SCI-01",
+   "title": "Fair Tests: Does Size Change Speed?",
+   "subtitle": "Predict, measure, graph",
+   "pathways": [
+    "G",
+    "A"
+   ],
+   "age": "9–adult",
+   "cefr": "A2–C1+",
+   "minutes": 45,
+   "hero": "hero_measure.svg",
+   "badges": [
+    "young-scientist"
+   ],
+   "file": "data/lessons/B-SCI-01.json",
+   "draft": true
+  },
+  {
+   "id": "B-SCI-02",
+   "title": "Measure Twice: Units, Scale and Graphs",
+   "subtitle": "Measure carefully, convert units and show the data",
+   "pathways": [
+    "G",
+    "A"
+   ],
+   "age": "9–adult",
+   "cefr": "A1–C1+",
+   "minutes": 45,
+   "hero": "hero_measure.svg",
+   "badges": [
+    "careful-measurer"
+   ],
+   "file": "data/lessons/B-SCI-02.json",
+   "draft": true
+  },
+  {
+   "id": "B-STORY-01",
+   "title": "Hero, Problem, Solution",
+   "subtitle": "Design a story and a character card",
+   "pathways": [
+    "E",
+    "A"
+   ],
+   "age": "9–adult",
+   "cefr": "A1–C1+",
+   "minutes": 45,
+   "hero": "hero_seven.svg",
+   "badges": [
+    "storyteller"
+   ],
+   "file": "data/lessons/B-STORY-01.json",
+   "draft": true
+  },
+  {
+   "id": "B-STORY-02",
+   "title": "Dialogue, Pictures, Comic Panels",
+   "subtitle": "Show a story with speech and three pictures",
+   "pathways": [
+    "E",
+    "A"
+   ],
+   "age": "9–adult",
+   "cefr": "A1–C1+",
+   "minutes": 45,
+   "hero": "hero_seven.svg",
+   "badges": [
+    "comic-teller"
+   ],
+   "file": "data/lessons/B-STORY-02.json",
+   "draft": true
   }
  ],
  "badges": [

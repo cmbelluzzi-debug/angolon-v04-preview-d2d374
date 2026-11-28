@@ -1,0 +1,243 @@
+{
+ "id": "B-STORY-02",
+ "title": "Dialogue, Pictures, Comic Panels",
+ "subtitle": "Show a story with speech and three pictures",
+ "pathways": [
+  "E",
+  "A"
+ ],
+ "age": "9–adult",
+ "cefr": "A1–C1+",
+ "minutes": 45,
+ "hero": "hero_seven.svg",
+ "objective": "Write short dialogue, plan three comic panels, and show a feeling without only telling it.",
+ "prior": [
+  "Simple present or past",
+  "Lesson B-STORY-01 (hero, problem, solution) is useful"
+ ],
+ "sections": [
+  {
+   "type": "text",
+   "title": "Why it matters",
+   "body": "Stories are not only paragraphs. A comic uses panels (boxes), pictures and speech bubbles. Good dialogue is short and sounds like a real person. Show a feeling with action: 'She closed the door quietly' can show she is sad or careful, not only the word 'sad'.",
+   "id": "s1",
+   "narration": "Why it matters. Stories are not only paragraphs. A comic uses panels (boxes), pictures and speech bubbles. Good dialogue is short and sounds like a real person. Show a feeling with action: 'She closed the door quietly' can show she is sad or careful, not only the word 'sad'."
+  },
+  {
+   "type": "interactive",
+   "title": "Three-panel storyboard",
+   "component": "spec-demo",
+   "props": {
+    "spec": "JS widget: three empty panels; each has a picture-note box, a caption box and two speech-bubble fields. Buttons: add bubble, shuffle feeling word, export as text storyboard. Offline drawing stays on paper; this tool only plans.",
+    "needs_new_component": true,
+    "fallback": "Run as a paper or whiteboard activity."
+   },
+   "body": "Plan three panels: beginning, problem, solution. Keep each speech bubble under 8 words.",
+   "id": "s2",
+   "narration": "Three-panel storyboard. Plan three panels: beginning, problem, solution. Keep each speech bubble under 8 words."
+  },
+  {
+   "type": "steps",
+   "title": "Three-panel comic",
+   "safety": "Do not use real classmates' names or photos without permission. Keep stories classroom-safe.",
+   "steps": [
+    "Take a hero and a problem (new, or from B-STORY-01).",
+    "Plan three panels: start, problem, solution.",
+    "Write one or two short speech bubbles per panel.",
+    "Add a caption only if the picture needs it.",
+    "Show one feeling with an action, not only a feeling word.",
+    "Draw the panels on paper (stick figures are fine).",
+    "Read the comic aloud with a partner, each taking a role."
+   ],
+   "id": "s3",
+   "narration": "Three-panel comic. Take a hero and a problem (new, or from B-STORY-01). Plan three panels: start, problem, solution. Write one or two short speech bubbles per panel. Add a caption only if the picture needs it. Show one feeling with an action, not only a feeling word. Draw the panels on paper (stick figures are fine). Read the comic aloud with a partner, each taking a role."
+  },
+  {
+   "type": "text",
+   "title": "Choose your level",
+   "body": "A1: One panel: picture + 3-word bubble. | A2: Three panels with first/then/finally captions. | B1: Three panels with dialogue and one shown feeling. | B2: Add a narrator caption and a twist in panel 3. | C1+: Write and justify panel choices: pacing, what is shown vs told, and dialogue voice.",
+   "id": "s4",
+   "narration": "Choose your level. A1: One panel: picture + 3-word bubble. | A2: Three panels with first/then/finally captions. | B1: Three panels with dialogue and one shown feeling. | B2: Add a narrator caption and a twist in panel 3. | C1+: Write and justify panel choices: pacing, what is shown vs told, and dialogue voice.",
+   "levels": {
+    "A1": "One panel: picture + 3-word bubble.",
+    "A2": "Three panels with first/then/finally captions.",
+    "B1": "Three panels with dialogue and one shown feeling.",
+    "B2": "Add a narrator caption and a twist in panel 3.",
+    "C1+": "Write and justify panel choices: pacing, what is shown vs told, and dialogue voice."
+   }
+  },
+  {
+   "type": "speak",
+   "title": "Say it in English",
+   "prompts": [
+    "In panel one, the hero says …",
+    "The problem is in panel …",
+    "I show the feeling by …"
+   ],
+   "id": "s5",
+   "narration": "Say it in English. In panel one, the hero says … The problem is in panel … I show the feeling by …"
+  }
+ ],
+ "vocab": [
+  {
+   "en": "dialogue",
+   "hu": "párbeszéd",
+   "definition": "the words characters say",
+   "example": "The dialogue is short."
+  },
+  {
+   "en": "panel",
+   "hu": "képkocka",
+   "definition": "one box in a comic",
+   "example": "Panel two shows the problem."
+  },
+  {
+   "en": "speech bubble",
+   "hu": "szóbuborék",
+   "definition": "the shape that holds spoken words",
+   "example": "Keep the bubble short."
+  },
+  {
+   "en": "caption",
+   "hu": "képaláírás",
+   "definition": "words under or on a picture",
+   "example": "The caption is one line."
+  },
+  {
+   "en": "show",
+   "hu": "megmutat",
+   "definition": "let the reader see, not only tell",
+   "example": "Show the feeling."
+  },
+  {
+   "en": "expression",
+   "hu": "arckifejezés",
+   "definition": "the look on a face",
+   "example": "His expression is surprised."
+  },
+  {
+   "en": "narrator",
+   "hu": "elbeszélő",
+   "definition": "the voice that tells the story",
+   "example": "The narrator is short and clear."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A comic panel is…",
+   "options": [
+    "one box in the story",
+    "a long essay",
+    "a real photograph only"
+   ],
+   "answer": 0,
+   "explain": "Each panel is one moment."
+  },
+  {
+   "q": "Good dialogue is usually…",
+   "options": [
+    "short and natural",
+    "very long",
+    "only numbers"
+   ],
+   "answer": 0,
+   "explain": "Short bubbles are easier to read."
+  },
+  {
+   "q": "Show, don't only tell means…",
+   "options": [
+    "use action or expression, not just 'she is sad'",
+    "never use words",
+    "draw nothing"
+   ],
+   "answer": 0,
+   "explain": "Action can show feeling."
+  },
+  {
+   "q": "'Speech bubble' in Hungarian?",
+   "options": [
+    "szóbuborék",
+    "elbeszélő",
+    "hős"
+   ],
+   "answer": 0,
+   "explain": "speech bubble = szóbuborék."
+  },
+  {
+   "q": "Three useful panels are…",
+   "options": [
+    "start, problem, solution",
+    "only endings",
+    "random pictures"
+   ],
+   "answer": 0,
+   "explain": "This follows B-STORY-01."
+  },
+  {
+   "q": "Complete: 'Panel two _____ the problem.'",
+   "options": [
+    "shows",
+    "show",
+    "showing"
+   ],
+   "answer": 0,
+   "explain": "3rd person -s."
+  },
+  {
+   "q": "A caption is…",
+   "options": [
+    "a short line that helps the picture",
+    "a password",
+    "a long chapter"
+   ],
+   "answer": 0,
+   "explain": "caption = képaláírás."
+  }
+ ],
+ "teacher": [
+  "Accept stick figures; the writing and panel choices matter more than art skill.",
+  "Model one 3-panel comic first.",
+  "Pair a writer and an artist if that helps, then swap.",
+  "Link to existing character-card work from B-STORY-01."
+ ],
+ "student": [
+  "Predict first, then test.",
+  "Do the activity at your level (A1 to C1+).",
+  "Explain what you did in English."
+ ],
+ "exercises": [
+  "Finish a 3-panel comic with short dialogue and one shown feeling."
+ ],
+ "speaking": [
+  "In panel one, the hero says …",
+  "The problem is in panel …",
+  "I show the feeling by …"
+ ],
+ "competence": "Student writes short dialogue and a clear 3-panel story in English.",
+ "badges": [
+  "comic-teller"
+ ],
+ "challenge": "Add a silent fourth panel that shows the feeling with no words.",
+ "followup": [],
+ "connections": [
+  "Angolon Words",
+  "AngolOn Plus practice library"
+ ],
+ "nat": [
+  "Vizuális kultúra",
+  "Idegen nyelv (English)",
+  "Magyar nyelv és irodalom (kapcsolat)"
+ ],
+ "safety": "Do not use real classmates' names or photos without permission. Keep stories classroom-safe.",
+ "audio": {},
+ "sources": [],
+ "i18n_key": "lesson.B-STORY-02",
+ "hu_help": {
+  "goal": "Cél: három képkockás képregény rövid párbeszéddel.",
+  "steps": "Lépések: hős és probléma → 3 kocka → rövid szóbuborékok → érzés mutatása tettel → felolvasás szereposztásban.",
+  "tip": "Tipp: pálcikafigurák jók. A buborék legyen rövid, max 8 szó."
+ },
+ "status": "DRAFT v1 – new, not yet reviewed by a teacher; audio not generated; interactive demo needs component 'spec-demo' (see props.spec).",
+ "methodology": "Habit over Duty: 10–15 minute repeatable routine; learn through English; Hungarian only as support.",
+ "draft": true
+}

@@ -1,0 +1,239 @@
+{
+ "id": "B-COMM-01",
+ "title": "Ordering, Asking and Helping",
+ "subtitle": "Real-life English conversations",
+ "pathways": [
+  "A"
+ ],
+ "age": "9–adult",
+ "cefr": "A1–C1+",
+ "minutes": 40,
+ "hero": "hero_welcome.svg",
+ "objective": "Use polite questions and answers to order, ask for help and solve a problem in English.",
+ "prior": [
+  "Basic greetings"
+ ],
+ "sections": [
+  {
+   "type": "text",
+   "title": "Why it matters",
+   "body": "In real life we use short polite phrases: 'Could I have …?', 'How much is it?', 'Can you help me, please?'. If you do not understand, ask: 'Can you say that again, please?'. Making mistakes is normal; keep talking.",
+   "id": "s1",
+   "narration": "Why it matters. In real life we use short polite phrases: 'Could I have …?', 'How much is it?', 'Can you help me, please?'. If you do not understand, ask: 'Can you say that again, please?'. Making mistakes is normal; keep talking."
+  },
+  {
+   "type": "interactive",
+   "title": "Café role-play cards",
+   "component": "spec-demo",
+   "props": {
+    "spec": "JS widget: random scenario card (café, shop, station, help desk) with a role card for each partner and 5 useful phrases; 'next card' button; timer 2 minutes; optional speechSynthesis to read phrases (fallback: silent).",
+    "needs_new_component": true,
+    "fallback": "Run as a paper or whiteboard activity."
+   },
+   "body": "Pick a card. Play the roles for two minutes. Use at least three phrases.",
+   "id": "s2",
+   "narration": "Café role-play cards. Pick a card. Play the roles for two minutes. Use at least three phrases."
+  },
+  {
+   "type": "steps",
+   "title": "Role-play performance",
+   "safety": "Practise with classmates only; never share real personal data in role-plays.",
+   "steps": [
+    "Read the 5 useful phrases aloud.",
+    "Pick a scenario card.",
+    "Role-play 1: customer and server.",
+    "Swap roles.",
+    "Add a problem ('It is too cold', 'Wrong order').",
+    "Solve it politely.",
+    "Say one new phrase you learned."
+   ],
+   "id": "s3",
+   "narration": "Role-play performance. Read the 5 useful phrases aloud. Pick a scenario card. Role-play 1: customer and server. Swap roles. Add a problem ('It is too cold', 'Wrong order'). Solve it politely. Say one new phrase you learned."
+  },
+  {
+   "type": "text",
+   "title": "Choose your level",
+   "body": "A1: Use 3 fixed phrases. | A2: Order and ask the price with 6 turns. | B1: Add a problem and a polite solution. | B2: Handle a complaint and negotiate. | C1+: Improvise a complex service dialogue with idioms, register shifts and clarification.",
+   "id": "s4",
+   "narration": "Choose your level. A1: Use 3 fixed phrases. | A2: Order and ask the price with 6 turns. | B1: Add a problem and a polite solution. | B2: Handle a complaint and negotiate. | C1+: Improvise a complex service dialogue with idioms, register shifts and clarification.",
+   "levels": {
+    "A1": "Use 3 fixed phrases.",
+    "A2": "Order and ask the price with 6 turns.",
+    "B1": "Add a problem and a polite solution.",
+    "B2": "Handle a complaint and negotiate.",
+    "C1+": "Improvise a complex service dialogue with idioms, register shifts and clarification."
+   }
+  },
+  {
+   "type": "speak",
+   "title": "Say it in English",
+   "prompts": [
+    "Could I have …, please?",
+    "How much is it?",
+    "Can you say that again, please?"
+   ],
+   "id": "s5",
+   "narration": "Say it in English. Could I have …, please? How much is it? Can you say that again, please?"
+  }
+ ],
+ "vocab": [
+  {
+   "en": "Could I have…?",
+   "hu": "Kaphatnék…?",
+   "definition": "a polite way to order",
+   "example": "Could I have a tea, please?"
+  },
+  {
+   "en": "How much is it?",
+   "hu": "Mennyibe kerül?",
+   "definition": "ask the price",
+   "example": "How much is it?"
+  },
+  {
+   "en": "Can you help me?",
+   "hu": "Tudna segíteni?",
+   "definition": "ask for help",
+   "example": "Can you help me, please?"
+  },
+  {
+   "en": "again",
+   "hu": "újra",
+   "definition": "one more time",
+   "example": "Say it again, please."
+  },
+  {
+   "en": "problem",
+   "hu": "probléma",
+   "definition": "something wrong",
+   "example": "There is a problem."
+  },
+  {
+   "en": "sorry",
+   "hu": "bocsánat",
+   "definition": "apology",
+   "example": "Sorry, I am late."
+  },
+  {
+   "en": "receipt",
+   "hu": "nyugta",
+   "definition": "paper that shows you paid",
+   "example": "Can I have a receipt?"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Polite way to order?",
+   "options": [
+    "Give me tea!",
+    "Could I have a tea, please?",
+    "Tea."
+   ],
+   "answer": 1,
+   "explain": "Could I have … is polite."
+  },
+  {
+   "q": "Ask the price:",
+   "options": [
+    "How much is it?",
+    "How many is it?",
+    "Where is it?"
+   ],
+   "answer": 0,
+   "explain": "How much is it?"
+  },
+  {
+   "q": "If you don't understand:",
+   "options": [
+    "Say nothing",
+    "Can you say that again, please?",
+    "Go away"
+   ],
+   "answer": 1,
+   "explain": "Ask for repetition."
+  },
+  {
+   "q": "'Receipt' means…",
+   "options": [
+    "nyugta",
+    "ár",
+    "hiba"
+   ],
+   "answer": 0,
+   "explain": "receipt = nyugta."
+  },
+  {
+   "q": "Which is a problem phrase?",
+   "options": [
+    "There is a problem with my order.",
+    "I like blue.",
+    "It is Monday."
+   ],
+   "answer": 0,
+   "explain": "State the problem clearly."
+  },
+  {
+   "q": "Complete: 'Can you _____ me?'",
+   "options": [
+    "help",
+    "helps",
+    "helping"
+   ],
+   "answer": 0,
+   "explain": "Can + base verb."
+  },
+  {
+   "q": "Mistakes are…",
+   "options": [
+    "normal",
+    "forbidden",
+    "a disaster"
+   ],
+   "answer": 0,
+   "explain": "We learn through trying."
+  }
+ ],
+ "teacher": [
+  "Mix pairs by confidence.",
+  "Praise communication, not perfect grammar.",
+  "Record short audio only with consent and delete afterwards.",
+  "Link to AngolOn Plus speaking tasks."
+ ],
+ "student": [
+  "Predict first, then test.",
+  "Do the activity at your level (A1 to C1+).",
+  "Explain what you did in English."
+ ],
+ "exercises": [
+  "Perform a 2-minute dialogue with a problem and a solution."
+ ],
+ "speaking": [
+  "Could I have …, please?",
+  "How much is it?",
+  "Can you say that again, please?"
+ ],
+ "competence": "Student uses polite phrases and solves a simple problem in English.",
+ "badges": [
+  "confident-speaker"
+ ],
+ "challenge": "Write and film (with consent) a 1-minute dialogue.",
+ "followup": [],
+ "connections": [
+  "Angolon Words",
+  "AngolOn Plus practice library"
+ ],
+ "nat": [
+  "Idegen nyelv (English)"
+ ],
+ "safety": "Practise with classmates only; never share real personal data in role-plays.",
+ "audio": {},
+ "sources": [],
+ "i18n_key": "lesson.B-COMM-01",
+ "hu_help": {
+  "goal": "Cél: udvarias, valós helyzetű párbeszédek angolul.",
+  "steps": "Lépések: kifejezések → szerepjáték → csere → probléma megoldása.",
+  "tip": "Tipp: a hiba nem baj. Fontos, hogy beszélj és megértsenek."
+ },
+ "status": "DRAFT v1 – new, not yet reviewed by a teacher; audio not generated; interactive demo needs component 'spec-demo' (see props.spec).",
+ "methodology": "Habit over Duty: 10–15 minute repeatable routine; learn through English; Hungarian only as support.",
+ "draft": true
+}

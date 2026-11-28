@@ -1,0 +1,243 @@
+{
+ "id": "B-SCI-01",
+ "title": "Fair Tests: Does Size Change Speed?",
+ "subtitle": "Predict, measure, graph",
+ "pathways": [
+  "G",
+  "A"
+ ],
+ "age": "9–adult",
+ "cefr": "A2–C1+",
+ "minutes": 45,
+ "hero": "hero_measure.svg",
+ "objective": "Plan a fair test, measure with a ruler and timer, and show results in a table and graph.",
+ "prior": [
+  "Using a ruler",
+  "Counting seconds"
+ ],
+ "sections": [
+  {
+   "type": "text",
+   "title": "Why it matters",
+   "body": "Scientists ask a question, make a prediction and test it fairly. In a fair test we change only one thing. We keep everything else the same. Then we measure and compare.",
+   "id": "s1",
+   "narration": "Why it matters. Scientists ask a question, make a prediction and test it fairly. In a fair test we change only one thing. We keep everything else the same. Then we measure and compare."
+  },
+  {
+   "type": "interactive",
+   "title": "Ramp race graph",
+   "component": "spec-demo",
+   "props": {
+    "spec": "JS widget: student enters ramp height (5 values) and measured roll times; draws a bar chart and computes the mean. Warns 'Change only ONE thing' if two variables are changed in a checklist.",
+    "needs_new_component": true,
+    "fallback": "Run as a paper or whiteboard activity."
+   },
+   "body": "Enter your times. Look at the graph. Is the result clear?",
+   "id": "s2",
+   "narration": "Ramp race graph. Enter your times. Look at the graph. Is the result clear?"
+  },
+  {
+   "type": "steps",
+   "title": "Ramp experiment report",
+   "safety": "Use a flat floor away from stairs. Do not let cars roll where people walk.",
+   "steps": [
+    "Question: does a higher ramp make a toy car go faster?",
+    "Predict: 'I think …'.",
+    "Choose what to change (ramp height) and what to keep the same (car, surface, start).",
+    "Roll the car 3 times at each of 3 heights and write the times.",
+    "Calculate the average for each height.",
+    "Draw a bar graph.",
+    "Write a conclusion: 'The results show that …'."
+   ],
+   "id": "s3",
+   "narration": "Ramp experiment report. Question: does a higher ramp make a toy car go faster? Predict: 'I think …'. Choose what to change (ramp height) and what to keep the same (car, surface, start). Roll the car 3 times at each of 3 heights and write the times. Calculate the average for each height. Draw a bar graph. Write a conclusion: 'The results show that …'."
+  },
+  {
+   "type": "text",
+   "title": "Choose your level",
+   "body": "A1: 'fast / slow', 'high / low'. | A2: Fill a 3-row table and say the result. | B1: Write a prediction and conclusion with because. | B2: Discuss errors and improvements. | C1+: Write a full lab report with evaluation of reliability and validity.",
+   "id": "s4",
+   "narration": "Choose your level. A1: 'fast / slow', 'high / low'. | A2: Fill a 3-row table and say the result. | B1: Write a prediction and conclusion with because. | B2: Discuss errors and improvements. | C1+: Write a full lab report with evaluation of reliability and validity.",
+   "levels": {
+    "A1": "'fast / slow', 'high / low'.",
+    "A2": "Fill a 3-row table and say the result.",
+    "B1": "Write a prediction and conclusion with because.",
+    "B2": "Discuss errors and improvements.",
+    "C1+": "Write a full lab report with evaluation of reliability and validity."
+   }
+  },
+  {
+   "type": "speak",
+   "title": "Say it in English",
+   "prompts": [
+    "I predict that …",
+    "The average is …",
+    "The results show that …"
+   ],
+   "id": "s5",
+   "narration": "Say it in English. I predict that … The average is … The results show that …"
+  }
+ ],
+ "vocab": [
+  {
+   "en": "predict",
+   "hu": "megjósol",
+   "definition": "say what will happen",
+   "example": "I predict it will be faster."
+  },
+  {
+   "en": "variable",
+   "hu": "változó",
+   "definition": "a thing that can change",
+   "example": "Height is the variable."
+  },
+  {
+   "en": "fair test",
+   "hu": "tisztességes kísérlet",
+   "definition": "a test that changes one thing",
+   "example": "This is a fair test."
+  },
+  {
+   "en": "average",
+   "hu": "átlag",
+   "definition": "the typical number",
+   "example": "The average is 4 seconds."
+  },
+  {
+   "en": "graph",
+   "hu": "grafikon",
+   "definition": "a picture of numbers",
+   "example": "Draw a graph."
+  },
+  {
+   "en": "result",
+   "hu": "eredmény",
+   "definition": "what you find out",
+   "example": "The result is clear."
+  },
+  {
+   "en": "conclusion",
+   "hu": "következtetés",
+   "definition": "what the results show",
+   "example": "My conclusion is simple."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "In a fair test we change…",
+   "options": [
+    "one thing",
+    "everything",
+    "nothing"
+   ],
+   "answer": 0,
+   "explain": "Only one variable changes."
+  },
+  {
+   "q": "Times: 4, 5, 6. Average?",
+   "options": [
+    "5",
+    "6",
+    "15"
+   ],
+   "answer": 0,
+   "explain": "15 ÷ 3 = 5."
+  },
+  {
+   "q": "A prediction is…",
+   "options": [
+    "what you think will happen",
+    "the result",
+    "a mistake"
+   ],
+   "answer": 0,
+   "explain": "Predict before testing."
+  },
+  {
+   "q": "A graph helps us…",
+   "options": [
+    "see results",
+    "hide results",
+    "avoid testing"
+   ],
+   "answer": 0,
+   "explain": "Graphs show patterns."
+  },
+  {
+   "q": "'Conclusion' in Hungarian?",
+   "options": [
+    "következtetés",
+    "eredmény",
+    "átlag"
+   ],
+   "answer": 0,
+   "explain": "conclusion = következtetés."
+  },
+  {
+   "q": "Why repeat 3 times?",
+   "options": [
+    "to be more reliable",
+    "to waste time",
+    "because it is a rule only"
+   ],
+   "answer": 0,
+   "explain": "Repeats reduce chance errors."
+  },
+  {
+   "q": "Which should stay the same?",
+   "options": [
+    "the car",
+    "the height",
+    "the question"
+   ],
+   "answer": 0,
+   "explain": "Keep the car the same."
+  }
+ ],
+ "teacher": [
+  "Pre-mark ramp heights.",
+  "Insist on predictions in writing.",
+  "A1 students just compare 'fast / slow' with arrows.",
+  "Link to maths: mean, bar charts."
+ ],
+ "student": [
+  "Predict first, then test.",
+  "Do the activity at your level (A1 to C1+).",
+  "Explain what you did in English."
+ ],
+ "exercises": [
+  "One page: question, prediction, table, graph, conclusion."
+ ],
+ "speaking": [
+  "I predict that …",
+  "The average is …",
+  "The results show that …"
+ ],
+ "competence": "Student runs a fair test and states a conclusion in English.",
+ "badges": [
+  "young-scientist"
+ ],
+ "challenge": "Design a new fair test about friction (carpet vs floor).",
+ "followup": [],
+ "connections": [
+  "Angolon Words",
+  "AngolOn Plus practice library"
+ ],
+ "nat": [
+  "Természettudomány",
+  "Matematika",
+  "Idegen nyelv (English)"
+ ],
+ "safety": "Use a flat floor away from stairs. Do not let cars roll where people walk.",
+ "audio": {},
+ "sources": [],
+ "i18n_key": "lesson.B-SCI-01",
+ "hu_help": {
+  "goal": "Cél: tisztességes kísérlet megtervezése és az eredmények ábrázolása.",
+  "steps": "Lépések: kérdés → tipp → egy változó → mérés 3× → átlag → grafikon → következtetés.",
+  "tip": "Tipp: mindig csak egy dolgot változtass!"
+ },
+ "status": "DRAFT v1 – new, not yet reviewed by a teacher; audio not generated; interactive demo needs component 'spec-demo' (see props.spec).",
+ "methodology": "Habit over Duty: 10–15 minute repeatable routine; learn through English; Hungarian only as support.",
+ "draft": true
+}

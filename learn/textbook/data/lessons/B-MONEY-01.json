@@ -1,0 +1,242 @@
+{
+ "id": "B-MONEY-01",
+ "title": "Mini Market: Price, Cost and Profit",
+ "subtitle": "Run a pretend stall and learn money basics",
+ "pathways": [
+  "F",
+  "A"
+ ],
+ "age": "9–adult",
+ "cefr": "A2–C1+",
+ "minutes": 45,
+ "hero": "hero_price.svg",
+ "objective": "Calculate cost, price and profit for a small product, and explain saving and budgeting in English.",
+ "prior": [
+  "Addition and subtraction up to 1000"
+ ],
+ "sections": [
+  {
+   "type": "text",
+   "title": "Why it matters",
+   "body": "Imagine you sell lemonade. The lemons and cups cost money: that is your cost. You sell each cup for a price. Profit is price minus cost. A budget shows how much money comes in and goes out.",
+   "id": "s1",
+   "narration": "Why it matters. Imagine you sell lemonade. The lemons and cups cost money: that is your cost. You sell each cup for a price. Profit is price minus cost. A budget shows how much money comes in and goes out."
+  },
+  {
+   "type": "interactive",
+   "title": "Stall calculator",
+   "component": "spec-demo",
+   "props": {
+    "spec": "JS widget: inputs cost per item, price per item, number sold. Output: income, total cost, profit, break-even number. Bar chart of income vs cost. Use play money only (no real payments).",
+    "needs_new_component": true,
+    "fallback": "Run as a paper or whiteboard activity."
+   },
+   "body": "Change the price and number sold. When does your profit become positive?",
+   "id": "s2",
+   "narration": "Stall calculator. Change the price and number sold. When does your profit become positive?"
+  },
+  {
+   "type": "steps",
+   "title": "Pretend stall plan",
+   "safety": "Play money only. Do not ask students for real money, bank details or to sell at school without school approval.",
+   "steps": [
+    "Choose a product (lemonade, bracelets, cookies).",
+    "List what you need and its cost (use pretend prices).",
+    "Set a price for one item.",
+    "Calculate cost per item: total cost ÷ number of items.",
+    "Calculate profit = price − cost per item.",
+    "Role-play: one seller, one customer, play money.",
+    "Decide: how much do you save and how much do you spend?"
+   ],
+   "id": "s3",
+   "narration": "Pretend stall plan. Choose a product (lemonade, bracelets, cookies). List what you need and its cost (use pretend prices). Set a price for one item. Calculate cost per item: total cost ÷ number of items. Calculate profit = price − cost per item. Role-play: one seller, one customer, play money. Decide: how much do you save and how much do you spend?"
+  },
+  {
+   "type": "text",
+   "title": "Choose your level",
+   "body": "A1: Numbers to 100: 'It costs 50.' | A2: Compute profit for one item and say it. | B1: Weekly budget table with 4 lines. | B2: Break-even analysis and a pricing decision. | C1+: Pitch and justify a business plan including risk and ethics (honesty, fair prices).",
+   "id": "s4",
+   "narration": "Choose your level. A1: Numbers to 100: 'It costs 50.' | A2: Compute profit for one item and say it. | B1: Weekly budget table with 4 lines. | B2: Break-even analysis and a pricing decision. | C1+: Pitch and justify a business plan including risk and ethics (honesty, fair prices).",
+   "levels": {
+    "A1": "Numbers to 100: 'It costs 50.'",
+    "A2": "Compute profit for one item and say it.",
+    "B1": "Weekly budget table with 4 lines.",
+    "B2": "Break-even analysis and a pricing decision.",
+    "C1+": "Pitch and justify a business plan including risk and ethics (honesty, fair prices)."
+   }
+  },
+  {
+   "type": "speak",
+   "title": "Say it in English",
+   "prompts": [
+    "The price is …",
+    "My profit is …",
+    "I save … because …"
+   ],
+   "id": "s5",
+   "narration": "Say it in English. The price is … My profit is … I save … because …"
+  }
+ ],
+ "vocab": [
+  {
+   "en": "cost",
+   "hu": "költség",
+   "definition": "money you spend to make something",
+   "example": "The cost is 200 forints."
+  },
+  {
+   "en": "price",
+   "hu": "ár",
+   "definition": "money a customer pays",
+   "example": "The price is 300 forints."
+  },
+  {
+   "en": "profit",
+   "hu": "nyereség",
+   "definition": "income minus cost",
+   "example": "My profit is 100 forints."
+  },
+  {
+   "en": "budget",
+   "hu": "költségvetés",
+   "definition": "a plan for money",
+   "example": "Make a weekly budget."
+  },
+  {
+   "en": "save",
+   "hu": "megtakarít",
+   "definition": "keep money for later",
+   "example": "I save 500 forints."
+  },
+  {
+   "en": "customer",
+   "hu": "vevő",
+   "definition": "a person who buys",
+   "example": "The customer says thank you."
+  },
+  {
+   "en": "income",
+   "hu": "bevétel",
+   "definition": "money you receive",
+   "example": "My income is 3000 forints."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Profit is…",
+   "options": [
+    "price − cost",
+    "price + cost",
+    "cost − price"
+   ],
+   "answer": 0,
+   "explain": "Profit = income minus cost."
+  },
+  {
+   "q": "Cost 200, price 300. Profit per item?",
+   "options": [
+    "100",
+    "500",
+    "200"
+   ],
+   "answer": 0,
+   "explain": "300 − 200 = 100."
+  },
+  {
+   "q": "A budget is…",
+   "options": [
+    "a plan for money",
+    "a type of food",
+    "a shop"
+   ],
+   "answer": 0,
+   "explain": "Budget = költségvetés."
+  },
+  {
+   "q": "You sell 10 items at 300. Income?",
+   "options": [
+    "3000",
+    "300",
+    "30"
+   ],
+   "answer": 0,
+   "explain": "10 × 300 = 3000."
+  },
+  {
+   "q": "'Save' means…",
+   "options": [
+    "keep for later",
+    "throw away",
+    "give to a stranger"
+   ],
+   "answer": 0,
+   "explain": "Saving = keep money for later."
+  },
+  {
+   "q": "Cost 1000 for 10 cups. Cost per cup?",
+   "options": [
+    "100",
+    "10",
+    "1000"
+   ],
+   "answer": 0,
+   "explain": "1000 ÷ 10 = 100."
+  },
+  {
+   "q": "What do we use in class?",
+   "options": [
+    "play money",
+    "real bank cards",
+    "passwords"
+   ],
+   "answer": 0,
+   "explain": "Never use real payment data."
+  }
+ ],
+ "teacher": [
+  "Prepare play money and price cards.",
+  "Avoid showing family income comparisons; keep examples neutral.",
+  "Do not run real sales without school approval.",
+  "Extension for older students: simple break-even and savings goal."
+ ],
+ "student": [
+  "Predict first, then test.",
+  "Do the activity at your level (A1 to C1+).",
+  "Explain what you did in English."
+ ],
+ "exercises": [
+  "Write a one-page plan: product, cost, price, profit, saving goal."
+ ],
+ "speaking": [
+  "The price is …",
+  "My profit is …",
+  "I save … because …"
+ ],
+ "competence": "Student computes profit and explains the plan in English.",
+ "badges": [
+  "mini-entrepreneur"
+ ],
+ "challenge": "Create an ad poster and give a 1-minute sales pitch.",
+ "followup": [],
+ "connections": [
+  "Angolon Words",
+  "AngolOn Plus practice library"
+ ],
+ "nat": [
+  "Pénzügyi kultúra",
+  "Matematika",
+  "Idegen nyelv (English)"
+ ],
+ "safety": "Play money only. Do not ask students for real money, bank details or to sell at school without school approval.",
+ "audio": {},
+ "sources": [],
+ "i18n_key": "lesson.B-MONEY-01",
+ "hu_help": {
+  "goal": "Cél: költség, ár és nyereség megértése játékpénzzel.",
+  "steps": "Lépések: termék → költség → ár → nyereség → megtakarítás.",
+  "tip": "Tipp: nyereség = ár − költség. Csak játékpénzt használunk az órán."
+ },
+ "status": "DRAFT v1 – new, not yet reviewed by a teacher; audio not generated; interactive demo needs component 'spec-demo' (see props.spec).",
+ "methodology": "Habit over Duty: 10–15 minute repeatable routine; learn through English; Hungarian only as support.",
+ "draft": true
+}
