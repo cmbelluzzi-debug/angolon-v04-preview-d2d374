@@ -10,7 +10,10 @@
   document.querySelectorAll('[data-fb-play]').forEach(b => b.addEventListener('click', () => {
     const box = b.closest('[data-fb-video]'); if (!box) return;
     const f = document.createElement('iframe');
-    f.src = 'https://www.facebook.com/plugins/video.php?href=' + encodeURIComponent(FB_VIDEO) + '&show_text=false&autoplay=true';
+    const W = Math.max(220, Math.floor(box.getBoundingClientRect().width || box.parentElement.clientWidth || 320));
+    f.src = 'https://www.facebook.com/plugins/video.php?href=' + encodeURIComponent(FB_VIDEO) + '&show_text=false&autoplay=true&width=' + W;
+    f.setAttribute('width', W); f.style.maxWidth = '100%';
+    box.classList.add('fb-loaded');
     f.title = 'AngolOn methodology video (Facebook)'; f.allow = 'autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share'; f.allowFullscreen = true;
     f.setAttribute('loading','lazy'); box.innerHTML = ''; box.append(f);
   }));

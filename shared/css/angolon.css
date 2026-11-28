@@ -504,3 +504,14 @@ table.simple{background:var(--paper)}
 .titan-fab{opacity:.96}
 @media (max-width:640px){.titan-fab{right:10px;bottom:12px}}
 .cover-frame img.contain-photo{object-fit:contain}
+
+/* V5.1 mobile video fix: videos and embeds never exceed their container; no page-level horizontal scroll. */
+html,body{max-width:100%;overflow-x:clip}
+.card,.wide-player,.vertical-player,.video-box,.grid>*,[class*="grid"]>*{min-width:0}
+.wide-player,.vertical-player,.video-box{max-width:100%;width:100%}
+.wide-player.fb-loaded{aspect-ratio:16/9;height:auto}
+.wide-player iframe,.wide-player video,.vertical-player video,.video-box video,iframe{max-width:100%}
+.vertical-player{max-width:min(380px,100%);margin-inline:auto}
+.fb-facade{max-width:100%;box-sizing:border-box}
+.fb-facade .row{max-width:100%}
+.fb-facade .row .btn{max-width:100%}
