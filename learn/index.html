@@ -42,13 +42,13 @@
   const A = Angolon, IDX = window.ANGOLON_INDEX;
   /* Theme membership. Based on each lesson's real subject; a lesson can sit in more than one theme. Travel has no lessons yet. */
   const THEMES = {
-    eng:['AP-B-01','AP-B-BL1','AP-B-BL2','AP-B-BL3','AP-B-BL4','AP-B-BL5','AP-B-BL6','AP-C-01','AP-G-01'],
+    eng:['AP-B-01','AP-B-BL1','AP-B-BL2','AP-B-BL3','AP-B-BL4','AP-B-BL5','AP-B-BL6','AP-C-01','AP-G-01','B-ENG-01','B-ENG-02','B-SCI-01','B-SCI-02'],
     games:['AP-D-01','AP-E-01'],
-    story:['AP-E-01','AP-E-02','AP-X-01'],
-    biz:['AP-F-01','AP-B-BL5','AP-E-02'],
-    ai:['AP-D-02','AP-D-01'],
+    story:['AP-E-01','AP-E-02','AP-X-01','B-STORY-01','B-STORY-02'],
+    biz:['AP-F-01','AP-B-BL5','AP-E-02','B-MONEY-01','B-MONEY-02'],
+    ai:['AP-D-02','AP-D-01','B-AI-01','B-AI-02'],
     travel:[],
-    life:['AP-A-01','AP-A-02','AP-C-02','AP-C-03','AP-X-01'],
+    life:['AP-A-01','AP-A-02','AP-C-02','AP-C-03','AP-X-01','B-LIFE-01','B-LIFE-02','B-COMM-01','B-COMM-02'],
     all:null };
   const ORDER = ['A1','A2','B1','B2','C1','C2'];
   const covers = (range, lv) => { const m = String(range).split(/[–-]/).map(s=>s.trim()); const a = ORDER.indexOf(m[0]), b = ORDER.indexOf(m[1]||m[0]), x = ORDER.indexOf(lv); return x >= a && x <= b; };
