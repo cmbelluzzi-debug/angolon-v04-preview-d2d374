@@ -14,3 +14,31 @@
 .exp-models{width:100%;border-collapse:collapse}
 .exp-models td{padding:6px;border-bottom:1px solid #eee;vertical-align:top;overflow-wrap:anywhere}
 .tk-section{border-left:4px solid #2b7de9;padding:6px 10px;margin:8px 0;background:#f7f9ff;overflow-wrap:anywhere}
+/* V5.3 Learning Library */
+.v53-topics{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:10px 0}
+.v53-topic{display:block;border:1px solid #dde3ef;border-radius:12px;padding:10px 12px;background:#fff;text-decoration:none;color:inherit;min-width:0;overflow-wrap:anywhere}
+.v53-topic:hover{border-color:#2b7de9}
+.v53-real{display:inline-block;margin-left:6px;font-size:.72rem;background:#e7f4ea;color:#1d6b33;border-radius:999px;padding:1px 8px}
+.v53-realbox{margin-top:10px;padding:10px;border-radius:10px;background:#f4f8ff;border:1px solid #cddcf5}
+.v53-q{margin:12px 0;padding-bottom:10px;border-bottom:1px dashed #e3e7ef;overflow-wrap:anywhere}
+.v53-q .row{flex-wrap:wrap}
+.v53-input{font-size:1rem;padding:8px 10px;border:1px solid #c8d0de;border-radius:8px;max-width:100%;width:min(100%,420px);box-sizing:border-box}
+.v53-line{min-height:44px;border:2px dashed #c8d0de;border-radius:10px;padding:6px;display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.v53-bank{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.v53-w{cursor:pointer}
+.v53-score{font-weight:700;margin:10px 0}
+.v53-tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px;margin:8px 0}
+.v53-tile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:84px;padding:8px;border:1px solid #dde3ef;border-radius:12px;background:#fff;cursor:pointer;font-size:1rem;overflow-wrap:anywhere}
+.v53-tile.right,.opt.right{outline:3px solid #2bb673}
+.v53-tile.wrong,.opt.wrong{outline:3px solid #e0533d}
+.v53-emoji{font-size:2rem;line-height:1}
+.v53-swatch{width:42px;height:42px;border-radius:50%;border:1px solid #999}
+.v53-tt{font-weight:600}
+.v53-rep{align-items:center;flex-wrap:wrap;gap:8px;margin:6px 0}
+.v53-table-wrap{overflow-x:auto;max-width:100%}
+.v53-table{width:100%;border-collapse:collapse;font-size:.92rem}
+.v53-table td,.v53-table th{border-bottom:1px solid #eee;padding:6px;vertical-align:top;text-align:left}
+.v53-vs{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.v53-vs .v53-tile{min-width:120px;font-size:1.1rem}
+.v53-planned li{margin:4px 0}
+.v53-card{text-decoration:none;color:inherit}
