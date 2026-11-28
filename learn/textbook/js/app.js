@@ -1,6 +1,9 @@
 /* Angolon Plus textbook — router and page renderers. Data: window.AP_DATA (data/bundle.js). */
 (function(){
   const {h} = AP; const D = () => AP_DATA; const app = () => document.getElementById('app');
+  const HU = () => AP.lang()==='hu' && window.AP_HU;
+  const huLine = (txt, cls) => (txt && HU()) ? h('p',{class:'hu-help '+(cls||'')}, h('span',{class:'hu-flag'},'HU'), ' ', txt) : null;
+  AP.huLine = huLine;
   const lessonById = id => D().lessons[id];
   const PAGES_EXTRA = ['words','quiz','show'];
 
@@ -39,6 +42,8 @@
     box.append(h('h2',{}, AP.playBtn(s.audio, s.narration, L.title+' — '+s.title), s.title));
     if (s.safety) box.append(h('div',{class:'safety'}, h('b',{},'⚠ '+AP.t('ui.safety','Safety')+': '), s.safety));
     if (s.body) box.append(h('div',{class:'body'}, s.body));
+    if (HU()) { const LH = (AP_HU.lessons[L.id]||{}); const g = AP_HU.gen; const hs = (LH.s||{})[s.id] || (s.type==='interactive' ? (AP_HU.comp[s.component] || g.interactive) : g[s.type]) || g.text;
+      if (s.safety) box.append(huLine(g.safety)); box.append(huLine(hs)); }
     if (s.type==='steps') { const ol = h('ol',{class:'steps'}); s.steps.forEach(st => { const li = h('li',{}, st); li.onclick=()=>li.classList.toggle('done'); ol.append(li); }); box.append(ol, h('p',{class:'note'}, AP.t('steps.tap','Tap a step when it is done.'))); }
     if (s.type==='speak') { box.append(h('ul',{class:'prompts'}, s.prompts.map(p=>h('li',{},'🗣 '+p)))); const w=h('div',{class:'widget'}); AP.mount('speak-timer', w, {}); box.append(w); }
     if (s.type==='interactive') { const w = h('div',{class:'widget'}); box.append(w); AP.mount(s.component, w, s.props||{}, {lesson:L}); }
@@ -46,16 +51,16 @@
     return box;
   }
   function wordsPage(L){
-    const box = h('div',{class:'section'}); box.append(h('h2',{}, '📚 '+AP.t('lesson.words','Angolon Words for this lesson')));
+    const box = h('div',{class:'section'}); box.append(h('h2',{}, '📚 '+AP.t('lesson.words','Angolon Words for this lesson')), HU()?huLine(AP_HU.gen.words):null);
     box.append(h('p',{class:'note'}, AP.t('lesson.wordsnote','Tap ▶ to hear each word. Import into Angolon Words with the button below (English = Hungarian format).')));
     box.append(h('div',{class:'vocab'}, L.vocab.map(v => h('div',{class:'vcard'}, AP.playBtn(v.audio, v.en, v.en), h('div',{}, h('b',{},v.en),' = ',h('span',{class:'hu'},v.hu), h('div',{class:'meta'},v.definition), v.example? h('div',{}, h('i',{},v.example),' ', h('button',{class:'btn small alt',onclick:()=>AP.audio.play(v.example_audio, v.example, v.example)},'▶ '+AP.t('ui.example','example'))):null)))));
     box.append(h('p',{}, h('a',{class:'btn',href:'../../words/app/index.html#import='+encodeURIComponent(L.vocab.map(v=>v.en+' = '+v.hu).join('\n'))+'&name='+encodeURIComponent(L.id+' '+L.title)}, '🔤 '+AP.t('words.openin','Add these words to Angolon Words')),' ', h('button',{class:'btn alt',onclick:()=>download(L.id+'_angolon_words.txt', L.vocab.map(v=>v.en+' = '+v.hu).join('\n'))}, '⬇ '+AP.t('words.export','Export for Angolon Words (English = Hungarian)'))));
     const w = h('div',{class:'widget'}); box.append(w); AP.mount('vocab-practice', w, {vocab:L.vocab, title:L.title});
     return box;
   }
-  function quizPage(L){ const box = h('div',{class:'section'}); box.append(h('h2',{}, '✅ '+AP.t('lesson.quiz','Check your understanding'))); const w=h('div',{}); box.append(w); AP.mount('quiz', w, {questions:L.quiz, lesson:L.id}); return box; }
+  function quizPage(L){ const box = h('div',{class:'section'}); box.append(h('h2',{}, '✅ '+AP.t('lesson.quiz','Check your understanding')), HU()?huLine(AP_HU.gen.quiz):null); const w=h('div',{}); box.append(w); AP.mount('quiz', w, {questions:L.quiz, lesson:L.id}); return box; }
   function showPage(L){
-    const box = h('div',{class:'section'}); box.append(h('h2',{}, '🏆 '+AP.t('lesson.show','Show what you can do')));
+    const box = h('div',{class:'section'}); box.append(h('h2',{}, '🏆 '+AP.t('lesson.show','Show what you can do')), HU()?huLine(AP_HU.gen.show):null);
     box.append(h('div',{class:'objective'}, h('b',{},AP.t('show.competence','Competence')+': '), L.competence));
     box.append(h('h3',{}, '🗣 '+AP.t('show.speaking','Speaking')), h('ul',{}, L.speaking.map(x=>h('li',{},x))));
     box.append(h('h3',{}, '✏️ '+AP.t('show.practice','Practice')), h('ul',{}, L.exercises.map(x=>h('li',{},x))));
@@ -67,6 +72,7 @@
   }
   function teacherView(L){
     const box = h('div',{class:'section'});
+    if (HU()) box.append(huLine(AP_HU.gen.teacher));
     box.append(h('h2',{}, '👩‍🏫 '+AP.t('teacher.guide','Teacher guide')), h('ul',{}, L.teacher.map(x=>h('li',{},x))));
     box.append(h('h3',{},AP.t('teacher.student','Student instructions')), h('ol',{}, L.student.map(x=>h('li',{},x))));
     box.append(h('h3',{},AP.t('teacher.prior','Prior knowledge')), h('ul',{}, L.prior.map(x=>h('li',{},x))));
@@ -85,8 +91,8 @@
     let i = Math.max(0, Math.min(pages.length-1, parseInt(n||'0',10)||0));
     const mode = AP.state.get('mode','student');
     root.append(h('p',{}, h('a',{href:'#/'},'← '+AP.t('nav.home','Home'))));
-    root.append(h('div',{class:'lesson-head'}, h('div',{}, h('div',{class:'meta'}, L.id+' · '+L.age+' · '+L.cefr+' · '+L.minutes+' min'), h('h1',{style:'margin:.1em 0'}, L.title), h('div',{class:'meta'},L.subtitle), h('div',{}, AP.tags(L.pathways)),
-      h('div',{class:'objective',style:'margin-top:10px'}, AP.playBtn(L.audio.intro, L.title+'. '+L.objective, L.title), ' ', h('b',{},AP.t('lesson.goal','Goal')+': '), L.objective)), h('img',{src:'assets/illustrations/'+L.hero,alt:''})));
+    root.append(h('div',{class:'lesson-head'}, h('div',{}, h('div',{class:'meta'}, L.id+' · '+L.age+' · '+L.cefr+' · '+L.minutes+' min'), h('h1',{style:'margin:.1em 0'}, L.title), h('div',{class:'meta'},L.subtitle), HU() && (AP_HU.lessons[L.id]||{}).t ? huLine(AP_HU.lessons[L.id].t+' · '+AP_HU.lessons[L.id].st) : null, h('div',{}, AP.tags(L.pathways)),
+      h('div',{class:'objective',style:'margin-top:10px'}, AP.playBtn(L.audio.intro, L.title+'. '+L.objective, L.title), ' ', h('b',{},AP.t('lesson.goal','Goal')+': '), L.objective, HU() && (AP_HU.lessons[L.id]||{}).o ? huLine(AP_HU.lessons[L.id].o) : null)), h('img',{src:'assets/illustrations/'+L.hero,alt:''})));
     const tabs = h('div',{class:'tabs'}, h('button',{class: mode==='student'?'on':'', onclick:()=>{AP.state.set('mode','student'); lesson(id,i);}}, '🎒 '+AP.t('tab.lesson','Lesson')), h('button',{class: mode==='teacher'?'on':'', onclick:()=>{AP.state.set('mode','teacher'); lesson(id,i);}}, '👩‍🏫 '+AP.t('tab.teacher','Teacher')), h('button',{onclick:()=>printView(L)}, '🖨 '+AP.t('tab.print','Print / PDF')));
     root.append(tabs);
     if (mode==='teacher') { root.append(teacherView(L)); return; }

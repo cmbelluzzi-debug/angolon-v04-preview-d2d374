@@ -25,9 +25,9 @@
  },
  {
   "lang": "en",
-  "text": "There are two tests. Level Test V2 covers every level from A1 to C2, so choose it if you are a beginner or not sure. The current online test is for learners at B1 or higher.",
-  "spoken": "There are two tests. Level Test V2 covers every level from A1 to C2, so choose it if you are a beginner or not sure. The current online test is for learners at B1 or higher.",
-  "file": "shared/audio/titan/e10ccf3e.mp3"
+  "text": "There are two tests. Level Test V2 covers every level from A1 to C2, so choose it if you are a beginner or not sure. The original online test suits more confident learners; B1 or higher will feel most comfortable, but anyone may try it. Neither test has a minimum level.",
+  "spoken": "There are two tests. Level Test V2 covers every level from A1 to C2, so choose it if you are a beginner or not sure. The original online test suits more confident learners; B1 or higher will feel most comfortable, but anyone may try it. Neither test has a minimum level.",
+  "file": "shared/audio/titan/45ff377b.mp3"
  },
  {
   "lang": "hu",
@@ -157,9 +157,9 @@
  },
  {
   "lang": "en",
-  "text": "AngolOn shares news and videos on Facebook. FlowPoint has its own website and Facebook page. Prime Kids is part of Prime School, at primeschool.hu, and earlier lessons live on learn.angoloniskola.hu.",
-  "spoken": "Angolon shares news and videos on Facebook. FlowPoint has its own website and Facebook page. Prime Kids is part of Prime School, at primeschool dot H U, and earlier lessons live on learn dot angoloniskola dot H U.",
-  "file": "shared/audio/titan/89a5dc67.mp3"
+  "text": "AngolOn shares news and videos on Facebook. FlowPoint has its own website and Facebook page. Prime Kids is part of Prime School, at primeschool.hu, where Chris teaches English in grades 1 to 8, and earlier lessons live on learn.angoloniskola.hu.",
+  "spoken": "Angolon shares news and videos on Facebook. FlowPoint has its own website and Facebook page. Prime Kids is part of Prime School, at primeschool dot H U, where Chris teaches English in grades 1 to 8, and earlier lessons live on learn dot angoloniskola dot H U.",
+  "file": "shared/audio/titan/9cbf6153.mp3"
  },
  {
   "lang": "hu",
@@ -265,15 +265,15 @@
  },
  {
   "lang": "en",
-  "text": "Press HU at the top right, menus and explanations switch to Hungarian. The English practice stays in English, so you keep learning.",
-  "spoken": "Press H U at the top right, menus and explanations switch to Hungarian. The English practice stays in English, so you keep learning.",
-  "file": "shared/audio/titan/3e7a5fab.mp3"
+  "text": "Press HU at the top right. Lessons stay in English, because that is how you learn. In Hungarian mode, short Hungarian help lines explain goals, instructions, quizzes and buttons. Answers are never translated for you.",
+  "spoken": "Press H U at the top right. Lessons stay in English, because that is how you learn. In Hungarian mode, short Hungarian help lines explain goals, instructions, quizzes and buttons. Answers are never translated for you.",
+  "file": "shared/audio/titan/2dc17ffc.mp3"
  },
  {
   "lang": "hu",
-  "text": "Nyomd meg a jobb felső sarokban a HU gombot, a menük és a magyarázatok magyarra váltanak. A gyakorló feladatok angolul maradnak, így közben is tanulsz.",
-  "spoken": "Nyomd meg a jobb felső sarokban a há-ú gombot, a menük és a magyarázatok magyarra váltanak. A gyakorló feladatok angolul maradnak, így közben is tanulsz.",
-  "file": "shared/audio/titan/14ce583b.mp3"
+  "text": "Nyomd meg a jobb felső sarokban a HU gombot. A leckék angolul maradnak, mert így tanulsz. Magyar módban rövid magyar segítség magyarázza a célokat, az utasításokat, a kvízeket és a gombokat. A válaszokat soha nem fordítjuk le helyetted.",
+  "spoken": "Nyomd meg a jobb felső sarokban a há-ú gombot. A leckék angolul maradnak, mert így tanulsz. Magyar módban rövid magyar segítség magyarázza a célokat, az utasításokat, a kvízeket és a gombokat. A válaszokat soha nem fordítjuk le helyetted.",
+  "file": "shared/audio/titan/4d61e4a4.mp3"
  },
  {
   "lang": "en",

@@ -21,3 +21,8 @@ main .page-banner{border-radius:24px;margin-top:8px}
 .card.media{padding:0}
 .page-banner h1{color:var(--forest-d,#2c4a40)}
 .quiz .opt:disabled{opacity:1;cursor:default;color:inherit}.quiz-opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+
+/* V5 Hungarian help line (English stays the main text) */
+.hu-help{margin:8px 0 12px;padding:9px 12px;background:#e8f1ec;border-left:4px solid #36584D;border-radius:10px;color:#2c4a40;font-size:.97em;line-height:1.5}
+.hu-help .hu-flag{display:inline-block;background:#36584D;color:#fff;font-size:.7em;font-weight:900;border-radius:6px;padding:1px 6px;margin-right:4px;vertical-align:1px}
+.objective .hu-help{display:block;margin-top:8px}

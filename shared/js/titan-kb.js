@@ -184,7 +184,7 @@ window.TITAN_KB = {
     "two tests",
     "ket teszt"
    ],
-   "en": "There are two tests. Level Test V2 covers every level from A1 to C2, so choose it if you are a beginner or not sure. The current online test is for learners at B1 or higher.",
+   "en": "There are two tests. Level Test V2 covers every level from A1 to C2, so choose it if you are a beginner or not sure. The original online test suits more confident learners; B1 or higher will feel most comfortable, but anyone may try it. Neither test has a minimum level.",
    "hu": "Két teszt van. A Level Test V2 minden szintet lefed A1-től C2-ig, ezért ezt válaszd, ha kezdő vagy, vagy nem vagy biztos a szintedben. A jelenlegi online teszt B1-es vagy magasabb szintű tanulóknak szól.",
    "links": [
     [
@@ -470,7 +470,7 @@ window.TITAN_KB = {
     "primeschool",
     "flowpointclub"
    ],
-   "en": "AngolOn shares news and videos on Facebook. FlowPoint has its own website and Facebook page. Prime Kids is part of Prime School, at primeschool.hu, and earlier lessons live on learn.angoloniskola.hu.",
+   "en": "AngolOn shares news and videos on Facebook. FlowPoint has its own website and Facebook page. Prime Kids is part of Prime School, at primeschool.hu, where Chris teaches English in grades 1 to 8, and earlier lessons live on learn.angoloniskola.hu.",
    "hu": "Az AngolOn a Facebookon oszt meg híreket és videókat. A FlowPointnak saját weboldala és Facebook-oldala van. A Prime Kids a Prime School része, a primeschool.hu címen, a korábbi leckék pedig a learn.angoloniskola.hu oldalon vannak.",
    "links": [
     [
@@ -711,8 +711,8 @@ window.TITAN_KB = {
     "dont understand",
     "in hungarian"
    ],
-   "en": "Press HU at the top right, menus and explanations switch to Hungarian. The English practice stays in English, so you keep learning.",
-   "hu": "Nyomd meg a jobb felső sarokban a HU gombot, a menük és a magyarázatok magyarra váltanak. A gyakorló feladatok angolul maradnak, így közben is tanulsz.",
+   "en": "Press HU at the top right. Lessons stay in English, because that is how you learn. In Hungarian mode, short Hungarian help lines explain goals, instructions, quizzes and buttons. Answers are never translated for you.",
+   "hu": "Nyomd meg a jobb felső sarokban a HU gombot. A leckék angolul maradnak, mert így tanulsz. Magyar módban rövid magyar segítség magyarázza a célokat, az utasításokat, a kvízeket és a gombokat. A válaszokat soha nem fordítjuk le helyetted.",
    "links": []
   },
   {
