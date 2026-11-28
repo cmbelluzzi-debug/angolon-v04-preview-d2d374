@@ -1,0 +1,29 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "angolon-plus/credit-entry@1",
+ "type": "object",
+ "required": [
+  "date",
+  "student_ref",
+  "change",
+  "reason"
+ ],
+ "properties": {
+  "date": {
+   "type": "string",
+   "format": "date"
+  },
+  "student_ref": {
+   "type": "string"
+  },
+  "change": {
+   "type": "integer"
+  },
+  "reason": {
+   "type": "string"
+  },
+  "job": {
+   "type": "string"
+  }
+ }
+}

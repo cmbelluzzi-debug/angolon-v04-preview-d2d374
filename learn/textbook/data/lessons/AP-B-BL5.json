@@ -1,0 +1,249 @@
+{
+  "id": "AP-B-BL5",
+  "title": "Filament, AMS Colour and Estimating Time and Material",
+  "subtitle": "Bambu Lab Level 3",
+  "pathways": [
+    "B",
+    "F",
+    "G"
+  ],
+  "age": "11–adult",
+  "cefr": "B1–B2",
+  "minutes": 50,
+  "hero": "hero_filament.svg",
+  "objective": "Choose a suitable filament, plan an AMS colour print and estimate print time, grams and cost before printing.",
+  "prior": [
+    "AP-B-BL4"
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "title": "Which plastic?",
+      "body": "PLA is easy, low-odour and great for classroom models, but it softens in a hot car. PETG is tougher and more heat-resistant. TPU is flexible like rubber. ABS and ASA resist heat and sunlight but give off more fumes, so in school they need strong ventilation and an adult's decision. Always store filament dry.",
+      "id": "s1",
+      "audio": "audio/lessons/ap_b_bl5/s1.mp3",
+      "narration": "Which plastic?. PLA is easy, low-odour and great for classroom models, but it softens in a hot car. PETG is tougher and more heat-resistant. TPU is flexible like rubber. ABS and ASA resist heat and sunlight but give off more fumes, so in school they need strong ventilation and an adult's decision. Always store filament dry."
+    },
+    {
+      "type": "interactive",
+      "title": "Choose the filament",
+      "component": "filament-chooser",
+      "body": "Pick the object and its use. The chooser suggests a material and explains why.",
+      "id": "s2",
+      "audio": "audio/lessons/ap_b_bl5/s2.mp3",
+      "narration": "Choose the filament. Pick the object and its use. The chooser suggests a material and explains why."
+    },
+    {
+      "type": "text",
+      "title": "Estimating",
+      "body": "Bambu Studio shows the time and the grams after slicing. Grams times price per gram gives material cost. Multicolour prints add purge waste and time for every colour change; Bambu Studio shows this as flushed filament. Planning a full day: add the times, leave gaps for plate removal and cooling, and keep the longest prints for when an adult is present.",
+      "id": "s3",
+      "audio": "audio/lessons/ap_b_bl5/s3.mp3",
+      "narration": "Estimating. Bambu Studio shows the time and the grams after slicing. Grams times price per gram gives material cost. Multicolour prints add purge waste and time for every colour change; Bambu Studio shows this as flushed filament. Planning a full day: add the times, leave gaps for plate removal and cooling, and keep the longest prints for when an adult is present."
+    },
+    {
+      "type": "steps",
+      "title": "Plan a two-colour ornament",
+      "steps": [
+        "Open star_ornament in Bambu Studio.",
+        "Paint the name in a second colour (or use the colour change at layer height).",
+        "Slice and compare grams with the one-colour version.",
+        "Note the extra purge grams.",
+        "Decide: is the second colour worth it?"
+      ],
+      "id": "s4",
+      "audio": "audio/lessons/ap_b_bl5/s4.mp3",
+      "narration": "Plan a two-colour ornament. Step 1. Open star_ornament in Bambu Studio. Step 2. Paint the name in a second colour (or use the colour change at layer height). Step 3. Slice and compare grams with the one-colour version. Step 4. Note the extra purge grams. Step 5. Decide: is the second colour worth it?"
+    },
+    {
+      "type": "speak",
+      "title": "Explain your choice",
+      "prompts": [
+        "I chose PETG because …",
+        "The second colour adds … grams and … minutes.",
+        "It is (not) worth it because …"
+      ],
+      "id": "s5",
+      "audio": "audio/lessons/ap_b_bl5/s5.mp3",
+      "narration": "Explain your choice. Try these: I chose PETG because something The second colour adds something grams and something minutes. It is (not) worth it because something"
+    }
+  ],
+  "vocab": [
+    {
+      "en": "PLA",
+      "hu": "PLA",
+      "definition": "an easy, plant-based plastic",
+      "example": "We use PLA in class.",
+      "audio": "audio/vocab/pla.mp3",
+      "example_audio": "audio/vocab/pla__ex.mp3"
+    },
+    {
+      "en": "PETG",
+      "hu": "PETG",
+      "definition": "a tough, heat-resistant plastic",
+      "example": "The phone stand is PETG.",
+      "audio": "audio/vocab/petg.mp3",
+      "example_audio": "audio/vocab/petg__ex.mp3"
+    },
+    {
+      "en": "flexible",
+      "hu": "rugalmas",
+      "definition": "can bend without breaking",
+      "example": "TPU is flexible.",
+      "audio": "audio/vocab/flexible.mp3",
+      "example_audio": "audio/vocab/flexible__ex.mp3"
+    },
+    {
+      "en": "moisture",
+      "hu": "nedvesség",
+      "definition": "water in the air or material",
+      "example": "Moisture ruins filament.",
+      "audio": "audio/vocab/moisture.mp3",
+      "example_audio": "audio/vocab/moisture__ex.mp3"
+    },
+    {
+      "en": "purge",
+      "hu": "(anyag) kiöblítés",
+      "definition": "plastic pushed out when changing colour",
+      "example": "Purge waste is plastic we throw away.",
+      "audio": "audio/vocab/purge.mp3",
+      "example_audio": "audio/vocab/purge__ex.mp3"
+    },
+    {
+      "en": "estimate",
+      "hu": "becsül",
+      "definition": "calculate approximately",
+      "example": "Estimate the time first.",
+      "audio": "audio/vocab/estimate.mp3",
+      "example_audio": "audio/vocab/estimate__ex.mp3"
+    },
+    {
+      "en": "schedule",
+      "hu": "ütemterv",
+      "definition": "a plan of when things happen",
+      "example": "The printing schedule is on the wall.",
+      "audio": "audio/vocab/schedule.mp3",
+      "example_audio": "audio/vocab/schedule__ex.mp3"
+    },
+    {
+      "en": "consumption",
+      "hu": "fogyasztás",
+      "definition": "how much is used",
+      "example": "Filament consumption is 12 grams.",
+      "audio": "audio/vocab/consumption.mp3",
+      "example_audio": "audio/vocab/consumption__ex.mp3"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Most suitable for a flexible phone-case bumper?",
+      "options": [
+        "PLA",
+        "TPU"
+      ],
+      "answer": 1,
+      "explain": "TPU is flexible, so it is good for a bumper. PLA is hard and stiff."
+    },
+    {
+      "q": "Why does a 4-colour print take longer?",
+      "options": [
+        "Colour changes and purging",
+        "The colours are slower"
+      ],
+      "answer": 0,
+      "explain": "Each colour change takes time and purges plastic, so multicolour prints take longer."
+    },
+    {
+      "q": "Material cost = …",
+      "options": [
+        "grams × price per gram",
+        "minutes × 2"
+      ],
+      "answer": 0,
+      "explain": "Multiply the weight in grams by the price of one gram."
+    },
+    {
+      "q": "What does “PLA” mean in Hungarian?",
+      "options": [
+        "becsül",
+        "PLA",
+        "PETG"
+      ],
+      "answer": 1,
+      "explain": "PLA = PLA. Example: We use PLA in class.",
+      "gen": "vocab"
+    },
+    {
+      "q": "Complete the sentence: “_____ ruins filament.”",
+      "options": [
+        "consumption",
+        "moisture",
+        "PLA"
+      ],
+      "answer": 1,
+      "explain": "“Moisture ruins filament.” – moisture = nedvesség.",
+      "gen": "vocab"
+    },
+    {
+      "q": "Which word means “can bend without breaking”?",
+      "options": [
+        "consumption",
+        "schedule",
+        "flexible"
+      ],
+      "answer": 2,
+      "explain": "flexible = rugalmas. Example: TPU is flexible.",
+      "gen": "vocab"
+    },
+    {
+      "q": "What does “consumption” mean in Hungarian?",
+      "options": [
+        "PLA",
+        "ütemterv",
+        "fogyasztás"
+      ],
+      "answer": 2,
+      "explain": "consumption = fogyasztás. Example: Filament consumption is 12 grams.",
+      "gen": "vocab"
+    }
+  ],
+  "teacher": [
+    "Check filament prices before each term; the calculator default is a placeholder.",
+    "Bambu Studio's flushing volumes can be reduced with 'flush into infill/objects' — demonstrate only after Level 2."
+  ],
+  "student": [
+    "Choose materials for 3 objects.",
+    "Estimate one multicolour job."
+  ],
+  "exercises": [
+    "Calculate cost for 3 jobs."
+  ],
+  "speaking": [
+    "Present your day's printing schedule."
+  ],
+  "competence": "Correct material choice for 3 cases and an estimate within 15% of Bambu Studio.",
+  "badges": [
+    "precision-master",
+    "entrepreneur"
+  ],
+  "challenge": "Plan the Christmas printing schedule for your class.",
+  "followup": [
+    "AP-B-BL6",
+    "AP-F-01"
+  ],
+  "connections": [
+    "printing-ops: filament inventory",
+    "cost-calculator"
+  ],
+  "nat": [
+    "Idegen nyelv (English) — NAT 2020 subject area",
+    "Technika és tervezés",
+    "Matematika"
+  ],
+  "audio": {
+    "intro": "audio/lessons/ap_b_bl5/intro.mp3"
+  },
+  "safety": "",
+  "sources": [],
+  "i18n_key": "lesson.AP-B-BL5"
+}

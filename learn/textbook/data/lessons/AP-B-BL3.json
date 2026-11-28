@@ -1,0 +1,259 @@
+{
+  "id": "AP-B-BL3",
+  "title": "From Idea to Print: CAD, STL, 3MF and Bambu Studio",
+  "subtitle": "Bambu Lab Level 2",
+  "pathways": [
+    "B",
+    "D"
+  ],
+  "age": "10–adult",
+  "cefr": "A2–B2",
+  "minutes": 60,
+  "hero": "hero_files.svg",
+  "objective": "Design a simple object in a CAD tool, export it, open it in Bambu Studio and prepare a print file.",
+  "prior": [
+    "AP-B-01 Measure Like an Engineer"
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "title": "The workflow",
+      "body": "Every print follows the same path. Idea and sketch. CAD model. Export to STL or 3MF. Slice in Bambu Studio. The adult sends the job to the printer. Print, remove, check quality.",
+      "id": "s1",
+      "audio": "audio/lessons/ap_b_bl3/s1.mp3",
+      "narration": "The workflow. Every print follows the same path. Idea and sketch. CAD model. Export to STL or 3MF. Slice in Bambu Studio. The adult sends the job to the printer. Print, remove, check quality."
+    },
+    {
+      "type": "interactive",
+      "title": "Which file is which?",
+      "component": "format-sorter",
+      "body": "Sort each file type into the right box.",
+      "id": "s2",
+      "audio": "audio/lessons/ap_b_bl3/s2.mp3",
+      "narration": "Which file is which?. Sort each file type into the right box."
+    },
+    {
+      "type": "text",
+      "title": "File formats",
+      "body": "STL stores only the shape as triangles — no colour, no units, no settings. 3MF stores the shape and can also store colours, several parts and print settings, which is why Bambu Studio saves projects as 3MF. OBJ and GLB are mostly used for games and 3D viewers. SCAD is an OpenSCAD source file: change the numbers and the model updates. STEP is used in engineering CAD.",
+      "id": "s3",
+      "audio": "audio/lessons/ap_b_bl3/s3.mp3",
+      "narration": "File formats. STL stores only the shape as triangles — no colour, no units, no settings. 3MF stores the shape and can also store colours, several parts and print settings, which is why Bambu Studio saves projects as 3MF. OBJ and GLB are mostly used for games and 3D viewers. SCAD is an OpenSCAD source file: change the numbers and the model updates. STEP is used in engineering CAD."
+    },
+    {
+      "type": "steps",
+      "title": "Make your first name tag",
+      "steps": [
+        "Open Tinkercad (free, browser) or OpenSCAD (free, offline).",
+        "Option A — Tinkercad: drag a box 70×22×3 mm, add text 1.2 mm high, add a 5 mm hole.",
+        "Option B — OpenSCAD: open name_tag.scad, change name = \"ANNA\", press F6 then export STL.",
+        "Open the STL or 3MF in Bambu Studio.",
+        "Choose the printer P1S, plate and filament (PLA).",
+        "Press Slice. Read the time and grams.",
+        "Save the project (.3mf) with your name and give it to the teacher."
+      ],
+      "id": "s4",
+      "audio": "audio/lessons/ap_b_bl3/s4.mp3",
+      "narration": "Make your first name tag. Step 1. Open Tinkercad (free, browser) or OpenSCAD (free, offline). Step 2. Option A — Tinkercad: drag a box 70 by 22 by 3 mm, add text 1.2 mm high, add a 5 mm hole. Step 3. Option B — OpenSCAD: open name_tag.scad, change name = \"ANNA\", press F6 then export STL. Step 4. Open the STL or 3MF in Bambu Studio. Step 5. Choose the printer P1S, plate and filament (PLA). Step 6. Press Slice. Read the time and grams. Step 7. Save the project (.3mf) with your name and give it to the teacher."
+    },
+    {
+      "type": "make",
+      "title": "Name tag",
+      "model": "name_tag",
+      "body": "The parametric name tag is the first project for every student.",
+      "id": "s5",
+      "audio": "audio/lessons/ap_b_bl3/s5.mp3",
+      "narration": "Name tag. The parametric name tag is the first project for every student."
+    },
+    {
+      "type": "speak",
+      "title": "Explain it",
+      "prompts": [
+        "I exported my model as … because …",
+        "STL is different from 3MF because …",
+        "Bambu Studio told me it will take … minutes and … grams."
+      ],
+      "id": "s6",
+      "audio": "audio/lessons/ap_b_bl3/s6.mp3",
+      "narration": "Explain it. Try these: I exported my model as something because something STL is different from 3MF because something Bambu Studio told me it will take something minutes and something grams."
+    }
+  ],
+  "vocab": [
+    {
+      "en": "CAD",
+      "hu": "CAD (számítógépes tervezés)",
+      "definition": "computer-aided design",
+      "example": "I designed it in CAD.",
+      "audio": "audio/vocab/cad.mp3",
+      "example_audio": "audio/vocab/cad__ex.mp3"
+    },
+    {
+      "en": "sketch",
+      "hu": "vázlat",
+      "definition": "a quick drawing",
+      "example": "Start with a sketch.",
+      "audio": "audio/vocab/sketch.mp3",
+      "example_audio": "audio/vocab/sketch__ex.mp3"
+    },
+    {
+      "en": "slicer",
+      "hu": "szeletelő program",
+      "definition": "software that turns a model into layers",
+      "example": "Bambu Studio is a slicer.",
+      "audio": "audio/vocab/slicer.mp3",
+      "example_audio": "audio/vocab/slicer__ex.mp3"
+    },
+    {
+      "en": "slice",
+      "hu": "szeletel",
+      "definition": "prepare a model for printing",
+      "example": "Slice the model.",
+      "audio": "audio/vocab/slice.mp3",
+      "example_audio": "audio/vocab/slice__ex.mp3"
+    },
+    {
+      "en": "file format",
+      "hu": "fájlformátum",
+      "definition": "the type of file",
+      "example": "STL is a file format.",
+      "audio": "audio/vocab/file_format.mp3",
+      "example_audio": "audio/vocab/file_format__ex.mp3"
+    },
+    {
+      "en": "project",
+      "hu": "projekt",
+      "definition": "a saved file with all settings",
+      "example": "Save the project as 3MF.",
+      "audio": "audio/vocab/project.mp3",
+      "example_audio": "audio/vocab/project__ex.mp3"
+    },
+    {
+      "en": "plate",
+      "hu": "tálca",
+      "definition": "the build plate in the slicer",
+      "example": "Put two tags on the plate.",
+      "audio": "audio/vocab/plate.mp3",
+      "example_audio": "audio/vocab/plate__ex.mp3"
+    },
+    {
+      "en": "preview",
+      "hu": "előnézet",
+      "definition": "a view before printing",
+      "example": "Check the preview for problems.",
+      "audio": "audio/vocab/preview.mp3",
+      "example_audio": "audio/vocab/preview__ex.mp3"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Which format can store colours and print settings?",
+      "options": [
+        "STL",
+        "3MF"
+      ],
+      "answer": 1,
+      "explain": "3MF can store colours and print settings. STL stores only the shape."
+    },
+    {
+      "q": "What does a slicer do?",
+      "options": [
+        "Turns a model into layers and printer instructions",
+        "Paints the model"
+      ],
+      "answer": 0,
+      "explain": "A slicer cuts the model into thin layers and writes the instructions for the printer."
+    },
+    {
+      "q": "Which file do you edit by changing numbers?",
+      "options": [
+        "SCAD",
+        "STL"
+      ],
+      "answer": 0,
+      "explain": "A SCAD file is code: you change the numbers, and the model changes. STL is only a mesh."
+    },
+    {
+      "q": "What does “project” mean in Hungarian?",
+      "options": [
+        "szeletelő program",
+        "előnézet",
+        "projekt"
+      ],
+      "answer": 2,
+      "explain": "project = projekt. Example: Save the project as 3MF.",
+      "gen": "vocab"
+    },
+    {
+      "q": "Complete the sentence: “Check the _____ for problems.”",
+      "options": [
+        "CAD",
+        "preview",
+        "slice"
+      ],
+      "answer": 1,
+      "explain": "“Check the preview for problems.” – preview = előnézet.",
+      "gen": "vocab"
+    },
+    {
+      "q": "Which word means “prepare a model for printing”?",
+      "options": [
+        "slice",
+        "slicer",
+        "CAD"
+      ],
+      "answer": 0,
+      "explain": "slice = szeletel. Example: Slice the model.",
+      "gen": "vocab"
+    },
+    {
+      "q": "What does “slicer” mean in Hungarian?",
+      "options": [
+        "vázlat",
+        "projekt",
+        "szeletelő program"
+      ],
+      "answer": 2,
+      "explain": "slicer = szeletelő program. Example: Bambu Studio is a slicer.",
+      "gen": "vocab"
+    }
+  ],
+  "teacher": [
+    "Bambu Studio is free and runs on Windows and macOS. Tinkercad is free (account needed; for under-13s use a teacher class code). OpenSCAD is free and offline.",
+    "Students prepare files; the authorised adult checks and starts each print."
+  ],
+  "student": [
+    "Make and slice your name tag.",
+    "Record time and grams in your print request."
+  ],
+  "exercises": [
+    "Fill the workflow diagram with the 6 steps."
+  ],
+  "speaking": [
+    "Explain the workflow to a parent."
+  ],
+  "competence": "Produces a correctly sliced 3MF of a personal name tag with time and grams recorded.",
+  "badges": [
+    "3d-designer"
+  ],
+  "challenge": "Add a second line of text or an icon to the tag.",
+  "followup": [
+    "AP-B-BL4"
+  ],
+  "connections": [
+    "models/scad/name_tag.scad",
+    "Printing request form"
+  ],
+  "nat": [
+    "Idegen nyelv (English) — NAT 2020 subject area",
+    "Digitális kultúra",
+    "Technika és tervezés"
+  ],
+  "sources": [
+    "https://wiki.bambulab.com/en/software/bambu-studio"
+  ],
+  "audio": {
+    "intro": "audio/lessons/ap_b_bl3/intro.mp3"
+  },
+  "safety": "",
+  "i18n_key": "lesson.AP-B-BL3"
+}

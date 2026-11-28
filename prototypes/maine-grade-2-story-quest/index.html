@@ -1,0 +1,2426 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#12344d">
+  <meta name="description" content="A self-contained, Maine-aligned story-building prototype for second-grade writers.">
+  <title>Story Quest | Maine Grade 2 Writing</title>
+  <style>
+    :root {
+      --ink: #183247;
+      --ink-soft: #526778;
+      --navy: #12344d;
+      --navy-2: #1d4f6e;
+      --pine: #1f6f5b;
+      --pine-dark: #145044;
+      --gold: #f4bd4f;
+      --gold-soft: #fff1c7;
+      --coral: #c94f38;
+      --sky: #dff3f5;
+      --paper: #fffdf7;
+      --white: #ffffff;
+      --line: #d6e1e6;
+      --success: #147a50;
+      --warning: #9a5b00;
+      --shadow: 0 12px 32px rgba(18, 52, 77, .12);
+      --radius: 22px;
+      --touch: 48px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 8% 3%, rgba(244, 189, 79, .20), transparent 22rem),
+        linear-gradient(180deg, #e9f7f7 0, #f6fbfa 24rem, #eef4f2 100%);
+      font-family: ui-rounded, "Avenir Next", "Trebuchet MS", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 18px;
+      line-height: 1.5;
+      min-height: 100vh;
+    }
+
+    button, input, textarea, select { font: inherit; }
+
+    button {
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    a { color: var(--navy-2); }
+
+    :focus-visible {
+      outline: 4px solid #ff9f1c;
+      outline-offset: 3px;
+    }
+
+    .skip-link {
+      position: fixed;
+      left: 12px;
+      top: -80px;
+      z-index: 1000;
+      padding: 12px 18px;
+      color: var(--white);
+      background: var(--navy);
+      border-radius: 0 0 12px 12px;
+    }
+
+    .skip-link:focus { top: 0; }
+
+    .app-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      min-height: 72px;
+      padding: 10px max(16px, env(safe-area-inset-left)) 10px max(16px, env(safe-area-inset-right));
+      color: var(--white);
+      background: rgba(18, 52, 77, .97);
+      box-shadow: 0 4px 18px rgba(9, 28, 42, .18);
+      backdrop-filter: blur(12px);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .brand-mark {
+      display: grid;
+      place-items: center;
+      width: 48px;
+      height: 48px;
+      flex: 0 0 48px;
+      color: var(--navy);
+      background: var(--gold);
+      border: 3px solid rgba(255,255,255,.8);
+      border-radius: 15px;
+      font-weight: 1000;
+      letter-spacing: -.04em;
+      transform: rotate(-3deg);
+    }
+
+    .brand-copy {
+      display: grid;
+      line-height: 1.05;
+    }
+
+    .brand-copy strong { font-size: 1.05rem; }
+    .brand-copy small { color: #cde4ea; font-size: .72rem; }
+
+    .header-stats {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-left: auto;
+    }
+
+    .stat-pill {
+      min-width: 80px;
+      padding: 7px 11px;
+      color: var(--white);
+      background: rgba(255,255,255,.10);
+      border: 1px solid rgba(255,255,255,.22);
+      border-radius: 999px;
+      text-align: center;
+      font-size: .82rem;
+      font-weight: 800;
+    }
+
+    .stat-pill b { color: #ffe39e; }
+
+    .save-state {
+      min-width: 62px;
+      color: #d5ece6;
+      font-size: .76rem;
+      text-align: right;
+    }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 220px minmax(0, 1fr);
+      width: min(1480px, 100%);
+      margin: 0 auto;
+    }
+
+    .side-nav {
+      position: sticky;
+      top: 72px;
+      height: calc(100vh - 72px);
+      padding: 24px 14px;
+      background: rgba(255,253,247,.86);
+      border-right: 1px solid var(--line);
+      backdrop-filter: blur(8px);
+    }
+
+    .nav-label {
+      margin: 0 10px 10px;
+      color: var(--ink-soft);
+      font-size: .7rem;
+      font-weight: 900;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    .nav-button {
+      display: grid;
+      grid-template-columns: 32px 1fr;
+      align-items: center;
+      width: 100%;
+      min-height: 54px;
+      margin: 5px 0;
+      padding: 9px 12px;
+      color: var(--ink);
+      background: transparent;
+      border: 0;
+      border-radius: 15px;
+      cursor: pointer;
+      text-align: left;
+      font-weight: 800;
+    }
+
+    .nav-button:hover { background: #e8f2ef; }
+
+    .nav-button[aria-current="page"] {
+      color: var(--white);
+      background: var(--pine);
+      box-shadow: 0 7px 16px rgba(31,111,91,.22);
+    }
+
+    .nav-icon {
+      font-size: 1.3rem;
+      line-height: 1;
+    }
+
+    .privacy-note {
+      position: absolute;
+      left: 22px;
+      right: 22px;
+      bottom: 20px;
+      margin: 0;
+      color: var(--ink-soft);
+      font-size: .72rem;
+    }
+
+    main {
+      min-width: 0;
+      padding: 34px clamp(18px, 4vw, 58px) 120px;
+    }
+
+    .view[hidden], .step-panel[hidden] { display: none !important; }
+
+    .view {
+      width: min(1050px, 100%);
+      margin: 0 auto;
+      animation: rise .28s ease both;
+    }
+
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0 0 8px;
+      color: var(--pine-dark);
+      font-size: .78rem;
+      font-weight: 1000;
+      letter-spacing: .09em;
+      text-transform: uppercase;
+    }
+
+    h1, h2, h3 {
+      margin-top: 0;
+      line-height: 1.08;
+      text-wrap: balance;
+    }
+
+    h1 {
+      margin-bottom: 15px;
+      font-size: clamp(2.3rem, 7vw, 5.2rem);
+      letter-spacing: -.055em;
+    }
+
+    h2 {
+      margin-bottom: 12px;
+      font-size: clamp(1.8rem, 4vw, 3rem);
+      letter-spacing: -.035em;
+    }
+
+    h3 { font-size: 1.25rem; }
+    p { text-wrap: pretty; }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(260px, .65fr);
+      gap: 24px;
+      min-height: 460px;
+      padding: clamp(26px, 5vw, 56px);
+      color: var(--white);
+      background:
+        linear-gradient(135deg, rgba(18,52,77,.99), rgba(29,79,110,.92)),
+        var(--navy);
+      border-radius: 32px;
+      box-shadow: var(--shadow);
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      left: -5%;
+      right: -5%;
+      bottom: -70px;
+      height: 155px;
+      background: #4a93a3;
+      border-radius: 50% 45% 0 0;
+      opacity: .48;
+      transform: rotate(-2deg);
+    }
+
+    .hero-copy {
+      position: relative;
+      z-index: 2;
+      align-self: center;
+    }
+
+    .hero .eyebrow { color: #ffe3a0; }
+    .hero p { max-width: 700px; color: #d9e9ef; font-size: 1.08rem; }
+
+    .hero-art {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      place-items: center;
+      align-self: stretch;
+      min-height: 300px;
+      isolation: isolate;
+    }
+
+    .moon {
+      position: absolute;
+      top: 26px;
+      right: 28px;
+      width: 74px;
+      height: 74px;
+      background: #ffe59c;
+      border-radius: 50%;
+      box-shadow: 0 0 42px rgba(255,229,156,.35);
+    }
+
+    .island {
+      position: absolute;
+      left: 4%;
+      right: 4%;
+      bottom: 55px;
+      height: 75px;
+      background: #315f4f;
+      border-radius: 50% 50% 30% 30%;
+      transform: perspective(200px) rotateX(28deg);
+    }
+
+    .lighthouse {
+      position: relative;
+      width: 74px;
+      height: 198px;
+      margin-top: 10px;
+      background: repeating-linear-gradient(180deg, #f8f1de 0 36px, #d95d45 36px 68px);
+      clip-path: polygon(22% 0, 78% 0, 95% 100%, 5% 100%);
+      filter: drop-shadow(0 12px 11px rgba(0,0,0,.20));
+    }
+
+    .lighthouse::before {
+      content: "";
+      position: absolute;
+      left: 10px;
+      top: -39px;
+      width: 54px;
+      height: 42px;
+      background: #ffe16d;
+      border: 7px solid #203a4b;
+      border-radius: 8px 8px 3px 3px;
+      box-shadow: 68px 3px 42px 15px rgba(255,225,109,.23);
+    }
+
+    .lighthouse::after {
+      content: "";
+      position: absolute;
+      left: -3px;
+      top: -55px;
+      width: 80px;
+      height: 23px;
+      background: #203a4b;
+      clip-path: polygon(50% 0, 100% 100%, 0 100%);
+    }
+
+    .puffin {
+      position: absolute;
+      right: 4px;
+      bottom: 100px;
+      font-size: 3.3rem;
+      transform: rotate(8deg);
+      filter: drop-shadow(0 7px 4px rgba(0,0,0,.18));
+    }
+
+    .button-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 22px;
+    }
+
+    .primary-button, .secondary-button, .ghost-button, .listen-button, .small-button {
+      min-height: var(--touch);
+      padding: 11px 18px;
+      border-radius: 14px;
+      border: 2px solid transparent;
+      cursor: pointer;
+      font-weight: 900;
+      transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
+    }
+
+    .primary-button:hover, .secondary-button:hover, .ghost-button:hover, .small-button:hover {
+      transform: translateY(-2px);
+    }
+
+    .primary-button {
+      color: var(--navy);
+      background: var(--gold);
+      box-shadow: 0 7px 0 #b78018;
+    }
+
+    .primary-button:active { transform: translateY(4px); box-shadow: 0 3px 0 #b78018; }
+
+    .secondary-button {
+      color: var(--white);
+      background: var(--pine);
+      box-shadow: 0 6px 0 var(--pine-dark);
+    }
+
+    .ghost-button {
+      color: var(--navy);
+      background: var(--white);
+      border-color: var(--line);
+    }
+
+    .hero .ghost-button {
+      color: var(--white);
+      background: rgba(255,255,255,.10);
+      border-color: rgba(255,255,255,.4);
+    }
+
+    .listen-button {
+      min-height: 42px;
+      padding: 7px 12px;
+      color: var(--navy);
+      background: var(--sky);
+      border-color: #acd7dc;
+      font-size: .82rem;
+    }
+
+    .small-button {
+      min-height: 42px;
+      padding: 7px 12px;
+      color: var(--navy);
+      background: var(--white);
+      border-color: var(--line);
+      font-size: .82rem;
+    }
+
+    .section-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-top: 24px;
+    }
+
+    .info-card, .panel, .word-card, .standard-card {
+      background: rgba(255,253,247,.96);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: 0 8px 22px rgba(18,52,77,.07);
+    }
+
+    .info-card { padding: 22px; }
+    .info-card .big-icon { font-size: 2rem; }
+    .info-card h3 { margin: 8px 0; }
+    .info-card p { margin: 0; color: var(--ink-soft); font-size: .92rem; }
+
+    .mission-strip {
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      align-items: center;
+      gap: 16px;
+      margin-top: 20px;
+      padding: 18px 20px;
+      background: var(--gold-soft);
+      border: 2px dashed #d7a238;
+      border-radius: 18px;
+    }
+
+    .mission-strip strong { display: block; }
+    .mission-strip p { margin: 2px 0 0; color: #6b5320; font-size: .88rem; }
+
+    .view-heading {
+      display: flex;
+      align-items: start;
+      justify-content: space-between;
+      gap: 18px;
+      margin-bottom: 22px;
+    }
+
+    .view-heading p { max-width: 720px; margin: 0; color: var(--ink-soft); }
+
+    .progress-shell {
+      margin: 18px 0 22px;
+      padding: 16px;
+      background: rgba(255,255,255,.7);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+    }
+
+    .progress-labels {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 8px;
+      font-size: .82rem;
+      font-weight: 800;
+    }
+
+    .progress-track {
+      overflow: hidden;
+      height: 15px;
+      background: #d9e6e5;
+      border-radius: 999px;
+    }
+
+    .progress-fill {
+      width: 0;
+      height: 100%;
+      background: linear-gradient(90deg, var(--pine), #38a27f);
+      border-radius: inherit;
+      transition: width .3s ease;
+    }
+
+    .step-tabs {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .step-tab {
+      min-height: 86px;
+      padding: 10px 8px;
+      color: var(--ink);
+      background: var(--white);
+      border: 2px solid var(--line);
+      border-radius: 17px;
+      cursor: pointer;
+      font-size: .78rem;
+      font-weight: 900;
+      text-align: center;
+    }
+
+    .step-tab .step-icon {
+      display: block;
+      margin-bottom: 2px;
+      font-size: 1.45rem;
+    }
+
+    .step-tab[aria-selected="true"] {
+      color: var(--white);
+      background: var(--navy);
+      border-color: var(--navy);
+    }
+
+    .step-tab.is-complete:not([aria-selected="true"]) {
+      color: var(--pine-dark);
+      background: #e5f4ed;
+      border-color: #82bba8;
+    }
+
+    .step-panel {
+      padding: clamp(20px, 4vw, 36px);
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 26px;
+      box-shadow: var(--shadow);
+    }
+
+    .instruction-box {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 22px;
+      padding: 13px 15px;
+      color: var(--navy);
+      background: var(--sky);
+      border-left: 7px solid #4b9caa;
+      border-radius: 12px;
+    }
+
+    .instruction-box p { margin: 0; font-size: .94rem; }
+
+    .field {
+      display: grid;
+      gap: 7px;
+      margin: 18px 0;
+    }
+
+    .field label, .field legend {
+      color: var(--ink);
+      font-weight: 900;
+    }
+
+    .field-hint {
+      margin: 0;
+      color: var(--ink-soft);
+      font-size: .82rem;
+    }
+
+    input[type="text"], input[type="search"], textarea, select {
+      width: 100%;
+      min-height: 52px;
+      padding: 12px 14px;
+      color: var(--ink);
+      background: var(--white);
+      border: 2px solid #bdcdd4;
+      border-radius: 13px;
+    }
+
+    textarea {
+      min-height: 112px;
+      resize: vertical;
+      line-height: 1.55;
+    }
+
+    input:focus, textarea:focus, select:focus { border-color: var(--navy-2); }
+
+    .choice-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+
+    .choice-card {
+      min-height: 118px;
+      padding: 13px 10px;
+      color: var(--ink);
+      background: var(--white);
+      border: 2px solid var(--line);
+      border-radius: 16px;
+      cursor: pointer;
+      text-align: center;
+      font-weight: 900;
+    }
+
+    .choice-card:hover { background: #f4faf8; border-color: #90b7aa; }
+
+    .choice-card[aria-pressed="true"] {
+      color: var(--pine-dark);
+      background: #e2f2eb;
+      border-color: var(--pine);
+      box-shadow: inset 0 0 0 2px var(--white);
+    }
+
+    .choice-card .choice-icon {
+      display: block;
+      margin-bottom: 5px;
+      font-size: 2rem;
+      line-height: 1.1;
+    }
+
+    .choice-card small {
+      display: block;
+      margin-top: 3px;
+      color: var(--ink-soft);
+      font-weight: 700;
+    }
+
+    .chip-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin: 10px 0;
+    }
+
+    .chip {
+      min-height: 42px;
+      padding: 7px 12px;
+      color: var(--navy);
+      background: var(--gold-soft);
+      border: 1px solid #dfb653;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: .84rem;
+      font-weight: 850;
+    }
+
+    .panel-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 26px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+    }
+
+    .status-message {
+      min-height: 28px;
+      margin: 13px 0 0;
+      color: var(--success);
+      font-weight: 850;
+    }
+
+    .status-message.error { color: #a62e20; }
+
+    .language-bridge {
+      margin-top: 18px;
+      padding: 16px;
+      background: #f3efff;
+      border: 1px solid #c8bce8;
+      border-radius: 15px;
+    }
+
+    .language-bridge summary {
+      cursor: pointer;
+      color: #49357e;
+      font-weight: 900;
+    }
+
+    .language-bridge p { margin-bottom: 0; color: #5b4f7b; font-size: .88rem; }
+
+    .word-toolbar {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .word-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .word-card {
+      position: relative;
+      padding: 18px;
+    }
+
+    .word-card h3 {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+      font-size: 1.25rem;
+    }
+
+    .word-card p { margin: 6px 0; color: var(--ink-soft); font-size: .88rem; }
+    .word-example { color: var(--ink) !important; font-style: italic; }
+    .word-category { color: var(--pine-dark); font-size: .7rem; font-weight: 900; text-transform: uppercase; letter-spacing: .08em; }
+
+    .remove-word {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      width: 40px;
+      height: 40px;
+      color: #8f2f25;
+      background: #fff1ef;
+      border: 1px solid #efc2bc;
+      border-radius: 50%;
+      cursor: pointer;
+      font-weight: 1000;
+    }
+
+    .review-card {
+      display: grid;
+      grid-template-columns: 120px 1fr;
+      gap: 20px;
+      align-items: center;
+      margin: 22px 0;
+      padding: 24px;
+      background: linear-gradient(135deg, #fff4cd, #fffdf7);
+      border: 2px dashed #d8aa3c;
+      border-radius: 22px;
+    }
+
+    .review-icon {
+      display: grid;
+      place-items: center;
+      width: 110px;
+      height: 110px;
+      background: var(--white);
+      border-radius: 24px;
+      font-size: 3.7rem;
+      box-shadow: 0 8px 20px rgba(91,66,10,.12);
+    }
+
+    .review-answer[hidden] { display: none; }
+
+    .two-column {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 20px;
+    }
+
+    .panel { padding: 24px; }
+
+    .story-plan {
+      display: grid;
+      gap: 10px;
+      margin: 16px 0;
+    }
+
+    .plan-row {
+      display: grid;
+      grid-template-columns: 110px 1fr;
+      gap: 12px;
+      padding: 11px 12px;
+      background: #f1f6f5;
+      border-radius: 12px;
+      font-size: .88rem;
+    }
+
+    .plan-row strong { color: var(--pine-dark); }
+    .plan-row span:empty::after { content: "Not planned yet"; color: #7b8790; font-style: italic; }
+
+    .draft-area { min-height: 330px; }
+
+    .writing-tools {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 10px 0;
+    }
+
+    .sentence-chip {
+      min-height: 40px;
+      padding: 7px 10px;
+      color: var(--navy);
+      background: #edf5ff;
+      border: 1px solid #b8d1e5;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: .8rem;
+      font-weight: 850;
+    }
+
+    .word-count {
+      color: var(--ink-soft);
+      font-size: .82rem;
+      text-align: right;
+    }
+
+    .checklist {
+      display: grid;
+      gap: 10px;
+      margin: 15px 0;
+    }
+
+    .check-item {
+      display: grid;
+      grid-template-columns: 30px 1fr;
+      gap: 10px;
+      align-items: start;
+      min-height: 52px;
+      padding: 10px 12px;
+      background: #f5f8f7;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      cursor: pointer;
+    }
+
+    .check-item input {
+      width: 24px;
+      height: 24px;
+      margin: 3px 0 0;
+      accent-color: var(--pine);
+    }
+
+    .check-item strong { display: block; }
+    .check-item small { color: var(--ink-soft); }
+
+    .quest-result {
+      margin-top: 18px;
+      padding: 18px;
+      background: var(--sky);
+      border-radius: 16px;
+    }
+
+    .quest-result strong { color: var(--navy); }
+
+    .badge-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .badge {
+      padding: 12px;
+      color: #64727a;
+      background: #eef2f2;
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      font-size: .8rem;
+      font-weight: 800;
+      text-align: center;
+      filter: grayscale(1);
+      opacity: .7;
+    }
+
+    .badge.earned {
+      color: #664603;
+      background: var(--gold-soft);
+      border-color: #ddb049;
+      filter: none;
+      opacity: 1;
+    }
+
+    .standards-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+      margin: 18px 0;
+    }
+
+    .standard-card { padding: 18px; }
+    .standard-card h3 { margin-bottom: 8px; font-size: 1.05rem; }
+    .standard-card p { margin: 0; color: var(--ink-soft); font-size: .86rem; }
+    .standard-code { color: var(--pine-dark); font-size: .72rem; font-weight: 950; letter-spacing: .05em; text-transform: uppercase; }
+
+    .lesson-flow {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 8px;
+      margin: 16px 0;
+    }
+
+    .flow-step {
+      position: relative;
+      padding: 13px 8px;
+      background: #edf5f2;
+      border-radius: 12px;
+      text-align: center;
+      font-size: .78rem;
+      font-weight: 850;
+    }
+
+    .flow-step b { display: block; color: var(--pine-dark); }
+
+    .teacher-note {
+      padding: 17px 18px;
+      background: #fff8e4;
+      border-left: 6px solid var(--gold);
+      border-radius: 12px;
+    }
+
+    .teacher-note p { margin: 4px 0; font-size: .87rem; }
+
+    .source-list {
+      padding-left: 22px;
+      color: var(--ink-soft);
+      font-size: .82rem;
+    }
+
+    .source-list li { margin: 8px 0; }
+
+    .danger-zone {
+      margin-top: 22px;
+      padding: 17px;
+      background: #fff2f0;
+      border: 1px solid #efc4bd;
+      border-radius: 15px;
+    }
+
+    .danger-button {
+      min-height: 46px;
+      padding: 9px 14px;
+      color: #8e261d;
+      background: var(--white);
+      border: 2px solid #c75245;
+      border-radius: 12px;
+      cursor: pointer;
+      font-weight: 900;
+    }
+
+    .toast {
+      position: fixed;
+      z-index: 100;
+      left: 50%;
+      bottom: calc(94px + env(safe-area-inset-bottom));
+      width: min(90vw, 560px);
+      padding: 13px 18px;
+      color: var(--white);
+      background: var(--navy);
+      border: 2px solid rgba(255,255,255,.7);
+      border-radius: 15px;
+      box-shadow: 0 15px 40px rgba(0,0,0,.22);
+      text-align: center;
+      font-weight: 850;
+      transform: translate(-50%, 30px);
+      opacity: 0;
+      pointer-events: none;
+      transition: .2s ease;
+    }
+
+    .toast.show { transform: translate(-50%, 0); opacity: 1; }
+
+    .celebration {
+      position: fixed;
+      z-index: 90;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      background: rgba(18,52,77,.35);
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity .2s ease;
+    }
+
+    .celebration.show { opacity: 1; }
+
+    .celebration-card {
+      padding: 30px 38px;
+      color: var(--navy);
+      background: var(--paper);
+      border: 5px solid var(--gold);
+      border-radius: 26px;
+      box-shadow: 0 24px 70px rgba(0,0,0,.25);
+      text-align: center;
+      transform: scale(.85) rotate(-2deg);
+    }
+
+    .celebration.show .celebration-card { animation: pop .5s ease both; }
+    .celebration-card div { font-size: 3rem; }
+    .celebration-card strong { display: block; font-size: 1.5rem; }
+
+    @keyframes pop {
+      0% { transform: scale(.6) rotate(-5deg); }
+      70% { transform: scale(1.08) rotate(2deg); }
+      100% { transform: scale(1) rotate(0); }
+    }
+
+    .mobile-nav { display: none; }
+
+    .print-sheet { display: none; }
+
+    @media (max-width: 900px) {
+      body { font-size: 17px; }
+      .layout { display: block; }
+      .side-nav { display: none; }
+      main { padding: 24px 16px 112px; }
+      .hero { grid-template-columns: 1fr; min-height: 0; }
+      .hero-art { min-height: 290px; }
+      .section-grid, .word-grid { grid-template-columns: repeat(2, 1fr); }
+      .two-column { grid-template-columns: 1fr; }
+      .mobile-nav {
+        position: fixed;
+        z-index: 60;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        padding: 6px max(5px, env(safe-area-inset-right)) calc(6px + env(safe-area-inset-bottom)) max(5px, env(safe-area-inset-left));
+        background: rgba(18,52,77,.98);
+        box-shadow: 0 -5px 22px rgba(0,0,0,.18);
+      }
+      .mobile-nav .nav-button {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 2px;
+        justify-items: center;
+        min-height: 58px;
+        margin: 0;
+        padding: 5px 2px;
+        color: #d9e9ef;
+        border-radius: 10px;
+        font-size: .65rem;
+        text-align: center;
+      }
+      .mobile-nav .nav-button[aria-current="page"] { color: var(--navy); background: var(--gold); }
+      .mobile-nav .nav-icon { font-size: 1.2rem; }
+      .privacy-note { display: none; }
+      .step-tabs { overflow-x: auto; grid-template-columns: repeat(5, minmax(115px, 1fr)); padding-bottom: 5px; }
+      .choice-grid { grid-template-columns: repeat(2, 1fr); }
+      .standards-grid { grid-template-columns: 1fr; }
+      .lesson-flow { grid-template-columns: repeat(5, minmax(100px,1fr)); overflow-x: auto; }
+    }
+
+    @media (max-width: 560px) {
+      .app-header { min-height: 64px; padding-block: 8px; }
+      .brand-mark { width: 42px; height: 42px; flex-basis: 42px; }
+      .brand-copy small { display: none; }
+      .stat-pill { min-width: 66px; padding: 6px 8px; font-size: .72rem; }
+      .save-state { display: none; }
+      .hero { padding: 25px 20px; border-radius: 24px; }
+      .hero-art { min-height: 250px; }
+      .section-grid, .word-grid { grid-template-columns: 1fr; }
+      .mission-strip { grid-template-columns: auto 1fr; }
+      .mission-strip .small-button { grid-column: 1 / -1; }
+      .view-heading { display: block; }
+      .view-heading .listen-button { margin-top: 12px; }
+      .review-card { grid-template-columns: 1fr; text-align: center; }
+      .review-icon { margin: auto; }
+      .plan-row { grid-template-columns: 1fr; gap: 3px; }
+      .badge-grid { grid-template-columns: 1fr; }
+      h1 { font-size: 2.65rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+      }
+    }
+
+    @media print {
+      body { background: white; color: black; font-size: 12pt; }
+      .app-header, .side-nav, .mobile-nav, main, .toast, .celebration { display: none !important; }
+      .print-sheet {
+        display: block;
+        max-width: 7.5in;
+        margin: .35in auto;
+        font-family: Georgia, serif;
+      }
+      .print-sheet h1 { font-size: 26pt; }
+      .print-sheet .print-meta { color: #444; border-bottom: 1px solid #888; padding-bottom: 12px; }
+      .print-sheet .print-story { white-space: pre-wrap; line-height: 1.7; }
+      .print-sheet .print-footer { margin-top: 30px; padding-top: 10px; border-top: 1px solid #aaa; font-size: 9pt; color: #555; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to the activity</a>
+
+  <header class="app-header">
+    <div class="brand" aria-label="Story Quest">
+      <div class="brand-mark" aria-hidden="true">SQ</div>
+      <div class="brand-copy">
+        <strong>Story Quest</strong>
+        <small>Maine Grade 2 Writing Lab</small>
+      </div>
+    </div>
+    <div class="header-stats" aria-label="Quest progress">
+      <div class="stat-pill">Level <b id="levelNumber">1</b></div>
+      <div class="stat-pill"><b id="xpNumber">0</b> XP</div>
+      <div class="save-state" id="saveState" aria-live="polite">Saved</div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <nav class="side-nav" aria-label="Main activities">
+      <p class="nav-label">Quest map</p>
+      <button class="nav-button" type="button" data-view-target="home" aria-current="page">
+        <span class="nav-icon" aria-hidden="true">🏠</span><span>Home</span>
+      </button>
+      <button class="nav-button" type="button" data-view-target="builder">
+        <span class="nav-icon" aria-hidden="true">🧭</span><span>Story Builder</span>
+      </button>
+      <button class="nav-button" type="button" data-view-target="words">
+        <span class="nav-icon" aria-hidden="true">📚</span><span>Word Bank</span>
+      </button>
+      <button class="nav-button" type="button" data-view-target="mission">
+        <span class="nav-icon" aria-hidden="true">✍️</span><span>Writing Mission</span>
+      </button>
+      <button class="nav-button" type="button" data-view-target="teacher">
+        <span class="nav-icon" aria-hidden="true">🍎</span><span>Teacher Guide</span>
+      </button>
+      <p class="privacy-note">This prototype stores work only in this browser. It sends no student information anywhere.</p>
+    </nav>
+
+    <main id="main-content" tabindex="-1">
+      <section class="view" id="view-home" aria-labelledby="home-title">
+        <div class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">🌲 Today’s Maine Writing Adventure</p>
+            <h1 id="home-title">The lighthouse has gone dark.</h1>
+            <p>Create a hero, explore a wild setting, solve a problem, and turn your plan into a complete story with a beginning, middle, and end.</p>
+            <div class="button-row">
+              <button class="primary-button" type="button" data-view-target="builder">Start the quest →</button>
+              <button class="ghost-button" type="button" data-speak="Welcome to Story Quest. The lighthouse has gone dark. Create a hero, build a setting, solve a problem, and write a story with a beginning, middle, and end.">🔊 Hear the mission</button>
+            </div>
+          </div>
+          <div class="hero-art" role="img" aria-label="A lighthouse shining above a small island at night">
+            <div class="moon"></div>
+            <div class="island"></div>
+            <div class="lighthouse"></div>
+            <div class="puffin" aria-hidden="true">🐧</div>
+          </div>
+        </div>
+
+        <div class="mission-strip">
+          <span aria-hidden="true" style="font-size:2rem">🎯</span>
+          <div>
+            <strong>I can plan, write, revise, and share a complete story.</strong>
+            <p>Maine Learning Results: Grade 2 Writing, Process and Production + Composing for Audience and Purpose.</p>
+          </div>
+          <button class="small-button" type="button" data-view-target="teacher">See standards</button>
+        </div>
+
+        <div class="section-grid">
+          <article class="info-card">
+            <span class="big-icon" aria-hidden="true">🧩</span>
+            <h3>Build 5 story parts</h3>
+            <p>Choose a character, setting, problem, events, and resolution.</p>
+          </article>
+          <article class="info-card">
+            <span class="big-icon" aria-hidden="true">💬</span>
+            <h3>Use strong words</h3>
+            <p>Hear words, see pictures, and collect vocabulary for your story.</p>
+          </article>
+          <article class="info-card">
+            <span class="big-icon" aria-hidden="true">🏅</span>
+            <h3>Revise to level up</h3>
+            <p>Earn XP for details, complete sentences, editing, and sharing.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="view" id="view-builder" aria-labelledby="builder-title" hidden>
+        <div class="view-heading">
+          <div>
+            <p class="eyebrow">🧭 Story Builder</p>
+            <h2 id="builder-title">Plan your adventure</h2>
+            <p>Complete all five parts. Your choices will become a story plan for the Writing Mission.</p>
+          </div>
+          <button class="listen-button" type="button" data-speak="Plan your adventure. Complete all five story parts. Your choices will become a story plan for the writing mission.">🔊 Hear directions</button>
+        </div>
+
+        <div class="progress-shell">
+          <div class="progress-labels"><span>Story plan</span><span id="progressText">0 of 5 parts ready</span></div>
+          <div class="progress-track" role="progressbar" aria-label="Story plan progress" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0" id="progressTrack">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+        </div>
+
+        <div class="step-tabs" role="tablist" aria-label="Story parts">
+          <button class="step-tab" id="tab-character" role="tab" aria-selected="true" aria-controls="panel-character" data-step="character">
+            <span class="step-icon" aria-hidden="true">🦸</span>1. Character
+          </button>
+          <button class="step-tab" id="tab-setting" role="tab" aria-selected="false" aria-controls="panel-setting" data-step="setting">
+            <span class="step-icon" aria-hidden="true">🏝️</span>2. Setting
+          </button>
+          <button class="step-tab" id="tab-problem" role="tab" aria-selected="false" aria-controls="panel-problem" data-step="problem">
+            <span class="step-icon" aria-hidden="true">⚡</span>3. Problem
+          </button>
+          <button class="step-tab" id="tab-events" role="tab" aria-selected="false" aria-controls="panel-events" data-step="events">
+            <span class="step-icon" aria-hidden="true">🪜</span>4. Events
+          </button>
+          <button class="step-tab" id="tab-resolution" role="tab" aria-selected="false" aria-controls="panel-resolution" data-step="resolution">
+            <span class="step-icon" aria-hidden="true">🌟</span>5. Resolution
+          </button>
+        </div>
+
+        <section class="step-panel" id="panel-character" role="tabpanel" aria-labelledby="tab-character">
+          <div class="instruction-box">
+            <span aria-hidden="true" style="font-size:1.8rem">🦸</span>
+            <p><strong>Character means who.</strong> Give your hero a name, a goal, and traits that affect the story.</p>
+          </div>
+          <div class="field">
+            <label for="heroName">What is your fictional hero’s name?</label>
+            <input id="heroName" type="text" data-bind="heroName" maxlength="40" autocomplete="off" placeholder="Example: Rowan">
+            <p class="field-hint">Use a made-up name. You do not need to use your real name.</p>
+          </div>
+          <fieldset class="field">
+            <legend>Choose a hero type</legend>
+            <div class="choice-grid" data-choice-group="heroType">
+              <button class="choice-card" type="button" data-choice-value="explorer" aria-pressed="false"><span class="choice-icon" aria-hidden="true">🧭</span>Explorer<small>finds new paths</small></button>
+              <button class="choice-card" type="button" data-choice-value="inventor" aria-pressed="false"><span class="choice-icon" aria-hidden="true">🔧</span>Inventor<small>builds solutions</small></button>
+              <button class="choice-card" type="button" data-choice-value="ranger" aria-pressed="false"><span class="choice-icon" aria-hidden="true">🌲</span>Ranger<small>knows the wild</small></button>
+              <button class="choice-card" type="button" data-choice-value="artist" aria-pressed="false"><span class="choice-icon" aria-hidden="true">🎨</span>Artist<small>sees possibilities</small></button>
+            </div>
+          </fieldset>
+          <fieldset class="field">
+            <legend>Choose up to two character traits</legend>
+            <div class="choice-grid" data-multi-group="traits">
+              <button class="choice-card" type="button" data-choice-value="brave" aria-pressed="false"><span class="choice-icon" aria-hidden="true">🦁</span>Brave</button>
+              <button class="choice-card" type="button" data-choice-value="curious" aria-pressed="false"><span class="choice-icon" aria-hidden="true">🔎</span>Curious</button>
+              <button class="choice-card" type="button" data-choice-value="kind" aria-pressed="false"><span class="choice-icon" aria-hidden="true">💛</span>Kind</button>
+              <button class="choice-card" type="button" data-choice-value="clever" aria-pressed="false"><span class="choice-icon" aria-hidden="true">💡</span>Clever</button>
+            </div>
+          </fieldset>
+          <fieldset class="field">
+            <legend>Choose an animal companion</legend>
+            <div class="choice-grid" data-choice-group="companion">
+              <button class="choice-card" type="button" data-choice-value="puffin" aria-pressed="false"><span class="choice-icon" aria-hidden="true">🐧</span>Puffin</button>
+              <button class="choice-card" type="button" data-choice-value="fox" aria-pressed="false"><span class="choice-icon" aria-hidden="true">🦊</span>Fox</button>
+              <button class="choice-card" type="button" data-choice-value="moose" aria-pressed="false"><span class="choice-icon" aria-hidden="true">🫎</span>Moose</button>
+              <button class="choice-card" type="button" data-choice-value="owl" aria-pressed="false"><span class="choice-icon" aria-hidden="true">🦉</span>Owl</button>
+            </div>
+          </fieldset>
+          <div class="field">
+            <label for="heroGoal">What does your hero want?</label>
+            <input id="heroGoal" type="text" data-bind="heroGoal" maxlength="100" placeholder="Example: to turn the lighthouse light back on">
+          </div>
+          <details class="language-bridge">
+            <summary>🌍 Language helper</summary>
+            <p>You may say or plan your idea in any language first. Then use this English frame: <strong>My character is ___ . They want to ___ .</strong></p>
+          </details>
+          <div class="panel-actions">
+            <span></span>
+            <button class="secondary-button" type="button" data-complete-step="character">Save character +10 XP →</button>
+          </div>
+          <p class="status-message" id="status-character" aria-live="polite"></p>
+        </section>
+
+        <section class="step-panel" id="panel-setting" role="tabpanel" aria-labelledby="tab-setting" hidden>
+          <div class="instruction-box">
+            <span aria-hidden="true" style="font-size:1.8rem">🏝️</span>
+            <p><strong>Setting means where and when.</strong> Add something the character can see, hear, smell, or feel.</p>
+          </div>
+          <fieldset class="field">
+            <legend>Choose a place</legend>
+            <div class="choice-grid" data-choice-group="setting">
+              <button class="choice-card" type="button" data-choice-value="Lighthouse Island" aria-pressed="false"><span class="choice-icon" aria-hidden="true">🌊</span>Lighthouse Island<small>rocks and waves</small></button>
+              <button class="choice-card" type="button" data-choice-value="Whispering Pine Forest" aria-pressed="false"><span class="choice-icon" aria-hidden="true">🌲</span>Pine Forest<small>deep green trails</small></button>
+              <button class="choice-card" type="button" data-choice-value="Granite Mountain Cave" aria-pressed="false"><span class="choice-icon" aria-hidden="true">⛰️</span>Mountain Cave<small>echoes and crystals</small></button>
+              <button class="choice-card" type="button" data-choice-value="Moonlit Harbor Town" aria-pressed="false"><span class="choice-icon" aria-hidden="true">⚓</span>Harbor Town<small>boats and bells</small></button>
+            </div>
+          </fieldset>
+          <div class="field">
+            <label for="storyTime">When does the story happen?</label>
+            <select id="storyTime" data-bind="storyTime">
+              <option value="">Choose a time</option>
+              <option>early one foggy morning</option>
+              <option>during a windy afternoon</option>
+              <option>just before sunset</option>
+              <option>in the middle of a stormy night</option>
+              <option>on the first day of summer</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="senseDetail">Add one sensory detail</label>
+            <textarea id="senseDetail" data-bind="senseDetail" maxlength="180" placeholder="Example: Cold sea spray stung Rowan’s cheeks, and gulls cried above the rocks."></textarea>
+          </div>
+          <div class="chip-row" aria-label="Setting sentence starters">
+            <button class="chip" type="button" data-insert-target="senseDetail" data-insert-text="The air smelled like ">The air smelled like…</button>
+            <button class="chip" type="button" data-insert-target="senseDetail" data-insert-text="In the distance, ">In the distance…</button>
+            <button class="chip" type="button" data-insert-target="senseDetail" data-insert-text="Under their feet, ">Under their feet…</button>
+          </div>
+          <div class="panel-actions">
+            <button class="ghost-button" type="button" data-show-step="character">← Character</button>
+            <button class="secondary-button" type="button" data-complete-step="setting">Save setting +10 XP →</button>
+          </div>
+          <p class="status-message" id="status-setting" aria-live="polite"></p>
+        </section>
+
+        <section class="step-panel" id="panel-problem" role="tabpanel" aria-labelledby="tab-problem" hidden>
+          <div class="instruction-box">
+            <span aria-hidden="true" style="font-size:1.8rem">⚡</span>
+            <p><strong>The problem starts the plot.</strong> Choose what gets in the hero’s way and explain why it matters.</p>
+          </div>
+          <fieldset class="field">
+            <legend>Choose a story problem</legend>
+            <div class="choice-grid" data-choice-group="problem">
+              <button class="choice-card" type="button" data-choice-value="The lighthouse light suddenly went out." aria-pressed="false"><span class="choice-icon" aria-hidden="true">🔦</span>Dark lighthouse</button>
+              <button class="choice-card" type="button" data-choice-value="A map blew away in the strong wind." aria-pressed="false"><span class="choice-icon" aria-hidden="true">🗺️</span>Missing map</button>
+              <button class="choice-card" type="button" data-choice-value="A bridge cracked before the hero could cross." aria-pressed="false"><span class="choice-icon" aria-hidden="true">🌉</span>Broken bridge</button>
+              <button class="choice-card" type="button" data-choice-value="The animal companion disappeared into the fog." aria-pressed="false"><span class="choice-icon" aria-hidden="true">🌫️</span>Lost companion</button>
+            </div>
+          </fieldset>
+          <div class="field">
+            <label for="customProblem">Or write your own problem</label>
+            <textarea id="customProblem" data-bind="customProblem" maxlength="180" placeholder="My own problem…"></textarea>
+          </div>
+          <div class="field">
+            <label for="stakes">Why does the problem matter?</label>
+            <textarea id="stakes" data-bind="stakes" maxlength="180" placeholder="Example: Without the light, boats could not find the safe way into the harbor."></textarea>
+          </div>
+          <div class="chip-row" aria-label="Problem sentence starters">
+            <button class="chip" type="button" data-insert-target="stakes" data-insert-text="This mattered because ">This mattered because…</button>
+            <button class="chip" type="button" data-insert-target="stakes" data-insert-text="If the hero did not act, ">If the hero did not act…</button>
+          </div>
+          <div class="panel-actions">
+            <button class="ghost-button" type="button" data-show-step="setting">← Setting</button>
+            <button class="secondary-button" type="button" data-complete-step="problem">Save problem +10 XP →</button>
+          </div>
+          <p class="status-message" id="status-problem" aria-live="polite"></p>
+        </section>
+
+        <section class="step-panel" id="panel-events" role="tabpanel" aria-labelledby="tab-events" hidden>
+          <div class="instruction-box">
+            <span aria-hidden="true" style="font-size:1.8rem">🪜</span>
+            <p><strong>Events are what happens.</strong> Put three connected actions in an order that makes sense.</p>
+          </div>
+          <div class="field">
+            <label for="eventFirst">First: What does the hero try?</label>
+            <textarea id="eventFirst" data-bind="eventFirst" maxlength="220" placeholder="First, Rowan searched the lighthouse for a new lamp."></textarea>
+          </div>
+          <div class="field">
+            <label for="eventNext">Next: What new challenge happens?</label>
+            <textarea id="eventNext" data-bind="eventNext" maxlength="220" placeholder="Next, a wave crashed over the path and blocked the door."></textarea>
+          </div>
+          <div class="field">
+            <label for="eventThen">Then: What important action moves toward the solution?</label>
+            <textarea id="eventThen" data-bind="eventThen" maxlength="220" placeholder="Then, Rowan and the puffin carried a glowing crystal up the tower."></textarea>
+          </div>
+          <div class="chip-row" aria-label="Event word helpers">
+            <button class="chip" type="button" data-insert-target="eventFirst" data-insert-text="First, ">First,</button>
+            <button class="chip" type="button" data-insert-target="eventNext" data-insert-text="Next, ">Next,</button>
+            <button class="chip" type="button" data-insert-target="eventThen" data-insert-text="Then, ">Then,</button>
+            <button class="chip" type="button" data-insert-target="eventThen" data-insert-text="Suddenly, ">Suddenly,</button>
+            <button class="chip" type="button" data-insert-target="eventThen" data-insert-text="Because of this, ">Because of this,</button>
+          </div>
+          <div class="panel-actions">
+            <button class="ghost-button" type="button" data-show-step="problem">← Problem</button>
+            <button class="secondary-button" type="button" data-complete-step="events">Save events +10 XP →</button>
+          </div>
+          <p class="status-message" id="status-events" aria-live="polite"></p>
+        </section>
+
+        <section class="step-panel" id="panel-resolution" role="tabpanel" aria-labelledby="tab-resolution" hidden>
+          <div class="instruction-box">
+            <span aria-hidden="true" style="font-size:1.8rem">🌟</span>
+            <p><strong>The resolution ends the problem.</strong> Explain what changes and how the hero feels or learns.</p>
+          </div>
+          <div class="field">
+            <label for="resolutionText">How is the problem solved?</label>
+            <textarea id="resolutionText" data-bind="resolutionText" maxlength="240" placeholder="Finally, the crystal lit the lantern, and its golden beam swept across the sea."></textarea>
+          </div>
+          <div class="field">
+            <label for="lessonText">What does the hero feel, learn, or understand?</label>
+            <textarea id="lessonText" data-bind="lessonText" maxlength="180" placeholder="Rowan felt proud and learned that asking for help can make a brave idea stronger."></textarea>
+          </div>
+          <div class="chip-row" aria-label="Ending sentence starters">
+            <button class="chip" type="button" data-insert-target="resolutionText" data-insert-text="Finally, ">Finally,</button>
+            <button class="chip" type="button" data-insert-target="lessonText" data-insert-text="The hero felt ">The hero felt…</button>
+            <button class="chip" type="button" data-insert-target="lessonText" data-insert-text="From that day on, ">From that day on…</button>
+          </div>
+          <div class="panel-actions">
+            <button class="ghost-button" type="button" data-show-step="events">← Events</button>
+            <button class="secondary-button" type="button" data-complete-step="resolution">Finish plan +10 XP →</button>
+          </div>
+          <p class="status-message" id="status-resolution" aria-live="polite"></p>
+        </section>
+      </section>
+
+      <section class="view" id="view-words" aria-labelledby="words-title" hidden>
+        <div class="view-heading">
+          <div>
+            <p class="eyebrow">📚 Visual Word Bank</p>
+            <h2 id="words-title">Collect words for your story</h2>
+            <p>Search, listen, read an example, or add a new classroom word. Words stay on this device.</p>
+          </div>
+          <button class="listen-button" type="button" data-speak="Collect words for your story. Search, listen, read an example, or add a new classroom word.">🔊 Hear directions</button>
+        </div>
+
+        <div class="word-toolbar">
+          <label class="field" style="margin:0">
+            <span class="field-hint">Search words</span>
+            <input id="wordSearch" type="search" placeholder="Try: setting, brave, suddenly…" autocomplete="off">
+          </label>
+          <button class="primary-button" type="button" id="reviewWordButton">Review a word</button>
+        </div>
+
+        <div class="review-card" id="reviewCard" hidden>
+          <div class="review-icon" id="reviewIcon" aria-hidden="true">🌟</div>
+          <div>
+            <p class="eyebrow">Word challenge</p>
+            <h3 id="reviewClue">Read the clue.</h3>
+            <p id="reviewPrompt"></p>
+            <div class="review-answer" id="reviewAnswer" hidden>
+              <strong id="reviewWord"></strong>
+              <p id="reviewExample"></p>
+            </div>
+            <div class="button-row">
+              <button class="small-button" type="button" id="revealWordButton">Reveal word</button>
+              <button class="small-button" type="button" id="speakReviewButton">🔊 Hear word</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="word-grid" id="wordGrid" aria-live="polite"></div>
+
+        <section class="panel" style="margin-top:24px" aria-labelledby="add-word-title">
+          <h3 id="add-word-title">Add a classroom word</h3>
+          <p class="field-hint">Ask the teacher before adding a word. Do not enter private information.</p>
+          <div class="two-column">
+            <div class="field">
+              <label for="newWord">Word</label>
+              <input id="newWord" type="text" maxlength="30" placeholder="Example: cautiously">
+            </div>
+            <div class="field">
+              <label for="newIcon">Picture symbol</label>
+              <select id="newIcon">
+                <option value="⭐">⭐ Star</option>
+                <option value="🌲">🌲 Tree</option>
+                <option value="🌊">🌊 Wave</option>
+                <option value="🐾">🐾 Paw</option>
+                <option value="💡">💡 Idea</option>
+                <option value="🧭">🧭 Compass</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="newMeaning">Kid-friendly meaning</label>
+            <input id="newMeaning" type="text" maxlength="100" placeholder="Example: in a careful way">
+          </div>
+          <div class="field">
+            <label for="newExample">Example sentence</label>
+            <input id="newExample" type="text" maxlength="140" placeholder="The hero cautiously stepped onto the bridge.">
+          </div>
+          <button class="secondary-button" type="button" id="addWordButton">Add word +5 XP</button>
+          <p class="status-message" id="addWordStatus" aria-live="polite"></p>
+        </section>
+      </section>
+
+      <section class="view" id="view-mission" aria-labelledby="mission-title" hidden>
+        <div class="view-heading">
+          <div>
+            <p class="eyebrow">✍️ Writing Mission</p>
+            <h2 id="mission-title">Turn your plan into a story</h2>
+            <p>Build a starter draft, make it sound like you, revise carefully, and prepare it for sharing.</p>
+          </div>
+          <button class="listen-button" type="button" data-speak="Turn your plan into a story. Build a starter draft, make it sound like you, revise carefully, and prepare it for sharing.">🔊 Hear directions</button>
+        </div>
+
+        <div class="two-column">
+          <section class="panel" aria-labelledby="plan-title">
+            <h3 id="plan-title">Your story plan</h3>
+            <div class="story-plan">
+              <div class="plan-row"><strong>Character</strong><span id="planCharacter"></span></div>
+              <div class="plan-row"><strong>Setting</strong><span id="planSetting"></span></div>
+              <div class="plan-row"><strong>Problem</strong><span id="planProblem"></span></div>
+              <div class="plan-row"><strong>Events</strong><span id="planEvents"></span></div>
+              <div class="plan-row"><strong>Resolution</strong><span id="planResolution"></span></div>
+            </div>
+            <button class="primary-button" type="button" id="buildDraftButton">Build my starter draft</button>
+            <p class="field-hint">A starter draft is not finished writing. Change it, add details, and make it yours.</p>
+
+            <h3 style="margin-top:26px">Revision badges</h3>
+            <div class="badge-grid">
+              <div class="badge" id="badgeArchitect">🧩 Story Architect</div>
+              <div class="badge" id="badgeCollector">📚 Word Collector</div>
+              <div class="badge" id="badgeDetective">🔎 Detail Detective</div>
+              <div class="badge" id="badgeReviser">🛠️ Revision Ranger</div>
+            </div>
+          </section>
+
+          <section class="panel" aria-labelledby="revise-title">
+            <h3 id="revise-title">Revision checklist</h3>
+            <p class="field-hint">Read your story aloud. Check a box only after you really do it.</p>
+            <div class="checklist">
+              <label class="check-item">
+                <input type="checkbox" data-revision="structure">
+                <span><strong>Beginning, middle, and end</strong><small>The story follows a clear order.</small></span>
+              </label>
+              <label class="check-item">
+                <input type="checkbox" data-revision="details">
+                <span><strong>Two or more strong details</strong><small>I described actions, senses, thoughts, or feelings.</small></span>
+              </label>
+              <label class="check-item">
+                <input type="checkbox" data-revision="words">
+                <span><strong>Strong word choices</strong><small>I used an adjective, adverb, or Word Bank word.</small></span>
+              </label>
+              <label class="check-item">
+                <input type="checkbox" data-revision="sentences">
+                <span><strong>Complete sentences</strong><small>My sentences make sense when read aloud.</small></span>
+              </label>
+              <label class="check-item">
+                <input type="checkbox" data-revision="edit">
+                <span><strong>Edit carefully</strong><small>I checked capitals, punctuation, and spelling.</small></span>
+              </label>
+            </div>
+          </section>
+        </div>
+
+        <section class="panel" style="margin-top:20px" aria-labelledby="draft-title">
+          <div class="view-heading" style="margin-bottom:10px">
+            <div>
+              <h3 id="draft-title" style="margin-bottom:4px">My adventure story</h3>
+              <p class="field-hint">Tap a helper word to add it at the cursor.</p>
+            </div>
+            <button class="listen-button" type="button" id="readDraftButton">🔊 Read my story</button>
+          </div>
+          <div class="writing-tools" aria-label="Writing helper words">
+            <button class="sentence-chip" type="button" data-draft-insert="First, ">First,</button>
+            <button class="sentence-chip" type="button" data-draft-insert="Next, ">Next,</button>
+            <button class="sentence-chip" type="button" data-draft-insert="Then, ">Then,</button>
+            <button class="sentence-chip" type="button" data-draft-insert="Suddenly, ">Suddenly,</button>
+            <button class="sentence-chip" type="button" data-draft-insert="Because ">Because</button>
+            <button class="sentence-chip" type="button" data-draft-insert="Finally, ">Finally,</button>
+          </div>
+          <label class="field" for="storyDraft">
+            <span>Your draft</span>
+            <textarea class="draft-area" id="storyDraft" data-bind="draft" maxlength="4000" placeholder="Your story will appear here, or you can start writing now."></textarea>
+          </label>
+          <div class="word-count" id="wordCount">0 words</div>
+          <div class="button-row">
+            <button class="secondary-button" type="button" id="finishMissionButton">Finish mission +25 XP</button>
+            <button class="ghost-button" type="button" id="printStoryButton">🖨️ Print / Save PDF</button>
+            <button class="ghost-button" type="button" id="downloadStoryButton">⬇️ Download text</button>
+            <button class="ghost-button" type="button" id="copyStoryButton">📋 Copy story</button>
+          </div>
+          <div class="quest-result" id="questResult" aria-live="polite">
+            <strong>Mission check:</strong> Complete all five story parts, write at least 40 words, and check all five revision boxes.
+          </div>
+        </section>
+      </section>
+
+      <section class="view" id="view-teacher" aria-labelledby="teacher-title" hidden>
+        <div class="view-heading">
+          <div>
+            <p class="eyebrow">🍎 Teacher Guide</p>
+            <h2 id="teacher-title">Prototype lesson and standards map</h2>
+            <p>A one-file instructional companion for an original Grade 2 narrative-writing lesson. No licensed Units of Study text is reproduced.</p>
+          </div>
+          <button class="listen-button" type="button" data-speak="Teacher guide. This prototype supports a second grade narrative writing lesson aligned to the current Maine Learning Results.">🔊 Hear summary</button>
+        </div>
+
+        <section class="panel">
+          <h3>Suggested 35-minute workshop</h3>
+          <div class="lesson-flow" aria-label="Lesson sequence">
+            <div class="flow-step"><b>5 min</b>Connection</div>
+            <div class="flow-step"><b>7 min</b>Teach + Try</div>
+            <div class="flow-step"><b>15 min</b>Write + Confer</div>
+            <div class="flow-step"><b>3 min</b>Midpoint</div>
+            <div class="flow-step"><b>5 min</b>Share</div>
+          </div>
+          <div class="teacher-note">
+            <p><strong>Teaching point:</strong> Writers make a story easy to follow by organizing it into a beginning, middle with details, and end.</p>
+            <p><strong>Active engagement:</strong> Students identify character, setting, problem, and resolution in the model plan.</p>
+            <p><strong>Independent work:</strong> Students plan and draft while the teacher confers or runs a language-support group.</p>
+            <p><strong>Share:</strong> Partners name one clear story part and ask one detail-building question.</p>
+          </div>
+        </section>
+
+        <h3 style="margin-top:28px">Maine Learning Results alignment</h3>
+        <div class="standards-grid">
+          <article class="standard-card">
+            <p class="standard-code">Writing · Standard 3 · Grade 2</p>
+            <h3>Composing for audience and purpose</h3>
+            <p>Students combine drawing and writing to communicate a topic with a beginning, a middle containing details, and an end.</p>
+          </article>
+          <article class="standard-card">
+            <p class="standard-code">Writing · Standard 2 · Grade 2</p>
+            <h3>Process and production</h3>
+            <p>With adult and peer support, students focus, revise, edit, and use digital tools to produce and publish writing.</p>
+          </article>
+          <article class="standard-card">
+            <p class="standard-code">Reading · Standard 11 · Grade 2</p>
+            <h3>Integration of knowledge and ideas</h3>
+            <p>Students use illustrations and words in print or digital texts to show understanding of characters, setting, and plot.</p>
+          </article>
+          <article class="standard-card">
+            <p class="standard-code">Language · Standards 1–2 · Grade 2</p>
+            <h3>Grammar, usage, and conventions</h3>
+            <p>Students use adjectives and adverbs, irregular past-tense verbs, complete sentences, capitalization, punctuation, spelling patterns, and references.</p>
+          </article>
+          <article class="standard-card">
+            <p class="standard-code">Speaking & Listening · Standard 1 · Grade 2</p>
+            <h3>Collaborative conversations</h3>
+            <p>Students participate in conversations about Grade 2 topics and texts while following agreed discussion rules.</p>
+          </article>
+          <article class="standard-card">
+            <p class="standard-code">Maine Guiding Principles</p>
+            <h3>Communication and problem solving</h3>
+            <p>The activity uses written, spoken, visual, and technological expression while students create and solve an original story problem.</p>
+          </article>
+        </div>
+
+        <section class="panel">
+          <h3>Units of Study connection</h3>
+          <p>This prototype follows a workshop rhythm—connection, explicit teaching, active engagement, independent writing and conferring, a mid-workshop point, and sharing. Once Mike confirms his school’s edition, its unit/session references can be added to this teacher view without copying proprietary scripts, mentor texts, or student materials.</p>
+
+          <h3 style="margin-top:24px">Multilingual and accessibility supports</h3>
+          <p>Directions use icons, short sentences, optional device speech, examples, sentence frames, and a visual Word Bank. Students may plan orally or in a home language before composing in English with support. The interface uses large touch targets, visible focus, semantic controls, strong contrast, text labels beside icons, reduced-motion support, and a printable alternative.</p>
+
+          <h3 style="margin-top:24px">Privacy and deployment</h3>
+          <p>This file contains no logins, advertisements, analytics, external fonts, live AI, trackers, or network submissions. Student work remains in local browser storage unless someone intentionally prints, copies, or downloads it. Before classroom rollout, the district should still review the file under its curriculum, accessibility, device-management, records, and student-privacy procedures.</p>
+
+          <h3 style="margin-top:24px">Official sources used</h3>
+          <ul class="source-list">
+            <li><a href="https://www.maine.gov/doe/sites/maine.gov.doe/files/inline-files/Content%20%26%20Standards%20-%20Rule%20Chapter%20132%20Maine%20Learning%20Results%20-%204.3.2026.pdf" target="_blank" rel="noopener">Maine DOE Regulation Chapter 132: Maine Learning Results, April 3, 2026</a></li>
+            <li><a href="https://www.unitsofstudy.com/framework" target="_blank" rel="noopener">Units of Study Reading and Writing Workshop Framework</a></li>
+          </ul>
+        </section>
+
+        <section class="panel" style="margin-top:20px">
+          <h3>Teacher demo controls</h3>
+          <p>Load the completed model to demonstrate the activity, or begin a new student story while keeping the Word Bank and earned XP.</p>
+          <div class="button-row">
+            <button class="secondary-button" type="button" id="loadSampleButton">Load model story</button>
+            <button class="ghost-button" type="button" id="newStoryButton">Start a new story</button>
+          </div>
+          <div class="danger-zone">
+            <strong>Clear this device</strong>
+            <p class="field-hint">Erases the story, XP, badges, and custom words saved by this file on this browser.</p>
+            <button class="danger-button" type="button" id="clearDeviceButton">Erase all saved work</button>
+          </div>
+        </section>
+      </section>
+    </main>
+  </div>
+
+  <nav class="mobile-nav" aria-label="Main activities on mobile">
+    <button class="nav-button" type="button" data-view-target="home" aria-current="page"><span class="nav-icon" aria-hidden="true">🏠</span><span>Home</span></button>
+    <button class="nav-button" type="button" data-view-target="builder"><span class="nav-icon" aria-hidden="true">🧭</span><span>Build</span></button>
+    <button class="nav-button" type="button" data-view-target="words"><span class="nav-icon" aria-hidden="true">📚</span><span>Words</span></button>
+    <button class="nav-button" type="button" data-view-target="mission"><span class="nav-icon" aria-hidden="true">✍️</span><span>Write</span></button>
+    <button class="nav-button" type="button" data-view-target="teacher"><span class="nav-icon" aria-hidden="true">🍎</span><span>Teacher</span></button>
+  </nav>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="celebration" id="celebration" aria-hidden="true">
+    <div class="celebration-card"><div>🏆✨</div><strong>Quest complete!</strong><span>You revised like a real author.</span></div>
+  </div>
+
+  <article class="print-sheet" id="printSheet">
+    <p>STORY QUEST · MAINE GRADE 2 WRITING</p>
+    <h1 id="printTitle">My Adventure Story</h1>
+    <p class="print-meta" id="printMeta"></p>
+    <div class="print-story" id="printStory"></div>
+    <p class="print-footer">This story was planned, drafted, revised, and prepared for sharing in Story Quest.</p>
+  </article>
+
+  <script>
+    (function () {
+      "use strict";
+
+      var STORAGE_KEY = "maine-story-quest-v1";
+      var steps = ["character", "setting", "problem", "events", "resolution"];
+      var nextStep = { character: "setting", setting: "problem", problem: "events", events: "resolution", resolution: null };
+
+      var coreWords = [
+        { word: "character", icon: "🦸", meaning: "a person or creature in a story", example: "The main character searched for the missing light.", category: "story part" },
+        { word: "setting", icon: "🏝️", meaning: "where and when a story happens", example: "The setting was a rocky island at night.", category: "story part" },
+        { word: "plot", icon: "🧭", meaning: "the connected events that make the story", example: "The plot follows the hero up the dark tower.", category: "story part" },
+        { word: "problem", icon: "⚡", meaning: "something difficult that must be solved", example: "The broken lighthouse was the problem.", category: "story part" },
+        { word: "event", icon: "🪜", meaning: "something that happens in a story", example: "The storm was an important event.", category: "story part" },
+        { word: "resolution", icon: "🌟", meaning: "the part where the problem is solved", example: "In the resolution, the lighthouse shines again.", category: "story part" },
+        { word: "brave", icon: "🦁", meaning: "ready to face something scary or difficult", example: "The brave explorer entered the cave.", category: "description" },
+        { word: "curious", icon: "🔎", meaning: "wanting to learn or know more", example: "The curious ranger opened the old box.", category: "description" },
+        { word: "cautiously", icon: "🐾", meaning: "in a careful way", example: "The hero cautiously crossed the wet rocks.", category: "description" },
+        { word: "suddenly", icon: "💥", meaning: "quickly and without warning", example: "Suddenly, the lantern flashed blue.", category: "order word" },
+        { word: "because", icon: "🔗", meaning: "a word that gives a reason", example: "They hurried because the storm was near.", category: "connection word" },
+        { word: "finally", icon: "🏁", meaning: "at the end or after a long time", example: "Finally, the golden light filled the sky.", category: "order word" }
+      ];
+
+      function freshState() {
+        return {
+          xp: 0,
+          awarded: {},
+          completed: {},
+          customWords: [],
+          revision: { structure: false, details: false, words: false, sentences: false, edit: false },
+          heroName: "",
+          heroType: "",
+          traits: [],
+          companion: "",
+          heroGoal: "",
+          setting: "",
+          storyTime: "",
+          senseDetail: "",
+          problem: "",
+          customProblem: "",
+          stakes: "",
+          eventFirst: "",
+          eventNext: "",
+          eventThen: "",
+          resolutionText: "",
+          lessonText: "",
+          draft: "",
+          missionComplete: false
+        };
+      }
+
+      function loadState() {
+        var base = freshState();
+        try {
+          var saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
+          if (!saved || typeof saved !== "object") return base;
+          Object.keys(base).forEach(function (key) {
+            if (saved[key] !== undefined) base[key] = saved[key];
+          });
+          base.awarded = Object.assign({}, freshState().awarded, saved.awarded || {});
+          base.completed = Object.assign({}, freshState().completed, saved.completed || {});
+          base.revision = Object.assign({}, freshState().revision, saved.revision || {});
+          base.traits = Array.isArray(saved.traits) ? saved.traits.slice(0, 2) : [];
+          base.customWords = Array.isArray(saved.customWords) ? saved.customWords.slice(0, 30) : [];
+          return base;
+        } catch (error) {
+          return base;
+        }
+      }
+
+      var state = loadState();
+      var saveTimer = null;
+      var toastTimer = null;
+      var activeReviewWord = null;
+
+      function saveState() {
+        var label = document.getElementById("saveState");
+        label.textContent = "Saving…";
+        clearTimeout(saveTimer);
+        saveTimer = setTimeout(function () {
+          try {
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+            label.textContent = "Saved";
+          } catch (error) {
+            label.textContent = "Not saved";
+          }
+        }, 150);
+      }
+
+      function showToast(message) {
+        var toast = document.getElementById("toast");
+        toast.textContent = message;
+        toast.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () { toast.classList.remove("show"); }, 2600);
+      }
+
+      function award(key, amount, message) {
+        if (state.awarded[key]) return false;
+        state.awarded[key] = true;
+        state.xp += amount;
+        updateStats();
+        saveState();
+        showToast("+" + amount + " XP · " + message);
+        return true;
+      }
+
+      function updateStats() {
+        document.getElementById("xpNumber").textContent = state.xp;
+        document.getElementById("levelNumber").textContent = Math.floor(state.xp / 50) + 1;
+      }
+
+      function navigate(viewName) {
+        document.querySelectorAll(".view").forEach(function (view) {
+          view.hidden = view.id !== "view-" + viewName;
+        });
+        document.querySelectorAll(".nav-button[data-view-target]").forEach(function (button) {
+          if (button.dataset.viewTarget === viewName) button.setAttribute("aria-current", "page");
+          else button.removeAttribute("aria-current");
+        });
+        if (viewName === "mission") renderMission();
+        if (viewName === "words") renderWords();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+        setTimeout(function () {
+          var heading = document.querySelector("#view-" + viewName + " h1, #view-" + viewName + " h2");
+          if (heading) {
+            heading.setAttribute("tabindex", "-1");
+            heading.focus({ preventScroll: true });
+          }
+        }, 80);
+      }
+
+      function speak(text) {
+        if (!("speechSynthesis" in window)) {
+          showToast("Read-aloud is not available in this browser.");
+          return;
+        }
+        window.speechSynthesis.cancel();
+        var utterance = new SpeechSynthesisUtterance(text);
+        utterance.rate = 0.88;
+        utterance.pitch = 1.03;
+        window.speechSynthesis.speak(utterance);
+      }
+
+      function titleCase(value) {
+        return String(value || "").replace(/\b\w/g, function (letter) { return letter.toUpperCase(); });
+      }
+
+      function capitalizeFirst(value) {
+        value = String(value || "");
+        return value ? value.charAt(0).toUpperCase() + value.slice(1) : value;
+      }
+
+      function effectiveProblem() {
+        return state.customProblem.trim() || state.problem.trim();
+      }
+
+      function isComplete(step) {
+        if (step === "character") return Boolean(state.heroName.trim() && state.heroType && state.traits.length && state.companion && state.heroGoal.trim());
+        if (step === "setting") return Boolean(state.setting && state.storyTime && state.senseDetail.trim());
+        if (step === "problem") return Boolean(effectiveProblem() && state.stakes.trim());
+        if (step === "events") return Boolean(state.eventFirst.trim() && state.eventNext.trim() && state.eventThen.trim());
+        if (step === "resolution") return Boolean(state.resolutionText.trim() && state.lessonText.trim());
+        return false;
+      }
+
+      function missingFor(step) {
+        var missing = [];
+        if (step === "character") {
+          if (!state.heroName.trim()) missing.push("hero name");
+          if (!state.heroType) missing.push("hero type");
+          if (!state.traits.length) missing.push("trait");
+          if (!state.companion) missing.push("companion");
+          if (!state.heroGoal.trim()) missing.push("goal");
+        }
+        if (step === "setting") {
+          if (!state.setting) missing.push("place");
+          if (!state.storyTime) missing.push("time");
+          if (!state.senseDetail.trim()) missing.push("sensory detail");
+        }
+        if (step === "problem") {
+          if (!effectiveProblem()) missing.push("problem");
+          if (!state.stakes.trim()) missing.push("why it matters");
+        }
+        if (step === "events") {
+          if (!state.eventFirst.trim()) missing.push("first event");
+          if (!state.eventNext.trim()) missing.push("next event");
+          if (!state.eventThen.trim()) missing.push("then event");
+        }
+        if (step === "resolution") {
+          if (!state.resolutionText.trim()) missing.push("solution");
+          if (!state.lessonText.trim()) missing.push("feeling or lesson");
+        }
+        return missing;
+      }
+
+      function updateProgress() {
+        var count = steps.filter(isComplete).length;
+        document.getElementById("progressText").textContent = count + " of 5 parts ready";
+        document.getElementById("progressFill").style.width = (count * 20) + "%";
+        document.getElementById("progressTrack").setAttribute("aria-valuenow", count);
+        steps.forEach(function (step) {
+          var tab = document.getElementById("tab-" + step);
+          tab.classList.toggle("is-complete", isComplete(step));
+        });
+      }
+
+      function showStep(step) {
+        steps.forEach(function (name) {
+          var tab = document.getElementById("tab-" + name);
+          var panel = document.getElementById("panel-" + name);
+          var active = name === step;
+          tab.setAttribute("aria-selected", active ? "true" : "false");
+          tab.tabIndex = active ? 0 : -1;
+          panel.hidden = !active;
+        });
+        var heading = document.querySelector("#panel-" + step + " .instruction-box");
+        if (heading) heading.scrollIntoView({ block: "nearest", behavior: "smooth" });
+      }
+
+      function completeStep(step) {
+        var status = document.getElementById("status-" + step);
+        var missing = missingFor(step);
+        if (missing.length) {
+          status.textContent = "Finish: " + missing.join(", ") + ".";
+          status.classList.add("error");
+          return;
+        }
+        state.completed[step] = true;
+        status.textContent = "✓ This story part is ready.";
+        status.classList.remove("error");
+        award("step-" + step, 10, titleCase(step) + " complete");
+        saveState();
+        updateProgress();
+        renderMission();
+        if (nextStep[step]) {
+          setTimeout(function () { showStep(nextStep[step]); }, 260);
+        } else {
+          showToast("Your full story plan is ready!");
+          setTimeout(function () { navigate("mission"); }, 500);
+        }
+      }
+
+      function syncInputsFromState() {
+        document.querySelectorAll("[data-bind]").forEach(function (field) {
+          var key = field.dataset.bind;
+          field.value = state[key] || "";
+        });
+
+        document.querySelectorAll("[data-choice-group]").forEach(function (group) {
+          var key = group.dataset.choiceGroup;
+          group.querySelectorAll("[data-choice-value]").forEach(function (button) {
+            button.setAttribute("aria-pressed", state[key] === button.dataset.choiceValue ? "true" : "false");
+          });
+        });
+
+        document.querySelectorAll("[data-multi-group]").forEach(function (group) {
+          var key = group.dataset.multiGroup;
+          group.querySelectorAll("[data-choice-value]").forEach(function (button) {
+            button.setAttribute("aria-pressed", state[key].indexOf(button.dataset.choiceValue) >= 0 ? "true" : "false");
+          });
+        });
+
+        document.querySelectorAll("[data-revision]").forEach(function (checkbox) {
+          checkbox.checked = Boolean(state.revision[checkbox.dataset.revision]);
+        });
+      }
+
+      function chooseSingle(group, button) {
+        var key = group.dataset.choiceGroup;
+        state[key] = button.dataset.choiceValue;
+        group.querySelectorAll("[data-choice-value]").forEach(function (choice) {
+          choice.setAttribute("aria-pressed", choice === button ? "true" : "false");
+        });
+        if (key === "problem") state.customProblem = "";
+        if (key === "problem") document.getElementById("customProblem").value = "";
+        saveState();
+        updateProgress();
+        renderMission();
+      }
+
+      function chooseMulti(group, button) {
+        var key = group.dataset.multiGroup;
+        var value = button.dataset.choiceValue;
+        var index = state[key].indexOf(value);
+        if (index >= 0) state[key].splice(index, 1);
+        else if (state[key].length < 2) state[key].push(value);
+        else {
+          showToast("Choose up to two traits.");
+          return;
+        }
+        group.querySelectorAll("[data-choice-value]").forEach(function (choice) {
+          choice.setAttribute("aria-pressed", state[key].indexOf(choice.dataset.choiceValue) >= 0 ? "true" : "false");
+        });
+        saveState();
+        updateProgress();
+        renderMission();
+      }
+
+      function insertAtField(targetId, text) {
+        var field = document.getElementById(targetId);
+        var start = field.selectionStart || 0;
+        var end = field.selectionEnd || 0;
+        var before = field.value.slice(0, start);
+        var after = field.value.slice(end);
+        field.value = before + text + after;
+        field.focus();
+        field.selectionStart = field.selectionEnd = start + text.length;
+        field.dispatchEvent(new Event("input", { bubbles: true }));
+      }
+
+      function allWords() {
+        return coreWords.concat(state.customWords);
+      }
+
+      function escapeHtml(value) {
+        return String(value || "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#039;");
+      }
+
+      function renderWords() {
+        var query = document.getElementById("wordSearch").value.trim().toLowerCase();
+        var words = allWords().filter(function (item) {
+          return !query || (item.word + " " + item.meaning + " " + item.category).toLowerCase().indexOf(query) >= 0;
+        });
+        var grid = document.getElementById("wordGrid");
+        if (!words.length) {
+          grid.innerHTML = '<p class="panel">No words match that search. Try a shorter word.</p>';
+          return;
+        }
+        grid.innerHTML = words.map(function (item) {
+          var customIndex = state.customWords.indexOf(item);
+          return '<article class="word-card">' +
+            (customIndex >= 0 ? '<button class="remove-word" type="button" data-remove-word="' + customIndex + '" aria-label="Remove ' + escapeHtml(item.word) + '">×</button>' : '') +
+            '<span class="word-category">' + escapeHtml(item.category || "my word") + '</span>' +
+            '<h3><span aria-hidden="true">' + escapeHtml(item.icon) + '</span>' + escapeHtml(item.word) + '</h3>' +
+            '<p>' + escapeHtml(item.meaning) + '</p>' +
+            '<p class="word-example">“' + escapeHtml(item.example) + '”</p>' +
+            '<button class="listen-button" type="button" data-word-speak="' + escapeHtml(item.word + ". " + item.meaning + ". " + item.example) + '">🔊 Hear word</button>' +
+            '</article>';
+        }).join("");
+        grid.querySelectorAll("[data-word-speak]").forEach(function (button) {
+          button.addEventListener("click", function () { speak(button.dataset.wordSpeak); });
+        });
+        grid.querySelectorAll("[data-remove-word]").forEach(function (button) {
+          button.addEventListener("click", function () {
+            state.customWords.splice(Number(button.dataset.removeWord), 1);
+            saveState();
+            renderWords();
+            renderBadges();
+          });
+        });
+      }
+
+      function startReview() {
+        var words = allWords();
+        activeReviewWord = words[Math.floor(Math.random() * words.length)];
+        document.getElementById("reviewCard").hidden = false;
+        document.getElementById("reviewIcon").textContent = activeReviewWord.icon;
+        document.getElementById("reviewClue").textContent = "Which word means…";
+        document.getElementById("reviewPrompt").textContent = activeReviewWord.meaning;
+        document.getElementById("reviewAnswer").hidden = true;
+        document.getElementById("reviewWord").textContent = activeReviewWord.word;
+        document.getElementById("reviewExample").textContent = activeReviewWord.example;
+        document.getElementById("reviewCard").scrollIntoView({ behavior: "smooth", block: "center" });
+      }
+
+      function addCustomWord() {
+        var word = document.getElementById("newWord").value.trim();
+        var meaning = document.getElementById("newMeaning").value.trim();
+        var example = document.getElementById("newExample").value.trim();
+        var icon = document.getElementById("newIcon").value;
+        var status = document.getElementById("addWordStatus");
+        if (!word || !meaning || !example) {
+          status.textContent = "Add the word, its meaning, and an example sentence.";
+          status.classList.add("error");
+          return;
+        }
+        if (allWords().some(function (item) { return item.word.toLowerCase() === word.toLowerCase(); })) {
+          status.textContent = "That word is already in the Word Bank.";
+          status.classList.add("error");
+          return;
+        }
+        state.customWords.push({ word: word, meaning: meaning, example: example, icon: icon, category: "my word" });
+        state.xp += 5;
+        status.textContent = "✓ Word added. You earned 5 XP.";
+        status.classList.remove("error");
+        ["newWord", "newMeaning", "newExample"].forEach(function (id) { document.getElementById(id).value = ""; });
+        updateStats();
+        saveState();
+        renderWords();
+        renderBadges();
+        showToast("+5 XP · New word collected");
+      }
+
+      function companionLabel() {
+        var map = { puffin: "puffin", fox: "fox", moose: "moose", owl: "owl" };
+        return map[state.companion] || "animal companion";
+      }
+
+      function characterSummary() {
+        var traits = state.traits.map(titleCase).join(" and ");
+        var type = titleCase(state.heroType);
+        if (!state.heroName) return "";
+        return state.heroName + (type ? ", a " + traits.toLowerCase() + " " + type.toLowerCase() : "") + ", with a " + companionLabel();
+      }
+
+      function renderMission() {
+        document.getElementById("planCharacter").textContent = characterSummary();
+        document.getElementById("planSetting").textContent = [state.storyTime, state.setting, state.senseDetail].filter(Boolean).join(" · ");
+        document.getElementById("planProblem").textContent = [effectiveProblem(), state.stakes].filter(Boolean).join(" ");
+        document.getElementById("planEvents").textContent = [state.eventFirst, state.eventNext, state.eventThen].filter(Boolean).join(" ");
+        document.getElementById("planResolution").textContent = [state.resolutionText, state.lessonText].filter(Boolean).join(" ");
+        document.getElementById("storyDraft").value = state.draft || "";
+        updateWordCount();
+        renderBadges();
+        updateQuestResult();
+      }
+
+      function starterDraft() {
+        var hero = state.heroName || "[hero]";
+        var type = state.heroType ? state.heroType : "explorer";
+        var traits = state.traits.length ? state.traits.join(" and ") : "determined";
+        var companion = companionLabel();
+        var beginning = capitalizeFirst(state.storyTime || "[time]") + ", " + hero + ", a " + traits + " " + type + ", arrived at " + (state.setting || "[setting]") + " with a " + companion + ". " + (state.senseDetail || "[Add a setting detail.]") + " " + hero + " wanted " + (state.heroGoal || "[goal]") + ".";
+        var problem = (effectiveProblem() || "[Add the problem.]") + " " + (state.stakes || "[Explain why it mattered.]");
+        var middle = [state.eventFirst || "First, [add an event].", state.eventNext || "Next, [add an event].", state.eventThen || "Then, [add an event]."].join("\n\n");
+        var ending = (state.resolutionText || "Finally, [solve the problem].") + " " + (state.lessonText || "[Add a feeling or lesson.]");
+        return beginning + "\n\n" + problem + "\n\n" + middle + "\n\n" + ending;
+      }
+
+      function buildDraft() {
+        var count = steps.filter(isComplete).length;
+        if (count < 5) {
+          showToast("Complete all five story parts first.");
+          navigate("builder");
+          return;
+        }
+        if (state.draft.trim() && !window.confirm("Replace the current draft with a new starter draft from the plan?")) return;
+        state.draft = starterDraft();
+        document.getElementById("storyDraft").value = state.draft;
+        award("starter-draft", 10, "Starter draft built");
+        saveState();
+        updateWordCount();
+        renderBadges();
+        showToast("Starter draft ready. Now change it and make it yours.");
+      }
+
+      function wordCount() {
+        var text = state.draft.trim();
+        return text ? text.split(/\s+/).length : 0;
+      }
+
+      function updateWordCount() {
+        document.getElementById("wordCount").textContent = wordCount() + " words";
+      }
+
+      function revisionCount() {
+        return Object.keys(state.revision).filter(function (key) { return state.revision[key]; }).length;
+      }
+
+      function renderBadges() {
+        document.getElementById("badgeArchitect").classList.toggle("earned", steps.every(isComplete));
+        document.getElementById("badgeCollector").classList.toggle("earned", state.customWords.length > 0 || state.xp >= 20);
+        document.getElementById("badgeDetective").classList.toggle("earned", Boolean(state.senseDetail.trim() && state.stakes.trim()));
+        document.getElementById("badgeReviser").classList.toggle("earned", revisionCount() === 5);
+      }
+
+      function missionProblems() {
+        var problems = [];
+        if (!steps.every(isComplete)) problems.push("complete all five story parts");
+        if (wordCount() < 40) problems.push("write at least 40 words");
+        if (revisionCount() < 5) problems.push("finish all five revision checks");
+        return problems;
+      }
+
+      function updateQuestResult() {
+        var result = document.getElementById("questResult");
+        var problems = missionProblems();
+        if (state.missionComplete) {
+          result.innerHTML = "<strong>✓ Quest complete!</strong> This story is ready to share with a teacher or partner.";
+        } else if (problems.length) {
+          result.innerHTML = "<strong>Still needed:</strong> " + escapeHtml(problems.join("; ")) + ".";
+        } else {
+          result.innerHTML = "<strong>Ready!</strong> Press Finish Mission for the final check.";
+        }
+      }
+
+      function finishMission() {
+        var problems = missionProblems();
+        if (problems.length) {
+          updateQuestResult();
+          showToast("Your mission still needs: " + problems.join(", ") + ".");
+          return;
+        }
+        state.missionComplete = true;
+        award("mission-finished", 25, "Writing mission complete");
+        saveState();
+        updateQuestResult();
+        var celebration = document.getElementById("celebration");
+        celebration.classList.add("show");
+        setTimeout(function () { celebration.classList.remove("show"); }, 2200);
+      }
+
+      function preparePrint() {
+        var title = state.heroName ? state.heroName + " and the Lighthouse Quest" : "My Adventure Story";
+        document.getElementById("printTitle").textContent = title;
+        document.getElementById("printMeta").textContent = "Setting: " + (state.setting || "________________") + "  ·  Character: " + (state.heroName || "________________");
+        document.getElementById("printStory").textContent = state.draft || "No story has been written yet.";
+      }
+
+      function downloadStory() {
+        if (!state.draft.trim()) {
+          showToast("Write your story before downloading it.");
+          return;
+        }
+        var title = state.heroName ? state.heroName + " and the Lighthouse Quest" : "My Adventure Story";
+        var content = title + "\n\n" + state.draft + "\n\nStory Quest · Maine Grade 2 Writing";
+        var blob = new Blob([content], { type: "text/plain;charset=utf-8" });
+        var link = document.createElement("a");
+        link.href = URL.createObjectURL(blob);
+        link.download = "story-quest-" + (state.heroName || "adventure").toLowerCase().replace(/[^a-z0-9]+/g, "-") + ".txt";
+        document.body.appendChild(link);
+        link.click();
+        link.remove();
+        setTimeout(function () { URL.revokeObjectURL(link.href); }, 1000);
+      }
+
+      function copyStory() {
+        if (!state.draft.trim()) {
+          showToast("Write your story before copying it.");
+          return;
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(state.draft).then(function () { showToast("Story copied."); }).catch(function () {
+            showToast("Copy is blocked here. Select the story text and copy it.");
+          });
+        } else {
+          document.getElementById("storyDraft").select();
+          showToast("Story selected. Choose Copy.");
+        }
+      }
+
+      function loadSample() {
+        if (!window.confirm("Load the model story and replace the current story plan?")) return;
+        state.heroName = "Rowan";
+        state.heroType = "inventor";
+        state.traits = ["curious", "kind"];
+        state.companion = "puffin";
+        state.heroGoal = "to turn the lighthouse light back on";
+        state.setting = "Lighthouse Island";
+        state.storyTime = "in the middle of a stormy night";
+        state.senseDetail = "Cold sea spray stung Rowan’s cheeks, and gulls cried above the black rocks.";
+        state.problem = "The lighthouse light suddenly went out.";
+        state.customProblem = "";
+        state.stakes = "Without the light, fishing boats could not find the safe path into the harbor.";
+        state.eventFirst = "First, Rowan searched the lighthouse and found an empty place where the old lamp had been.";
+        state.eventNext = "Next, a giant wave blocked the door, so Rowan and the puffin climbed through a narrow window.";
+        state.eventThen = "Then, they carried a glowing crystal from the cave to the top of the tower.";
+        state.resolutionText = "Finally, Rowan placed the crystal in the lantern, and a golden beam swept across the sea.";
+        state.lessonText = "Rowan felt proud and learned that a clever idea becomes stronger when friends help.";
+        steps.forEach(function (step) { state.completed[step] = true; });
+        state.draft = starterDraft();
+        state.missionComplete = false;
+        state.revision = { structure: false, details: false, words: false, sentences: false, edit: false };
+        saveState();
+        syncInputsFromState();
+        updateProgress();
+        renderMission();
+        showToast("Model story loaded.");
+        navigate("mission");
+      }
+
+      function newStory() {
+        if (!window.confirm("Start a new story? This clears the current plan and draft but keeps XP and custom words.")) return;
+        var keepXp = state.xp;
+        var keepWords = state.customWords;
+        var keepAwarded = state.awarded;
+        state = freshState();
+        state.xp = keepXp;
+        state.customWords = keepWords;
+        state.awarded = keepAwarded;
+        ["step-character", "step-setting", "step-problem", "step-events", "step-resolution", "starter-draft", "revision-complete", "mission-finished"].forEach(function (key) { delete state.awarded[key]; });
+        saveState();
+        syncInputsFromState();
+        updateStats();
+        updateProgress();
+        renderWords();
+        renderMission();
+        showStep("character");
+        navigate("builder");
+      }
+
+      function clearAll() {
+        if (!window.confirm("Erase every saved story, word, badge, and XP point from this browser? This cannot be undone.")) return;
+        localStorage.removeItem(STORAGE_KEY);
+        state = freshState();
+        syncInputsFromState();
+        updateStats();
+        updateProgress();
+        renderWords();
+        renderMission();
+        showStep("character");
+        showToast("All saved work was erased.");
+        navigate("home");
+      }
+
+      document.querySelectorAll("[data-view-target]").forEach(function (button) {
+        button.addEventListener("click", function () { navigate(button.dataset.viewTarget); });
+      });
+
+      document.querySelectorAll("[data-speak]").forEach(function (button) {
+        button.addEventListener("click", function () { speak(button.dataset.speak); });
+      });
+
+      document.querySelectorAll("[data-bind]").forEach(function (field) {
+        field.addEventListener("input", function () {
+          var key = field.dataset.bind;
+          state[key] = field.value;
+          if (key === "customProblem" && field.value.trim()) {
+            state.problem = "";
+            document.querySelectorAll('[data-choice-group="problem"] [data-choice-value]').forEach(function (button) {
+              button.setAttribute("aria-pressed", "false");
+            });
+          }
+          saveState();
+          updateProgress();
+          if (key === "draft") {
+            updateWordCount();
+            updateQuestResult();
+          } else {
+            renderMission();
+          }
+        });
+        field.addEventListener("change", function () { field.dispatchEvent(new Event("input", { bubbles: true })); });
+      });
+
+      document.querySelectorAll("[data-choice-group]").forEach(function (group) {
+        group.querySelectorAll("[data-choice-value]").forEach(function (button) {
+          button.addEventListener("click", function () { chooseSingle(group, button); });
+        });
+      });
+
+      document.querySelectorAll("[data-multi-group]").forEach(function (group) {
+        group.querySelectorAll("[data-choice-value]").forEach(function (button) {
+          button.addEventListener("click", function () { chooseMulti(group, button); });
+        });
+      });
+
+      document.querySelectorAll("[data-step]").forEach(function (button) {
+        button.addEventListener("click", function () { showStep(button.dataset.step); });
+        button.addEventListener("keydown", function (event) {
+          var current = steps.indexOf(button.dataset.step);
+          var target = null;
+          if (event.key === "ArrowRight") target = steps[(current + 1) % steps.length];
+          if (event.key === "ArrowLeft") target = steps[(current - 1 + steps.length) % steps.length];
+          if (target) {
+            event.preventDefault();
+            showStep(target);
+            document.getElementById("tab-" + target).focus();
+          }
+        });
+      });
+
+      document.querySelectorAll("[data-show-step]").forEach(function (button) {
+        button.addEventListener("click", function () { showStep(button.dataset.showStep); });
+      });
+
+      document.querySelectorAll("[data-complete-step]").forEach(function (button) {
+        button.addEventListener("click", function () { completeStep(button.dataset.completeStep); });
+      });
+
+      document.querySelectorAll("[data-insert-target]").forEach(function (button) {
+        button.addEventListener("click", function () { insertAtField(button.dataset.insertTarget, button.dataset.insertText); });
+      });
+
+      document.querySelectorAll("[data-draft-insert]").forEach(function (button) {
+        button.addEventListener("click", function () { insertAtField("storyDraft", button.dataset.draftInsert); });
+      });
+
+      document.querySelectorAll("[data-revision]").forEach(function (checkbox) {
+        checkbox.addEventListener("change", function () {
+          state.revision[checkbox.dataset.revision] = checkbox.checked;
+          if (revisionCount() === 5) award("revision-complete", 15, "Revision checklist complete");
+          saveState();
+          renderBadges();
+          updateQuestResult();
+        });
+      });
+
+      document.getElementById("wordSearch").addEventListener("input", renderWords);
+      document.getElementById("reviewWordButton").addEventListener("click", startReview);
+      document.getElementById("revealWordButton").addEventListener("click", function () {
+        document.getElementById("reviewAnswer").hidden = false;
+        if (activeReviewWord) award("review-" + activeReviewWord.word, 2, "Word reviewed");
+      });
+      document.getElementById("speakReviewButton").addEventListener("click", function () {
+        if (activeReviewWord) speak(activeReviewWord.word + ". " + activeReviewWord.meaning + ". " + activeReviewWord.example);
+      });
+      document.getElementById("addWordButton").addEventListener("click", addCustomWord);
+      document.getElementById("buildDraftButton").addEventListener("click", buildDraft);
+      document.getElementById("readDraftButton").addEventListener("click", function () {
+        if (state.draft.trim()) speak(state.draft);
+        else showToast("Write or build a draft first.");
+      });
+      document.getElementById("finishMissionButton").addEventListener("click", finishMission);
+      document.getElementById("printStoryButton").addEventListener("click", function () { preparePrint(); window.print(); });
+      document.getElementById("downloadStoryButton").addEventListener("click", downloadStory);
+      document.getElementById("copyStoryButton").addEventListener("click", copyStory);
+      document.getElementById("loadSampleButton").addEventListener("click", loadSample);
+      document.getElementById("newStoryButton").addEventListener("click", newStory);
+      document.getElementById("clearDeviceButton").addEventListener("click", clearAll);
+
+      syncInputsFromState();
+      updateStats();
+      updateProgress();
+      renderWords();
+      renderMission();
+      showStep("character");
+    }());
+  </script>
+</body>
+</html>

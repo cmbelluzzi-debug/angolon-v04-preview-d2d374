@@ -1,0 +1,20 @@
+lesson_id,title,subtitle,pathways,age,cefr,minutes,badges,vocab_count,quiz_count,textbook_link
+AP-A-01,Welcome to Angolon Plus,How this textbook works — and your learning map,A,8–adult,A1–B2,30,english-engineer,8,3,index.html#/lesson/AP-A-01/0
+AP-C-01,Bicycle Gears and Chains,Why some gears are easy and some are fast,C G A B,9–adult,A2–B2,45,repair-apprentice precision-master,10,4,index.html#/lesson/AP-C-01/0
+AP-C-02,"Screws, Bolts and Nuts",Threads hold our world together,C B A,8–adult,A2–B1,40,repair-apprentice,10,4,index.html#/lesson/AP-C-02/0
+AP-G-01,Levers: Lift More With Less,The fulcrum is the secret,G C A,8–adult,A2–B1,40,problem-solver precision-master,8,3,index.html#/lesson/AP-G-01/0
+AP-B-01,Measure Like an Engineer,"Rulers, calipers and tolerances",B G A,9–adult,A2–B2,45,precision-master,10,3,index.html#/lesson/AP-B-01/0
+AP-C-03,Hinges and Household Mechanisms,"Doors, cupboards and how to fix a squeak",C A,9–adult,A2–B1,35,repair-apprentice,8,3,index.html#/lesson/AP-C-03/0
+AP-D-01,"One Character, Many Uses","Game-ready, printable, rigged — what is the difference?",D B E,10–adult,A2–B2,45,digital-creator 3d-designer,10,3,index.html#/lesson/AP-D-01/0
+AP-E-01,Bobül Character Design Studio,From story to drawing to miniature,E A B D,8–adult,A1–B2,60,digital-creator inventor,10,3,index.html#/lesson/AP-E-01/0
+AP-E-02,"The Future Seven: Different Skills, One Team",Teamwork the Bobül way,E F A,9–adult,A2–B2,45,team-builder,8,2,index.html#/lesson/AP-E-02/0
+AP-D-02,Smart and Safe With AI,"Ask, check, credit",D A,10–adult,A2–B2,40,digital-creator,8,3,index.html#/lesson/AP-D-02/0
+AP-F-01,Price It Right,What does a 3D-printed product really cost?,F G B A,11–adult,A2–B2,50,entrepreneur,8,3,index.html#/lesson/AP-F-01/0
+AP-A-02,Explain How It Works,The language of instructions and presentations,A,9–adult,A2–B2,40,english-engineer,8,2,index.html#/lesson/AP-A-02/0
+AP-B-BL1,3D Printer Safety and Supervised Operation,Bambu Lab Level 1 — Safety Certified,B,8–adult (operation: adults only),A2–B2,45,safety-certified,10,5,index.html#/lesson/AP-B-BL1/0
+AP-B-BL2,Meet the P1S: Parts and What They Do,Bambu Lab Level 1,B A,9–adult,A2–B2,40,3d-designer,9,4,index.html#/lesson/AP-B-BL2/0
+AP-B-BL3,"From Idea to Print: CAD, STL, 3MF and Bambu Studio",Bambu Lab Level 2,B D,10–adult,A2–B2,60,3d-designer,8,3,index.html#/lesson/AP-B-BL3/0
+AP-B-BL4,"Slicing Choices: Layers, Infill, Walls, Supports, Orientation",Bambu Lab Level 2,B G,10–adult,A2–B2,60,precision-master 3d-designer,8,3,index.html#/lesson/AP-B-BL4/0
+AP-B-BL5,"Filament, AMS Colour and Estimating Time and Material",Bambu Lab Level 3,B F G,11–adult,B1–B2,50,precision-master entrepreneur,8,3,index.html#/lesson/AP-B-BL5/0
+AP-B-BL6,"Troubleshooting, Maintenance and Quality Control",Bambu Lab Level 3–4,B C A,12–adult (maintenance: adults),B1–B2,60,problem-solver master-maker,9,4,index.html#/lesson/AP-B-BL6/0
+AP-X-01,Christmas Maker Workshop,Make meaningful gifts — 4 sessions,B E F A,7–adult,A1–B2,240,gift-maker team-builder,10,3,index.html#/lesson/AP-X-01/0

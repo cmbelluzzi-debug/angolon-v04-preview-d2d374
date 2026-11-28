@@ -1,0 +1,566 @@
+{
+ "schema": "angolon-plus-curriculum/1",
+ "version": "2026-11-28",
+ "title": "Angolon Plus",
+ "pathways": [
+  {
+   "id": "A",
+   "key": "pathway.A",
+   "title": "English and Communication",
+   "color": "#2b7de9",
+   "icon": "💬",
+   "desc": "Vocabulary, listening, speaking, reading, writing — in every lesson."
+  },
+  {
+   "id": "B",
+   "key": "pathway.B",
+   "title": "Engineering and 3D Printing",
+   "color": "#e9632b",
+   "icon": "🛠️",
+   "desc": "Measurement, CAD, mechanisms, Bambu Lab P1S mastery."
+  },
+  {
+   "id": "C",
+   "key": "pathway.C",
+   "title": "Practical Life Skills",
+   "color": "#2bb673",
+   "icon": "🔧",
+   "desc": "How things work, maintenance and safe repair."
+  },
+  {
+   "id": "D",
+   "key": "pathway.D",
+   "title": "Digital Creation and AI",
+   "color": "#8e44ad",
+   "icon": "🤖",
+   "desc": "3D assets, game-to-print pipeline, responsible AI."
+  },
+  {
+   "id": "E",
+   "key": "pathway.E",
+   "title": "Storytelling and Creative Design",
+   "color": "#d4a017",
+   "icon": "📖",
+   "desc": "The Seven, Novara, characters, narration."
+  },
+  {
+   "id": "F",
+   "key": "pathway.F",
+   "title": "Entrepreneurship",
+   "color": "#16a085",
+   "icon": "💡",
+   "desc": "Costs, prices, value, teamwork and pitching."
+  },
+  {
+   "id": "G",
+   "key": "pathway.G",
+   "title": "Science and Mathematics",
+   "color": "#c0392b",
+   "icon": "📐",
+   "desc": "Ratios, forces, measurement and experiments."
+  }
+ ],
+ "lessons": [
+  {
+   "id": "AP-A-01",
+   "title": "Welcome to Angolon Plus",
+   "subtitle": "How this textbook works — and your learning map",
+   "pathways": [
+    "A"
+   ],
+   "age": "8–adult",
+   "cefr": "A1–B2",
+   "minutes": 30,
+   "hero": "hero_welcome.svg",
+   "badges": [
+    "english-engineer"
+   ],
+   "file": "data/lessons/AP-A-01.json"
+  },
+  {
+   "id": "AP-C-01",
+   "title": "Bicycle Gears and Chains",
+   "subtitle": "Why some gears are easy and some are fast",
+   "pathways": [
+    "C",
+    "G",
+    "A",
+    "B"
+   ],
+   "age": "9–adult",
+   "cefr": "A2–B2",
+   "minutes": 45,
+   "hero": "hero_bike_gears.svg",
+   "badges": [
+    "repair-apprentice",
+    "precision-master"
+   ],
+   "file": "data/lessons/AP-C-01.json"
+  },
+  {
+   "id": "AP-C-02",
+   "title": "Screws, Bolts and Nuts",
+   "subtitle": "Threads hold our world together",
+   "pathways": [
+    "C",
+    "B",
+    "A"
+   ],
+   "age": "8–adult",
+   "cefr": "A2–B1",
+   "minutes": 40,
+   "hero": "hero_threads.svg",
+   "badges": [
+    "repair-apprentice"
+   ],
+   "file": "data/lessons/AP-C-02.json"
+  },
+  {
+   "id": "AP-G-01",
+   "title": "Levers: Lift More With Less",
+   "subtitle": "The fulcrum is the secret",
+   "pathways": [
+    "G",
+    "C",
+    "A"
+   ],
+   "age": "8–adult",
+   "cefr": "A2–B1",
+   "minutes": 40,
+   "hero": "hero_lever.svg",
+   "badges": [
+    "problem-solver",
+    "precision-master"
+   ],
+   "file": "data/lessons/AP-G-01.json"
+  },
+  {
+   "id": "AP-B-01",
+   "title": "Measure Like an Engineer",
+   "subtitle": "Rulers, calipers and tolerances",
+   "pathways": [
+    "B",
+    "G",
+    "A"
+   ],
+   "age": "9–adult",
+   "cefr": "A2–B2",
+   "minutes": 45,
+   "hero": "hero_measure.svg",
+   "badges": [
+    "precision-master"
+   ],
+   "file": "data/lessons/AP-B-01.json"
+  },
+  {
+   "id": "AP-C-03",
+   "title": "Hinges and Household Mechanisms",
+   "subtitle": "Doors, cupboards and how to fix a squeak",
+   "pathways": [
+    "C",
+    "A"
+   ],
+   "age": "9–adult",
+   "cefr": "A2–B1",
+   "minutes": 35,
+   "hero": "hero_hinge.svg",
+   "badges": [
+    "repair-apprentice"
+   ],
+   "file": "data/lessons/AP-C-03.json"
+  },
+  {
+   "id": "AP-D-01",
+   "title": "One Character, Many Uses",
+   "subtitle": "Game-ready, printable, rigged — what is the difference?",
+   "pathways": [
+    "D",
+    "B",
+    "E"
+   ],
+   "age": "10–adult",
+   "cefr": "A2–B2",
+   "minutes": 45,
+   "hero": "hero_pipeline.svg",
+   "badges": [
+    "digital-creator",
+    "3d-designer"
+   ],
+   "file": "data/lessons/AP-D-01.json"
+  },
+  {
+   "id": "AP-E-01",
+   "title": "Bobül Character Design Studio",
+   "subtitle": "From story to drawing to miniature",
+   "pathways": [
+    "E",
+    "A",
+    "B",
+    "D"
+   ],
+   "age": "8–adult",
+   "cefr": "A1–B2",
+   "minutes": 60,
+   "hero": "hero_bobul.svg",
+   "badges": [
+    "digital-creator",
+    "inventor"
+   ],
+   "file": "data/lessons/AP-E-01.json"
+  },
+  {
+   "id": "AP-E-02",
+   "title": "The Future Seven: Different Skills, One Team",
+   "subtitle": "Teamwork the Bobül way",
+   "pathways": [
+    "E",
+    "F",
+    "A"
+   ],
+   "age": "9–adult",
+   "cefr": "A2–B2",
+   "minutes": 45,
+   "hero": "hero_seven.svg",
+   "badges": [
+    "team-builder"
+   ],
+   "file": "data/lessons/AP-E-02.json"
+  },
+  {
+   "id": "AP-D-02",
+   "title": "Smart and Safe With AI",
+   "subtitle": "Ask, check, credit",
+   "pathways": [
+    "D",
+    "A"
+   ],
+   "age": "10–adult",
+   "cefr": "A2–B2",
+   "minutes": 40,
+   "hero": "hero_ai.svg",
+   "badges": [
+    "digital-creator"
+   ],
+   "file": "data/lessons/AP-D-02.json"
+  },
+  {
+   "id": "AP-F-01",
+   "title": "Price It Right",
+   "subtitle": "What does a 3D-printed product really cost?",
+   "pathways": [
+    "F",
+    "G",
+    "B",
+    "A"
+   ],
+   "age": "11–adult",
+   "cefr": "A2–B2",
+   "minutes": 50,
+   "hero": "hero_price.svg",
+   "badges": [
+    "entrepreneur"
+   ],
+   "file": "data/lessons/AP-F-01.json"
+  },
+  {
+   "id": "AP-A-02",
+   "title": "Explain How It Works",
+   "subtitle": "The language of instructions and presentations",
+   "pathways": [
+    "A"
+   ],
+   "age": "9–adult",
+   "cefr": "A2–B2",
+   "minutes": 40,
+   "hero": "hero_present.svg",
+   "badges": [
+    "english-engineer"
+   ],
+   "file": "data/lessons/AP-A-02.json"
+  },
+  {
+   "id": "AP-B-BL1",
+   "title": "3D Printer Safety and Supervised Operation",
+   "subtitle": "Bambu Lab Level 1 — Safety Certified",
+   "pathways": [
+    "B"
+   ],
+   "age": "8–adult (operation: adults only)",
+   "cefr": "A2–B2",
+   "minutes": 45,
+   "hero": "hero_safety.svg",
+   "badges": [
+    "safety-certified"
+   ],
+   "file": "data/lessons/AP-B-BL1.json"
+  },
+  {
+   "id": "AP-B-BL2",
+   "title": "Meet the P1S: Parts and What They Do",
+   "subtitle": "Bambu Lab Level 1",
+   "pathways": [
+    "B",
+    "A"
+   ],
+   "age": "9–adult",
+   "cefr": "A2–B2",
+   "minutes": 40,
+   "hero": "hero_p1s.svg",
+   "badges": [
+    "3d-designer"
+   ],
+   "file": "data/lessons/AP-B-BL2.json"
+  },
+  {
+   "id": "AP-B-BL3",
+   "title": "From Idea to Print: CAD, STL, 3MF and Bambu Studio",
+   "subtitle": "Bambu Lab Level 2",
+   "pathways": [
+    "B",
+    "D"
+   ],
+   "age": "10–adult",
+   "cefr": "A2–B2",
+   "minutes": 60,
+   "hero": "hero_files.svg",
+   "badges": [
+    "3d-designer"
+   ],
+   "file": "data/lessons/AP-B-BL3.json"
+  },
+  {
+   "id": "AP-B-BL4",
+   "title": "Slicing Choices: Layers, Infill, Walls, Supports, Orientation",
+   "subtitle": "Bambu Lab Level 2",
+   "pathways": [
+    "B",
+    "G"
+   ],
+   "age": "10–adult",
+   "cefr": "A2–B2",
+   "minutes": 60,
+   "hero": "hero_slicing.svg",
+   "badges": [
+    "precision-master",
+    "3d-designer"
+   ],
+   "file": "data/lessons/AP-B-BL4.json"
+  },
+  {
+   "id": "AP-B-BL5",
+   "title": "Filament, AMS Colour and Estimating Time and Material",
+   "subtitle": "Bambu Lab Level 3",
+   "pathways": [
+    "B",
+    "F",
+    "G"
+   ],
+   "age": "11–adult",
+   "cefr": "B1–B2",
+   "minutes": 50,
+   "hero": "hero_filament.svg",
+   "badges": [
+    "precision-master",
+    "entrepreneur"
+   ],
+   "file": "data/lessons/AP-B-BL5.json"
+  },
+  {
+   "id": "AP-B-BL6",
+   "title": "Troubleshooting, Maintenance and Quality Control",
+   "subtitle": "Bambu Lab Level 3–4",
+   "pathways": [
+    "B",
+    "C",
+    "A"
+   ],
+   "age": "12–adult (maintenance: adults)",
+   "cefr": "B1–B2",
+   "minutes": 60,
+   "hero": "hero_maintenance.svg",
+   "badges": [
+    "problem-solver",
+    "master-maker"
+   ],
+   "file": "data/lessons/AP-B-BL6.json"
+  },
+  {
+   "id": "AP-X-01",
+   "title": "Christmas Maker Workshop",
+   "subtitle": "Make meaningful gifts — 4 sessions",
+   "pathways": [
+    "B",
+    "E",
+    "F",
+    "A"
+   ],
+   "age": "7–adult",
+   "cefr": "A1–B2",
+   "minutes": 240,
+   "hero": "hero_christmas.svg",
+   "badges": [
+    "gift-maker",
+    "team-builder"
+   ],
+   "file": "data/lessons/AP-X-01.json"
+  }
+ ],
+ "badges": [
+  {
+   "id": "safety-certified",
+   "key": "badge.safety-certified",
+   "title": "Safety Certified",
+   "icon": "🛡️",
+   "color": "#c0392b",
+   "requirement": "Pass the printer safety quiz with 100% and explain 5 rules (AP-B-BL1). Teacher signs.",
+   "feedback": "Safety first! You are Safety Certified.",
+   "svg": "assets/badges/safety-certified.svg",
+   "png": "assets/badges/safety-certified.png",
+   "audio": "audio/feedback/badge_safety_certified.mp3",
+   "print_model": "models/scad/badge_token.scad"
+  },
+  {
+   "id": "3d-designer",
+   "key": "badge.3d-designer",
+   "title": "3D Designer",
+   "icon": "🧊",
+   "color": "#e9632b",
+   "requirement": "Design and correctly slice your own model (AP-B-BL3).",
+   "feedback": "Wonderful! You designed your own 3D model.",
+   "svg": "assets/badges/3d-designer.svg",
+   "png": "assets/badges/3d-designer.png",
+   "audio": "audio/feedback/badge_3d_designer.mp3",
+   "print_model": "models/scad/badge_token.scad"
+  },
+  {
+   "id": "precision-master",
+   "key": "badge.precision-master",
+   "title": "Precision Master",
+   "icon": "📏",
+   "color": "#2b7de9",
+   "requirement": "Measure to ±0.2 mm and use tolerance in a design (AP-B-01, AP-B-BL4).",
+   "feedback": "Precise and careful. Well done, Precision Master!",
+   "svg": "assets/badges/precision-master.svg",
+   "png": "assets/badges/precision-master.png",
+   "audio": "audio/feedback/badge_precision_master.mp3",
+   "print_model": "models/scad/badge_token.scad"
+  },
+  {
+   "id": "english-engineer",
+   "key": "badge.english-engineer",
+   "title": "English Engineer",
+   "icon": "💬",
+   "color": "#1f6feb",
+   "requirement": "Give a 1-minute explanation of a mechanism in English (AP-A-02).",
+   "feedback": "You explained it like a real engineer — in English!",
+   "svg": "assets/badges/english-engineer.svg",
+   "png": "assets/badges/english-engineer.png",
+   "audio": "audio/feedback/badge_english_engineer.mp3",
+   "print_model": "models/scad/badge_token.scad"
+  },
+  {
+   "id": "inventor",
+   "key": "badge.inventor",
+   "title": "Inventor",
+   "icon": "💡",
+   "color": "#d4a017",
+   "requirement": "Invent and sketch an original useful object or character with labels.",
+   "feedback": "A new idea is born. Great inventing!",
+   "svg": "assets/badges/inventor.svg",
+   "png": "assets/badges/inventor.png",
+   "audio": "audio/feedback/badge_inventor.mp3",
+   "print_model": "models/scad/badge_token.scad"
+  },
+  {
+   "id": "digital-creator",
+   "key": "badge.digital-creator",
+   "title": "Digital Creator",
+   "icon": "🤖",
+   "color": "#8e44ad",
+   "requirement": "Complete a digital creation using AI or 3D tools responsibly (AP-D-01/02).",
+   "feedback": "Creative and responsible — a true Digital Creator.",
+   "svg": "assets/badges/digital-creator.svg",
+   "png": "assets/badges/digital-creator.png",
+   "audio": "audio/feedback/badge_digital_creator.mp3",
+   "print_model": "models/scad/badge_token.scad"
+  },
+  {
+   "id": "repair-apprentice",
+   "key": "badge.repair-apprentice",
+   "title": "Repair Apprentice",
+   "icon": "🔧",
+   "color": "#2bb673",
+   "requirement": "Complete a supervised real repair and explain the steps (AP-C-01/02/03).",
+   "feedback": "You fixed something real. Excellent work!",
+   "svg": "assets/badges/repair-apprentice.svg",
+   "png": "assets/badges/repair-apprentice.png",
+   "audio": "audio/feedback/badge_repair_apprentice.mp3",
+   "print_model": "models/scad/badge_token.scad"
+  },
+  {
+   "id": "problem-solver",
+   "key": "badge.problem-solver",
+   "title": "Problem Solver",
+   "icon": "🧩",
+   "color": "#16a085",
+   "requirement": "Diagnose a problem and test a solution (levers, troubleshooting).",
+   "feedback": "You found the cause and solved it!",
+   "svg": "assets/badges/problem-solver.svg",
+   "png": "assets/badges/problem-solver.png",
+   "audio": "audio/feedback/badge_problem_solver.mp3",
+   "print_model": "models/scad/badge_token.scad"
+  },
+  {
+   "id": "gift-maker",
+   "key": "badge.gift-maker",
+   "title": "Gift Maker",
+   "icon": "🎁",
+   "color": "#e74c3c",
+   "requirement": "Design, finish and present a personalised gift (AP-X-01).",
+   "feedback": "Your gift will make someone happy. Beautiful!",
+   "svg": "assets/badges/gift-maker.svg",
+   "png": "assets/badges/gift-maker.png",
+   "audio": "audio/feedback/badge_gift_maker.mp3",
+   "print_model": "models/scad/badge_token.scad"
+  },
+  {
+   "id": "team-builder",
+   "key": "badge.team-builder",
+   "title": "Team Builder",
+   "icon": "🤝",
+   "color": "#3498db",
+   "requirement": "Lead or contribute clearly to a team project and present your role (AP-E-02).",
+   "feedback": "Together we are stronger. Great teamwork!",
+   "svg": "assets/badges/team-builder.svg",
+   "png": "assets/badges/team-builder.png",
+   "audio": "audio/feedback/badge_team_builder.mp3",
+   "print_model": "models/scad/badge_token.scad"
+  },
+  {
+   "id": "entrepreneur",
+   "key": "badge.entrepreneur",
+   "title": "Entrepreneur",
+   "icon": "💰",
+   "color": "#27ae60",
+   "requirement": "Calculate cost and price and pitch a product (AP-F-01).",
+   "feedback": "Smart thinking! You are a young entrepreneur.",
+   "svg": "assets/badges/entrepreneur.svg",
+   "png": "assets/badges/entrepreneur.png",
+   "audio": "audio/feedback/badge_entrepreneur.mp3",
+   "print_model": "models/scad/badge_token.scad"
+  },
+  {
+   "id": "master-maker",
+   "key": "badge.master-maker",
+   "title": "Master Maker",
+   "icon": "🏆",
+   "color": "#b8860b",
+   "requirement": "Earn 6 other badges including Safety Certified, and complete QC on 3 prints.",
+   "feedback": "Master Maker! You can design, make, check and explain.",
+   "svg": "assets/badges/master-maker.svg",
+   "png": "assets/badges/master-maker.png",
+   "audio": "audio/feedback/badge_master_maker.mp3",
+   "print_model": "models/scad/badge_token.scad"
+  }
+ ]
+}

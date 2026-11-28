@@ -1,0 +1,50 @@
+{
+ "canonical_character_voices": [
+  {
+   "character": "Chrisler",
+   "canonical_voice": "chatterbox-clone-v1 (20 authorised lines) / kokoro-bm_george (stock + fallback)",
+   "rule": "Do NOT change Chrisler’s forest voice."
+  },
+  {
+   "character": "Narrator (TITAN Awakens opening)",
+   "canonical_voice": "British opening narration in assets/cine/cinematic.mp3",
+   "rule": "Do NOT change the British opening narration."
+  },
+  {
+   "character": "Narrator (in-game / Angolon Plus lessons)",
+   "canonical_voice": "kokoro-bf_emma",
+   "rule": "Use for new generated lesson narration; label as generated."
+  },
+  {
+   "character": "Story Studio default narrator",
+   "canonical_voice": "kokoro-af_heart",
+   "rule": "Do NOT change Story Studio’s default voice."
+  },
+  {
+   "character": "TITAN",
+   "canonical_voice": "kokoro-am_onyx (processed/ethereal in game)",
+   "rule": ""
+  },
+  {
+   "character": "Beni",
+   "canonical_voice": "qwen-boy_b",
+   "rule": "older boy"
+  },
+  {
+   "character": "Ezra",
+   "canonical_voice": "qwen-boy_a",
+   "rule": "younger boy"
+  },
+  {
+   "character": "Lily / Murka",
+   "canonical_voice": "piper-alba",
+   "rule": ""
+  },
+  {
+   "character": "Hoofkoff",
+   "canonical_voice": "kokoro-bm_daniel",
+   "rule": ""
+  }
+ ],
+ "note": "Chrisler Voice Clone v1 is NOT shipped in this textbook (restricted personal likeness). See Drive 09 — Universal Voice Library."
+}

@@ -1,0 +1,277 @@
+{
+  "id": "AP-C-02",
+  "title": "Screws, Bolts and Nuts",
+  "subtitle": "Threads hold our world together",
+  "pathways": [
+    "C",
+    "B",
+    "A"
+  ],
+  "age": "8–adult",
+  "cefr": "A2–B1",
+  "minutes": 40,
+  "hero": "hero_threads.svg",
+  "objective": "Identify common fasteners, choose the right tool, and tighten or loosen them correctly (righty-tighty, lefty-loosey).",
+  "prior": [
+    "Clockwise and anticlockwise"
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "title": "What is a thread?",
+      "body": "A thread is a ramp that goes round and round a cylinder, like a spiral staircase. When you turn a screw, the ramp pulls it into the material. A bolt goes through a hole and a nut holds it on the other side.",
+      "id": "s1",
+      "audio": "audio/lessons/ap_c_02/s1.mp3",
+      "narration": "What is a thread?. A thread is a ramp that goes round and round a cylinder, like a spiral staircase. When you turn a screw, the ramp pulls it into the material. A bolt goes through a hole and a nut holds it on the other side."
+    },
+    {
+      "type": "interactive",
+      "title": "Righty-tighty, lefty-loosey",
+      "component": "thread-demo",
+      "body": "Turn the bolt clockwise to tighten it and anticlockwise to loosen it. Watch the nut move along the thread.",
+      "id": "s2",
+      "audio": "audio/lessons/ap_c_02/s2.mp3",
+      "narration": "Righty-tighty, lefty-loosey. Turn the bolt clockwise to tighten it and anticlockwise to loosen it. Watch the nut move along the thread."
+    },
+    {
+      "type": "text",
+      "title": "The right tool",
+      "body": "Use a screwdriver for screws with a slot or a cross: flat-head or Phillips. Use a spanner or a wrench for hexagon bolts. Use an Allen key for bolts with a hexagon hole. The wrong tool damages the head of the screw.",
+      "id": "s3",
+      "audio": "audio/lessons/ap_c_02/s3.mp3",
+      "narration": "The right tool. Use a screwdriver for screws with a slot or a cross: flat-head or Phillips. Use a spanner or a wrench for hexagon bolts. Use an Allen key for bolts with a hexagon hole. The wrong tool damages the head of the screw."
+    },
+    {
+      "type": "steps",
+      "title": "Tighten a loose chair screw",
+      "safety": "Ask an adult first. Do not over-tighten — snug is enough.",
+      "steps": [
+        "Find the loose joint.",
+        "Look at the screw head and choose the tool.",
+        "Hold the tool straight in the head.",
+        "Turn clockwise until it is snug.",
+        "Test the chair gently.",
+        "Put the tool back where it belongs."
+      ],
+      "id": "s4",
+      "audio": "audio/lessons/ap_c_02/s4.mp3",
+      "narration": "Tighten a loose chair screw. Safety: Ask an adult first. Do not over-tighten — snug is enough. Step 1. Find the loose joint. Step 2. Look at the screw head and choose the tool. Step 3. Hold the tool straight in the head. Step 4. Turn clockwise until it is snug. Step 5. Test the chair gently. Step 6. Put the tool back where it belongs."
+    },
+    {
+      "type": "speak",
+      "title": "Explain it",
+      "prompts": [
+        "This is a … I need a … to turn it.",
+        "To loosen it, I turn it …",
+        "A bolt is different from a screw because …"
+      ],
+      "id": "s5",
+      "audio": "audio/lessons/ap_c_02/s5.mp3",
+      "narration": "Explain it. Try these: This is a something I need a something to turn it. To loosen it, I turn it something A bolt is different from a screw because something"
+    },
+    {
+      "type": "make",
+      "title": "Print the giant bolt and nut",
+      "model": "bolt_nut_demo",
+      "body": "Print the oversized bolt and nut. Feel the thread. Count how many turns it takes for the nut to travel 4 mm (one pitch).",
+      "id": "s6",
+      "audio": "audio/lessons/ap_c_02/s6.mp3",
+      "narration": "Print the giant bolt and nut. Print the oversized bolt and nut. Feel the thread. Count how many turns it takes for the nut to travel 4 mm (one pitch)."
+    }
+  ],
+  "vocab": [
+    {
+      "en": "screw",
+      "hu": "csavar",
+      "definition": "a pointed fastener with a thread",
+      "example": "Turn the screw clockwise.",
+      "audio": "audio/vocab/screw.mp3",
+      "example_audio": "audio/vocab/screw__ex.mp3"
+    },
+    {
+      "en": "bolt",
+      "hu": "(menetes) csavar, csavarorsó",
+      "definition": "a fastener used with a nut",
+      "example": "The bolt goes through both holes.",
+      "audio": "audio/vocab/bolt.mp3",
+      "example_audio": "audio/vocab/bolt__ex.mp3"
+    },
+    {
+      "en": "nut",
+      "hu": "anya (csavaranya)",
+      "definition": "a small metal piece with a thread inside",
+      "example": "Hold the nut with a spanner.",
+      "audio": "audio/vocab/nut.mp3",
+      "example_audio": "audio/vocab/nut__ex.mp3"
+    },
+    {
+      "en": "thread",
+      "hu": "menet",
+      "definition": "the spiral ridge on a screw",
+      "example": "The thread is damaged.",
+      "audio": "audio/vocab/thread.mp3",
+      "example_audio": "audio/vocab/thread__ex.mp3"
+    },
+    {
+      "en": "screwdriver",
+      "hu": "csavarhúzó",
+      "definition": "a tool for turning screws",
+      "example": "Use a Phillips screwdriver.",
+      "audio": "audio/vocab/screwdriver.mp3",
+      "example_audio": "audio/vocab/screwdriver__ex.mp3"
+    },
+    {
+      "en": "spanner",
+      "hu": "villáskulcs",
+      "definition": "a tool for turning nuts and bolts (UK)",
+      "example": "Pass me the 10 mm spanner.",
+      "audio": "audio/vocab/spanner.mp3",
+      "example_audio": "audio/vocab/spanner__ex.mp3"
+    },
+    {
+      "en": "Allen key",
+      "hu": "imbuszkulcs",
+      "definition": "an L-shaped hexagon tool",
+      "example": "Furniture often needs an Allen key.",
+      "audio": "audio/vocab/allen_key.mp3",
+      "example_audio": "audio/vocab/allen_key__ex.mp3"
+    },
+    {
+      "en": "tighten",
+      "hu": "meghúz",
+      "definition": "to make tighter",
+      "example": "Tighten the screw until it is snug.",
+      "audio": "audio/vocab/tighten.mp3",
+      "example_audio": "audio/vocab/tighten__ex.mp3"
+    },
+    {
+      "en": "loosen",
+      "hu": "meglazít",
+      "definition": "to make looser",
+      "example": "Loosen the nut anticlockwise.",
+      "audio": "audio/vocab/loosen.mp3",
+      "example_audio": "audio/vocab/loosen__ex.mp3"
+    },
+    {
+      "en": "clockwise",
+      "hu": "az óramutató járásával megegyezően",
+      "definition": "in the same direction as a clock",
+      "example": "Turn it clockwise.",
+      "audio": "audio/vocab/clockwise.mp3",
+      "example_audio": "audio/vocab/clockwise__ex.mp3"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Which way do you turn a normal screw to tighten it?",
+      "options": [
+        "clockwise",
+        "anticlockwise"
+      ],
+      "answer": 0,
+      "explain": "Remember: 'righty-tighty, lefty-loosey' – turn clockwise to tighten."
+    },
+    {
+      "q": "Which tool fits a bolt with a hexagon hole?",
+      "options": [
+        "Allen key",
+        "hammer",
+        "flat-head screwdriver"
+      ],
+      "answer": 0,
+      "explain": "An Allen key (hex key) fits the hexagon hole in the bolt head."
+    },
+    {
+      "q": "What holds a bolt on the other side?",
+      "options": [
+        "a nut",
+        "a nail",
+        "glue"
+      ],
+      "answer": 0,
+      "explain": "A nut screws onto the bolt on the other side and holds it tight."
+    },
+    {
+      "q": "Why should you not use the wrong tool?",
+      "options": [
+        "It damages the screw head",
+        "It is faster"
+      ],
+      "answer": 0,
+      "explain": "The wrong tool slips and damages the screw head, and then it is hard to turn."
+    },
+    {
+      "q": "What does “tighten” mean in Hungarian?",
+      "options": [
+        "meghúz",
+        "meglazít",
+        "menet"
+      ],
+      "answer": 0,
+      "explain": "tighten = meghúz. Example: Tighten the screw until it is snug.",
+      "gen": "vocab"
+    },
+    {
+      "q": "Complete the sentence: “_____ the nut anticlockwise.”",
+      "options": [
+        "loosen",
+        "Allen key",
+        "screwdriver"
+      ],
+      "answer": 0,
+      "explain": "“Loosen the nut anticlockwise.” – loosen = meglazít.",
+      "gen": "vocab"
+    },
+    {
+      "q": "Which word means “a tool for turning nuts and bolts (UK)”?",
+      "options": [
+        "Allen key",
+        "screw",
+        "spanner"
+      ],
+      "answer": 2,
+      "explain": "spanner = villáskulcs. Example: Pass me the 10 mm spanner.",
+      "gen": "vocab"
+    }
+  ],
+  "teacher": [
+    "Bring a box of mixed real fasteners for sorting.",
+    "Students sort by type, then name each one in English.",
+    "Use the giant printed bolt to show pitch — one full turn moves the nut one pitch."
+  ],
+  "student": [
+    "Sort the fasteners.",
+    "Name the tool for each one.",
+    "Tighten one real screw with supervision."
+  ],
+  "exercises": [
+    "Sorting table: screw / bolt / nut / washer / nail — write the Hungarian next to each.",
+    "Fill the gaps: To ___ the nut, turn it clockwise."
+  ],
+  "speaking": [
+    "Give instructions to a partner who has a closed-eyes 'robot' hand: 'Turn it clockwise… stop.'"
+  ],
+  "competence": "The student identifies 5 fasteners and their tools in English and demonstrates correct tightening direction.",
+  "badges": [
+    "repair-apprentice"
+  ],
+  "challenge": "Make a 'Fix-it kit' list in English for your home: 6 tools and what each is for.",
+  "followup": [
+    "AP-C-03 Hinges",
+    "AP-B-01 Measuring (how to measure a bolt)"
+  ],
+  "connections": [
+    "3D printer (bolt_nut_demo)",
+    "Angolon Words"
+  ],
+  "nat": [
+    "Idegen nyelv (English) — NAT 2020 subject area",
+    "Technika és tervezés"
+  ],
+  "safety": "The printed bolt is an educational model. Never use printed fasteners for loads, furniture repair, bikes or anything safety-critical.",
+  "audio": {
+    "intro": "audio/lessons/ap_c_02/intro.mp3"
+  },
+  "sources": [],
+  "i18n_key": "lesson.AP-C-02"
+}

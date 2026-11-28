@@ -1,0 +1,239 @@
+{
+  "id": "AP-D-02",
+  "title": "Smart and Safe With AI",
+  "subtitle": "Ask, check, credit",
+  "pathways": [
+    "D",
+    "A"
+  ],
+  "age": "10–adult",
+  "cefr": "A2–B2",
+  "minutes": 40,
+  "hero": "hero_ai.svg",
+  "objective": "Use an AI assistant responsibly: write a clear request, check the answer against a reliable source, protect private information and say when AI helped.",
+  "prior": [
+    "None"
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "title": "AI is a tool, not a teacher",
+      "body": "An AI assistant can explain, translate and give ideas very fast. But it can also be wrong, and it can sound sure when it is wrong. You stay the thinker. Ask clearly, check carefully and always say when AI helped you.",
+      "id": "s1",
+      "audio": "audio/lessons/ap_d_02/s1.mp3",
+      "narration": "AI is a tool, not a teacher. An AI assistant can explain, translate and give ideas very fast. But it can also be wrong, and it can sound sure when it is wrong. You stay the thinker. Ask clearly, check carefully and always say when AI helped you."
+    },
+    {
+      "type": "interactive",
+      "title": "Safe or not safe?",
+      "component": "ai-sorter",
+      "body": "Sort each situation: is it a good use of AI, or a risky one?",
+      "id": "s2",
+      "audio": "audio/lessons/ap_d_02/s2.mp3",
+      "narration": "Safe or not safe?. Sort each situation: is it a good use of AI, or a risky one?"
+    },
+    {
+      "type": "steps",
+      "title": "Ask, check, credit",
+      "steps": [
+        "ASK: say who you are, what you need and the format. Example: 'I am 11. Explain gear ratios in 3 short sentences.'",
+        "CHECK: compare the answer with your textbook, your teacher or an official website.",
+        "PROTECT: never type passwords, addresses, phone numbers or other people's private information.",
+        "CREDIT: write 'I used AI to help with …' on your work."
+      ],
+      "id": "s3",
+      "audio": "audio/lessons/ap_d_02/s3.mp3",
+      "narration": "Ask, check, credit. Step 1. ASK: say who you are, what you need and the format. Example: 'I am 11. Explain gear ratios in 3 short sentences.' Step 2. CHECK: compare the answer with your textbook, your teacher or an official website. Step 3. PROTECT: never type passwords, addresses, phone numbers or other people's private information. Step 4. CREDIT: write 'I used AI to help with …' on your work."
+    },
+    {
+      "type": "speak",
+      "title": "Explain it",
+      "prompts": [
+        "I used AI to … and then I checked it by …",
+        "You should never type … into an AI.",
+        "AI can be wrong because …"
+      ],
+      "id": "s4",
+      "audio": "audio/lessons/ap_d_02/s4.mp3",
+      "narration": "Explain it. Try these: I used AI to something and then I checked it by something You should never type something into an AI. AI can be wrong because something"
+    }
+  ],
+  "vocab": [
+    {
+      "en": "artificial intelligence",
+      "hu": "mesterséges intelligencia",
+      "definition": "computer systems that produce human-like answers",
+      "example": "AI can help me practise English.",
+      "audio": "audio/vocab/artificial_intelligence.mp3",
+      "example_audio": "audio/vocab/artificial_intelligence__ex.mp3"
+    },
+    {
+      "en": "prompt",
+      "hu": "utasítás, kérés (AI-nak)",
+      "definition": "what you type to ask the AI",
+      "example": "My prompt was too short.",
+      "audio": "audio/vocab/prompt.mp3",
+      "example_audio": "audio/vocab/prompt__ex.mp3"
+    },
+    {
+      "en": "reliable",
+      "hu": "megbízható",
+      "definition": "can be trusted",
+      "example": "Use a reliable source.",
+      "audio": "audio/vocab/reliable.mp3",
+      "example_audio": "audio/vocab/reliable__ex.mp3"
+    },
+    {
+      "en": "source",
+      "hu": "forrás",
+      "definition": "where information comes from",
+      "example": "What is your source?",
+      "audio": "audio/vocab/source.mp3",
+      "example_audio": "audio/vocab/source__ex.mp3"
+    },
+    {
+      "en": "private",
+      "hu": "magán, személyes",
+      "definition": "not for everyone to see",
+      "example": "My address is private.",
+      "audio": "audio/vocab/private.mp3",
+      "example_audio": "audio/vocab/private__ex.mp3"
+    },
+    {
+      "en": "check",
+      "hu": "ellenőriz",
+      "definition": "make sure something is correct",
+      "example": "Check the answer.",
+      "audio": "audio/vocab/check.mp3",
+      "example_audio": "audio/vocab/check__ex.mp3"
+    },
+    {
+      "en": "mistake",
+      "hu": "hiba",
+      "definition": "something wrong",
+      "example": "The AI made a mistake.",
+      "audio": "audio/vocab/mistake.mp3",
+      "example_audio": "audio/vocab/mistake__ex.mp3"
+    },
+    {
+      "en": "credit",
+      "hu": "feltüntet (forrást)",
+      "definition": "say who or what helped",
+      "example": "I credit the AI tool I used.",
+      "audio": "audio/vocab/credit.mp3",
+      "example_audio": "audio/vocab/credit__ex.mp3"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Which is safe to type into an AI?",
+      "options": [
+        "My home address",
+        "A question about gears"
+      ],
+      "answer": 1,
+      "explain": "Never share personal information like your address. A question about gears is safe."
+    },
+    {
+      "q": "The AI says Budapest is the capital of Austria. What do you do?",
+      "options": [
+        "Believe it",
+        "Check a reliable source"
+      ],
+      "answer": 1,
+      "explain": "AI can be wrong. Check a reliable source – Budapest is the capital of Hungary."
+    },
+    {
+      "q": "What does CREDIT mean here?",
+      "options": [
+        "Say when AI helped",
+        "Pay money"
+      ],
+      "answer": 0,
+      "explain": "Giving credit means you say honestly when AI helped you."
+    },
+    {
+      "q": "What does “check” mean in Hungarian?",
+      "options": [
+        "mesterséges intelligencia",
+        "forrás",
+        "ellenőriz"
+      ],
+      "answer": 2,
+      "explain": "check = ellenőriz. Example: Check the answer.",
+      "gen": "vocab"
+    },
+    {
+      "q": "Complete the sentence: “My address is _____.”",
+      "options": [
+        "private",
+        "reliable",
+        "prompt"
+      ],
+      "answer": 0,
+      "explain": "“My address is private.” – private = magán, személyes.",
+      "gen": "vocab"
+    },
+    {
+      "q": "Which word means “something wrong”?",
+      "options": [
+        "source",
+        "mistake",
+        "artificial intelligence"
+      ],
+      "answer": 1,
+      "explain": "mistake = hiba. Example: The AI made a mistake.",
+      "gen": "vocab"
+    },
+    {
+      "q": "What does “credit” mean in Hungarian?",
+      "options": [
+        "magán, személyes",
+        "ellenőriz",
+        "feltüntet (forrást)"
+      ],
+      "answer": 2,
+      "explain": "credit = feltüntet (forrást). Example: I credit the AI tool I used.",
+      "gen": "vocab"
+    }
+  ],
+  "teacher": [
+    "Model a prompt on the projector and deliberately find a mistake together.",
+    "Under-13s: AI use only teacher-led on the teacher's account, following each tool's age rules.",
+    "Never upload students' recordings, faces or personal data to AI tools."
+  ],
+  "student": [
+    "Sort the situations.",
+    "Improve one weak prompt.",
+    "Add an AI credit line to your project."
+  ],
+  "exercises": [
+    "Rewrite: 'tell me about bikes' → a clear prompt with age, goal and format."
+  ],
+  "speaking": [
+    "Debate: 'AI should write our homework.' Agree or disagree with one reason."
+  ],
+  "competence": "The student writes a clear prompt, identifies one AI error by checking a source, and lists three things never to share.",
+  "badges": [
+    "digital-creator"
+  ],
+  "challenge": "Make an 'AI rules' poster for your classroom in English and Hungarian.",
+  "followup": [
+    "AP-F-01 Price It Right (check AI's maths!)"
+  ],
+  "connections": [
+    "Chrisler AI",
+    "AI workshops",
+    "Angolon Plus daily practice"
+  ],
+  "nat": [
+    "Idegen nyelv (English) — NAT 2020 subject area",
+    "Digitális kultúra"
+  ],
+  "audio": {
+    "intro": "audio/lessons/ap_d_02/intro.mp3"
+  },
+  "safety": "",
+  "sources": [],
+  "i18n_key": "lesson.AP-D-02"
+}

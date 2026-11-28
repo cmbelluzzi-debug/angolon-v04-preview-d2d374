@@ -1,0 +1,422 @@
+[
+ {
+  "lang": "en",
+  "text": "Welcome! Start with the level test. It takes about 15 minutes and shows which lessons fit you. After that, pick a pathway in Learn, and save new words in Angolon Words.",
+  "spoken": "Welcome! Start with the level test. It takes about fifteen minutes and shows which lessons fit you. After that, pick a pathway in Learn, and save new words in Angolon Words.",
+  "file": "shared/audio/titan/db484269.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "Üdv! Kezdd a szintfelmérővel – kb. 15 perc, és megmutatja, melyik lecke illik hozzád. Utána válassz egy témakört a Tanulás oldalon, az új szavakat pedig mentsd el az Angolon Words-be.",
+  "spoken": "Üdv! Kezdd a szintfelmérővel , körülbelül 15 perc, és megmutatja, melyik lecke illik hozzád. Utána válassz egy témakört a Tanulás oldalon, az új szavakat pedig mentsd el az Angolon Vördsz-be.",
+  "file": "shared/audio/titan/83eb9fb6.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "Three habits help most: 1) ten new words a day in Angolon Words, 2) one narrated lesson a week – listen, then repeat out loud, 3) speak: explain something you made, in English.",
+  "spoken": "Three habits help most: 1) ten new words a day in Angolon Words, 2) one narrated lesson a week – listen, then repeat out loud, 3) speak: explain something you made, in English.",
+  "file": "shared/audio/titan/358aa4e5.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "Három szokás segít a legtöbbet: 1) napi tíz új szó az Angolon Words-ben, 2) heti egy hangos lecke – hallgasd meg, aztán mondd vissza hangosan, 3) beszélj: angolul magyarázd el, amit készítettél.",
+  "spoken": "Három szokás segít a legtöbbet: 1) napi tíz új szó az Angolon Vördsz-ben, 2) heti egy hangos lecke , hallgasd meg, aztán mondd vissza hangosan, 3) beszélj: angolul magyarázd el, amit készítettél.",
+  "file": "shared/audio/titan/1ef8e0d8.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "Open Angolon Words. Every lesson has a word list you can copy in one click and paste into Words with the \"English = Hungarian\" format. Pictures help for things and animals; for verbs and phrases, use example sentences.",
+  "spoken": "Open Angolon Words. Every lesson has a word list you can copy in one click and paste into Words with the \"English = Hungarian\" format. Pictures help for things and animals; for verbs and phrases, use example sentences.",
+  "file": "shared/audio/titan/7793fceb.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "Nyisd meg az Angolon Words-öt. Minden leckéhez tartozik szólista, amit egy kattintással kimásolhatsz, és „angol = magyar” formában beilleszthetsz. Tárgyakhoz és állatokhoz a képek segítenek, igékhez és kifejezésekhez a példamondatok.",
+  "spoken": "Nyisd meg az Angolon Vördszöt. Minden leckéhez tartozik szólista, amit egy kattintással kimásolhatsz, és \"angol = magyar\" formában beilleszthetsz. Tárgyakhoz és állatokhoz a képek segítenek, igékhez és kifejezésekhez a példamondatok.",
+  "file": "shared/audio/titan/65120e48.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "Use one line per word: apple = alma. Paste the lines into Angolon Words → Add words → Paste list. Use Export in Words to keep a backup file.",
+  "spoken": "Use one line per word: apple = alma. Paste the lines into Angolon Words then Add words then Paste list. Use Export in Words to keep a backup file.",
+  "file": "shared/audio/titan/755ea9e5.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "Soronként egy szó: apple = alma. Illeszd be az Angolon Words → Szavak hozzáadása → Lista beillesztése mezőbe. Biztonsági mentéshez használd a Words exportálás funkcióját.",
+  "spoken": "Soronként egy szó: epl egyenlő alma. Illeszd be az Angolon Vördsz , majd Szavak hozzáadása , majd Lista beillesztése mezőbe. Biztonsági mentéshez használd a Vördsz exportálás funkcióját.",
+  "file": "shared/audio/titan/52f5f560.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "The Angolon level test is a practice placement test. It is not an official CEFR certificate. Your result suggests where to start.",
+  "spoken": "The Angolon level test is a practice placement test. It is not an official C E F R certificate. Your result suggests where to start.",
+  "file": "shared/audio/titan/0978a0f0.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "Az Angolon szintfelmérő gyakorló besorolási teszt, nem hivatalos CEFR-bizonyítvány. Az eredmény megmutatja, hol érdemes kezdeni.",
+  "spoken": "Az Angolon szintfelmérő gyakorló besorolási teszt, nem hivatalos cé-e-ef-er-bizonyítvány. Az eredmény megmutatja, hol érdemes kezdeni.",
+  "file": "shared/audio/titan/1d0a8915.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "A 3D printer builds an object layer by layer. The P1S melts plastic filament in a hot nozzle and draws each thin layer on the build plate. Open the printer explorer and tap each part to hear what it does.",
+  "spoken": "A 3D printer builds an object layer by layer. The P 1 S melts plastic filament in a hot nozzle and draws each thin layer on the build plate. Open the printer explorer and tap each part to hear what it does.",
+  "file": "shared/audio/titan/642a4f15.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "A 3D nyomtató rétegről rétegre építi fel a tárgyat. A P1S egy forró fúvókában megolvasztja a műanyag filamentet, és minden vékony réteget a tárgyasztalra rajzol. Nyisd meg a nyomtató-felfedezőt, és koppints az egyes részekre.",
+  "spoken": "A háromdés nyomtató rétegről rétegre építi fel a tárgyat. A pé egy esz egy forró fúvókában megolvasztja a műanyag filamentet, és minden vékony réteget a tárgyasztalra rajzol. Nyisd meg a nyomtató-felfedezőt, és koppints az egyes részekre.",
+  "file": "shared/audio/titan/7a8a7fa4.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "Printer safety: only trained adults operate the printer. Keep fingers away from the hot nozzle and moving parts, ventilate the room, and never print safety-critical parts. An enclosed printer reduces but does not remove emissions.",
+  "spoken": "Printer safety: only trained adults operate the printer. Keep fingers away from the hot nozzle and moving parts, ventilate the room, and never print safety-critical parts. An enclosed printer reduces but does not remove emissions.",
+  "file": "shared/audio/titan/9040ebd1.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "Nyomtatóbiztonság: a nyomtatót csak betanított felnőtt kezeli. A forró fúvókához és a mozgó részekhez ne nyúlj, szellőztesd a termet, és soha ne nyomtass biztonsági szempontból fontos alkatrészt. A zárt nyomtató csökkenti, de nem szünteti meg a kibocsátást.",
+  "spoken": "Nyomtatóbiztonság: a nyomtatót csak betanított felnőtt kezeli. A forró fúvókához és a mozgó részekhez ne nyúlj, szellőztesd a termet, és soha ne nyomtass biztonsági szempontból fontos alkatrészt. A zárt nyomtató csökkenti, de nem szünteti meg a kibocsátást.",
+  "file": "shared/audio/titan/9f23b5ae.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "Start small: sketch it, measure it, then build it in a free CAD tool such as Tinkercad or OpenSCAD. Our editable models are a good starting point – change the name tag text or the star size.",
+  "spoken": "Start small: sketch it, measure it, then build it in a free CAD tool such as Tinkercad or OpenSCAD. Our editable models are a good starting point – change the name tag text or the star size.",
+  "file": "shared/audio/titan/ba5abd78.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "Kezdd kicsiben: rajzold le, mérd le, aztán építsd meg egy ingyenes CAD programban (pl. Tinkercad vagy OpenSCAD). A szerkeszthető modelljeink jó kiindulópontok – írd át a névtábla szövegét vagy a csillag méretét.",
+  "spoken": "Kezdd kicsiben: rajzold le, mérd le, aztán építsd meg egy ingyenes CAD programban (például Tinkerked vagy Openszkad). A szerkeszthető modelljeink jó kiindulópontok , írd át a névtábla szövegét vagy a csillag méretét.",
+  "file": "shared/audio/titan/fb53d432.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "Today you could: make a name tag, design a Christmas ornament, explain a bicycle gear, or build a lever demo. Pick one on the Make & 3D page.",
+  "spoken": "Today you could: make a name tag, design a Christmas ornament, explain a bicycle gear, or build a lever demo. Pick one on the Make & 3D page.",
+  "file": "shared/audio/titan/a27e18a4.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "Ma készíthetsz névtáblát, tervezhetsz karácsonyi díszt, elmagyarázhatod a bicikli fogaskerekét, vagy építhetsz emelő-modellt. Válassz egyet az Alkotás és 3D oldalon.",
+  "spoken": "Ma készíthetsz névtáblát, tervezhetsz karácsonyi díszt, elmagyarázhatod a bicikli fogaskerekét, vagy építhetsz emelő-modellt. Válassz egyet az Alkotás és háromdés oldalon.",
+  "file": "shared/audio/titan/8b608b6f.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "Our games are on the Games and materials page: The Light of Novara, the Novara Prime book reader, English Quest and TITAN Awakens. Each card says how to play.",
+  "spoken": "Our games are on the Games and materials page: The Light of Novara, the Novara Prime book reader, English Quest and TITAN Awakens. Each card says how to play.",
+  "file": "shared/audio/titan/c3c3e213.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "A játékaink a Játékok és anyagok oldalon vannak: The Light of Novara, a Novara Prime könyvolvasó, az English Quest és a TITAN Awakens. Minden kártyán ott van, hogyan kell játszani.",
+  "spoken": "A játékaink a Játékok és anyagok oldalon vannak: Dö Lájt of Novára, a Novára Prájm könyvolvasó, az Ingliss Kveszt és a Tájten Evéjkensz. Minden kártyán ott van, hogyan kell játszani.",
+  "file": "shared/audio/titan/02d5df0d.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "Go to Stories and Create. Read The Legend of Novara Prime, then create your own character: describe it in English, write its story – and later it can become a 3D-printed miniature.",
+  "spoken": "Go to Stories and Create. Read The Legend of Novara Prime, then create your own character: describe it in English, write its story – and later it can become a 3D-printed miniature.",
+  "file": "shared/audio/titan/ca7692e5.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "Nézz be a Történetek és alkotás oldalra. Olvasd el a The Legend of Novara Prime könyvet, aztán alkoss saját szereplőt: írd le angolul, írd meg a történetét – később 3D-nyomtatott figura is lehet belőle.",
+  "spoken": "Nézz be a Történetek és alkotás oldalra. Olvasd el a Dö Ledzsend of Novára Prájm könyvet, aztán alkoss saját szereplőt: írd le angolul, írd meg a történetét , később háromdés-nyomtatott figura is lehet belőle.",
+  "file": "shared/audio/titan/97c9fddc.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "Tell me what you like – for example \"bikes\", \"Christmas\", \"money\" or \"robots\" – and I will find a lesson. For group activities, try the Adventure Portal on the Stories and Create page.",
+  "spoken": "Tell me what you like – for example \"bikes\", \"Christmas\", \"money\" or \"robots\" – and I will find a lesson. For group activities, try the Adventure Portal on the Stories and Create page.",
+  "file": "shared/audio/titan/d3422e4a.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "Mondd meg, mit szeretsz – például „bicikli”, „karácsony”, „pénz” vagy „robot” –, és keresek hozzá leckét. Csoportos tevékenységhez próbáld ki az Adventure Portalt a Történetek és alkotás oldalon.",
+  "spoken": "Mondd meg, mit szeretsz , például \"bicikli\", \"karácsony\", \"pénz\" vagy \"robot\" , , és keresek hozzá leckét. Csoportos tevékenységhez próbáld ki az Edventcsör Portált a Történetek és alkotás oldalon.",
+  "file": "shared/audio/titan/920bc95e.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "Press HU at the top right – menus and explanations switch to Hungarian. The English practice stays in English, so you keep learning.",
+  "spoken": "Press H U at the top right – menus and explanations switch to Hungarian. The English practice stays in English, so you keep learning.",
+  "file": "shared/audio/titan/49fb6fd4.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "Nyomd meg a jobb felső sarokban a HU gombot – a menük és a magyarázatok magyarra váltanak. A gyakorló feladatok angolul maradnak, így közben is tanulsz.",
+  "spoken": "Nyomd meg a jobb felső sarokban a há-ú gombot , a menük és a magyarázatok magyarra váltanak. A gyakorló feladatok angolul maradnak, így közben is tanulsz.",
+  "file": "shared/audio/titan/f3cd1742.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "In every lesson press ▶ to listen to each page. Read along, then try the activity. If a word is new, add it to Angolon Words.",
+  "spoken": "In every lesson press the play button to listen to each page. Read along, then try the activity. If a word is new, add it to Angolon Words.",
+  "file": "shared/audio/titan/a1364ce7.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "Minden leckében nyomd meg a ▶ gombot, és hallgasd meg az oldalt. Olvasd közben a szöveget, aztán próbáld ki a feladatot. Ha új szót látsz, tedd be az Angolon Words-be.",
+  "spoken": "Minden leckében nyomd meg a lejátszás gombot, és hallgasd meg az oldalt. Olvasd közben a szöveget, aztán próbáld ki a feladatot. Ha új szót látsz, tedd be az Angolon Vördsz-be.",
+  "file": "shared/audio/titan/0d81775d.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "Your teacher shares tasks in class. I can help you understand words and lessons – but do the thinking yourself!",
+  "spoken": "Your teacher shares tasks in class. I can help you understand words and lessons – but do the thinking yourself!",
+  "file": "shared/audio/titan/f6a8fc08.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "A feladatokat a tanár az órán adja ki. Segítek megérteni a szavakat és a leckéket – de a gondolkodást te végezd!",
+  "spoken": "A feladatokat a tanár az órán adja ki. Segítek megérteni a szavakat és a leckéket , de a gondolkodást te végezd!",
+  "file": "shared/audio/titan/6d7e04ea.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "Light Points and badges celebrate learning, creativity and teamwork. They are not grades and not money. Your teacher awards them in class.",
+  "spoken": "Light Points and badges celebrate learning, creativity and teamwork. They are not grades and not money. Your teacher awards them in class.",
+  "file": "shared/audio/titan/959103d7.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "A Fénypontok és a jelvények a tanulást, a kreativitást és a csapatmunkát ünneplik. Nem jegyek és nem pénz. A tanár osztja ki őket az órán.",
+  "spoken": "A Fénypontok és a jelvények a tanulást, a kreativitást és a csapatmunkát ünneplik. Nem jegyek és nem pénz. A tanár osztja ki őket az órán.",
+  "file": "shared/audio/titan/7ded2c33.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "For lessons, camps and workshops, see the contact section on the About me page. Prices are shared personally.",
+  "spoken": "For lessons, camps and workshops, see the contact section on the About me page. Prices are shared personally.",
+  "file": "shared/audio/titan/8b5090be.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "Órákhoz, táborokhoz és műhelyekhez nézd meg a Rólam oldal kapcsolat részét. Az árakról személyesen tájékoztatunk.",
+  "spoken": "Órákhoz, táborokhoz és műhelyekhez nézd meg a Rólam oldal kapcsolat részét. Az árakról személyesen tájékoztatunk.",
+  "file": "shared/audio/titan/7c80b48d.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "The Christmas Maker Workshop has ornaments, name tags, gift boxes and the English to talk about them.",
+  "spoken": "The Christmas Maker Workshop has ornaments, name tags, gift boxes and the English to talk about them.",
+  "file": "shared/audio/titan/b50be724.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "A Karácsonyi Alkotóműhelyben díszek, névtáblák, ajándékdobozok és a hozzájuk tartozó angol szókincs vár.",
+  "spoken": "A Karácsonyi Alkotóműhelyben díszek, névtáblák, ajándékdobozok és a hozzájuk tartozó angol szókincs vár.",
+  "file": "shared/audio/titan/20d3a78c.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "I am TITAN, the Angolon guide. I give scripted help and directions – I am not a live AI chatbot. For open questions, copy one of my prompts into an AI assistant your teacher or parent approved.",
+  "spoken": "I am TITAN, the Angolon guide. I give scripted help and directions – I am not a live AI chatbot. For open questions, copy one of my prompts into an AI assistant your teacher or parent approved.",
+  "file": "shared/audio/titan/f295c98c.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "TITAN vagyok, az Angolon kalauza. Előre megírt segítséget és útbaigazítást adok – nem vagyok élő MI chatbot. Nyitott kérdésekhez másold ki az egyik promptomat egy tanár vagy szülő által jóváhagyott MI-asszisztensbe.",
+  "spoken": "Tájten vagyok, az Angolon kalauza. Előre megírt segítséget és útbaigazítást adok , nem vagyok élő em-i chatbot. Nyitott kérdésekhez másold ki az egyik promptomat egy tanár vagy szülő által jóváhagyott em-i asszisztensbe.",
+  "file": "shared/audio/titan/92084f08.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "I found these lessons for you:",
+  "spoken": "I found these lessons for you:",
+  "file": "shared/audio/titan/5cafade7.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "This is Chris, the founder of Angolon. Here you can read about him and contact him.",
+  "spoken": "This is Chris, the founder of Angolon. Here you can read about him and contact him.",
+  "file": "shared/audio/titan/709b9411.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "The Adventure Portal finds activities for your place, group and time.",
+  "spoken": "The Adventure Portal finds activities for your place, group and time.",
+  "file": "shared/audio/titan/3d04f486.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "Summer camp is English you can feel. Watch the video, then check the dates.",
+  "spoken": "Summer camp is English you can feel. Watch the video, then check the dates.",
+  "file": "shared/audio/titan/7e1b0c61.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "Welcome to Stories and Create. Read our book, meet the characters, or start your own story.",
+  "spoken": "Welcome to Stories and Create. Read our book, meet the characters, or start your own story.",
+  "file": "shared/audio/titan/a2463cef.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "FlowPoint is our nonprofit community for young people in Törökbálint.",
+  "spoken": "FlowPoint is our nonprofit community for young people in Törökbálint.",
+  "file": "shared/audio/titan/a04c1669.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "Hello, I am TITAN, your Angolon guide. Where would you like to go today?",
+  "spoken": "Hello, I am TITAN, your Angolon guide. Where would you like to go today?",
+  "file": "shared/audio/titan/f39cbf35.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "Pick a pathway, then a lesson. Press ▶ to listen to every page.",
+  "spoken": "Pick a pathway, then a lesson. Press the play button to listen to every page.",
+  "file": "shared/audio/titan/5def2a4e.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "Welcome to the workshop. Tap a printer part to learn what it does.",
+  "spoken": "Welcome to the workshop. Tap a printer part to learn what it does.",
+  "file": "shared/audio/titan/021bada5.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "Hello! Here you can read how Angolon works and, if you like, tell us about your child.",
+  "spoken": "Hello! Here you can read how Angolon works and, if you like, tell us about your child.",
+  "file": "shared/audio/titan/3f3e890b.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "Angolon Plus is your personal practice. Open the link your teacher sent you.",
+  "spoken": "Angolon Plus is your personal practice. Open the link your teacher sent you.",
+  "file": "shared/audio/titan/e923b4b7.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "Hello, Prime Kids! What are we doing today – lesson, words or Build Lab?",
+  "spoken": "Hello, Prime Kids! What are we doing today – lesson, words or Build Lab?",
+  "file": "shared/audio/titan/d7c6fe46.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "The level test shows where to start. Take your time – there is no grade.",
+  "spoken": "The level test shows where to start. Take your time – there is no grade.",
+  "file": "shared/audio/titan/477801d9.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "Angolon Words keeps your vocabulary. Copy a lesson list or add your own words.",
+  "spoken": "Angolon Words keeps your vocabulary. Copy a lesson list or add your own words.",
+  "file": "shared/audio/titan/20086524.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "Here are our games and learning materials. Every card tells you how to play.",
+  "spoken": "Here are our games and learning materials. Every card tells you how to play.",
+  "file": "shared/audio/titan/776c53b7.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "I am not sure yet. Try one of the buttons below, or ask: \"Where should I start?\"",
+  "spoken": "I am not sure yet. Try one of the buttons below, or ask: \"Where should I start?\"",
+  "file": "shared/audio/titan/8f7d3858.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "Ezeket a leckéket találtam neked:",
+  "spoken": "Ezeket a leckéket találtam neked:",
+  "file": "shared/audio/titan/37dc7cde.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "Ő Chris, az Angolon alapítója. Itt olvashatsz róla, és felveheted vele a kapcsolatot.",
+  "spoken": "Ő Krisz, az Angolon alapítója. Itt olvashatsz róla, és felveheted vele a kapcsolatot.",
+  "file": "shared/audio/titan/633ec806.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "Az Adventure Portal tevékenységet keres a helyszínhez, a csoporthoz és az időhöz.",
+  "spoken": "Az Edventcsör Portál tevékenységet keres a helyszínhez, a csoporthoz és az időhöz.",
+  "file": "shared/audio/titan/b28a5dcd.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "A nyári tábor átélhető angol. Nézd meg a videót, aztán az időpontokat.",
+  "spoken": "A nyári tábor átélhető angol. Nézd meg a videót, aztán az időpontokat.",
+  "file": "shared/audio/titan/649a3cbb.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "Üdv a Történetek és alkotás oldalon! Olvasd a könyvünket, ismerd meg a szereplőket, vagy kezdd el a saját történetedet.",
+  "spoken": "Üdv a Történetek és alkotás oldalon! Olvasd a könyvünket, ismerd meg a szereplőket, vagy kezdd el a saját történetedet.",
+  "file": "shared/audio/titan/789604c3.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "A FlowPoint a törökbálinti fiatalok nonprofit közössége.",
+  "spoken": "A Flóupoint a törökbálinti fiatalok nonprofit közössége.",
+  "file": "shared/audio/titan/4a77b282.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "Szia, TITAN vagyok, az Angolon kalauzod. Hová mennél ma?",
+  "spoken": "Szia, Tájten vagyok, az Angolon kalauzod. Hová mennél ma?",
+  "file": "shared/audio/titan/63c27c9a.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "Válassz egy témakört, majd egy leckét. A ▶ gombbal minden oldalt meghallgathatsz.",
+  "spoken": "Válassz egy témakört, majd egy leckét. A lejátszás gombbal minden oldalt meghallgathatsz.",
+  "file": "shared/audio/titan/a6b3755a.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "Üdv a műhelyben! Koppints a nyomtató egy részére, és megtudod, mire való.",
+  "spoken": "Üdv a műhelyben! Koppints a nyomtató egy részére, és megtudod, mire való.",
+  "file": "shared/audio/titan/ed090bbf.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "Üdvözlöm! Itt elolvashatja, hogyan működik az Angolon, és ha szeretné, mesélhet nekünk a gyermekéről.",
+  "spoken": "Üdvözlöm! Itt elolvashatja, hogyan működik az Angolon, és ha szeretné, mesélhet nekünk a gyermekéről.",
+  "file": "shared/audio/titan/6b029b1a.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "Az Angolon Plus a személyes gyakorlásod. Nyisd meg a tanárodtól kapott linket.",
+  "spoken": "Az Angolon Plassz a személyes gyakorlásod. Nyisd meg a tanárodtól kapott linket.",
+  "file": "shared/audio/titan/6e583c20.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "Szia, Prime Kids! Mit csinálunk ma – leckét, szavakat vagy Build Labot?",
+  "spoken": "Szia, Prájm Kidsz! Mit csinálunk ma , leckét, szavakat vagy Bild Labot?",
+  "file": "shared/audio/titan/9573fe1a.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "A szintfelmérő megmutatja, hol kezdj. Nyugodtan – nincs osztályzat.",
+  "spoken": "A szintfelmérő megmutatja, hol kezdj. Nyugodtan , nincs osztályzat.",
+  "file": "shared/audio/titan/f150c6b8.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "Az Angolon Words őrzi a szókincsedet. Másolj ki egy lecke-listát, vagy add hozzá a saját szavaidat.",
+  "spoken": "Az Angolon Vördsz őrzi a szókincsedet. Másolj ki egy lecke-listát, vagy add hozzá a saját szavaidat.",
+  "file": "shared/audio/titan/e70b32a3.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "Itt vannak a játékaink és tananyagaink. Minden kártya elmondja, hogyan kell játszani.",
+  "spoken": "Itt vannak a játékaink és tananyagaink. Minden kártya elmondja, hogyan kell játszani.",
+  "file": "shared/audio/titan/e297faaf.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "Ebben még nem vagyok biztos. Próbáld az alábbi gombokat, vagy kérdezd: „Hol kezdjem?”",
+  "spoken": "Ebben még nem vagyok biztos. Próbáld az alábbi gombokat, vagy kérdezd: \"Hol kezdjem?\"",
+  "file": "shared/audio/titan/2349ce71.mp3"
+ }
+]

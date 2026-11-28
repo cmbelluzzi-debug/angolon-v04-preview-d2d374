@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="hu" data-root="../" data-page="learn" data-title-key="learn.title">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>AngolOn</title>
+<meta name="theme-color" content="#F6EFDF">
+<link rel="icon" href="../shared/img/portal.webp">
+<link rel="stylesheet" href="../shared/css/angolon.css">
+</head>
+<body>
+<main id="main">
+<section class="page-banner"><div class="wrap"><div data-back-slot><span class="eyebrow" data-i18n="learn.k"></span><h1 data-i18n="learn.title"></h1><p class="lead" data-i18n="learn.lead"></p>
+  <div class="chip-links"><a data-href="test/" data-i18n="nav.test"></a><a data-href="levels/" data-i18n="nav.levels"></a><a data-href="words/" data-i18n="nav.words"></a></div></div>
+  <div class="card" style="gap:6px"><h3 data-i18n="learn.each"></h3><ul style="margin:0;padding-left:20px"><li data-i18n="learn.e1"></li><li data-i18n="learn.e2"></li><li data-i18n="learn.e3"></li><li data-i18n="learn.e4"></li></ul></div>
+</div></section>
+<section class="section" style="padding-top:22px"><div class="wrap">
+  <h2 data-i18n="learn.themes"></h2>
+  <div class="g4" id="themes"><button class="card theme" data-theme="eng" style="border-top-color:#36584D;text-align:left;cursor:pointer;font:inherit" aria-pressed="false"><span class="ico" aria-hidden="true">🛠️</span><h3 data-i18n="theme.eng"></h3><p data-i18n="theme.eng.d"></p><span class="count" data-count="eng"></span></button><button class="card theme" data-theme="games" style="border-top-color:#086B78;text-align:left;cursor:pointer;font:inherit" aria-pressed="false"><span class="ico" aria-hidden="true">🎮</span><h3 data-i18n="theme.games"></h3><p data-i18n="theme.games.d"></p><span class="count" data-count="games"></span></button><button class="card theme" data-theme="story" style="border-top-color:#AD905A;text-align:left;cursor:pointer;font:inherit" aria-pressed="false"><span class="ico" aria-hidden="true">📖</span><h3 data-i18n="theme.story"></h3><p data-i18n="theme.story.d"></p><span class="count" data-count="story"></span></button><button class="card theme" data-theme="biz" style="border-top-color:#B52D28;text-align:left;cursor:pointer;font:inherit" aria-pressed="false"><span class="ico" aria-hidden="true">💡</span><h3 data-i18n="theme.biz"></h3><p data-i18n="theme.biz.d"></p><span class="count" data-count="biz"></span></button><button class="card theme" data-theme="ai" style="border-top-color:#45695e;text-align:left;cursor:pointer;font:inherit" aria-pressed="false"><span class="ico" aria-hidden="true">🤖</span><h3 data-i18n="theme.ai"></h3><p data-i18n="theme.ai.d"></p><span class="count" data-count="ai"></span></button><button class="card theme" data-theme="travel" style="border-top-color:#8a7a5a;text-align:left;cursor:pointer;font:inherit" aria-pressed="false"><span class="ico" aria-hidden="true">🧳</span><h3 data-i18n="theme.travel"></h3><p data-i18n="theme.travel.d"></p><span class="count" data-count="travel"></span></button><button class="card theme" data-theme="life" style="border-top-color:#5f7f6b;text-align:left;cursor:pointer;font:inherit" aria-pressed="false"><span class="ico" aria-hidden="true">🏡</span><h3 data-i18n="theme.life"></h3><p data-i18n="theme.life.d"></p><span class="count" data-count="life"></span></button><button class="card theme" data-theme="all" style="border-top-color:#2a463d;text-align:left;cursor:pointer;font:inherit" aria-pressed="false"><span class="ico" aria-hidden="true">📚</span><h3 data-i18n="theme.all"></h3><p data-i18n="theme.all.d"></p><span class="count" data-count="all"></span></button></div>
+  <div id="level-hint" class="note info" style="margin-top:18px" hidden></div>
+  <h2 id="lessons-h" style="margin-top:28px" data-i18n="learn.all"></h2>
+  <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px;align-items:center">
+    <input type="search" id="q" data-i18n-attr="placeholder:learn.search;aria-label:learn.search" style="max-width:320px">
+    <label style="display:flex;gap:8px;align-items:center;font-weight:700"><span data-i18n="learn.levelpick"></span>
+      <select id="lv" style="width:auto"><option value="" data-i18n="learn.anylevel"></option><option>A1</option><option>A2</option><option>B1</option><option>B2</option><option>C1</option></select></label>
+    <button class="btn btn-ghost btn-small" id="clear" data-i18n="learn.showall"></button>
+  </div>
+  <div id="travel-note" class="note" hidden><span data-i18n="learn.travel.none"></span> <a data-href="words/" data-i18n="nav.words"></a></div>
+  <div id="lessons" class="g3"></div>
+  <div class="note" style="margin-top:22px" data-i18n="learn.honesty"></div>
+  <p style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-teal" data-href="learn/textbook/index.html" data-i18n="learn.openbook"></a>
+     <a class="btn btn-light" data-href="learn/resources/" data-i18n="learn.pdfs"></a></p>
+</div></section>
+</main>
+<script src="../config/site.config.js"></script>
+<script src="../i18n/i18n.bundle.js"></script>
+<script src="../data/site-index.js"></script>
+<script src="../shared/js/angolon.js"></script>
+<script src="../shared/js/titan-kb.js"></script>
+<script src="../shared/js/titan.js"></script>
+<script>
+(function(){
+  const A = Angolon, IDX = window.ANGOLON_INDEX;
+  /* Theme membership. Based on each lesson's real subject; a lesson can sit in more than one theme. Travel has no lessons yet. */
+  const THEMES = {
+    eng:['AP-B-01','AP-B-BL1','AP-B-BL2','AP-B-BL3','AP-B-BL4','AP-B-BL5','AP-B-BL6','AP-C-01','AP-G-01'],
+    games:['AP-D-01','AP-E-01'],
+    story:['AP-E-01','AP-E-02','AP-X-01'],
+    biz:['AP-F-01','AP-B-BL5','AP-E-02'],
+    ai:['AP-D-02','AP-D-01'],
+    travel:[],
+    life:['AP-A-01','AP-A-02','AP-C-02','AP-C-03','AP-X-01'],
+    all:null };
+  const ORDER = ['A1','A2','B1','B2','C1','C2'];
+  const covers = (range, lv) => { const m = String(range).split(/[–-]/).map(s=>s.trim()); const a = ORDER.indexOf(m[0]), b = ORDER.indexOf(m[1]||m[0]), x = ORDER.indexOf(lv); return x >= a && x <= b; };
+  const P = Object.fromEntries((IDX.pathways||[]).map(p => [p.id, p]));
+  let theme = null;
+  const qs = new URLSearchParams(location.search);
+  if (qs.get('theme') && qs.get('theme') in THEMES) theme = qs.get('theme');
+  const lvSel = document.getElementById('lv'); if (qs.get('level')) lvSel.value = qs.get('level').replace('+','');
+  function inTheme(l){ return !theme || theme === 'all' || THEMES[theme].includes(l.id); }
+  function render(){
+    document.querySelectorAll('[data-count]').forEach(c => { const t = c.dataset.count; const n = t === 'all' ? IDX.lessons.length : THEMES[t].length; c.textContent = n ? A.t('theme.count', {n}) : A.t('theme.none'); });
+    document.querySelectorAll('.theme').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.theme === theme)));
+    const q = (document.getElementById('q').value||'').toLowerCase().trim(), lv = lvSel.value;
+    const list = IDX.lessons.filter(l => inTheme(l) && (!lv || covers(l.cefr, lv)) && (!q || (l.title+' '+l.subtitle+' '+l.keywords.join(' ')).toLowerCase().includes(q)));
+    document.getElementById('lessons-h').textContent = theme && theme !== 'all' ? A.t('theme.'+theme) : A.t('learn.all');
+    document.getElementById('travel-note').hidden = theme !== 'travel';
+    const box = document.getElementById('lessons'); box.innerHTML = '';
+    list.forEach(l => {
+      const a = document.createElement('a'); a.className = 'card'; a.href = A.href(l.href);
+      a.innerHTML = `<img class="thumb" src="${A.root}${l.hero}" alt="" style="object-fit:contain">
+        <span class="tag">${A.esc(l.cefr)} · ${A.esc(l.minutes)} min</span>
+        <h3>${A.esc(l.title)}</h3><p>${A.esc(l.subtitle)}</p><span class="go">${A.esc(A.t('learn.open'))}</span>`;
+      box.append(a);
+    });
+    if (!list.length && theme !== 'travel') box.innerHTML = '<p>'+A.esc(A.t('learn.none'))+'</p>';
+    const mk = (href, ico, tk, dk) => () => { const a = document.createElement('a'); a.className = 'card'; a.href = A.href(href); a.style.justifyContent = 'center';
+      a.innerHTML = '<span class="ico">'+ico+'</span><h3>'+A.esc(A.t(tk))+'</h3><p>'+A.esc(A.t(dk))+'</p><span class="go">'+A.esc(A.t('ui.open'))+'</span>'; return a; };
+    if (list.length) A.fillGrid(box, [mk('words/','📚','nav.words','home3.words.d'), mk('levels/','🧭','nav.levels','levels.k'), mk('learn/resources/','🖨️','learn.pdfs','learn.pdfs.d')]);
+    let saved = null; try { saved = localStorage.getItem('angolon.level'); } catch(e){}
+    const h = document.getElementById('level-hint');
+    if (lv) { h.hidden = false; h.textContent = A.t('learn.levelfilter', {level: lv}); }
+    else if (saved) { h.hidden = false; h.textContent = A.t('learn.levelhint', {level: saved}); } else h.hidden = true;
+  }
+  document.querySelectorAll('.theme').forEach(b => b.addEventListener('click', () => { theme = (theme === b.dataset.theme) ? null : b.dataset.theme; render(); document.getElementById('lessons-h').scrollIntoView({behavior:'smooth'}); }));
+  document.getElementById('q').addEventListener('input', render); lvSel.addEventListener('change', render);
+  document.getElementById('clear').onclick = () => { theme = null; lvSel.value = ''; document.getElementById('q').value=''; render(); };
+  window.addEventListener('angolon:lang', render); window.addEventListener('angolon:ready', render);
+  let rt; window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(render, 150); });
+})();
+</script>
+</body>
+</html>

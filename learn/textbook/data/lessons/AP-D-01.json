@@ -1,0 +1,285 @@
+{
+  "id": "AP-D-01",
+  "title": "One Character, Many Uses",
+  "subtitle": "Game-ready, printable, rigged — what is the difference?",
+  "pathways": [
+    "D",
+    "B",
+    "E"
+  ],
+  "age": "10–adult",
+  "cefr": "A2–B2",
+  "minutes": 45,
+  "hero": "hero_pipeline.svg",
+  "objective": "Explain the difference between game-ready, printable, textured, rigged and parametric 3D models, and follow how one TITAN Awakens character became a printable miniature.",
+  "prior": [
+    "AP-B-01 Measure Like an Engineer"
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "title": "The same Chrisler, two different files",
+      "body": "In the TITAN Awakens game, Chrisler is a game-ready model: it has colours painted on as a texture, a skeleton for animation, and it only needs to look good from outside. A 3D printer needs something different: a closed, solid shape with no holes, standing on a flat base.",
+      "id": "s1",
+      "audio": "audio/lessons/ap_d_01/s1.mp3",
+      "narration": "The same Chrisler, two different files. In the TITAN Awakens game, Chrisler is a game-ready model: it has colours painted on as a texture, a skeleton for animation, and it only needs to look good from outside. A 3D printer needs something different: a closed, solid shape with no holes, standing on a flat base."
+    },
+    {
+      "type": "interactive",
+      "title": "Look at the models",
+      "component": "model-viewer",
+      "props": {
+        "models": [
+          "characters/chrisler_miniature_50mm.stl",
+          "glb/gear_pair.glb",
+          "glb/star_ornament.glb"
+        ]
+      },
+      "body": "Rotate the model with your finger or mouse. The miniature was converted from the game file: it was made solid, smoothed and given a round base.",
+      "id": "s2",
+      "audio": "audio/lessons/ap_d_01/s2.mp3",
+      "narration": "Look at the models. Rotate the model with your finger or mouse. The miniature was converted from the game file: it was made solid, smoothed and given a round base."
+    },
+    {
+      "type": "text",
+      "title": "Five kinds of 3D model",
+      "body": "Game-ready geometry is light and fast to draw on screen. Printable geometry is watertight — a closed solid. A textured model has an image wrapped on it for colour. A rigged model has bones so it can move. A parametric model is built from numbers you can change, like the name tag where you type a new name.",
+      "id": "s3",
+      "audio": "audio/lessons/ap_d_01/s3.mp3",
+      "narration": "Five kinds of 3D model. Game-ready geometry is light and fast to draw on screen. Printable geometry is watertight — a closed solid. A textured model has an image wrapped on it for colour. A rigged model has bones so it can move. A parametric model is built from numbers you can change, like the name tag where you type a new name."
+    },
+    {
+      "type": "steps",
+      "title": "Our conversion pipeline",
+      "steps": [
+        "Start from the original game file (never overwrite it).",
+        "Remove animation and keep one pose.",
+        "Turn the model upright and scale it to 50 mm.",
+        "Make it solid (voxelise) so there are no holes.",
+        "Smooth the surface and add a 3 mm base.",
+        "Check it in Bambu Studio: is it watertight? Does it need supports?",
+        "Print a test, then improve."
+      ],
+      "id": "s4",
+      "audio": "audio/lessons/ap_d_01/s4.mp3",
+      "narration": "Our conversion pipeline. Step 1. Start from the original game file (never overwrite it). Step 2. Remove animation and keep one pose. Step 3. Turn the model upright and scale it to 50 mm. Step 4. Make it solid (voxelise) so there are no holes. Step 5. Smooth the surface and add a 3 mm base. Step 6. Check it in Bambu Studio: is it watertight? Does it need supports? Step 7. Print a test, then improve."
+    },
+    {
+      "type": "speak",
+      "title": "Explain it",
+      "prompts": [
+        "A game model is different from a printable model because …",
+        "A parametric model is useful when …",
+        "I would print … as a miniature because …"
+      ],
+      "id": "s5",
+      "audio": "audio/lessons/ap_d_01/s5.mp3",
+      "narration": "Explain it. Try these: A game model is different from a printable model because something A parametric model is useful when something I would print something as a miniature because something"
+    },
+    {
+      "type": "make",
+      "title": "Print a character miniature",
+      "model": "chrisler_miniature_50mm",
+      "body": "Print the Chrisler, Beni, Ezra, Titan, Murka or Hoofkoff miniature at 0.12 mm layer height with tree supports. Paint it with acrylics.",
+      "id": "s6",
+      "audio": "audio/lessons/ap_d_01/s6.mp3",
+      "narration": "Print a character miniature. Print the Chrisler, Beni, Ezra, Titan, Murka or Hoofkoff miniature at 0.12 mm layer height with tree supports. Paint it with acrylics."
+    }
+  ],
+  "vocab": [
+    {
+      "en": "model",
+      "hu": "modell",
+      "definition": "a 3D object made on a computer",
+      "example": "I opened the model.",
+      "audio": "audio/vocab/model.mp3",
+      "example_audio": "audio/vocab/model__ex.mp3"
+    },
+    {
+      "en": "mesh",
+      "hu": "háló (poligonháló)",
+      "definition": "the triangles that make a 3D shape",
+      "example": "The mesh has holes.",
+      "audio": "audio/vocab/mesh.mp3",
+      "example_audio": "audio/vocab/mesh__ex.mp3"
+    },
+    {
+      "en": "watertight",
+      "hu": "zárt, vízzáró",
+      "definition": "a closed shape with no gaps",
+      "example": "Printable models must be watertight.",
+      "audio": "audio/vocab/watertight.mp3",
+      "example_audio": "audio/vocab/watertight__ex.mp3"
+    },
+    {
+      "en": "texture",
+      "hu": "textúra",
+      "definition": "an image that gives a model colour",
+      "example": "The texture shows his coat.",
+      "audio": "audio/vocab/texture.mp3",
+      "example_audio": "audio/vocab/texture__ex.mp3"
+    },
+    {
+      "en": "rig",
+      "hu": "csontváz (animációs)",
+      "definition": "bones that make a model move",
+      "example": "The rig makes him walk.",
+      "audio": "audio/vocab/rig.mp3",
+      "example_audio": "audio/vocab/rig__ex.mp3"
+    },
+    {
+      "en": "parametric",
+      "hu": "paraméteres",
+      "definition": "controlled by numbers you can change",
+      "example": "The name tag is parametric.",
+      "audio": "audio/vocab/parametric.mp3",
+      "example_audio": "audio/vocab/parametric__ex.mp3"
+    },
+    {
+      "en": "export",
+      "hu": "exportál",
+      "definition": "save a file in another format",
+      "example": "Export the model as STL.",
+      "audio": "audio/vocab/export.mp3",
+      "example_audio": "audio/vocab/export__ex.mp3"
+    },
+    {
+      "en": "scale",
+      "hu": "méretez; lépték",
+      "definition": "change the size",
+      "example": "Scale it to 50 mm.",
+      "audio": "audio/vocab/scale.mp3",
+      "example_audio": "audio/vocab/scale__ex.mp3"
+    },
+    {
+      "en": "support",
+      "hu": "támasz",
+      "definition": "extra plastic that holds up parts while printing",
+      "example": "The arms need supports.",
+      "audio": "audio/vocab/support.mp3",
+      "example_audio": "audio/vocab/support__ex.mp3"
+    },
+    {
+      "en": "base",
+      "hu": "talp, alap",
+      "definition": "the flat bottom of a miniature",
+      "example": "The base keeps it standing.",
+      "audio": "audio/vocab/base.mp3",
+      "example_audio": "audio/vocab/base__ex.mp3"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Which model can a printer use directly?",
+      "options": [
+        "a watertight, solid model",
+        "a rigged animation"
+      ],
+      "answer": 0,
+      "explain": "A printer needs a closed (watertight), solid model. Animation rigs are for games and films."
+    },
+    {
+      "q": "What makes a model parametric?",
+      "options": [
+        "You change numbers to change it",
+        "It has a texture"
+      ],
+      "answer": 0,
+      "explain": "In a parametric model you change numbers (parameters), and the shape updates."
+    },
+    {
+      "q": "What must you never do with the original game file?",
+      "options": [
+        "Overwrite it",
+        "Copy it"
+      ],
+      "answer": 0,
+      "explain": "Never overwrite the original. Make a copy and work on the copy."
+    },
+    {
+      "q": "What does “rig” mean in Hungarian?",
+      "options": [
+        "paraméteres",
+        "csontváz (animációs)",
+        "talp, alap"
+      ],
+      "answer": 1,
+      "explain": "rig = csontváz (animációs). Example: The rig makes him walk.",
+      "gen": "vocab"
+    },
+    {
+      "q": "Complete the sentence: “The name tag is _____.”",
+      "options": [
+        "rig",
+        "parametric",
+        "texture"
+      ],
+      "answer": 1,
+      "explain": "“The name tag is parametric.” – parametric = paraméteres.",
+      "gen": "vocab"
+    },
+    {
+      "q": "Which word means “a 3D object made on a computer”?",
+      "options": [
+        "rig",
+        "texture",
+        "model"
+      ],
+      "answer": 2,
+      "explain": "model = modell. Example: I opened the model.",
+      "gen": "vocab"
+    },
+    {
+      "q": "What does “watertight” mean in Hungarian?",
+      "options": [
+        "csontváz (animációs)",
+        "támasz",
+        "zárt, vízzáró"
+      ],
+      "answer": 2,
+      "explain": "watertight = zárt, vízzáró. Example: Printable models must be watertight.",
+      "gen": "vocab"
+    }
+  ],
+  "teacher": [
+    "Show the game (any TITAN Awakens preview) and the printed miniature side by side.",
+    "Discuss: why did the miniature lose its colours? (Texture is not geometry.)",
+    "Hoofkoff miniature: thin spiky parts — good discussion of printability limits. It was flagged as not fully watertight; repair in Bambu Studio before printing."
+  ],
+  "student": [
+    "Rotate the models.",
+    "Sort five file types into game / print / both."
+  ],
+  "exercises": [
+    "Match: GLB, STL, 3MF, OBJ, SCAD → what is each for?"
+  ],
+  "speaking": [
+    "Present your favourite character and how you would use it: game, miniature, board-game piece or gift."
+  ],
+  "competence": "The student correctly explains game-ready vs printable vs parametric and lists the conversion steps in order.",
+  "badges": [
+    "digital-creator",
+    "3d-designer"
+  ],
+  "challenge": "Design a base label for your miniature with its name and print it.",
+  "followup": [
+    "AP-E-01 Character Design Studio",
+    "AP-B-BL3 File formats"
+  ],
+  "connections": [
+    "TITAN Awakens",
+    "Meadowlight assets",
+    "3D printer"
+  ],
+  "nat": [
+    "Idegen nyelv (English) — NAT 2020 subject area",
+    "Digitális kultúra",
+    "Technika és tervezés"
+  ],
+  "safety": "Miniatures contain small parts — not for children under 3.",
+  "audio": {
+    "intro": "audio/lessons/ap_d_01/intro.mp3"
+  },
+  "sources": [],
+  "i18n_key": "lesson.AP-D-01"
+}

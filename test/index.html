@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="hu" data-root="../" data-page="test" data-title-key="test.title">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>AngolOn</title>
+<meta name="theme-color" content="#F6EFDF">
+<link rel="icon" href="../shared/img/portal.webp">
+<link rel="stylesheet" href="../shared/css/angolon.css">
+</head>
+<body>
+<main id="main">
+<section class="page-banner"><div class="wrap"><div data-back-slot><span class="eyebrow" data-i18n="test.k"></span><h1 data-i18n="test.title"></h1><p class="lead" data-i18n="test.lead"></p></div>
+  <div><img src="../shared/img/level-test.jpg" alt="AngolOn Level Test" class="contain" style="aspect-ratio:3/2;object-fit:cover"></div></div></section>
+<section class="section" style="padding-top:22px"><div class="wrap">
+  <h2 data-i18n="test.which"></h2>
+  <div class="g2">
+    <div class="card " style="gap:10px"><span class="ico" aria-hidden="true">🎯</span><h2 style="margin:0;font-size:1.5rem" data-i18n="test.v2"></h2>
+  <span class="tag ok" style="font-size:.8rem" data-i18n="test.v2.for"></span><p data-i18n="test.v2.d"></p>
+  <div style="margin-top:auto"><a class="btn btn-red" data-href="test/v2/index.html"><span data-i18n="test.start"></span> →</a></div></div>
+    <div class="card " style="gap:10px"><span class="ico" aria-hidden="true">📝</span><h2 style="margin:0;font-size:1.5rem" data-i18n="test.v1"></h2>
+  <span class="tag ok" style="font-size:.8rem" data-i18n="test.v1.for"></span><p data-i18n="test.v1.d"></p>
+  <div style="margin-top:auto"><a class="btn btn-red" data-href="level-test/angolon-level-test/index.html"><span data-i18n="test.start"></span> →</a></div></div>
+  </div>
+  <div class="card" style="margin-top:18px"><h3 data-i18n="test.howto"></h3><ol class="cycle"><li data-i18n="test.h1"></li><li data-i18n="test.h2"></li><li data-i18n="test.h3"></li><li data-i18n="test.h4"></li></ol></div>
+  <div class="note" style="margin-top:16px" data-i18n="test.honesty"></div>
+</div></section>
+<section class="section soft" id="after"><div class="wrap">
+  <h2 data-i18n="test.after"></h2><p data-i18n="test.after.d"></p>
+  <div class="levels"><button class="lvl" data-lv="A1" data-a="a1" style="font:inherit;cursor:pointer"><b>A1</b><span data-i18n="lvl.a1"></span></button><button class="lvl" data-lv="A2" data-a="a2" style="font:inherit;cursor:pointer"><b>A2</b><span data-i18n="lvl.a2"></span></button><button class="lvl" data-lv="B1" data-a="b1" style="font:inherit;cursor:pointer"><b>B1</b><span data-i18n="lvl.b1"></span></button><button class="lvl" data-lv="B2" data-a="b2" style="font:inherit;cursor:pointer"><b>B2</b><span data-i18n="lvl.b2"></span></button><button class="lvl" data-lv="C1" data-a="c1" style="font:inherit;cursor:pointer"><b>C1</b><span data-i18n="lvl.c1"></span></button><button class="lvl" data-lv="C1+" data-a="c1p" style="font:inherit;cursor:pointer"><b>C1+</b><span data-i18n="lvl.c1p"></span></button></div>
+  <div id="rec" style="margin-top:16px" hidden><div class="card"><h3 id="rec-h"></h3><div class="chip-links" id="rec-l"></div>
+    <div style="margin-top:10px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-teal" id="rec-go" data-i18n="test.levelpage"></a><a class="btn btn-light" data-href="words/" data-i18n="nav.words"></a></div></div></div>
+</div></section>
+<section class="section" id="exam"><div class="wrap">
+  <div class="section-head"><div><span class="eyebrow" data-i18n="test.exam.k"></span><h2 data-i18n="test.exam.t"></h2></div><p data-i18n="test.exam.d"></p></div>
+  <div class="g2">
+    <a class="card" data-href="prototypes/language-test-prep/ecl-b2/index.html"><span class="ico">📘</span><span class="tag preview" data-i18n="tag.preview"></span><h3 data-i18n="test.ecl.t"></h3><p data-i18n="test.ecl.d"></p><span class="go" data-i18n="ui.open"></span></a>
+    <a class="card" data-href="services/"><span class="ico">👨‍🏫</span><span class="tag paid" data-i18n="svc.paid"></span><h3 data-i18n="svc.private"></h3><p data-i18n="test.exam.more"></p><span class="go" data-i18n="ui.open"></span></a>
+  </div>
+</div></section>
+</main>
+<script src="../config/site.config.js"></script>
+<script src="../i18n/i18n.bundle.js"></script>
+<script src="../data/site-index.js"></script>
+<script src="../shared/js/angolon.js"></script>
+<script src="../shared/js/titan-kb.js"></script>
+<script src="../shared/js/titan.js"></script>
+<script>
+(function(){
+  const A = Angolon, IDX = window.ANGOLON_INDEX;
+  const PICK = {A1:['AP-A-01','AP-E-01','AP-X-01'],A2:['AP-A-01','AP-C-02','AP-G-01','AP-E-02'],B1:['AP-A-02','AP-C-01','AP-F-01','AP-D-02'],B2:['AP-B-BL3','AP-B-BL6','AP-D-01','AP-F-01'],C1:[],'C1+':[]};
+  function show(lv, a){
+    try { localStorage.setItem('angolon.level', lv); } catch(e){}
+    document.querySelectorAll('[data-lv]').forEach(b => b.classList.toggle('mine', b.dataset.lv === lv));
+    document.getElementById('rec').hidden = false;
+    document.getElementById('rec-h').textContent = lv + ' · ' + A.t('lvl.' + a);
+    const ls = PICK[lv].map(id => IDX.lessons.find(x => x.id === id)).filter(Boolean);
+    document.getElementById('rec-l').innerHTML = ls.length ? ls.map(l => '<a href="'+A.href(l.href)+'">'+A.esc(l.title)+'</a>').join('') : '<span class="tag future">'+A.esc(A.t('levels.future'))+'</span> <span>'+A.esc(A.t('levels.c.none'))+'</span>';
+    document.getElementById('rec-go').href = A.href('levels/#' + a);
+  }
+  document.querySelectorAll('[data-lv]').forEach(b => b.onclick = () => show(b.dataset.lv, b.dataset.a));
+  function restore(){ let s = null; try { s = localStorage.getItem('angolon.level'); } catch(e){} const b = s && document.querySelector('[data-lv="'+s+'"]'); if (b) show(s, b.dataset.a); }
+  window.addEventListener('angolon:ready', restore); window.addEventListener('angolon:lang', restore);
+})();
+</script>
+</body>
+</html>

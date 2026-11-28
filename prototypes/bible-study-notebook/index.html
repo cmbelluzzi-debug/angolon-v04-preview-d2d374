@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#4d241d">
+<title>Chris's Bible Study Notebook</title>
+<style>
+:root{
+  --paper:#f4ead3; --paper2:#fffaf0; --ink:#2f261d; --muted:#6f6252;
+  --wine:#6b2d2a; --wine2:#4d241d; --gold:#a47d2b; --olive:#69704c;
+  --line:#cbb991; --soft:#eadcbc; --white:#fffdf8; --shadow:0 10px 30px rgba(56,38,20,.15);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;color:var(--ink);background:
+  radial-gradient(circle at 15% 10%,rgba(164,125,43,.08),transparent 28%),
+  radial-gradient(circle at 90% 30%,rgba(107,45,42,.06),transparent 26%),
+  linear-gradient(180deg,#e8d8b5,#f5ecd8 18%,#efe1c5 100%);
+  font-family:Georgia,"Times New Roman",serif;line-height:1.55;
+}
+button,input,select,textarea{font:inherit}
+a{color:inherit}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:white;padding:.7rem;z-index:9999}
+.cover{
+  min-height:82vh;display:grid;place-items:center;padding:2rem 1rem;position:relative;overflow:hidden;
+  background:
+   linear-gradient(rgba(35,22,13,.3),rgba(35,22,13,.48)),
+   repeating-linear-gradient(90deg,rgba(255,255,255,.02) 0 1px,transparent 1px 9px),
+   linear-gradient(135deg,#4c2a20,#6f4030 52%,#3b241b);
+  color:#fff8e8;border-bottom:10px solid var(--gold);
+}
+.cover:before,.cover:after{content:"";position:absolute;border:1px solid rgba(245,218,150,.35);inset:18px;pointer-events:none}
+.cover:after{inset:27px;border-style:double;border-width:4px}
+.cover-card{max-width:920px;text-align:center;padding:4rem 2rem;position:relative;z-index:2}
+.kicker{letter-spacing:.22em;text-transform:uppercase;font-size:.82rem;color:#ead196;font-weight:bold}
+h1{font-size:clamp(2.8rem,8vw,6.7rem);line-height:.93;margin:.4rem 0 1rem;text-shadow:0 3px 12px rgba(0,0,0,.35)}
+.cover-sub{font-size:clamp(1.05rem,2.4vw,1.55rem);max-width:760px;margin:0 auto 2rem;color:#f4e5c4}
+.cover-verse{font-style:italic;color:#efd89d;margin-top:1.5rem}
+.cta-row{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+.btn{
+  border:1px solid var(--wine2);background:var(--wine);color:white;border-radius:999px;padding:.72rem 1.05rem;
+  cursor:pointer;box-shadow:0 3px 9px rgba(0,0,0,.13);text-decoration:none;display:inline-flex;align-items:center;gap:.4rem
+}
+.btn:hover{filter:brightness(1.07)}
+.btn.alt{background:#fff8e6;color:var(--wine2);border-color:#d4b973}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:none;border-color:var(--line)}
+nav{
+  position:sticky;top:0;z-index:80;background:rgba(255,250,240,.95);backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);overflow:auto;white-space:nowrap;padding:.55rem max(.8rem,calc((100vw - 1180px)/2));
+}
+nav a{display:inline-block;text-decoration:none;padding:.45rem .75rem;border-radius:999px;font-weight:bold;font-size:.92rem}
+nav a:hover{background:var(--soft)}
+main{max-width:1180px;margin:auto;padding:1rem 1rem 5rem}
+section{scroll-margin-top:70px;margin:3.6rem 0}
+.section-head{display:flex;justify-content:space-between;gap:1rem;align-items:end;border-bottom:2px solid var(--wine);padding-bottom:.55rem;margin-bottom:1.3rem}
+.section-head h2{margin:0;font-size:clamp(1.8rem,4vw,2.8rem);color:var(--wine2)}
+.section-head p{max-width:620px;margin:0;color:var(--muted)}
+.grid{display:grid;gap:1rem}
+.grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.card{
+  background:rgba(255,253,248,.92);border:1px solid var(--line);border-radius:16px;padding:1.15rem;box-shadow:var(--shadow);
+}
+.card h3{margin:.1rem 0 .55rem;color:var(--wine2)}
+.card h4{margin:.5rem 0 .2rem}
+.card p:last-child{margin-bottom:0}
+.number{width:2.2rem;height:2.2rem;border-radius:50%;display:grid;place-items:center;background:var(--wine);color:#fff;font-weight:bold;float:left;margin-right:.75rem}
+.callout{border-left:5px solid var(--gold);background:#fff8df;padding:1rem;border-radius:10px;margin:1rem 0}
+.warning{border-left-color:var(--wine);background:#f7e7df}
+.small{font-size:.9rem;color:var(--muted)}
+.pills{display:flex;gap:.4rem;flex-wrap:wrap}
+.pill{background:#eee2c7;border:1px solid #d7c49b;border-radius:999px;padding:.2rem .55rem;font-size:.82rem}
+.method{counter-reset:step}
+.method .card{position:relative;padding-left:4.2rem}
+.method .card:before{counter-increment:step;content:counter(step);position:absolute;left:1rem;top:1rem;width:2.4rem;height:2.4rem;border-radius:50%;display:grid;place-items:center;background:var(--wine);color:#fff;font-weight:bold}
+.worksheet textarea,.book-note{
+  width:100%;min-height:110px;border:1px solid var(--line);border-radius:10px;background:#fffef8;padding:.75rem;resize:vertical;color:var(--ink)
+}
+.worksheet label{display:block;font-weight:bold;margin:.8rem 0 .3rem}
+.toolbar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1rem}
+.toolbar input,.toolbar select{border:1px solid var(--line);background:white;border-radius:999px;padding:.65rem .85rem;color:var(--ink)}
+.toolbar input{min-width:240px;flex:1}
+.progress-wrap{background:#ddd0b3;border-radius:999px;height:12px;overflow:hidden;min-width:180px;flex:1}
+.progress-bar{height:100%;background:linear-gradient(90deg,var(--wine),var(--gold));width:0;transition:.3s}
+#bookGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem}
+.book-card{
+  background:#fffdf7;border:1px solid var(--line);border-radius:14px;padding:1rem;display:flex;flex-direction:column;gap:.6rem;box-shadow:0 4px 14px rgba(50,30,15,.08)
+}
+.book-card h3{margin:0;color:var(--wine2)}
+.book-card .meta{font-size:.84rem;color:var(--muted)}
+.book-card footer{display:flex;justify-content:space-between;gap:.5rem;align-items:center;margin-top:auto}
+.read-label{display:flex;align-items:center;gap:.4rem;font-size:.88rem}
+.read-label input{width:1.05rem;height:1.05rem}
+dialog{
+  border:0;border-radius:18px;max-width:820px;width:min(92vw,820px);max-height:90vh;padding:0;box-shadow:0 25px 70px rgba(0,0,0,.38);background:var(--paper2);color:var(--ink)
+}
+dialog::backdrop{background:rgba(20,12,8,.72);backdrop-filter:blur(4px)}
+.modal-head{position:sticky;top:0;background:var(--wine2);color:#fff8e8;padding:1rem 1.25rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;z-index:2}
+.modal-head h2{margin:0}.close{background:transparent;color:white;border:1px solid rgba(255,255,255,.5);border-radius:50%;width:2.2rem;height:2.2rem;cursor:pointer}
+.modal-body{padding:1.25rem}
+.fact-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem}
+.fact{border:1px solid var(--line);border-radius:12px;padding:.75rem;background:#fffef9}
+.fact strong{display:block;color:var(--wine2);margin-bottom:.2rem}
+.tree{overflow:auto;padding:1rem;background:#fffaf0;border:1px solid var(--line);border-radius:16px}
+.tree-row{display:flex;gap:1rem;justify-content:center;min-width:850px;margin:.6rem 0;position:relative}
+.person{
+  border:1px solid #b99b5c;background:#fff8dd;border-radius:10px;padding:.45rem .7rem;text-align:center;min-width:95px;box-shadow:0 2px 7px rgba(70,40,15,.08)
+}
+.person.main{background:#efe4b5;font-weight:bold;border-color:#997323}
+.tree-label{text-align:center;color:var(--muted);font-size:.86rem;margin:.25rem}
+.timeline-controls{display:flex;gap:.55rem;flex-wrap:wrap;align-items:center;margin:.6rem 0}
+.timeline-shell{position:relative;background:#f8efd9;border:1px solid var(--line);border-radius:16px;overflow:auto;box-shadow:var(--shadow);min-height:450px}
+.timeline-shell.full-window{position:fixed;inset:0;z-index:9999;border-radius:0;padding-top:54px;background:#f8efd9}
+.timeline-shell.full-window .floating-controls{display:flex}
+.floating-controls{display:none;position:fixed;top:8px;left:8px;right:8px;z-index:10000;gap:.5rem;background:#fff8e9;border:1px solid var(--line);border-radius:12px;padding:.45rem}
+#lifeSvg{display:block;height:auto;max-width:none}
+.overlap-box{display:grid;grid-template-columns:1fr auto 1fr;gap:.7rem;align-items:center;margin-top:1rem}
+.overlap-result{margin-top:.7rem;padding:.8rem;border-radius:10px;background:#fff8df;border:1px solid #d9c58f;font-weight:bold}
+.era-line{display:grid;grid-template-columns:repeat(14,minmax(160px,1fr));gap:.75rem;overflow:auto;padding:.4rem .1rem 1rem}
+.era-card{min-height:170px;background:#fffdf7;border:1px solid var(--line);border-top:5px solid var(--wine);border-radius:12px;padding:.85rem}
+.era-card h3{font-size:1rem;margin:.1rem 0}.era-card .date{color:var(--gold);font-weight:bold;font-size:.86rem}
+.empire-table{width:100%;border-collapse:collapse;background:#fffdf8;border-radius:12px;overflow:hidden}
+.empire-table th,.empire-table td{padding:.7rem;border:1px solid var(--line);text-align:left;vertical-align:top}
+.empire-table th{background:var(--wine2);color:white}
+.glossary-tools{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1rem}
+.glossary-tools input,.glossary-tools select{padding:.65rem;border:1px solid var(--line);border-radius:999px;background:white}
+#glossaryGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem}
+.term{background:#fffdf8;border:1px solid var(--line);border-radius:12px;padding:.85rem}
+.term h3{margin:0;color:var(--wine2)}.term .cat{font-size:.75rem;text-transform:uppercase;letter-spacing:.1em;color:var(--gold);font-weight:bold}
+.checklist{list-style:none;padding:0}.checklist li{margin:.5rem 0;display:flex;gap:.5rem}.checklist input{margin-top:.28rem}
+.sources details{background:#fffdf8;border:1px solid var(--line);border-radius:12px;padding:.8rem;margin:.6rem 0}
+footer.site{background:#3b241b;color:#f5e5c4;padding:2rem 1rem;text-align:center;border-top:8px solid var(--gold)}
+@media(max-width:850px){
+  .grid.two,.grid.three,#bookGrid,#glossaryGrid,.fact-grid{grid-template-columns:1fr}
+  .section-head{display:block}.section-head p{margin-top:.4rem}
+  .overlap-box{grid-template-columns:1fr}
+  .overlap-box span{text-align:center}
+  .cover{min-height:75vh}
+  .modal-body{padding:1rem}
+}
+@media print{
+  nav,.toolbar,.timeline-controls,.cta-row,.btn,.close,.floating-controls{display:none!important}
+  body{background:white}.cover{min-height:auto;color:black;background:white;border:0}.cover:before,.cover:after{display:none}
+  .card,.book-card{box-shadow:none;break-inside:avoid}section{break-before:page;margin:1rem 0}
+  dialog{position:static;display:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="cover">
+  <div class="cover-card">
+    <div class="kicker">A Bible-first interactive study companion</div>
+    <h1>Chris's Bible Study Notebook</h1>
+    <p class="cover-sub">How to read Scripture carefully, understand every biblical book in context, trace the story of redemption, and see how the people and events of the Bible fit together.</p>
+    <div class="cta-row">
+      <a class="btn alt" href="#read">Begin the reading guide</a>
+      <a class="btn alt" href="#books">Explore all 66 books</a>
+      <a class="btn alt" href="#timeline">Open the timeline</a>
+    </div>
+    <p class="cover-verse">“Open my eyes, that I may behold wondrous things out of your law.” — Psalm 119:18</p>
+  </div>
+</header>
+
+<nav aria-label="Notebook sections">
+  <a href="#read">Read Well</a>
+  <a href="#context">Context</a>
+  <a href="#books">66 Books</a>
+  <a href="#timeline">Genealogy Timeline</a>
+  <a href="#history">Bible History</a>
+  <a href="#glossary">Study Terms</a>
+  <a href="#worksheet">Notebook</a>
+  <a href="#methodology">Sources & Notes</a>
+</nav>
+
+<main id="main">
+<section id="read">
+  <div class="section-head">
+    <h2>How to Read the Bible Faithfully</h2>
+    <p>The goal is not merely to collect facts. The goal is to understand what God has said, believe it, obey it, and worship Him.</p>
+  </div>
+  <div class="grid three method">
+    <article class="card"><h3>Pray and approach humbly</h3><p>Ask God for wisdom, reverence, honesty, and a willing heart. Scripture is not a tool for proving yourself right; it is God’s Word that corrects and trains you.</p></article>
+    <article class="card"><h3>Observe what is actually there</h3><p>Notice repeated words, commands, promises, contrasts, causes, results, speakers, audiences, locations, and changes in the argument.</p></article>
+    <article class="card"><h3>Read the immediate context</h3><p>Do not isolate one sentence. Read the paragraph, the chapter, and enough of the surrounding book to follow the author’s point.</p></article>
+    <article class="card"><h3>Identify the genre</h3><p>History, poetry, wisdom, prophecy, Gospel, letter, and apocalyptic writing communicate differently. Read each according to its literary form.</p></article>
+    <article class="card"><h3>Interpret before applying</h3><p>First ask what the inspired author meant to the original audience. Then ask how that truth applies under the new covenant and in your situation.</p></article>
+    <article class="card"><h3>Read Scripture with Scripture</h3><p>Clearer passages help explain harder ones. Follow quotations, promises, patterns, and fulfillments across the whole Bible.</p></article>
+    <article class="card"><h3>See Christ without forcing Him into every detail</h3><p>All Scripture belongs to one redemptive story fulfilled in Christ. Look for legitimate promises, types, themes, offices, and direct prophecies rather than invented symbolism.</p></article>
+    <article class="card"><h3>Turn truth into obedience</h3><p>Ask what to believe, confess, stop, begin, endure, pray, praise, or share. Application must flow from the passage’s real meaning.</p></article>
+    <article class="card"><h3>Return and meditate</h3><p>Read repeatedly. Memorize key words. Pray the passage back to God. Understanding deepens through faithful, patient attention.</p></article>
+  </div>
+  <div class="callout"><strong>A simple pattern:</strong> Observation — What does the text say? &nbsp; Interpretation — What does it mean? &nbsp; Application — How must I respond?</div>
+</section>
+
+<section id="context">
+  <div class="section-head">
+    <h2>Context Changes Everything</h2>
+    <p>Use these layers in order. A verse should never be made to say what its paragraph, book, covenant, or the rest of Scripture denies.</p>
+  </div>
+  <div class="grid two">
+    <article class="card"><h3>1. Literary context</h3><p>Sentence → paragraph → section → whole book. Follow the argument before lifting out a phrase.</p></article>
+    <article class="card"><h3>2. Historical context</h3><p>Who wrote? To whom? When? Under which ruler, crisis, covenant, or cultural pressure?</p></article>
+    <article class="card"><h3>3. Covenant context</h3><p>Ask where the passage stands in the unfolding covenants: creation, Noah, Abraham, Moses, David, and the new covenant.</p></article>
+    <article class="card"><h3>4. Canonical context</h3><p>How does the passage connect to the rest of Scripture and to God’s completed revelation in Christ?</p></article>
+  </div>
+  <div class="grid three" style="margin-top:1rem">
+    <article class="card"><h3>History and narrative</h3><p>Describes real events, but not every action is approved. Look for the narrator’s evaluation and the results of obedience or sin.</p></article>
+    <article class="card"><h3>Poetry and wisdom</h3><p>Expect imagery, parallel lines, emotional language, general principles, and carefully shaped meditation.</p></article>
+    <article class="card"><h3>Prophecy and apocalypse</h3><p>Attend to covenant warnings, symbolic imagery, historical fulfillment, future hope, and passages that interpret the symbols.</p></article>
+    <article class="card"><h3>Gospels</h3><p>Read each Gospel’s selected events and arrangement to understand what the author reveals about Jesus.</p></article>
+    <article class="card"><h3>Letters</h3><p>Follow the argument from doctrine to practice. Commands usually rest on truths already explained.</p></article>
+    <article class="card"><h3>Law</h3><p>Distinguish Israel’s covenant administration from enduring moral truth, and read the law through its fulfillment in Christ.</p></article>
+  </div>
+  <div class="callout warning"><strong>Common mistakes:</strong> treating every promise as personally unconditional, ignoring the original audience, turning description into command, building doctrine on an unclear verse, or using a translation detail without checking context.</div>
+</section>
+
+<section id="books">
+  <div class="section-head">
+    <h2>All 66 Books of the Bible</h2>
+    <p>Every book has a consistent study page: author, audience, date, backdrop, purpose, themes, key passages, connection to Christ, and practical response.</p>
+  </div>
+  <div class="toolbar">
+    <input id="bookSearch" type="search" placeholder="Search a book, theme, author, or era…" aria-label="Search Bible books">
+    <select id="testamentFilter" aria-label="Filter by testament">
+      <option value="All">All Scripture</option>
+      <option>Old Testament</option>
+      <option>New Testament</option>
+    </select>
+    <select id="groupFilter" aria-label="Filter by group"><option value="All">All groups</option></select>
+    <button class="btn ghost" id="resetProgress">Reset reading marks</button>
+  </div>
+  <div class="toolbar" aria-label="Reading progress">
+    <strong id="progressText">0 of 66 marked read</strong>
+    <div class="progress-wrap"><div class="progress-bar" id="progressBar"></div></div>
+  </div>
+  <div id="bookGrid"></div>
+</section>
+
+<section id="timeline">
+  <div class="section-head">
+    <h2>Chronology and Genealogy: Adam to Joseph</h2>
+    <p>The chart uses the ages recorded in Genesis 5 and 11 and calculates years from creation (Anno Mundi, “year of the world”) using the Masoretic-text numbers.</p>
+  </div>
+
+  <div class="card">
+    <h3>Early family lines</h3>
+    <p class="small">Scripture records full lifespan data for the line through Seth, but not for Cain, Abel, or Cain’s descendants. They belong in the genealogy even when a precise lifespan bar cannot be drawn.</p>
+    <div class="tree" aria-label="Early Genesis family tree">
+      <div class="tree-row"><div class="person main">Adam & Eve</div></div>
+      <div class="tree-label">Children specifically named in Genesis 4–5</div>
+      <div class="tree-row"><div class="person">Cain</div><div class="person">Abel</div><div class="person main">Seth</div><div class="person">Other sons & daughters</div></div>
+      <div class="tree-label">Cain’s recorded line</div>
+      <div class="tree-row"><div class="person">Enoch</div><div class="person">Irad</div><div class="person">Mehujael</div><div class="person">Methushael</div><div class="person">Lamech</div></div>
+      <div class="tree-row"><div class="person">Jabal</div><div class="person">Jubal</div><div class="person">Tubal-cain</div><div class="person">Naamah</div></div>
+      <div class="tree-label">Seth’s covenant line continues through the dated timeline below</div>
+      <div class="tree-row"><div class="person main">Seth</div><div class="person">Enosh</div><div class="person">Kenan</div><div class="person">Mahalalel</div><div class="person">Jared</div><div class="person">Enoch</div><div class="person">Methuselah</div><div class="person">Lamech</div><div class="person main">Noah</div></div>
+    </div>
+  </div>
+
+  <div class="timeline-controls">
+    <strong>Timeline zoom:</strong>
+    <button class="btn ghost zoom" data-z="0.7">70%</button>
+    <button class="btn ghost zoom" data-z="1">100%</button>
+    <button class="btn ghost zoom" data-z="1.35">135%</button>
+    <button class="btn ghost zoom" data-z="1.75">175%</button>
+    <button class="btn" id="fullTimeline">Maximize timeline</button>
+  </div>
+
+  <div class="timeline-shell" id="timelineShell">
+    <div class="floating-controls"><button class="btn" id="exitFull">Close full screen</button><span class="small">Swipe or scroll horizontally. Use browser zoom for even more detail.</span></div>
+    <svg id="lifeSvg" role="img" aria-label="Overlapping lifespans from Adam to Joseph"></svg>
+  </div>
+
+  <div class="grid two" style="margin-top:1rem">
+    <article class="card">
+      <h3>Who lived together?</h3>
+      <div class="overlap-box">
+        <select id="personA" aria-label="First person"></select>
+        <span>and</span>
+        <select id="personB" aria-label="Second person"></select>
+      </div>
+      <div class="overlap-result" id="overlapResult"></div>
+    </article>
+    <article class="card">
+      <h3>Surprising overlaps</h3>
+      <ul>
+        <li>Adam was alive for the first 56 years of Lamech’s life.</li>
+        <li>Noah was born while Enosh, Kenan, Mahalalel, Jared, Methuselah, and Lamech were still alive.</li>
+        <li>Methuselah’s recorded death year is the same year as the Flood in this calculation.</li>
+        <li>Noah and Abraham overlap by 58 years.</li>
+        <li>Shem outlives Abraham by 35 years in this chronology.</li>
+      </ul>
+    </article>
+  </div>
+  <div class="callout warning"><strong>Chronology note:</strong> This chart is a transparent calculation from the Masoretic-text ages in Genesis, not a claim that every ancient chronology question is settled. The Septuagint and Samaritan Pentateuch preserve different numbers in several genealogical entries. Cain and Abel’s birth years and lifespans are not given.</div>
+</section>
+
+<section id="history">
+  <div class="section-head">
+    <h2>The Bible’s Historical Storyline</h2>
+    <p>This is the large-scale sequence to keep in mind while reading. Dates outside Genesis are approximate, and some events remain debated.</p>
+  </div>
+  <div class="era-line" id="eraLine"></div>
+  <h3>Major empires in the biblical world</h3>
+  <div style="overflow:auto">
+    <table class="empire-table">
+      <thead><tr><th>Empire</th><th>Period of importance</th><th>Biblical significance</th></tr></thead>
+      <tbody id="empireBody"></tbody>
+    </table>
+  </div>
+  <div class="callout"><strong>Conservative Exodus date:</strong> A common Bible-first chronology places the Exodus around 1446 BC, based especially on 1 Kings 6:1. Other interpreters propose a 13th-century date. Read the biblical evidence carefully and distinguish what Scripture states from archaeological reconstruction.</div>
+</section>
+
+<section id="glossary">
+  <div class="section-head">
+    <h2>Bible Study Word Bank</h2>
+    <p>A searchable glossary for interpretation, doctrine, history, genre, and the storyline of salvation.</p>
+  </div>
+  <div class="glossary-tools">
+    <input id="termSearch" type="search" placeholder="Search a term or definition…" aria-label="Search glossary">
+    <select id="termCategory" aria-label="Filter glossary category"><option value="All">All categories</option></select>
+  </div>
+  <div id="glossaryGrid"></div>
+</section>
+
+<section id="worksheet">
+  <div class="section-head">
+    <h2>Personal Study Notebook</h2>
+    <p>Your notes are saved only in this browser on this device. They remain available when you reopen the HTML file in the same browser.</p>
+  </div>
+  <div class="grid two worksheet">
+    <article class="card">
+      <h3>Observation</h3>
+      <label for="obs">What does the passage actually say?</label>
+      <textarea id="obs" data-save="obs" placeholder="Repeated words, structure, speakers, commands, promises, contrasts…"></textarea>
+      <label for="questions">What questions do I need to investigate?</label>
+      <textarea id="questions" data-save="questions"></textarea>
+    </article>
+    <article class="card">
+      <h3>Interpretation</h3>
+      <label for="meaning">What did this mean to the original audience?</label>
+      <textarea id="meaning" data-save="meaning"></textarea>
+      <label for="wholeBible">How does it connect to the whole Bible and to Christ?</label>
+      <textarea id="wholeBible" data-save="wholeBible"></textarea>
+    </article>
+    <article class="card">
+      <h3>Application</h3>
+      <label for="response">What must I believe, confess, stop, begin, endure, or share?</label>
+      <textarea id="response" data-save="response"></textarea>
+      <label for="nextStep">One concrete act of obedience</label>
+      <textarea id="nextStep" data-save="nextStep"></textarea>
+    </article>
+    <article class="card">
+      <h3>Prayer</h3>
+      <label for="prayer">Pray the truth back to God</label>
+      <textarea id="prayer" data-save="prayer"></textarea>
+      <button class="btn ghost" id="clearWorksheet">Clear notebook page</button>
+      <button class="btn" onclick="window.print()">Print notebook</button>
+    </article>
+  </div>
+</section>
+
+<section id="methodology" class="sources">
+  <div class="section-head">
+    <h2>Sources, Assumptions, and Honest Limits</h2>
+    <p>This notebook distinguishes biblical statements, traditional conclusions, and areas where faithful interpreters differ.</p>
+  </div>
+  <details open><summary><strong>Primary source</strong></summary><p>The Bible itself is the primary source. Book pages include direct Scripture references so claims can be checked in context.</p></details>
+  <details><summary><strong>Authorship and dating</strong></summary><p>Where Scripture names an author, that is stated. Where authorship is traditional or uncertain, the page says so. Dates are approximate ranges rather than false precision.</p></details>
+  <details><summary><strong>Genesis chronology method</strong></summary><p>The lifespan chart adds the father’s age at the named son’s birth to the running total in Genesis 5 and 11. It follows the Masoretic-text figures. The chart should not be used to assign dates Scripture does not give.</p></details>
+  <details><summary><strong>Christ-centered interpretation</strong></summary><p>The notebook follows the Bible’s own claim that the Law, Prophets, and Writings testify to Christ. It avoids imaginative allegory that has no textual or canonical support.</p></details>
+  <details><summary><strong>Important distinction</strong></summary><p>Study helps can serve Scripture but cannot replace reading Scripture itself, prayer, membership in a sound local church, and accountable teaching.</p></details>
+</section>
+</main>
+
+<dialog id="bookDialog">
+  <div class="modal-head"><h2 id="modalTitle">Book guide</h2><button class="close" aria-label="Close book guide" id="closeDialog">×</button></div>
+  <div class="modal-body" id="modalBody"></div>
+</dialog>
+
+<footer class="site">
+  <strong>Chris's Bible Study Notebook</strong><br>
+  Read carefully. Believe humbly. Obey faithfully. Give glory to Jesus Christ.
+</footer>
+
+<script>
+const BOOKS = [{"n": 1, "name": "Genesis", "testament": "Old Testament", "group": "Law", "author": "Moses (traditional attribution)", "date": "c. 15th–13th century BC", "audience": "Israel, especially the covenant people coming out of Egypt", "backdrop": "Origins of creation, humanity, sin, nations, and the patriarchs. Genesis prepares Israel to understand who God is and why He chose Abraham’s family.", "purpose": "To reveal beginnings: creation, the fall, judgment, covenant, and God’s promise to bless the nations through Abraham’s line.", "themes": ["Creation", "Sin and judgment", "Covenant", "Promise", "Providence"], "christ": "The promised offspring, the true blessing to the nations, and the greater deliverer anticipated through sacrifice and promise.", "application": "Trust God’s promises, recognize the seriousness of sin, and see your life inside God’s larger redemptive plan.", "key_passages": "Genesis 1:1; 3:15; 12:1–3; 15:6; 50:20"}, {"n": 2, "name": "Exodus", "testament": "Old Testament", "group": "Law", "author": "Moses (traditional attribution)", "date": "c. 15th–13th century BC", "audience": "Israel", "backdrop": "Israel is enslaved in Egypt. God raises Moses, judges Egypt, delivers His people, and forms them into a covenant nation.", "purpose": "To show God redeeming His people, dwelling among them, and teaching them how to live as His holy nation.", "themes": ["Redemption", "Passover", "Covenant", "Law", "God’s presence"], "christ": "Jesus is the greater Passover Lamb, the greater Moses, and the One who brings God’s presence to His people.", "application": "Worship the God who saves, obey Him as your rightful Lord, and do not return in heart to slavery.", "key_passages": "Exodus 3:14; 12:1–32; 19:4–6; 20:1–17; 34:6–7"}, {"n": 3, "name": "Leviticus", "testament": "Old Testament", "group": "Law", "author": "Moses (traditional attribution)", "date": "c. 15th–13th century BC", "audience": "Israel, especially priests and worshipers", "backdrop": "Israel has been redeemed from Egypt and now must learn how sinful people may live near a holy God.", "purpose": "To teach holiness, sacrifice, priesthood, purity, worship, and atonement.", "themes": ["Holiness", "Sacrifice", "Atonement", "Priesthood", "Clean and unclean"], "christ": "Jesus is the perfect sacrifice and final High Priest who truly cleanses His people.", "application": "Take holiness seriously, confess sin honestly, and approach God through the provision He gives.", "key_passages": "Leviticus 16; 17:11; 19:2; 19:18"}, {"n": 4, "name": "Numbers", "testament": "Old Testament", "group": "Law", "author": "Moses (traditional attribution)", "date": "c. 15th–13th century BC", "audience": "Israel", "backdrop": "Israel journeys from Sinai toward Canaan, repeatedly rebelling and suffering the consequences of unbelief.", "purpose": "To record Israel’s wilderness testing and show both human faithlessness and God’s covenant faithfulness.", "themes": ["Unbelief", "Judgment", "Guidance", "Faithfulness", "Wilderness testing"], "christ": "Jesus is the lifted-up source of life and the faithful Shepherd who succeeds where Israel failed.", "application": "Do not harden your heart; trust God even when obedience requires patience.", "key_passages": "Numbers 6:24–26; 14:20–24; 21:4–9; 24:17"}, {"n": 5, "name": "Deuteronomy", "testament": "Old Testament", "group": "Law", "author": "Moses (traditional attribution; final section may have been completed by another inspired writer)", "date": "c. 15th–13th century BC", "audience": "The new generation of Israel preparing to enter Canaan", "backdrop": "On the plains of Moab, Moses renews the covenant before Israel enters the promised land.", "purpose": "To call Israel to love God wholeheartedly, remember His works, and obey His covenant.", "themes": ["Covenant renewal", "Love for God", "Obedience", "Remembering", "Blessing and curse"], "christ": "Jesus is the prophet like Moses and the faithful covenant keeper who obeyed perfectly.", "application": "Love God with all your heart, teach His Word diligently, and remember what He has done.", "key_passages": "Deuteronomy 6:4–9; 8:1–10; 18:15–19; 30:11–20"}, {"n": 6, "name": "Joshua", "testament": "Old Testament", "group": "History", "author": "Joshua is traditionally associated with much of the book; final form may include later inspired editing", "date": "Late 2nd millennium BC", "audience": "Israel", "backdrop": "After Moses’ death, Joshua leads Israel across the Jordan and into Canaan.", "purpose": "To show God fulfilling His land promise and to call Israel to courageous covenant faithfulness.", "themes": ["Promise fulfilled", "Courage", "Conquest", "Inheritance", "Covenant choice"], "christ": "Jesus is the greater Joshua who brings His people into their true rest and inheritance.", "application": "Be strong in obedient faith, and refuse divided loyalty.", "key_passages": "Joshua 1:6–9; 2:8–14; 23:14; 24:14–15"}, {"n": 7, "name": "Judges", "testament": "Old Testament", "group": "History", "author": "Unknown; Jewish tradition has associated Samuel with it", "date": "c. 11th–10th century BC", "audience": "Israel", "backdrop": "After Joshua, Israel cycles through apostasy, oppression, crying out, and temporary deliverance.", "purpose": "To expose the chaos produced when everyone does what is right in his own eyes and to show Israel’s need for a righteous king.", "themes": ["Apostasy", "Deliverance", "Moral decline", "Covenant unfaithfulness", "Need for a king"], "christ": "Jesus is the righteous Deliverer and King Israel truly needed.", "application": "Do not normalize gradual compromise; submit every area of life to God’s rule.", "key_passages": "Judges 2:10–19; 17:6; 21:25"}, {"n": 8, "name": "Ruth", "testament": "Old Testament", "group": "History", "author": "Unknown", "date": "Likely during or after the monarchy", "audience": "Israel", "backdrop": "During the dark days of the judges, a Moabite widow shows covenant loyalty and becomes part of David’s family line.", "purpose": "To display providence, loyal love, redemption, and God’s inclusion of a faithful Gentile in the messianic line.", "themes": ["Providence", "Loyal love", "Redemption", "Family faithfulness", "Messianic line"], "christ": "Boaz’s role as kinsman-redeemer points toward Christ, who redeems and welcomes His people.", "application": "Practice faithful love in ordinary duties and trust God’s hidden providence.", "key_passages": "Ruth 1:16–17; 2:12; 3:9; 4:13–17"}, {"n": 9, "name": "1 Samuel", "testament": "Old Testament", "group": "History", "author": "Unknown; material is connected with Samuel, Nathan, and Gad", "date": "Final form likely during the monarchy or exile", "audience": "Israel", "backdrop": "Israel moves from judges to kings. Saul rises and falls; David is anointed but waits under pressure.", "purpose": "To explain the rise of monarchy and contrast outward appearance with a heart submitted to God.", "themes": ["Kingship", "Obedience", "God’s sovereignty", "Davidic hope", "Leadership"], "christ": "Jesus is the anointed Son of David and the perfectly obedient King.", "application": "Value obedience over appearance, and wait for God’s timing without grasping.", "key_passages": "1 Samuel 8:6–9; 13:14; 15:22–23; 16:7"}, {"n": 10, "name": "2 Samuel", "testament": "Old Testament", "group": "History", "author": "Unknown; based on prophetic court records", "date": "Final form likely during the monarchy or exile", "audience": "Israel", "backdrop": "David becomes king, receives God’s covenant promise, sins grievously, and experiences painful consequences.", "purpose": "To record David’s reign and establish the promise of an everlasting Davidic kingdom.", "themes": ["Davidic covenant", "Kingship", "Sin and consequences", "Mercy", "Messianic promise"], "christ": "Jesus is the eternal Son of David whose throne will never end.", "application": "Receive mercy with repentance, and never confuse gifted leadership with moral invulnerability.", "key_passages": "2 Samuel 7:8–16; 11–12; 22:1–4"}, {"n": 11, "name": "1 Kings", "testament": "Old Testament", "group": "History", "author": "Unknown; traditionally linked with prophetic historians", "date": "Final form during the exile", "audience": "Israel and Judah, especially exiles", "backdrop": "Solomon’s glory gives way to idolatry and a divided kingdom. Prophets confront kings and false worship.", "purpose": "To explain why the kingdom divided and why covenant unfaithfulness leads to judgment.", "themes": ["Temple", "Idolatry", "Prophetic word", "Divided kingdom", "Covenant judgment"], "christ": "Jesus is wiser than Solomon and the true King whose kingdom cannot be divided by sin.", "application": "Guard worship carefully; small compromises can reshape generations.", "key_passages": "1 Kings 3:5–14; 8:22–61; 18:20–39"}, {"n": 12, "name": "2 Kings", "testament": "Old Testament", "group": "History", "author": "Unknown", "date": "Final form during the Babylonian exile", "audience": "Exiled covenant people", "backdrop": "Both kingdoms continue in rebellion. Assyria destroys Israel; Babylon destroys Jerusalem and the temple.", "purpose": "To show that exile came because God’s warnings were rejected, while leaving a small thread of hope.", "themes": ["Prophetic warning", "Exile", "Judgment", "Remnant", "Covenant faithfulness"], "christ": "Jesus bears covenant judgment and restores a people to God’s presence.", "application": "Take warnings seriously and return to God before consequences harden.", "key_passages": "2 Kings 5:1–15; 17:7–23; 22:8–13; 25:1–21"}, {"n": 13, "name": "1 Chronicles", "testament": "Old Testament", "group": "History", "author": "Traditionally associated with Ezra; exact author unknown", "date": "c. 5th–4th century BC", "audience": "The post-exilic community", "backdrop": "Returned exiles need renewed identity, worship, and hope rooted in David and the temple.", "purpose": "To retell Israel’s story with emphasis on worship, priesthood, David’s line, and covenant continuity.", "themes": ["Davidic line", "Temple worship", "Genealogy", "Faithfulness", "Restoration"], "christ": "Jesus is the promised Davidic King and center of restored worship.", "application": "Know your spiritual heritage and put worship at the center of community life.", "key_passages": "1 Chronicles 16:8–36; 17:11–14; 29:10–20"}, {"n": 14, "name": "2 Chronicles", "testament": "Old Testament", "group": "History", "author": "Traditionally associated with Ezra; exact author unknown", "date": "c. 5th–4th century BC", "audience": "The post-exilic community", "backdrop": "Judah’s kings are evaluated especially by their faithfulness to temple worship and God’s law.", "purpose": "To teach the returned community from Judah’s failures and reforms and to encourage seeking God.", "themes": ["Temple", "Reform", "Seeking God", "Judgment", "Restoration"], "christ": "Jesus is the true King and true meeting place between God and His people.", "application": "Seek the Lord wholeheartedly and learn from both revival and relapse.", "key_passages": "2 Chronicles 7:14; 20:12; 34:14–33; 36:22–23"}, {"n": 15, "name": "Ezra", "testament": "Old Testament", "group": "History", "author": "Ezra is traditionally associated with the book", "date": "c. 5th century BC", "audience": "The restored Jewish community", "backdrop": "Persian rulers permit exiles to return. The temple is rebuilt, and Ezra teaches the law.", "purpose": "To show God preserving His people and restoring worship and covenant obedience.", "themes": ["Return", "Temple rebuilding", "Scripture", "Repentance", "Providence"], "christ": "Jesus brings the greater return from exile and restores true worship.", "application": "Rebuild neglected worship and let Scripture reform community life.", "key_passages": "Ezra 1:1–4; 3:10–13; 7:10; 9:5–15"}, {"n": 16, "name": "Nehemiah", "testament": "Old Testament", "group": "History", "author": "Based largely on Nehemiah’s memoirs; final editor unknown", "date": "c. 5th century BC", "audience": "The restored Jewish community", "backdrop": "Jerusalem’s walls lie broken. Nehemiah leads rebuilding, reform, and covenant renewal under opposition.", "purpose": "To record physical and spiritual rebuilding after exile.", "themes": ["Leadership", "Prayer", "Rebuilding", "Opposition", "Covenant renewal"], "christ": "Jesus builds and guards His people as a holy community.", "application": "Pray, plan, work, confront disorder, and persevere under opposition.", "key_passages": "Nehemiah 1:4–11; 4:6–14; 8:1–12; 13:30–31"}, {"n": 17, "name": "Esther", "testament": "Old Testament", "group": "History", "author": "Unknown", "date": "c. 5th–4th century BC", "audience": "Jews living under Persian rule", "backdrop": "A plot threatens the Jewish people across Persia. God’s name is not stated, but His providence is evident throughout.", "purpose": "To explain the deliverance celebrated at Purim and display God’s hidden preservation of His people.", "themes": ["Providence", "Courage", "Reversal", "Preservation", "Identity"], "christ": "The great reversal points toward God’s ultimate deliverance of His people through Christ.", "application": "Act courageously in the position God has given you, even when His hand seems hidden.", "key_passages": "Esther 4:13–16; 7:1–6; 9:20–28"}, {"n": 18, "name": "Job", "testament": "Old Testament", "group": "Wisdom", "author": "Unknown", "date": "Setting appears patriarchal; composition date uncertain", "audience": "God’s people wrestling with suffering and wisdom", "backdrop": "A righteous sufferer loses almost everything while heavenly realities remain hidden from him.", "purpose": "To challenge simplistic explanations of suffering and call readers to trust God’s wisdom.", "themes": ["Suffering", "God’s sovereignty", "Wisdom", "Integrity", "Human limitation"], "christ": "Jesus is the truly innocent sufferer and living Redeemer who vindicates His people.", "application": "Lament honestly without accusing God, and trust His wisdom beyond your sight.", "key_passages": "Job 1:20–22; 19:25–27; 38:1–7; 42:1–6"}, {"n": 19, "name": "Psalms", "testament": "Old Testament", "group": "Poetry", "author": "David and multiple other inspired writers, including Asaph, the sons of Korah, Moses, and Solomon", "date": "Spans many centuries", "audience": "The worshiping people of God", "backdrop": "Songs and prayers arise from worship, kingship, suffering, repentance, pilgrimage, and praise.", "purpose": "To train God’s people to pray, worship, lament, remember, and hope.", "themes": ["Worship", "Lament", "Kingship", "Trust", "Messianic hope"], "christ": "Jesus fulfills the royal and suffering psalms and leads His people in perfect praise.", "application": "Bring your full emotional life under God’s truth and turn every circumstance into prayer.", "key_passages": "Psalm 1; 2; 22; 23; 51; 110; 119"}, {"n": 20, "name": "Proverbs", "testament": "Old Testament", "group": "Wisdom", "author": "Chiefly Solomon, with contributions from other wise men, Agur, and Lemuel", "date": "Collection formed over centuries", "audience": "Especially the young, but ultimately all who seek wisdom", "backdrop": "Israel’s wisdom tradition applies fear of the Lord to speech, work, money, sexuality, family, and leadership.", "purpose": "To form skillful, righteous living rooted in the fear of the Lord.", "themes": ["Wisdom", "Fear of the Lord", "Speech", "Discipline", "Work"], "christ": "Christ is the wisdom of God and the perfectly wise Son.", "application": "Choose disciplined habits, guard your words, and seek counsel before consequences teach you.", "key_passages": "Proverbs 1:7; 3:5–6; 4:23; 9:10; 31:10–31"}, {"n": 21, "name": "Ecclesiastes", "testament": "Old Testament", "group": "Wisdom", "author": "“The Teacher,” traditionally identified with Solomon", "date": "Date uncertain", "audience": "Those searching for meaning under the sun", "backdrop": "The Teacher examines pleasure, work, wisdom, wealth, and mortality in a fallen world.", "purpose": "To expose the emptiness of life treated as an end in itself and direct readers to fear God.", "themes": ["Vanity", "Mortality", "Meaning", "Wisdom", "Fear of God"], "christ": "Jesus brings eternal life and lasting meaning beyond life under the sun.", "application": "Receive ordinary gifts gratefully, but never make them your god.", "key_passages": "Ecclesiastes 1:2–11; 3:1–14; 12:13–14"}, {"n": 22, "name": "Song of Songs", "testament": "Old Testament", "group": "Poetry", "author": "Associated with Solomon", "date": "10th century BC or later collection", "audience": "God’s people reflecting on covenant marriage and love", "backdrop": "Poetic celebration of desire, beauty, exclusivity, and committed love between bride and bridegroom.", "purpose": "To honor marital love as God’s gift and call for patient, exclusive faithfulness.", "themes": ["Marriage", "Love", "Desire", "Faithfulness", "Beauty"], "christ": "Christian readers have long seen an analogy—without erasing the marital meaning—between covenant love and Christ’s love for His people.", "application": "Protect love with faithfulness, patience, and honor.", "key_passages": "Song of Songs 2:7; 4:7; 8:6–7"}, {"n": 23, "name": "Isaiah", "testament": "Old Testament", "group": "Major Prophets", "author": "Isaiah son of Amoz", "date": "c. 740–680 BC", "audience": "Judah and Jerusalem, with hope extending to the nations", "backdrop": "Assyria threatens; Judah mixes religion with rebellion. Isaiah announces judgment, remnant hope, and future glory.", "purpose": "To reveal the Holy One of Israel who judges sin and saves through His promised Servant-King.", "themes": ["Holiness", "Judgment", "Remnant", "Servant of the Lord", "New creation"], "christ": "Jesus is Immanuel, the promised King, the suffering Servant, and the light to the nations.", "application": "Trust God rather than political idols, repent sincerely, and hope in His coming kingdom.", "key_passages": "Isaiah 6; 7:14; 9:6–7; 52:13–53:12; 65:17–25"}, {"n": 24, "name": "Jeremiah", "testament": "Old Testament", "group": "Major Prophets", "author": "Jeremiah, with Baruch serving as scribe", "date": "c. 627–580 BC", "audience": "Judah before and during Jerusalem’s fall", "backdrop": "Judah rejects repeated warnings as Babylon approaches and destroys Jerusalem.", "purpose": "To call Judah to repentance, explain coming judgment, and promise a new covenant.", "themes": ["Judgment", "False religion", "Perseverance", "New covenant", "Restoration"], "christ": "Jesus establishes the promised new covenant through His blood.", "application": "Do not confuse religious activity with obedience; remain faithful even when truth is unpopular.", "key_passages": "Jeremiah 1:4–10; 7:1–15; 17:5–10; 31:31–34"}, {"n": 25, "name": "Lamentations", "testament": "Old Testament", "group": "Major Prophets", "author": "Traditionally attributed to Jeremiah", "date": "Shortly after 586 BC", "audience": "Survivors of Jerusalem’s destruction", "backdrop": "Jerusalem and the temple have fallen to Babylon.", "purpose": "To give inspired language for grief, confession, and hope after catastrophic judgment.", "themes": ["Lament", "Judgment", "Mercy", "Grief", "Hope"], "christ": "Jesus bears judgment, weeps over Jerusalem, and gives hope in the midst of ruin.", "application": "Grieve honestly, confess sin, and remember that God’s mercies are not exhausted.", "key_passages": "Lamentations 1:1–5; 3:21–33; 5:19–22"}, {"n": 26, "name": "Ezekiel", "testament": "Old Testament", "group": "Major Prophets", "author": "Ezekiel the priest-prophet", "date": "c. 593–571 BC", "audience": "Jewish exiles in Babylon", "backdrop": "Exiles struggle to understand Jerusalem’s fall and their future.", "purpose": "To defend God’s holiness and justice, call for personal responsibility, and promise cleansing, a new heart, and restored presence.", "themes": ["God’s glory", "Judgment", "New heart", "Restoration", "Temple"], "christ": "Jesus is the true Shepherd, the giver of the Spirit, and the source of living water and restored presence.", "application": "Reject excuses, receive God’s cleansing, and live as someone accountable before Him.", "key_passages": "Ezekiel 1; 18:20–32; 34:11–24; 36:22–28; 37:1–14"}, {"n": 27, "name": "Daniel", "testament": "Old Testament", "group": "Major Prophets", "author": "Daniel (traditional view)", "date": "Events in the 6th century BC", "audience": "God’s people under pagan empires", "backdrop": "Jewish exiles serve within Babylonian and Persian courts while kingdoms rise and fall.", "purpose": "To encourage faithful endurance by showing God’s sovereignty over empires and history.", "themes": ["Kingdoms", "Faithfulness in exile", "Sovereignty", "Son of Man", "Resurrection"], "christ": "Jesus identifies Himself as the Son of Man who receives everlasting dominion.", "application": "Remain undefiled and prayerful in a hostile culture because God’s kingdom will prevail.", "key_passages": "Daniel 1; 3; 6; 7:9–14; 9:24–27; 12:1–3"}, {"n": 28, "name": "Hosea", "testament": "Old Testament", "group": "Minor Prophets", "author": "Hosea", "date": "c. 755–715 BC", "audience": "The northern kingdom of Israel", "backdrop": "Israel is prosperous but spiritually adulterous and nearing Assyrian judgment.", "purpose": "To portray covenant unfaithfulness and God’s persistent, holy love.", "themes": ["Spiritual adultery", "Covenant love", "Judgment", "Restoration", "Knowing God"], "christ": "Jesus is the faithful Bridegroom and the true Son called out of Egypt.", "application": "Return to God from divided loyalties and seek to know Him, not merely perform rituals.", "key_passages": "Hosea 1–3; 6:1–6; 11:1–9; 14:1–9"}, {"n": 29, "name": "Joel", "testament": "Old Testament", "group": "Minor Prophets", "author": "Joel", "date": "Date debated", "audience": "Judah and Jerusalem", "backdrop": "A devastating locust plague becomes a picture of the coming day of the Lord.", "purpose": "To call for wholehearted repentance and promise the outpouring of God’s Spirit.", "themes": ["Day of the Lord", "Repentance", "Spirit", "Judgment", "Restoration"], "christ": "Jesus pours out the promised Spirit and will judge the nations righteously.", "application": "Respond to warning with genuine repentance, not outward display.", "key_passages": "Joel 2:12–17; 2:28–32; 3:16–21"}, {"n": 30, "name": "Amos", "testament": "Old Testament", "group": "Minor Prophets", "author": "Amos", "date": "c. 760 BC", "audience": "The northern kingdom of Israel", "backdrop": "Economic prosperity hides oppression, luxury, idolatry, and corrupt worship.", "purpose": "To announce judgment on injustice and religious hypocrisy while promising Davidic restoration.", "themes": ["Justice", "Hypocrisy", "Judgment", "Remnant", "David’s booth"], "christ": "Jesus restores David’s fallen tent and forms a people from the nations.", "application": "Refuse worship that ignores righteousness, mercy, and honest dealing.", "key_passages": "Amos 3:1–8; 5:21–24; 7:7–9; 9:11–15"}, {"n": 31, "name": "Obadiah", "testament": "Old Testament", "group": "Minor Prophets", "author": "Obadiah", "date": "Likely connected with Jerusalem’s destruction", "audience": "Judah and Edom", "backdrop": "Edom gloats over and exploits Judah’s disaster.", "purpose": "To condemn proud violence and promise God’s kingdom and justice.", "themes": ["Pride", "Brotherly violence", "Day of the Lord", "Justice", "Kingdom"], "christ": "Christ’s kingdom brings final justice and restores God’s people.", "application": "Never rejoice over another’s fall or build security on pride.", "key_passages": "Obadiah 10–17; 21"}, {"n": 32, "name": "Jonah", "testament": "Old Testament", "group": "Minor Prophets", "author": "Unknown; the book centers on Jonah son of Amittai", "date": "Jonah ministered in the 8th century BC", "audience": "Israel", "backdrop": "God sends a reluctant Israelite prophet to Nineveh, capital of a feared enemy.", "purpose": "To confront narrow mercy, expose prophetic self-righteousness, and display God’s compassion toward nations.", "themes": ["Mercy", "Mission", "Repentance", "God’s sovereignty", "Self-righteousness"], "christ": "Jesus is greater than Jonah and gives the sign of His death and resurrection.", "application": "Obey God’s mission and do not resent mercy shown to people you dislike.", "key_passages": "Jonah 1:1–17; 2:1–10; 3:5–10; 4:1–11"}, {"n": 33, "name": "Micah", "testament": "Old Testament", "group": "Minor Prophets", "author": "Micah", "date": "c. 735–700 BC", "audience": "Israel and Judah", "backdrop": "Leaders exploit the vulnerable; idolatry spreads; Assyria threatens.", "purpose": "To announce judgment, call for justice and humility, and promise a ruler from Bethlehem.", "themes": ["Justice", "Judgment", "Remnant", "Bethlehem ruler", "Mercy"], "christ": "Jesus is the ruler from Bethlehem who shepherds His people in God’s strength.", "application": "Do justice, love mercy, and walk humbly with God.", "key_passages": "Micah 5:2–5; 6:6–8; 7:18–20"}, {"n": 34, "name": "Nahum", "testament": "Old Testament", "group": "Minor Prophets", "author": "Nahum", "date": "c. 663–612 BC", "audience": "Judah", "backdrop": "Assyria’s brutal capital Nineveh still dominates the region but faces certain collapse.", "purpose": "To comfort Judah by announcing God’s judgment on violent Nineveh.", "themes": ["Justice", "God’s wrath", "Refuge", "Fall of empires", "Good news"], "christ": "Jesus is both refuge for those who trust Him and righteous Judge of evil.", "application": "Do not mistake delayed judgment for indifference; take refuge in God.", "key_passages": "Nahum 1:2–8; 2:13; 3:18–19"}, {"n": 35, "name": "Habakkuk", "testament": "Old Testament", "group": "Minor Prophets", "author": "Habakkuk", "date": "Late 7th century BC", "audience": "Judah", "backdrop": "Violence fills Judah, and God announces that Babylon will be His instrument of judgment.", "purpose": "To wrestle honestly with evil and teach the righteous to live by faith.", "themes": ["Faith", "The problem of evil", "Judgment", "Prayer", "God’s glory"], "christ": "The gospel reveals the righteousness of God received by faith, echoing Habakkuk’s central declaration.", "application": "Bring hard questions to God and remain faithful while waiting.", "key_passages": "Habakkuk 1:2–11; 2:4; 2:14; 3:17–19"}, {"n": 36, "name": "Zephaniah", "testament": "Old Testament", "group": "Minor Prophets", "author": "Zephaniah", "date": "During Josiah’s reign, c. 640–609 BC", "audience": "Judah and the nations", "backdrop": "Before reform fully takes hold, idolatry and complacency remain widespread.", "purpose": "To warn of the day of the Lord and promise a purified, rejoicing remnant.", "themes": ["Day of the Lord", "Judgment", "Remnant", "Purification", "Joy"], "christ": "Jesus saves a humble remnant and will bring final judgment and restoration.", "application": "Reject complacency and seek the Lord before the day of judgment.", "key_passages": "Zephaniah 1:14–18; 2:3; 3:14–17"}, {"n": 37, "name": "Haggai", "testament": "Old Testament", "group": "Minor Prophets", "author": "Haggai", "date": "520 BC", "audience": "Returned exiles in Judah", "backdrop": "The people have rebuilt their own houses while neglecting the temple.", "purpose": "To stir the community to rebuild God’s house and reorder its priorities.", "themes": ["Priorities", "Temple rebuilding", "Obedience", "God’s presence", "Future glory"], "christ": "Jesus is the greater temple and the One in whom God’s glory dwells.", "application": "Examine whether comfort has displaced God’s work and obey without delay.", "key_passages": "Haggai 1:2–11; 2:6–9; 2:20–23"}, {"n": 38, "name": "Zechariah", "testament": "Old Testament", "group": "Minor Prophets", "author": "Zechariah", "date": "c. 520–518 BC and later", "audience": "Returned exiles", "backdrop": "A discouraged post-exilic community needs hope while rebuilding.", "purpose": "To call for repentance and encourage rebuilding through visions of cleansing, the coming King, and final restoration.", "themes": ["Cleansing", "Messianic King", "Temple", "Spirit", "Final restoration"], "christ": "Jesus is the humble King, pierced Shepherd, Branch, and coming Lord.", "application": "Do not despise small beginnings; serve by God’s Spirit while waiting for the King.", "key_passages": "Zechariah 3; 4:6–10; 9:9; 12:10; 14:9"}, {"n": 39, "name": "Malachi", "testament": "Old Testament", "group": "Minor Prophets", "author": "Malachi", "date": "c. 5th century BC", "audience": "Post-exilic Judah", "backdrop": "Worship has become careless; priests and people dishonor covenant obligations.", "purpose": "To rebuke spiritual apathy and prepare for the messenger who will precede the Lord.", "themes": ["Covenant faithfulness", "True worship", "Marriage", "Justice", "Coming messenger"], "christ": "John the Baptist prepares the way, and Jesus is the Lord who comes to His temple.", "application": "Give God honor rather than leftovers and remain faithful in worship and covenant relationships.", "key_passages": "Malachi 1:6–14; 3:1–4; 3:8–12; 4:1–6"}, {"n": 40, "name": "Matthew", "testament": "New Testament", "group": "Gospels", "author": "Matthew, the former tax collector and apostle (traditional and early church attribution)", "date": "c. AD 60–80", "audience": "A readership deeply familiar with Jewish Scripture, while addressing the church’s worldwide mission", "backdrop": "Jesus’ life and ministry are presented as the fulfillment of Israel’s Scriptures and hopes.", "purpose": "To proclaim Jesus as Messiah, Son of David, new Moses, and King whose disciples make disciples of all nations.", "themes": ["Kingdom of heaven", "Fulfillment", "Discipleship", "Messiah", "Mission"], "christ": "Jesus is the promised King, Immanuel, and risen Lord with all authority.", "application": "Follow Jesus as King, obey His teaching, and make disciples.", "key_passages": "Matthew 5–7; 16:13–20; 28:18–20"}, {"n": 41, "name": "Mark", "testament": "New Testament", "group": "Gospels", "author": "John Mark, drawing strongly on Peter’s eyewitness preaching", "date": "c. AD 55–70", "audience": "Likely Gentile Christians, possibly in or connected with Rome", "backdrop": "Believers face pressure and need a clear picture of Jesus’ authority and suffering mission.", "purpose": "To present Jesus as the powerful Son of God and suffering Servant who calls costly discipleship.", "themes": ["Authority", "Suffering", "Servanthood", "Discipleship", "Cross"], "christ": "Jesus gives His life as a ransom for many and rises victorious.", "application": "Follow Jesus through service, sacrifice, and trust rather than seeking status.", "key_passages": "Mark 1:14–15; 8:27–38; 10:45; 15–16"}, {"n": 42, "name": "Luke", "testament": "New Testament", "group": "Gospels", "author": "Luke, physician and companion of Paul", "date": "c. AD 60–80", "audience": "Theophilus and a broader Gentile readership", "backdrop": "Luke carefully investigates eyewitness testimony and places Jesus within real history.", "purpose": "To provide an orderly, reliable account showing salvation reaching outsiders, the poor, women, sinners, and nations.", "themes": ["Salvation", "Holy Spirit", "Prayer", "Compassion", "Joy"], "christ": "Jesus is the Son of Man who seeks and saves the lost.", "application": "Receive Christ’s mercy, care for overlooked people, and live in joyful witness.", "key_passages": "Luke 1:1–4; 4:16–21; 15; 19:10; 24:13–49"}, {"n": 43, "name": "John", "testament": "New Testament", "group": "Gospels", "author": "John the apostle (traditional and early church attribution)", "date": "c. AD 80–95", "audience": "The church and those being called to faith", "backdrop": "John selects signs and extended teachings to reveal Jesus’ identity.", "purpose": "That readers may believe Jesus is the Christ, the Son of God, and have life in His name.", "themes": ["Belief", "Life", "Signs", "Glory", "Love"], "christ": "Jesus is the eternal Word made flesh, the I AM, the Lamb, and the giver of eternal life.", "application": "Believe, abide in Christ, love His people, and bear witness to the truth.", "key_passages": "John 1:1–18; 3:16–21; 10:1–18; 14–17; 20:30–31"}, {"n": 44, "name": "Acts", "testament": "New Testament", "group": "History", "author": "Luke", "date": "c. AD 62–80", "audience": "Theophilus and the wider church", "backdrop": "After the resurrection and ascension, the Spirit empowers witness from Jerusalem toward Rome.", "purpose": "To trace the gospel’s expansion and the formation of a multiethnic church under Christ’s rule.", "themes": ["Holy Spirit", "Mission", "Church", "Witness", "Providence"], "christ": "The risen Jesus continues His work through the Spirit-filled church.", "application": "Depend on the Spirit, proclaim Christ boldly, and welcome all whom God saves.", "key_passages": "Acts 1:8; 2:1–47; 9:1–22; 15; 17:16–34; 28:28–31"}, {"n": 45, "name": "Romans", "testament": "New Testament", "group": "Pauline Letters", "author": "Paul", "date": "c. AD 57", "audience": "Christians in Rome, both Jewish and Gentile", "backdrop": "Tensions between Jewish and Gentile believers create a need for a unified understanding of the gospel.", "purpose": "To explain God’s righteousness in the gospel and form a united, transformed church.", "themes": ["Justification", "Sin", "Grace", "Union with Christ", "Israel and the nations"], "christ": "Jesus is the righteous substitute, risen Lord, and goal of the law for everyone who believes.", "application": "Stand in grace, present your body to God, reject pride, and welcome fellow believers.", "key_passages": "Romans 1:16–17; 3:21–26; 5:1–11; 8; 12:1–2"}, {"n": 46, "name": "1 Corinthians", "testament": "New Testament", "group": "Pauline Letters", "author": "Paul", "date": "c. AD 53–55", "audience": "The church in Corinth", "backdrop": "A gifted but divided church is shaped by pride, sexual immorality, lawsuits, disorderly worship, and confusion about resurrection.", "purpose": "To correct disorder and apply the gospel to church life.", "themes": ["Unity", "Holiness", "Love", "Worship", "Resurrection"], "christ": "Christ crucified overturns worldly pride and Christ risen guarantees resurrection.", "application": "Pursue holiness, use gifts to build others, and let love govern freedom.", "key_passages": "1 Corinthians 1:18–31; 6:12–20; 11:23–26; 13; 15"}, {"n": 47, "name": "2 Corinthians", "testament": "New Testament", "group": "Pauline Letters", "author": "Paul", "date": "c. AD 55–56", "audience": "The church in Corinth", "backdrop": "Paul defends his ministry amid criticism and calls the church to reconciliation and generosity.", "purpose": "To display the pattern of true ministry: weakness upheld by God’s power.", "themes": ["Weakness and power", "Reconciliation", "Generosity", "Suffering", "Apostolic ministry"], "christ": "God reconciles sinners through Christ, and Christ’s strength is displayed in weakness.", "application": "Boast in God’s grace, endure hardship faithfully, and give generously.", "key_passages": "2 Corinthians 4:7–18; 5:14–21; 8–9; 12:7–10"}, {"n": 48, "name": "Galatians", "testament": "New Testament", "group": "Pauline Letters", "author": "Paul", "date": "c. AD 48–55", "audience": "Churches in Galatia", "backdrop": "Teachers pressure Gentile believers to adopt circumcision and law observance as necessary for full standing with God.", "purpose": "To defend justification by faith and freedom in Christ.", "themes": ["Justification by faith", "Freedom", "Promise", "Spirit", "New creation"], "christ": "Christ redeems from the curse of the law and forms one family by faith.", "application": "Reject every attempt to add human merit to the gospel; walk by the Spirit.", "key_passages": "Galatians 2:15–21; 3:6–29; 5:1; 5:16–26; 6:14–15"}, {"n": 49, "name": "Ephesians", "testament": "New Testament", "group": "Pauline Letters", "author": "Paul", "date": "c. AD 60–62", "audience": "Churches in and around Ephesus", "backdrop": "Believers need to understand their identity and unity in Christ within a spiritually hostile world.", "purpose": "To reveal God’s plan to unite all things in Christ and form one holy people.", "themes": ["Union with Christ", "Church", "Grace", "Unity", "Spiritual warfare"], "christ": "All spiritual blessing, reconciliation, growth, and victory are found in Christ.", "application": "Walk worthy of your calling, protect unity, order the household faithfully, and put on God’s armor.", "key_passages": "Ephesians 1:3–14; 2:1–22; 4:1–16; 5:21–33; 6:10–20"}, {"n": 50, "name": "Philippians", "testament": "New Testament", "group": "Pauline Letters", "author": "Paul", "date": "c. AD 60–62", "audience": "The church in Philippi", "backdrop": "Paul writes from imprisonment to a loyal church facing pressure and internal tension.", "purpose": "To encourage gospel partnership, humility, perseverance, and joy.", "themes": ["Joy", "Humility", "Gospel partnership", "Suffering", "Contentment"], "christ": "Jesus humbled Himself to death and was exalted as Lord.", "application": "Count Christ as supreme gain, serve humbly, and rejoice despite circumstances.", "key_passages": "Philippians 1:21; 2:5–11; 3:7–14; 4:4–13"}, {"n": 51, "name": "Colossians", "testament": "New Testament", "group": "Pauline Letters", "author": "Paul", "date": "c. AD 60–62", "audience": "The church in Colossae", "backdrop": "Believers face teaching that diminishes Christ through human philosophy, ascetic practices, and spiritual intermediaries.", "purpose": "To proclaim Christ’s absolute supremacy and sufficiency.", "themes": ["Supremacy of Christ", "New life", "Fullness", "Holiness", "Household order"], "christ": "Jesus is Creator, Head of the church, reconciler, and the One in whom God’s fullness dwells.", "application": "Do not supplement Christ with spiritual substitutes; set your mind above and put sin to death.", "key_passages": "Colossians 1:15–23; 2:6–15; 3:1–17"}, {"n": 52, "name": "1 Thessalonians", "testament": "New Testament", "group": "Pauline Letters", "author": "Paul", "date": "c. AD 50–51", "audience": "The church in Thessalonica", "backdrop": "A young church faces persecution and questions about believers who died before Christ’s return.", "purpose": "To strengthen holiness, endurance, love, and hope in Christ’s coming.", "themes": ["Second coming", "Holiness", "Encouragement", "Work", "Hope"], "christ": "Jesus rescues from coming wrath and will gather His people at His return.", "application": "Live watchfully, work faithfully, encourage the grieving, and pursue holiness.", "key_passages": "1 Thessalonians 1:2–10; 4:1–12; 4:13–18; 5:1–24"}, {"n": 53, "name": "2 Thessalonians", "testament": "New Testament", "group": "Pauline Letters", "author": "Paul", "date": "c. AD 51–52", "audience": "The church in Thessalonica", "backdrop": "Confusion spreads concerning the day of the Lord, and some stop working responsibly.", "purpose": "To correct end-times confusion and encourage steadfast obedience.", "themes": ["Day of the Lord", "Perseverance", "Lawlessness", "Judgment", "Work"], "christ": "Jesus will be revealed in glory, defeat lawlessness, and give rest to His people.", "application": "Do not be shaken by sensational claims; stand firm and continue doing good.", "key_passages": "2 Thessalonians 1:5–12; 2:1–17; 3:6–13"}, {"n": 54, "name": "1 Timothy", "testament": "New Testament", "group": "Pastoral Letters", "author": "Paul", "date": "c. AD 62–65", "audience": "Timothy and the church in Ephesus", "backdrop": "False teaching and disorder threaten the church’s witness.", "purpose": "To instruct Timothy on doctrine, worship, leadership, care, and godliness in God’s household.", "themes": ["Sound doctrine", "Church order", "Leadership", "Godliness", "Stewardship"], "christ": "Jesus is the one mediator who came to save sinners.", "application": "Guard doctrine, choose leaders carefully, and let godliness shape practical church life.", "key_passages": "1 Timothy 1:12–17; 2:1–6; 3:1–16; 4:6–16; 6:6–16"}, {"n": 55, "name": "2 Timothy", "testament": "New Testament", "group": "Pastoral Letters", "author": "Paul", "date": "c. AD 64–67", "audience": "Timothy", "backdrop": "Paul faces likely execution and charges Timothy to continue the ministry.", "purpose": "To call for courage, endurance, faithful teaching, and confidence in Scripture.", "themes": ["Endurance", "Scripture", "Faithful ministry", "Suffering", "Legacy"], "christ": "Jesus has abolished death and will preserve those who belong to Him.", "application": "Preach the Word, endure hardship, and pass truth to faithful people.", "key_passages": "2 Timothy 1:6–14; 2:1–7; 3:14–17; 4:1–8"}, {"n": 56, "name": "Titus", "testament": "New Testament", "group": "Pastoral Letters", "author": "Paul", "date": "c. AD 62–65", "audience": "Titus and churches in Crete", "backdrop": "Young churches need qualified elders and lives that commend sound doctrine.", "purpose": "To establish orderly churches marked by grace-produced good works.", "themes": ["Church leadership", "Sound doctrine", "Good works", "Grace", "Self-control"], "christ": "God’s grace appears in Christ, saving and training His people.", "application": "Make doctrine visible through self-control, integrity, and useful service.", "key_passages": "Titus 1:5–9; 2:1–15; 3:3–8"}, {"n": 57, "name": "Philemon", "testament": "New Testament", "group": "Pauline Letters", "author": "Paul", "date": "c. AD 60–62", "audience": "Philemon, his household, and the church meeting there", "backdrop": "Onesimus, once separated from Philemon, has become a Christian and returns with Paul’s appeal.", "purpose": "To demonstrate gospel reconciliation and brotherhood within a socially unequal world.", "themes": ["Reconciliation", "Forgiveness", "Brotherhood", "Intercession", "Love"], "christ": "Paul’s willingness to bear another’s debt reflects Christ’s greater substitution.", "application": "Receive repentant believers as family and let the gospel reshape power relationships.", "key_passages": "Philemon 8–21"}, {"n": 58, "name": "Hebrews", "testament": "New Testament", "group": "General Letters", "author": "Unknown", "date": "c. AD 60–90", "audience": "Christians tempted to draw back under pressure, likely with strong Jewish background", "backdrop": "Suffering and weariness tempt believers to abandon public allegiance to Christ.", "purpose": "To prove Christ’s supremacy and call believers to endure in faith.", "themes": ["Supremacy of Christ", "Priesthood", "Covenant", "Sacrifice", "Perseverance"], "christ": "Jesus is the final revelation, eternal High Priest, perfect sacrifice, and mediator of the better covenant.", "application": "Draw near, hold fast, gather faithfully, and run with endurance.", "key_passages": "Hebrews 1:1–4; 4:14–16; 7:23–28; 10:19–39; 11; 12:1–3"}, {"n": 59, "name": "James", "testament": "New Testament", "group": "General Letters", "author": "James, the brother of Jesus", "date": "c. AD 40–60", "audience": "Jewish Christians scattered among the nations", "backdrop": "Believers face trials, poverty, favoritism, conflict, and undisciplined speech.", "purpose": "To show that living faith produces practical obedience.", "themes": ["Trials", "Wisdom", "Works", "Speech", "Impartiality"], "christ": "Jesus is the glorious Lord whose teaching shapes whole-life obedience.", "application": "Ask for wisdom, control your tongue, care for the vulnerable, and prove faith by action.", "key_passages": "James 1:2–8; 1:19–27; 2:14–26; 3:1–12; 4:13–17"}, {"n": 60, "name": "1 Peter", "testament": "New Testament", "group": "General Letters", "author": "Peter", "date": "c. AD 62–64", "audience": "Christians scattered across Asia Minor", "backdrop": "Believers live as social outsiders and face slander and suffering.", "purpose": "To strengthen holy hope and faithful witness in suffering.", "themes": ["Living hope", "Holiness", "Suffering", "Exile", "Witness"], "christ": "Jesus is the suffering and risen Shepherd whose wounds bring healing.", "application": "Do good under pressure, submit where obedience to God permits, and entrust yourself to the faithful Judge.", "key_passages": "1 Peter 1:3–9; 1:13–21; 2:9–12; 2:21–25; 5:6–11"}, {"n": 61, "name": "2 Peter", "testament": "New Testament", "group": "General Letters", "author": "Peter", "date": "c. AD 64–68", "audience": "Christians threatened by false teachers", "backdrop": "Mockers deny judgment and exploit believers with sensual teaching.", "purpose": "To call for growth in holiness and confidence in Christ’s return.", "themes": ["Knowledge", "False teaching", "Judgment", "Second coming", "Growth"], "christ": "Jesus will return in glory, and His promises are sure.", "application": "Test teaching by apostolic truth and grow deliberately in godliness.", "key_passages": "2 Peter 1:3–11; 1:16–21; 2; 3:8–14"}, {"n": 62, "name": "1 John", "testament": "New Testament", "group": "General Letters", "author": "John the apostle", "date": "c. AD 85–95", "audience": "Churches troubled by secessionists and false claims", "backdrop": "Some deny essential truths about Jesus while claiming superior spirituality.", "purpose": "To give assurance through right belief, obedience, and love.", "themes": ["Assurance", "Truth", "Love", "Obedience", "Incarnation"], "christ": "Jesus is the incarnate Son, atoning sacrifice, and giver of eternal life.", "application": "Test claims about Christ, walk in the light, confess sin, and love fellow believers.", "key_passages": "1 John 1:5–2:2; 3:1–3; 4:7–21; 5:11–13"}, {"n": 63, "name": "2 John", "testament": "New Testament", "group": "General Letters", "author": "John the apostle", "date": "c. AD 85–95", "audience": "“The elect lady and her children,” likely a local church and its members", "backdrop": "Traveling teachers create pressure to offer hospitality without doctrinal discernment.", "purpose": "To unite truth and love while warning against supporting deceivers.", "themes": ["Truth", "Love", "Discernment", "Hospitality", "Faithfulness"], "christ": "Faithfulness requires confessing Jesus Christ come in the flesh.", "application": "Love biblically, and never let kindness become partnership with false teaching.", "key_passages": "2 John 4–11"}, {"n": 64, "name": "3 John", "testament": "New Testament", "group": "General Letters", "author": "John the apostle", "date": "c. AD 85–95", "audience": "Gaius", "backdrop": "Gaius supports faithful workers, while Diotrephes abuses authority and rejects apostolic correction.", "purpose": "To commend hospitality and expose prideful church leadership.", "themes": ["Hospitality", "Truth", "Leadership", "Imitation", "Mission support"], "christ": "Faithful service supports the mission of Christ and reflects His truth.", "application": "Support trustworthy workers and refuse controlling, self-exalting leadership.", "key_passages": "3 John 5–12"}, {"n": 65, "name": "Jude", "testament": "New Testament", "group": "General Letters", "author": "Jude, brother of James and brother of Jesus", "date": "c. AD 60–90", "audience": "Christians threatened by corrupt teachers", "backdrop": "Immoral teachers distort grace and infiltrate the church.", "purpose": "To urge believers to contend for the faith once delivered to the saints.", "themes": ["Contending for faith", "False teachers", "Judgment", "Mercy", "Perseverance"], "christ": "Jesus preserves His people and will present them blameless with joy.", "application": "Know the faith, resist corruption, show discerning mercy, and keep yourself in God’s love.", "key_passages": "Jude 3–4; 17–25"}, {"n": 66, "name": "Revelation", "testament": "New Testament", "group": "Apocalyptic / Prophecy", "author": "John", "date": "c. AD 90–96", "audience": "Seven churches in Asia Minor and the wider church", "backdrop": "Churches face persecution, compromise, false teaching, spiritual lethargy, and imperial pressure.", "purpose": "To unveil Jesus Christ as reigning Lord, strengthen faithful witness, and promise final judgment and new creation.", "themes": ["Worship", "Lamb and throne", "Judgment", "Perseverance", "New creation"], "christ": "Jesus is the slain and risen Lamb, conquering King, Judge, Bridegroom, and coming Lord.", "application": "Worship God alone, resist compromise, endure faithfully, and live ready for Christ’s return.", "key_passages": "Revelation 1:9–20; 4–5; 12; 19:11–21; 20; 21–22"}];
+const GLOSSARY = [{"term": "Atonement", "category": "Salvation", "definition": "God’s provision for dealing with sin and restoring fellowship. In the New Testament, Christ’s once-for-all sacrifice fulfills and surpasses the Old Testament sacrificial system."}, {"term": "Apocalypse", "category": "Genre", "definition": "Revelatory writing that uses vivid symbols, heavenly scenes, and cosmic conflict to unveil God’s perspective on history and final victory."}, {"term": "Apostle", "category": "People", "definition": "One who is sent with authority. In a foundational sense, the New Testament apostles were commissioned witnesses of the risen Christ."}, {"term": "Canon", "category": "Bible", "definition": "The recognized collection of inspired books received by God’s people as Holy Scripture."}, {"term": "Covenant", "category": "Bible", "definition": "A solemn, binding relationship established by God, often involving promises, obligations, signs, and a representative head."}, {"term": "Disciple", "category": "People", "definition": "A learner and follower. A disciple of Jesus trusts Him, obeys His teaching, and follows Him publicly."}, {"term": "Exegesis", "category": "Study", "definition": "Drawing the intended meaning out of a passage by studying its words, grammar, context, genre, and place in Scripture."}, {"term": "Eisegesis", "category": "Study", "definition": "Reading one’s own ideas into a passage instead of receiving the author’s intended meaning."}, {"term": "Eschatology", "category": "Doctrine", "definition": "The study of last things: Christ’s return, resurrection, judgment, the kingdom, and the new creation."}, {"term": "Exile", "category": "History", "definition": "Forced removal from the land. Assyria exiled the northern kingdom; Babylon exiled Judah and destroyed Jerusalem."}, {"term": "Gentile", "category": "People", "definition": "A person from the nations outside Israel. The gospel openly gathers believing Jews and Gentiles into one people in Christ."}, {"term": "Gospel", "category": "Salvation", "definition": "The good news that Jesus Christ died for sins, was buried, rose bodily, reigns as Lord, and saves all who repent and believe."}, {"term": "Grace", "category": "Salvation", "definition": "God’s undeserved favor and saving action toward sinners."}, {"term": "Hermeneutics", "category": "Study", "definition": "The principles used to interpret Scripture faithfully."}, {"term": "Inspiration", "category": "Bible", "definition": "The work of God by which the biblical writers wrote the words He intended, so Scripture is God-breathed and true."}, {"term": "Justification", "category": "Salvation", "definition": "God’s legal declaration that a believer is righteous through faith in Christ, based on Christ’s righteousness rather than personal merit."}, {"term": "Kingdom of God", "category": "Doctrine", "definition": "God’s saving reign, inaugurated in Christ, advancing through the gospel, and awaiting final visible completion."}, {"term": "Law", "category": "Bible", "definition": "Depending on context, the commands of God, the Mosaic covenant, or the first five books of Scripture."}, {"term": "Messiah / Christ", "category": "Christ", "definition": "“Anointed One.” Jesus is the promised King, Priest, and Savior. “Christ” is the Greek equivalent of “Messiah.”"}, {"term": "New Covenant", "category": "Bible", "definition": "The covenant promised by the prophets and established through Jesus’ blood, bringing forgiveness, a changed heart, and the Spirit."}, {"term": "Parable", "category": "Genre", "definition": "A comparison or story used to reveal truth, confront hearts, and call hearers to respond."}, {"term": "Pentateuch", "category": "Bible", "definition": "The first five books of the Bible: Genesis, Exodus, Leviticus, Numbers, and Deuteronomy."}, {"term": "Prophecy", "category": "Genre", "definition": "God’s message spoken through a prophet. It may confront sin, reveal God’s will, announce judgment, offer hope, or foretell future events."}, {"term": "Providence", "category": "Doctrine", "definition": "God’s wise and purposeful governing of creation, history, nations, and individual lives."}, {"term": "Redemption", "category": "Salvation", "definition": "Deliverance by payment or rescue. Scripture’s central redemption is Christ freeing sinners through His blood."}, {"term": "Repentance", "category": "Salvation", "definition": "A Spirit-enabled turning of mind, heart, and direction away from sin and toward God."}, {"term": "Resurrection", "category": "Doctrine", "definition": "Bodily rising from death. Jesus rose bodily, and His people will be raised when He returns."}, {"term": "Revelation", "category": "Bible", "definition": "God making Himself and His truth known. Scripture is special revelation; creation displays general revelation."}, {"term": "Righteousness", "category": "Doctrine", "definition": "Moral rightness according to God’s standard. Believers are counted righteous in Christ and called to live righteously."}, {"term": "Sanctification", "category": "Salvation", "definition": "God’s continuing work of making believers holy in conduct and character."}, {"term": "Septuagint (LXX)", "category": "Bible", "definition": "An ancient Greek translation of the Old Testament widely used in the centuries around the time of Christ."}, {"term": "Sin", "category": "Doctrine", "definition": "Lawlessness, rebellion, unbelief, and failure to conform to God’s holy character and commands."}, {"term": "Sovereignty", "category": "Doctrine", "definition": "God’s supreme authority and rule over all creation."}, {"term": "Tabernacle", "category": "History", "definition": "The portable sanctuary where God’s presence dwelt among Israel before the temple was built."}, {"term": "Temple", "category": "History", "definition": "The central sanctuary in Jerusalem. It pointed to God dwelling with His people and finds fulfillment in Christ and His people."}, {"term": "Theophany", "category": "Bible", "definition": "A visible manifestation of God in biblical history, such as the burning bush or glory cloud."}, {"term": "Torah", "category": "Bible", "definition": "Hebrew for instruction or law; often used for the first five books of Moses."}, {"term": "Type / Typology", "category": "Study", "definition": "A God-designed pattern in earlier Scripture—person, event, institution, or sacrifice—that anticipates a greater fulfillment, especially in Christ."}, {"term": "Wisdom", "category": "Doctrine", "definition": "Skill in living according to God’s truth, beginning with the fear of the Lord."}, {"term": "Worldview", "category": "Study", "definition": "The basic framework through which a person understands God, humanity, truth, morality, and reality."}];
+const PEOPLE = [{"name": "Adam", "birth": 0, "death": 930, "life": 930, "phase": "Before the Flood", "note": "Created by God; father of Cain, Abel, Seth, and other sons and daughters."}, {"name": "Seth", "birth": 130, "death": 1042, "life": 912, "phase": "Before the Flood", "note": "The appointed line after Abel’s death."}, {"name": "Enosh", "birth": 235, "death": 1140, "life": 905, "phase": "Before the Flood", "note": "In his days people began to call upon the name of the LORD."}, {"name": "Kenan", "birth": 325, "death": 1235, "life": 910, "phase": "Before the Flood", "note": ""}, {"name": "Mahalalel", "birth": 395, "death": 1290, "life": 895, "phase": "Before the Flood", "note": ""}, {"name": "Jared", "birth": 460, "death": 1422, "life": 962, "phase": "Before the Flood", "note": "Father of Enoch."}, {"name": "Enoch", "birth": 622, "death": 987, "life": 365, "phase": "Before the Flood", "note": "Walked with God; God took him."}, {"name": "Methuselah", "birth": 687, "death": 1656, "life": 969, "phase": "Before the Flood", "note": "His death year equals the Flood year in the Masoretic chronology."}, {"name": "Lamech", "birth": 874, "death": 1651, "life": 777, "phase": "Before the Flood", "note": "Father of Noah."}, {"name": "Noah", "birth": 1056, "death": 2006, "life": 950, "phase": "Flood generation", "note": "Six hundred years old when the Flood came."}, {"name": "Shem", "birth": 1558, "death": 2158, "life": 600, "phase": "After the Flood", "note": "Son of Noah; ancestor of Abraham."}, {"name": "Arphaxad", "birth": 1658, "death": 2096, "life": 438, "phase": "After the Flood", "note": "Born two years after the Flood."}, {"name": "Shelah", "birth": 1693, "death": 2126, "life": 433, "phase": "After the Flood", "note": ""}, {"name": "Eber", "birth": 1723, "death": 2187, "life": 464, "phase": "After the Flood", "note": "Ancestor associated with the Hebrew line."}, {"name": "Peleg", "birth": 1757, "death": 1996, "life": 239, "phase": "After the Flood", "note": "Genesis says the earth was divided in his days; the exact relationship to Babel’s date is debated."}, {"name": "Reu", "birth": 1787, "death": 2026, "life": 239, "phase": "After the Flood", "note": ""}, {"name": "Serug", "birth": 1819, "death": 2049, "life": 230, "phase": "After the Flood", "note": ""}, {"name": "Nahor", "birth": 1849, "death": 1997, "life": 148, "phase": "After the Flood", "note": ""}, {"name": "Terah", "birth": 1878, "death": 2083, "life": 205, "phase": "Patriarchs", "note": "Father of Abram, Nahor, and Haran."}, {"name": "Abraham", "birth": 1948, "death": 2123, "life": 175, "phase": "Patriarchs", "note": "Called by God at age 75 (about AM 2023 in this chronology)."}, {"name": "Isaac", "birth": 2048, "death": 2228, "life": 180, "phase": "Patriarchs", "note": "Son of promise."}, {"name": "Jacob", "birth": 2108, "death": 2255, "life": 147, "phase": "Patriarchs", "note": "Renamed Israel."}, {"name": "Joseph", "birth": 2199, "death": 2309, "life": 110, "phase": "Patriarchs", "note": "Preserved the family in Egypt."}];
+const ERAS = [{"title": "Creation and Early Humanity", "date": "Genesis 1–5", "text": "God creates the heavens and the earth, humanity falls into sin, and the line from Adam through Seth is traced."}, {"title": "Flood and New Beginning", "date": "Genesis 6–9", "text": "God judges the violent world, preserves Noah’s household, and establishes His covenant sign of the rainbow."}, {"title": "Nations and Babel", "date": "Genesis 10–11", "text": "Humanity spreads into nations; Babel displays proud rebellion and God’s judgment through divided languages."}, {"title": "Patriarchs", "date": "Genesis 12–50", "text": "God calls Abraham and carries His covenant promise through Isaac, Jacob, and Joseph."}, {"title": "Exodus and Sinai", "date": "Exodus–Deuteronomy", "text": "God redeems Israel from Egypt, gives His law, establishes the tabernacle, and prepares the nation for the land."}, {"title": "Conquest and Judges", "date": "Joshua–Ruth", "text": "Israel enters Canaan, then cycles through compromise, oppression, deliverance, and decline."}, {"title": "United Kingdom", "date": "c. 1050–930 BC", "text": "Saul, David, and Solomon rule. God gives the Davidic covenant and the first temple is built."}, {"title": "Divided Kingdom", "date": "c. 930–722 BC", "text": "Israel divides into northern Israel and southern Judah. Prophets confront idolatry and injustice."}, {"title": "Judah Alone and Exile", "date": "722–586 BC", "text": "Assyria destroys the northern kingdom. Babylon later destroys Jerusalem and carries Judah into exile."}, {"title": "Return and Restoration", "date": "538–c. 400 BC", "text": "Under Persian rule, exiles return, rebuild the temple and walls, and renew covenant life."}, {"title": "Intertestamental Era", "date": "c. 400–4 BC", "text": "Persian, Greek, and later Roman power shape the world into which Jesus is born."}, {"title": "Life, Death, and Resurrection of Jesus", "date": "c. 4 BC–AD 30/33", "text": "The eternal Son becomes flesh, announces the kingdom, dies for sins, rises bodily, and commissions His disciples."}, {"title": "Early Church and Apostolic Mission", "date": "AD 30–100", "text": "The Spirit is poured out, the gospel spreads among Jews and Gentiles, and the New Testament writings are given."}, {"title": "Christ’s Return and New Creation", "date": "Future fulfillment", "text": "Jesus returns visibly, raises the dead, judges, defeats evil, and brings the new heavens and new earth."}];
+const EMPIRES = [{"name": "Egypt", "period": "Especially patriarchal and Exodus eras", "role": "Place of refuge, enslavement, deliverance, and repeated political temptation."}, {"name": "Assyria", "period": "9th–7th centuries BC", "role": "Conquered the northern kingdom of Israel in 722 BC and threatened Judah."}, {"name": "Babylon", "period": "7th–6th centuries BC", "role": "Destroyed Jerusalem and the first temple in 586 BC and exiled Judah."}, {"name": "Persia", "period": "539–331 BC", "role": "Allowed Jewish exiles to return and rebuild under rulers such as Cyrus and Darius."}, {"name": "Greece", "period": "331–63 BC in the eastern Mediterranean", "role": "Spread Greek language and culture; later conflicts shaped Jewish history before Rome."}, {"name": "Rome", "period": "From 63 BC in Judea", "role": "Political world of Jesus and the apostles; Roman roads and common Greek aided gospel travel."}];
+
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+const esc = s => String(s ?? "").replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+
+const store = {
+  get(k){ try{return window.localStorage.getItem(k)}catch(e){return null} },
+  set(k,v){ try{window.localStorage.setItem(k,v)}catch(e){} },
+  remove(k){ try{window.localStorage.removeItem(k)}catch(e){} }
+};
+const readState = JSON.parse(store.get("bibleNotebookRead") || "{}");
+const bookNotes = JSON.parse(store.get("bibleNotebookBookNotes") || "{}");
+
+const groupFilter = $("#groupFilter");
+[...new Set(BOOKS.map(b=>b.group))].forEach(g=>{
+  const o=document.createElement("option");o.value=g;o.textContent=g;groupFilter.appendChild(o);
+});
+
+function updateProgress(){
+  const n=BOOKS.filter(b=>readState[b.name]).length;
+  $("#progressText").textContent=`${n} of 66 marked read`;
+  $("#progressBar").style.width=`${(n/66)*100}%`;
+}
+function renderBooks(){
+  const q=$("#bookSearch").value.trim().toLowerCase();
+  const t=$("#testamentFilter").value;
+  const g=$("#groupFilter").value;
+  const filtered=BOOKS.filter(b=>{
+    const hay=[b.name,b.author,b.audience,b.backdrop,b.purpose,b.christ,b.application,b.group,...b.themes].join(" ").toLowerCase();
+    return (!q||hay.includes(q))&&(t==="All"||b.testament===t)&&(g==="All"||b.group===g);
+  });
+  $("#bookGrid").innerHTML=filtered.map(b=>`
+    <article class="book-card">
+      <div class="meta">${b.n}. ${esc(b.testament)} · ${esc(b.group)}</div>
+      <h3>${esc(b.name)}</h3>
+      <div class="pills">${b.themes.slice(0,3).map(x=>`<span class="pill">${esc(x)}</span>`).join("")}</div>
+      <p>${esc(b.purpose)}</p>
+      <footer>
+        <label class="read-label"><input type="checkbox" data-read="${esc(b.name)}" ${readState[b.name]?"checked":""}> Read</label>
+        <button class="btn ghost open-book" data-book="${esc(b.name)}">Open guide</button>
+      </footer>
+    </article>`).join("") || `<p>No books match your search.</p>`;
+  $$("[data-read]").forEach(cb=>cb.addEventListener("change",e=>{
+    readState[e.target.dataset.read]=e.target.checked;
+    store.set("bibleNotebookRead",JSON.stringify(readState));updateProgress();
+  }));
+  $$(".open-book").forEach(btn=>btn.addEventListener("click",()=>openBook(btn.dataset.book)));
+}
+function openBook(name){
+  const b=BOOKS.find(x=>x.name===name);
+  $("#modalTitle").textContent=`${b.n}. ${b.name}`;
+  $("#modalBody").innerHTML=`
+    <div class="pills"><span class="pill">${esc(b.testament)}</span><span class="pill">${esc(b.group)}</span>${b.themes.map(x=>`<span class="pill">${esc(x)}</span>`).join("")}</div>
+    <div class="fact-grid" style="margin-top:1rem">
+      <div class="fact"><strong>Author</strong>${esc(b.author)}</div>
+      <div class="fact"><strong>Approximate date</strong>${esc(b.date)}</div>
+      <div class="fact"><strong>Original audience</strong>${esc(b.audience)}</div>
+      <div class="fact"><strong>Key passages</strong>${esc(b.key_passages)}</div>
+    </div>
+    <div class="card" style="box-shadow:none;margin-top:1rem"><h3>Historical backdrop</h3><p>${esc(b.backdrop)}</p></div>
+    <div class="card" style="box-shadow:none;margin-top:1rem"><h3>Why it was written</h3><p>${esc(b.purpose)}</p></div>
+    <div class="card" style="box-shadow:none;margin-top:1rem"><h3>How it points to Christ</h3><p>${esc(b.christ)}</p></div>
+    <div class="card" style="box-shadow:none;margin-top:1rem"><h3>Practical response</h3><p>${esc(b.application)}</p></div>
+    <div class="callout"><strong>Read while asking:</strong> What does this book reveal about God? What human problem does it expose? What response does the author seek? How does its message connect to Christ and the gospel?</div>
+    <label for="note-${b.n}"><strong>My notes on ${esc(b.name)}</strong></label>
+    <textarea class="book-note" id="note-${b.n}" data-book-note="${esc(b.name)}" placeholder="Key observations, questions, applications, prayer…">${esc(bookNotes[b.name]||"")}</textarea>`;
+  const d=$("#bookDialog");
+  if(d.showModal)d.showModal(); else d.setAttribute("open","");
+  location.hash=`book-${b.n}`;
+  $("[data-book-note]").addEventListener("input",e=>{
+    bookNotes[e.target.dataset.bookNote]=e.target.value;
+    store.set("bibleNotebookBookNotes",JSON.stringify(bookNotes));
+  });
+}
+$("#closeDialog").addEventListener("click",()=>$("#bookDialog").close());
+$("#bookDialog").addEventListener("click",e=>{if(e.target===$("#bookDialog"))$("#bookDialog").close()});
+$("#bookSearch").addEventListener("input",renderBooks);
+$("#testamentFilter").addEventListener("change",renderBooks);
+$("#groupFilter").addEventListener("change",renderBooks);
+$("#resetProgress").addEventListener("click",()=>{
+  if(confirm("Clear all 66 reading marks?")){Object.keys(readState).forEach(k=>delete readState[k]);store.set("bibleNotebookRead","{}");renderBooks();updateProgress();}
+});
+
+function renderTimeline(zoom=1){
+  const svg=$("#lifeSvg");
+  const max=2320, left=210, right=60, top=95, rowH=34, baseW=2300;
+  const W=baseW, H=top+PEOPLE.length*rowH+75;
+  const x=y=>left+(y/max)*(W-left-right);
+  const colors={"Before the Flood":"#6f7a52","Flood generation":"#607d8b","After the Flood":"#b28a3e","Patriarchs":"#7a3932"};
+  let s=`<rect width="${W}" height="${H}" fill="#f8efd9"/>
+  <rect x="${x(0)}" y="0" width="${x(1656)-x(0)}" height="${H}" fill="#6f7a52" opacity=".06"/>
+  <rect x="${x(1656)}" y="0" width="${x(1948)-x(1656)}" height="${H}" fill="#b28a3e" opacity=".08"/>
+  <rect x="${x(1948)}" y="0" width="${x(max)-x(1948)}" height="${H}" fill="#7a3932" opacity=".06"/>
+  <text x="20" y="34" font-family="Georgia" font-size="26" font-weight="bold" fill="#4d241d">Overlapping Lifespans</text>
+  <text x="20" y="60" font-family="Georgia" font-size="15" fill="#6f6252">Years from Creation (AM) · Genesis 5 and 11</text>`;
+  for(let yr=0;yr<=max;yr+=100){
+    const major=yr%500===0;
+    s+=`<line x1="${x(yr)}" y1="70" x2="${x(yr)}" y2="${H-35}" stroke="${major?"#8f7851":"#cdbd9b"}" stroke-width="${major?1.5:.65}" opacity="${major?.8:.55}"/>`;
+    if(yr%200===0||major)s+=`<text x="${x(yr)}" y="86" text-anchor="middle" font-family="Georgia" font-size="12" fill="#4f4435">${yr}</text>`;
+  }
+  const events=[
+    {y:0,label:"Creation",c:"#4d241d",dash:""},
+    {y:987,label:"Enoch taken",c:"#7a3932",dash:"5 4"},
+    {y:1656,label:"The Flood",c:"#2f6170",dash:""},
+    {y:1757,label:"Babel / division era (approx.)",c:"#a06d20",dash:"7 5"},
+    {y:2023,label:"Call of Abraham",c:"#7a3932",dash:""}
+  ];
+  events.forEach((e,i)=>{
+    s+=`<line x1="${x(e.y)}" y1="68" x2="${x(e.y)}" y2="${H-28}" stroke="${e.c}" stroke-width="2.2" stroke-dasharray="${e.dash}" opacity=".85"/>
+    <text transform="translate(${x(e.y)+5},${H-12-(i%2)*14}) rotate(-18)" font-family="Georgia" font-size="12" font-weight="bold" fill="${e.c}">${esc(e.label)} · ${e.y}</text>`;
+  });
+  PEOPLE.forEach((p,i)=>{
+    const y=top+i*rowH;
+    const c=colors[p.phase]||"#777";
+    s+=`<text x="${left-12}" y="${y+16}" text-anchor="end" font-family="Georgia" font-size="14" font-weight="bold" fill="#38291f">${esc(p.name)}</text>
+    <rect x="${x(p.birth)}" y="${y+2}" width="${Math.max(3,x(p.death)-x(p.birth))}" height="20" rx="4" fill="${c}" opacity=".82" stroke="#4f3a24" stroke-width=".7">
+      <title>${esc(p.name)}: born AM ${p.birth}, lived ${p.life} years, died AM ${p.death}. ${esc(p.note)}</title>
+    </rect>
+    <text x="${x(p.birth)+5}" y="${y+16}" font-family="Georgia" font-size="11" fill="#fffdf4">${p.birth}</text>
+    <text x="${x(p.death)+5}" y="${y+16}" font-family="Georgia" font-size="11" fill="#38291f">${p.death} (${p.life} yrs)</text>`;
+  });
+  s+=`<text x="${left}" y="${H-45}" font-family="Georgia" font-size="12" fill="#6f6252">Hover a lifespan bar for notes. On touch screens, tap and hold. Cain and Abel are omitted from the bar chart because Scripture does not provide their lifespan dates.</text>`;
+  svg.setAttribute("viewBox",`0 0 ${W} ${H}`);
+  svg.setAttribute("width",Math.round(W*zoom));
+  svg.setAttribute("height",Math.round(H*zoom));
+  svg.innerHTML=s;
+}
+$$(".zoom").forEach(b=>b.addEventListener("click",()=>renderTimeline(Number(b.dataset.z))));
+function toggleTimelineFull(){
+  const shell=$("#timelineShell");
+  shell.classList.toggle("full-window");
+  document.body.style.overflow=shell.classList.contains("full-window")?"hidden":"";
+}
+$("#fullTimeline").addEventListener("click",toggleTimelineFull);
+$("#exitFull").addEventListener("click",toggleTimelineFull);
+
+function fillPersonSelects(){
+  const opts=PEOPLE.map((p,i)=>`<option value="${i}">${esc(p.name)}</option>`).join("");
+  $("#personA").innerHTML=opts;$("#personB").innerHTML=opts;
+  $("#personA").value="0";$("#personB").value="8";calcOverlap();
+}
+function calcOverlap(){
+  const a=PEOPLE[+$("#personA").value],b=PEOPLE[+$("#personB").value];
+  const start=Math.max(a.birth,b.birth),end=Math.min(a.death,b.death);
+  $("#overlapResult").textContent=end>start
+    ?`${a.name} and ${b.name} were alive at the same time for ${end-start} years (AM ${start}–${end}).`
+    :`${a.name} and ${b.name} did not overlap in this chronology.`;
+}
+$("#personA").addEventListener("change",calcOverlap);$("#personB").addEventListener("change",calcOverlap);
+
+function renderEras(){
+  $("#eraLine").innerHTML=ERAS.map((e,i)=>`<article class="era-card"><div class="date">${esc(e.date)}</div><h3>${i+1}. ${esc(e.title)}</h3><p>${esc(e.text)}</p></article>`).join("");
+  $("#empireBody").innerHTML=EMPIRES.map(e=>`<tr><th>${esc(e.name)}</th><td>${esc(e.period)}</td><td>${esc(e.role)}</td></tr>`).join("");
+}
+const termCategory=$("#termCategory");
+[...new Set(GLOSSARY.map(x=>x.category))].sort().forEach(c=>{const o=document.createElement("option");o.value=c;o.textContent=c;termCategory.appendChild(o)});
+function renderGlossary(){
+  const q=$("#termSearch").value.toLowerCase().trim(),cat=termCategory.value;
+  const rows=GLOSSARY.filter(x=>(cat==="All"||x.category===cat)&&(!q||(`${x.term} ${x.definition}`).toLowerCase().includes(q)));
+  $("#glossaryGrid").innerHTML=rows.map(x=>`<article class="term"><div class="cat">${esc(x.category)}</div><h3>${esc(x.term)}</h3><p>${esc(x.definition)}</p></article>`).join("")||"<p>No matching terms.</p>";
+}
+$("#termSearch").addEventListener("input",renderGlossary);termCategory.addEventListener("change",renderGlossary);
+
+$$("[data-save]").forEach(el=>{
+  el.value=store.get("bibleNotebook_"+el.dataset.save)||"";
+  el.addEventListener("input",()=>store.set("bibleNotebook_"+el.dataset.save,el.value));
+});
+$("#clearWorksheet").addEventListener("click",()=>{
+  if(confirm("Clear this notebook page?"))$$("[data-save]").forEach(el=>{el.value="";store.remove("bibleNotebook_"+el.dataset.save)});
+});
+
+renderBooks();updateProgress();renderTimeline(1);fillPersonSelects();renderEras();renderGlossary();
+</script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="hu" data-root="../" data-page="words" data-title-key="words.title">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>AngolOn</title>
+<meta name="theme-color" content="#F6EFDF">
+<link rel="icon" href="../shared/img/portal.webp">
+<link rel="stylesheet" href="../shared/css/angolon.css">
+</head>
+<body>
+<main id="main">
+<section class="page-banner"><div class="wrap"><div data-back-slot><span class="eyebrow" data-i18n="words2.k"></span><h1 data-i18n="words2.title"></h1><p class="lead" data-i18n="words2.lead"></p></div><div><img src="../shared/img/words-banner.jpg" alt="" loading="eager"></div></div></section>
+<section class="section"><div class="wrap">
+  <div class="grid big">
+    <a class="card door" data-href="words/app/index.html"><span class="ico">🔤</span><h3 data-i18n="words.open"></h3><p data-i18n="words.open.d"></p><span class="tag ok" data-i18n="tag.local"></span><span class="go" data-i18n="ui.open"></span></a>
+    <a class="card" data-ext="wordsLive" target="_blank" rel="noopener"><span class="ico">🌐</span><h3 data-i18n="words.live"></h3><p data-i18n="words.live.d"></p><span class="tag ext" data-i18n="tag.ext"></span><span class="go" data-i18n="ui.open"></span></a>
+  </div>
+  <div class="note info" style="margin-top:16px" data-i18n="words.move"></div>
+</div></section>
+<section class="section soft"><div class="wrap">
+  <div class="section-head"><div><span class="eyebrow" data-i18n="wf.k"></span><h2 data-i18n="wf.t"></h2></div><p data-i18n="wf.d"></p></div>
+  <div class="grid three"><div class="card"><span class="ico">➕</span><h3 data-i18n="wf.add"></h3><p data-i18n="wf.add.d"></p></div><div class="card"><span class="ico">📋</span><h3 data-i18n="wf.paste"></h3><p data-i18n="wf.paste.d"></p></div><div class="card"><span class="ico">🖼️</span><h3 data-i18n="wf.pic"></h3><p data-i18n="wf.pic.d"></p></div><div class="card"><span class="ico">🎯</span><h3 data-i18n="wf.quiz"></h3><p data-i18n="wf.quiz.d"></p></div><div class="card"><span class="ico">📚</span><h3 data-i18n="wf.lessons"></h3><p data-i18n="wf.lessons.d"></p></div><div class="card"><span class="ico">🇭🇺</span><h3 data-i18n="wf.mistakes"></h3><p data-i18n="wf.mistakes.d"></p></div></div>
+  <div class="card" style="margin-top:18px"><span class="tag demo" data-i18n="svc.optional"></span><h3 data-i18n="wf.plus.t"></h3><p data-i18n="wf.plus.d"></p></div>
+</div></section>
+<section class="section"><div class="wrap">
+  <h2 id="lists" data-i18n="words.lists"></h2>
+  <p data-i18n="words.lists.d"></p>
+  <div id="sets" class="grid"></div>
+  <div class="grid two" style="margin-top:26px">
+    <div class="card"><h3 data-i18n="words.format"></h3>
+    <pre class="kbd" style="display:block;padding:12px;white-space:pre-wrap">gear = fogaskerék
+chain = lánc
+build plate = tárgyasztal</pre>
+    <p><a data-href="learn/resources/words/ALL_LESSONS__CORE.txt" data-i18n="words.alltxt"></a></p></div>
+    <div class="card"><h3 data-i18n="words.pictures"></h3><p data-i18n="words.pictures.d"></p></div>
+  </div>
+</div></section>
+</main>
+<script src="../config/site.config.js"></script>
+<script src="../i18n/i18n.bundle.js"></script>
+<script src="../data/site-index.js"></script>
+<script src="../shared/js/angolon.js"></script>
+<script src="../shared/js/titan-kb.js"></script>
+<script src="../shared/js/titan.js"></script>
+<script>
+(function(){
+  const A = Angolon;
+  function render(){
+    const box = document.getElementById('sets'); box.innerHTML = '';
+    ANGOLON_INDEX.lessons.forEach(l => {
+      const txt = l.vocab.map(v => v.en + ' = ' + v.hu).join('\n');
+      const c = document.createElement('div'); c.className = 'card';
+      c.innerHTML = `<span class="tag">${A.esc(l.id)}</span><h3>${A.esc(l.title)}</h3><p>${l.vocab.slice(0,6).map(v=>A.esc(v.en)).join(', ')}${l.vocab.length>6?' …':''} (${l.vocab.length})</p>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:auto">
+        <a class="btn btn-teal btn-small" href="${A.href('words/app/index.html')}#import=${encodeURIComponent(txt)}&name=${encodeURIComponent(l.id+' '+l.title)}">${A.esc(A.t('words.add'))}</a>
+        <button class="btn btn-ghost btn-small" data-copy>${A.esc(A.t('ui.copy'))}</button>
+        <a class="btn btn-ghost btn-small" href="${A.href(l.href)}">${A.esc(A.t('words.lesson'))}</a></div>`;
+      c.querySelector('[data-copy]').onclick = e => A.copy(txt, e.target);
+      box.append(c);
+    });
+  }
+  window.addEventListener('angolon:ready', render); window.addEventListener('angolon:lang', render);
+})();
+</script>
+</body>
+</html>

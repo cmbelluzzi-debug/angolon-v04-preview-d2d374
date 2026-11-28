@@ -1,0 +1,244 @@
+{
+  "id": "AP-F-01",
+  "title": "Price It Right",
+  "subtitle": "What does a 3D-printed product really cost?",
+  "pathways": [
+    "F",
+    "G",
+    "B",
+    "A"
+  ],
+  "age": "11–adult",
+  "cefr": "A2–B2",
+  "minutes": 50,
+  "hero": "hero_price.svg",
+  "objective": "Calculate the material, energy and time cost of a printed product, set a fair price and present its value in English.",
+  "prior": [
+    "Percentages",
+    "AP-B-BL5 (helpful)"
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "title": "Cost is more than plastic",
+      "body": "A printed star ornament uses about 5 grams of plastic. But the real cost also includes electricity, the printer's wear, failed prints, packaging and your time designing it. Profit is what is left after all costs.",
+      "id": "s1",
+      "audio": "audio/lessons/ap_f_01/s1.mp3",
+      "narration": "Cost is more than plastic. A printed star ornament uses about 5 grams of plastic. But the real cost also includes electricity, the printer's wear, failed prints, packaging and your time designing it. Profit is what is left after all costs."
+    },
+    {
+      "type": "interactive",
+      "title": "Cost calculator",
+      "component": "cost-calculator",
+      "body": "Enter grams, filament price, print time and your time. See the cost, a suggested price and the profit.",
+      "id": "s2",
+      "audio": "audio/lessons/ap_f_01/s2.mp3",
+      "narration": "Cost calculator. Enter grams, filament price, print time and your time. See the cost, a suggested price and the profit."
+    },
+    {
+      "type": "steps",
+      "title": "Plan a product",
+      "steps": [
+        "Choose a product: name tag, ornament, phone stand or gift box.",
+        "Find grams and print time in Bambu Studio.",
+        "Calculate the cost with the calculator.",
+        "Add 10% for failed prints.",
+        "Decide a price. Compare with shops.",
+        "Write a one-sentence value promise: 'Our ornament is personalised, so …'"
+      ],
+      "id": "s3",
+      "audio": "audio/lessons/ap_f_01/s3.mp3",
+      "narration": "Plan a product. Step 1. Choose a product: name tag, ornament, phone stand or gift box. Step 2. Find grams and print time in Bambu Studio. Step 3. Calculate the cost with the calculator. Step 4. Add 10% for failed prints. Step 5. Decide a price. Compare with shops. Step 6. Write a one-sentence value promise: 'Our ornament is personalised, so …'"
+    },
+    {
+      "type": "speak",
+      "title": "Pitch it",
+      "prompts": [
+        "Our product is …",
+        "It costs us … to make, and we sell it for …",
+        "It is special because …",
+        "Who is it for?"
+      ],
+      "id": "s4",
+      "audio": "audio/lessons/ap_f_01/s4.mp3",
+      "narration": "Pitch it. Try these: Our product is something It costs us something to make, and we sell it for something It is special because something Who is it for?"
+    }
+  ],
+  "vocab": [
+    {
+      "en": "cost",
+      "hu": "költség",
+      "definition": "the money needed to make something",
+      "example": "The cost is 120 forints.",
+      "audio": "audio/vocab/cost.mp3",
+      "example_audio": "audio/vocab/cost__ex.mp3"
+    },
+    {
+      "en": "price",
+      "hu": "ár",
+      "definition": "what the customer pays",
+      "example": "The price is 800 forints.",
+      "audio": "audio/vocab/price.mp3",
+      "example_audio": "audio/vocab/price__ex.mp3"
+    },
+    {
+      "en": "profit",
+      "hu": "nyereség, haszon",
+      "definition": "money left after costs",
+      "example": "Our profit is 500 forints.",
+      "audio": "audio/vocab/profit.mp3",
+      "example_audio": "audio/vocab/profit__ex.mp3"
+    },
+    {
+      "en": "customer",
+      "hu": "vásárló",
+      "definition": "a person who buys",
+      "example": "Our customers are parents.",
+      "audio": "audio/vocab/customer.mp3",
+      "example_audio": "audio/vocab/customer__ex.mp3"
+    },
+    {
+      "en": "budget",
+      "hu": "költségvetés",
+      "definition": "a plan for money",
+      "example": "Our budget is 5000 forints.",
+      "audio": "audio/vocab/budget.mp3",
+      "example_audio": "audio/vocab/budget__ex.mp3"
+    },
+    {
+      "en": "value",
+      "hu": "érték",
+      "definition": "how useful or special something is",
+      "example": "Personalisation adds value.",
+      "audio": "audio/vocab/value.mp3",
+      "example_audio": "audio/vocab/value__ex.mp3"
+    },
+    {
+      "en": "material",
+      "hu": "anyag",
+      "definition": "what something is made of",
+      "example": "PLA is the material.",
+      "audio": "audio/vocab/material.mp3",
+      "example_audio": "audio/vocab/material__ex.mp3"
+    },
+    {
+      "en": "estimate",
+      "hu": "becslés; megbecsül",
+      "definition": "a careful guess using numbers",
+      "example": "My estimate is 40 minutes.",
+      "audio": "audio/vocab/estimate.mp3",
+      "example_audio": "audio/vocab/estimate__ex.mp3"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cost 200 Ft, price 700 Ft. Profit?",
+      "options": [
+        "500 Ft",
+        "900 Ft"
+      ],
+      "answer": 0,
+      "explain": "Profit = price – cost: 700 – 200 = 500 Ft."
+    },
+    {
+      "q": "Why add 10% to the cost?",
+      "options": [
+        "For failed prints",
+        "For fun"
+      ],
+      "answer": 0,
+      "explain": "Some prints fail. The extra 10% pays for the material you lose."
+    },
+    {
+      "q": "Revenue minus costs is…",
+      "options": [
+        "profit",
+        "price"
+      ],
+      "answer": 0,
+      "explain": "Profit is what is left after you take the costs away from the money you receive."
+    },
+    {
+      "q": "What does “price” mean in Hungarian?",
+      "options": [
+        "anyag",
+        "ár",
+        "vásárló"
+      ],
+      "answer": 1,
+      "explain": "price = ár. Example: The price is 800 forints.",
+      "gen": "vocab"
+    },
+    {
+      "q": "Complete the sentence: “PLA is the _____.”",
+      "options": [
+        "profit",
+        "material",
+        "customer"
+      ],
+      "answer": 1,
+      "explain": "“PLA is the material.” – material = anyag.",
+      "gen": "vocab"
+    },
+    {
+      "q": "Which word means “a plan for money”?",
+      "options": [
+        "material",
+        "budget",
+        "profit"
+      ],
+      "answer": 1,
+      "explain": "budget = költségvetés. Example: Our budget is 5000 forints.",
+      "gen": "vocab"
+    },
+    {
+      "q": "What does “customer” mean in Hungarian?",
+      "options": [
+        "érték",
+        "anyag",
+        "vásárló"
+      ],
+      "answer": 2,
+      "explain": "customer = vásárló. Example: Our customers are parents.",
+      "gen": "vocab"
+    }
+  ],
+  "teacher": [
+    "Use real numbers from Bambu Studio for the class's own designs.",
+    "Fairness: school-printer products for charity or class funds need the school's agreement; do not assume Prime Kids/Angolon/FlowPoint arrangements.",
+    "Filament price in the calculator is editable — check the current price before using it."
+  ],
+  "student": [
+    "Calculate the cost of one product.",
+    "Write and say a 20-second pitch."
+  ],
+  "exercises": [
+    "A tag uses 6 g. Filament costs 9 Ft/g. Electricity 15 Ft. Material + energy = ?"
+  ],
+  "speaking": [
+    "Shark-tank style: present your product; the class asks two questions."
+  ],
+  "competence": "The student calculates cost and profit correctly and delivers a clear 20-second English pitch.",
+  "badges": [
+    "entrepreneur"
+  ],
+  "challenge": "Run a Christmas fair stall plan: product, cost, price, how many, who sells.",
+  "followup": [
+    "AP-X-01 Christmas Maker Workshop"
+  ],
+  "connections": [
+    "Pathway F",
+    "Printing operations (material costs)"
+  ],
+  "nat": [
+    "Idegen nyelv (English) — NAT 2020 subject area",
+    "Matematika (százalék)",
+    "Gazdasági és pénzügyi nevelés (cross-curricular)"
+  ],
+  "audio": {
+    "intro": "audio/lessons/ap_f_01/intro.mp3"
+  },
+  "safety": "",
+  "sources": [],
+  "i18n_key": "lesson.AP-F-01"
+}

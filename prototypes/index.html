@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#071a43">
+  <meta name="description" content="Experimental educational projects from the AngolOn Innovation Lab.">
+  <title>AngolOn Innovation Lab</title>
+  <style>
+    :root{
+      --navy:#071a43;
+      --blue:#0d48a1;
+      --bright:#1976d2;
+      --orange:#f28b19;
+      --orange2:#ffad3d;
+      --paper:#f5f8fc;
+      --white:#ffffff;
+      --ink:#14223a;
+      --muted:#627087;
+      --line:#dce5f0;
+      --green:#1f8751;
+      --yellow:#a86600;
+      --shadow:0 18px 45px rgba(7,26,67,.13);
+      --radius:22px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      background:
+        radial-gradient(circle at 10% 3%,rgba(25,118,210,.12),transparent 25rem),
+        radial-gradient(circle at 92% 12%,rgba(242,139,25,.12),transparent 24rem),
+        var(--paper);
+      color:var(--ink);
+      font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+      line-height:1.6;
+    }
+    a{color:inherit}
+    .topbar{
+      background:#03102d;
+      color:#dfe9fb;
+      text-align:center;
+      padding:.55rem 1rem;
+      font-size:.86rem;
+      font-weight:750;
+      letter-spacing:.02em;
+    }
+    .hero{
+      position:relative;
+      overflow:hidden;
+      color:white;
+      padding:clamp(2.5rem,7vw,5.5rem) 1rem 4rem;
+      background:
+        linear-gradient(135deg,rgba(3,16,45,.96),rgba(13,72,161,.93)),
+        url("assets/angolon-logo-wide.jpg") center/cover;
+    }
+    .hero:after{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:
+        linear-gradient(90deg,transparent 0 49%,rgba(255,255,255,.035) 50%,transparent 51%),
+        linear-gradient(0deg,transparent 0 49%,rgba(255,255,255,.025) 50%,transparent 51%);
+      background-size:70px 70px;
+      pointer-events:none;
+    }
+    .hero-inner{position:relative;z-index:1;max-width:1120px;margin:auto}
+    .brand{
+      display:inline-flex;
+      align-items:center;
+      gap:.75rem;
+      padding:.55rem .85rem;
+      border:1px solid rgba(255,255,255,.28);
+      border-radius:999px;
+      background:rgba(3,16,45,.48);
+      backdrop-filter:blur(8px);
+      font-weight:850;
+    }
+    .brand img{
+      width:105px;
+      height:42px;
+      object-fit:contain;
+      border-radius:8px;
+      background:white;
+      padding:3px;
+    }
+    .eyebrow{
+      margin-top:2.2rem;
+      color:#ffd398;
+      text-transform:uppercase;
+      letter-spacing:.19em;
+      font-size:.78rem;
+      font-weight:900;
+    }
+    h1{
+      max-width:860px;
+      font-size:clamp(2.7rem,8vw,6.2rem);
+      line-height:.94;
+      margin:.3rem 0 1rem;
+      letter-spacing:-.05em;
+    }
+    .lead{
+      max-width:760px;
+      margin:0;
+      color:#e5edfb;
+      font-size:clamp(1.05rem,2.2vw,1.35rem);
+    }
+    .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:.45rem;
+      min-height:48px;
+      padding:.75rem 1.05rem;
+      border-radius:12px;
+      border:1px solid rgba(255,255,255,.28);
+      text-decoration:none;
+      font-weight:850;
+      background:rgba(255,255,255,.08);
+    }
+    .btn.primary{background:var(--orange);border-color:var(--orange);color:#241203}
+    .btn:hover{transform:translateY(-1px);filter:brightness(1.04)}
+    .warning{
+      max-width:1120px;
+      margin:-1.6rem auto 0;
+      position:relative;
+      z-index:4;
+      padding:1rem;
+    }
+    .warning-card{
+      background:#fff6df;
+      border:1px solid #ebc779;
+      border-left:7px solid var(--orange);
+      border-radius:16px;
+      box-shadow:var(--shadow);
+      padding:1rem 1.15rem;
+    }
+    .warning-card strong{color:#6c3b00}
+    main{max-width:1120px;margin:auto;padding:2rem 1rem 5rem}
+    section{margin:2.8rem 0}
+    .section-head{
+      display:flex;
+      justify-content:space-between;
+      align-items:end;
+      gap:1.4rem;
+      margin-bottom:1.2rem;
+    }
+    .section-head h2{
+      font-size:clamp(1.8rem,4vw,3rem);
+      line-height:1.05;
+      margin:0;
+      letter-spacing:-.035em;
+    }
+    .section-head p{max-width:620px;color:var(--muted);margin:0}
+    .project-grid{
+      display:grid;
+      grid-template-columns:repeat(3,minmax(0,1fr));
+      gap:1rem;
+    }
+    .project{
+      display:flex;
+      min-height:100%;
+      flex-direction:column;
+      background:rgba(255,255,255,.94);
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      overflow:hidden;
+      box-shadow:var(--shadow);
+    }
+    .project-top{
+      min-height:145px;
+      padding:1.2rem;
+      display:flex;
+      align-items:flex-end;
+      color:white;
+      position:relative;
+      overflow:hidden;
+    }
+    .project-top:after{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:linear-gradient(0deg,rgba(0,0,0,.45),transparent 75%);
+    }
+    .project-top > *{position:relative;z-index:1}
+    .bible{background:linear-gradient(135deg,#5c281f,#9b6a29)}
+    .history{background:linear-gradient(135deg,#111923,#415d78)}
+    .bobul{background:linear-gradient(135deg,#090b0c,#66502c)}
+    .storyquest{background:linear-gradient(135deg,#173b6c,#d47b32)}
+    .exam{background:linear-gradient(135deg,#153b72,#1f8751)}
+    .project-icon{font-size:3.1rem;line-height:1}
+    .project-body{padding:1.2rem;display:flex;flex:1;flex-direction:column}
+    .tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.75rem}
+    .tag{
+      font-size:.73rem;
+      font-weight:850;
+      padding:.27rem .55rem;
+      border-radius:999px;
+      background:#edf3fb;
+      color:#315077;
+      border:1px solid #d7e3f2;
+    }
+    .tag.status{background:#fff1cf;color:var(--yellow);border-color:#efd28f}
+    .project h3{font-size:1.35rem;line-height:1.16;margin:.1rem 0 .55rem}
+    .project p{color:var(--muted);margin:.1rem 0 .9rem}
+    .note{
+      font-size:.84rem;
+      border-left:3px solid var(--orange);
+      padding-left:.65rem;
+      color:#6e592f!important;
+    }
+    .project-actions{
+      display:flex;
+      gap:.55rem;
+      margin-top:auto;
+      padding-top:.8rem;
+    }
+    .open{
+      width:100%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      min-height:46px;
+      border-radius:12px;
+      background:var(--blue);
+      color:white;
+      text-decoration:none;
+      font-weight:900;
+    }
+    .open:hover{background:var(--bright)}
+    .areas{
+      display:grid;
+      grid-template-columns:repeat(3,minmax(0,1fr));
+      gap:.8rem;
+    }
+    .area{
+      background:white;
+      border:1px solid var(--line);
+      border-radius:16px;
+      padding:1rem;
+    }
+    .area strong{display:block;margin-bottom:.25rem}
+    .area span{color:var(--muted);font-size:.9rem}
+    .coming{
+      border:1px dashed #a7b8cc;
+      border-radius:var(--radius);
+      padding:1.3rem;
+      background:rgba(255,255,255,.56);
+    }
+    .coming-list{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:.8rem}
+    .coming-list span{
+      border:1px solid var(--line);
+      background:white;
+      border-radius:999px;
+      padding:.45rem .7rem;
+      color:#486079;
+      font-weight:750;
+      font-size:.86rem;
+    }
+    footer{
+      background:#03102d;
+      color:#cbd7ec;
+      padding:2rem 1rem;
+    }
+    .footer-inner{
+      max-width:1120px;
+      margin:auto;
+      display:flex;
+      justify-content:space-between;
+      gap:1rem;
+      align-items:center;
+    }
+    footer strong{color:white}
+    .small{font-size:.84rem;color:#8fa2c2}
+    @media(max-width:850px){
+      .project-grid,.areas{grid-template-columns:1fr}
+      .section-head,.footer-inner{display:block}
+      .section-head p{margin-top:.5rem}
+      .brand img{width:88px}
+      .hero{padding-top:2rem}
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">AngolOn experiments — open, test, learn</div>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="brand">
+        <img src="assets/angolon-logo-wide.jpg" alt="AngolOn logo">
+        <span>Innovation Lab</span>
+      </div>
+
+      <div class="eyebrow">Exploring the future of learning</div>
+      <h1>Ideas become interactive experiences.</h1>
+      <p class="lead">
+        The AngolOn Innovation Lab is where we experiment with AI, gamification,
+        storytelling, curriculum design, music and technology to create more
+        memorable ways to learn.
+      </p>
+
+      <div class="hero-actions">
+        <a class="btn primary" href="#prototypes">Explore the experiments</a>
+        <a class="btn" href="#why">Why an Innovation Lab?</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="warning">
+    <div class="warning-card">
+      <strong>About the lab:</strong> These are experiments in active development. Some features may be incomplete or change as they are tested and improved.
+    </div>
+  </div>
+
+  <main>
+    <section id="why">
+      <div class="section-head">
+        <h2>Why an Innovation Lab?</h2>
+        <p>
+          At AngolOn, we believe learning should be interactive, memorable and enjoyable.
+          This lab shows real experiments that can later become tools for students,
+          teachers, schools, families and businesses.
+        </p>
+      </div>
+
+      <div class="areas">
+        <div class="area"><strong>🎮 Gamified English</strong><span>Quests, characters, challenges and student progress.</span></div>
+        <div class="area"><strong>🏫 Interactive Curriculum</strong><span>Flexible school materials made easier to explore and teach.</span></div>
+        <div class="area"><strong>📖 Faith & Personal Study</strong><span>Interactive tools for Bible reading, study and reflection.</span></div>
+        <div class="area"><strong>🌍 History & Culture</strong><span>Timelines, media libraries, speaking prompts and vocabulary.</span></div>
+        <div class="area"><strong>🏰 Story Worlds</strong><span>Original worlds that make language practice feel like an adventure.</span></div>
+        <div class="area"><strong>🎵 Music & Media</strong><span>Songs, listening activities and creative learning resources.</span></div>
+      </div>
+    </section>
+
+    <section id="prototypes">
+      <div class="section-head">
+        <h2>Current experiments</h2>
+        <p>
+          Open a project to explore it. Progress or notes stored inside a prototype may
+          be saved only in the browser and device being used.
+        </p>
+      </div>
+
+      <div class="project-grid">
+
+        <article class="project">
+          <div class="project-top exam">
+            <div class="project-icon" aria-hidden="true">🎯</div>
+          </div>
+          <div class="project-body">
+            <div class="tags">
+              <span class="tag status">Student-Tested Prototype</span>
+              <span class="tag">Language Exams</span>
+              <span class="tag">ECL B2</span>
+            </div>
+            <h3>Language Test Preparation</h3>
+            <p>When an AngolOn student has a specific exam goal, Chris builds a practical preparation path around that real need. The aim is to make exam preparation less dry while still training the exact skills and format the test requires.</p>
+            <p class="note">First prototype: a four-week ECL B2 path using targeted practice alongside an ECL practice book.</p>
+            <div class="project-actions">
+              <a class="open" href="language-test-prep/ecl-b2/index.html">Open ECL B2 Prep →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-top bible">
+            <div class="project-icon" aria-hidden="true">📖</div>
+          </div>
+          <div class="project-body">
+            <div class="tags">
+              <span class="tag status">Working Demo</span>
+              <span class="tag">Bible Study</span>
+              <span class="tag">Personal Learning</span>
+            </div>
+            <h3>Chris’s Bible Study Notebook</h3>
+            <p>
+              A Bible-first interactive study companion with reading guidance,
+              book exploration, chronology, a study glossary and personal notes.
+            </p>
+            <p class="note">A personal study prototype, not a replacement for Scripture or local-church teaching.</p>
+            <div class="project-actions">
+              <a class="open" href="bible-study-notebook/index.html">Open prototype →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-top history">
+            <div class="project-icon" aria-hidden="true">🌍</div>
+          </div>
+          <div class="project-body">
+            <div class="tags">
+              <span class="tag status">Working Demo</span>
+              <span class="tag">History & English</span>
+              <span class="tag">Adult Learning</span>
+            </div>
+            <h3>From Budapest to Berlin</h3>
+            <p>
+              An interactive history-and-English hub connecting World War II,
+              Hungary, Germany, communism, 1956, the Cold War and the fall of the Berlin Wall.
+            </p>
+            <p class="note">Contains difficult historical themes and resources intended for mature learners.</p>
+            <div class="project-actions">
+              <a class="open" href="budapest-to-berlin/index.html">Open prototype →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+
+    <section id="prime-kids">
+      <div class="section-head">
+        <h2>Prime Kids & School Learning</h2>
+        <p>
+          These demonstrations show how school curriculum can become visual,
+          bilingual and interactive. They are intended for review, classroom testing
+          and discussion with Prime Kids teachers.
+        </p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project">
+          <div class="project-top storyquest">
+            <div class="project-icon" aria-hidden="true">✍️</div>
+          </div>
+          <div class="project-body">
+            <div class="tags">
+              <span class="tag status">Working Demo</span>
+              <span class="tag">Story Writing</span>
+              <span class="tag">Grade 2</span>
+            </div>
+            <h3>Story Quest: Maine Grade 2 Writing</h3>
+            <p>
+              An interactive Grade 2 story-building and writing prototype with guided planning,
+              a visual Word Bank, revision activities, XP, read-aloud and locally saved student work.
+            </p>
+            <p class="note">Student progress is saved only in the browser and device being used.</p>
+            <div class="project-actions">
+              <a class="open" href="maine-grade-2-story-quest/index.html">Open Story Quest →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-top" style="background:linear-gradient(135deg,#090951,#08aaa7)">
+            <div class="project-icon" aria-hidden="true">🧭</div>
+          </div>
+          <div class="project-body">
+            <div class="tags">
+              <span class="tag status">Featured Prototype</span>
+              <span class="tag">Prime Kids</span>
+              <span class="tag">Grade 3</span>
+            </div>
+            <h3>Grade 3: Orientation in Space</h3>
+            <p>
+              A polished interactive learning experience with student and presenter modes,
+              maps, compass directions, classroom navigation, route challenges and quizzes.
+            </p>
+            <p class="note">Best current demonstration for Nati because it can be opened and tested directly in the browser.</p>
+            <div class="project-actions">
+              <a class="open" href="prime-kids-grade-3/index.html">Open interactive prototype →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-top" style="background:linear-gradient(135deg,#2c3e50,#18bc9c)">
+            <div class="project-icon" aria-hidden="true">🏫</div>
+          </div>
+          <div class="project-body">
+            <div class="tags">
+              <span class="tag status">Framework Prototype</span>
+              <span class="tag">Bilingual</span>
+              <span class="tag">Grades 1–4</span>
+            </div>
+            <h3>Prime Kids Education Framework</h3>
+            <p>
+              A bilingual English–Hungarian overview of developmental priorities,
+              curriculum focus and assigned learning materials for Grades 1–4.
+            </p>
+            <p class="note">Useful as a clear overview page; less game-like than the Grade 3 lesson.</p>
+            <div class="project-actions">
+              <a class="open" href="prime-kids-grades-1-4/index.html">Open curriculum framework →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <div class="coming">
+        <strong>More projects are being prepared</strong>
+        <div class="coming-list">
+          <span>AngolOn English Quest</span>
+          
+          <span>Interactive School Curriculum</span>
+          <span>Music & Listening</span>
+          <span>AI Classroom Tools</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <strong>AngolOn Innovation Lab</strong><br>
+        <span class="small">Building and testing new ways to learn.</span>
+      </div>
+      <div class="small">© AngolOn — Experimental educational prototypes</div>
+    </div>
+  </footer>
+</body>
+</html>

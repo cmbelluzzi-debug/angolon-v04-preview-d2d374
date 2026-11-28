@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#102d37">
+  <meta name="description" content="Open AngolOn English Quest for live teacher-led and student English learning.">
+  <title>AngolOn English Quest</title>
+  <style>
+    :root {
+      --ink: #102d37;
+      --soft: #4c6268;
+      --paper: #f5f7f1;
+      --white: #ffffff;
+      --lime: #c4ef68;
+      --green: #659a21;
+      --teal: #0ea8a0;
+      --teal-dark: #087c79;
+      --cream: #fff8df;
+      --line: rgba(16,45,55,.14);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: Arial, Helvetica, sans-serif; }
+    a { color: inherit; }
+
+    .header {
+      align-items: center;
+      background: rgba(245,247,241,.97);
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      gap: 28px;
+      justify-content: space-between;
+      padding: 18px clamp(20px,5vw,72px);
+    }
+
+    .brand { align-items: baseline; display: inline-flex; flex: 0 0 auto; font-size: 27px; font-weight: 800; letter-spacing: -1.6px; text-decoration: none; }
+    .brand strong { color: #6da524; }
+    .nav { align-items: center; display: flex; gap: clamp(14px,2.4vw,30px); }
+    .nav a { font-size: 13px; font-weight: 700; text-decoration: none; white-space: nowrap; }
+    .nav a:hover { color: var(--green); }
+    .current { background: var(--ink); border-radius: 999px; color: var(--white) !important; padding: 10px 15px; }
+    .external-mark { color: #6da524; }
+
+    .intro {
+      background: radial-gradient(circle at 80% 15%,rgba(196,239,104,.18),transparent 26%),linear-gradient(130deg,#0c2933,#155a62);
+      color: var(--white);
+      overflow: hidden;
+      padding: clamp(64px,8vw,110px) clamp(20px,7vw,104px);
+      position: relative;
+    }
+
+    .intro::after { border: 1px solid rgba(255,255,255,.09); border-radius: 50%; content: ""; height: 440px; position: absolute; right: -160px; top: -180px; width: 440px; }
+    .intro-inner { max-width: 960px; position: relative; z-index: 2; }
+    .eyebrow { color: var(--lime); font-size: 12px; font-weight: 800; letter-spacing: .2em; margin: 0 0 18px; text-transform: uppercase; }
+    h1 { font-size: clamp(48px,8vw,104px); letter-spacing: -.065em; line-height: .9; margin: 0; }
+    h1 em { color: var(--lime); font-style: normal; }
+    .lead { color: rgba(255,255,255,.78); font-size: clamp(17px,2vw,22px); line-height: 1.6; margin: 30px 0 0; max-width: 760px; }
+    .features { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 25px; }
+    .features span { border: 1px solid rgba(255,255,255,.19); border-radius: 999px; color: rgba(255,255,255,.82); font-size: 11px; font-weight: 700; padding: 8px 11px; }
+    .actions { align-items: center; display: flex; flex-wrap: wrap; gap: 14px; margin-top: 34px; }
+    .start, .full { border-radius: 999px; display: inline-block; font-size: 14px; font-weight: 800; padding: 15px 22px; text-decoration: none; }
+    .start { background: var(--lime); color: var(--ink); }
+    .full { border: 1px solid rgba(255,255,255,.27); color: var(--white); }
+    .start:hover { background: #d5fa85; }
+    .full:hover { background: rgba(255,255,255,.08); }
+
+    .how-it-works { align-items: center; display: grid; gap: 28px; grid-template-columns: 1fr auto 1fr; padding: 34px clamp(20px,7vw,104px); }
+    .role { background: var(--white); border: 1px solid var(--line); border-radius: 20px; display: flex; flex-direction: column; padding: 22px; }
+    .role-label { color: var(--teal-dark); font-size: 11px; font-weight: 800; letter-spacing: .14em; margin: 0 0 8px; text-transform: uppercase; }
+    .role h2 { font-size: 24px; margin: 0; }
+    .role p { color: var(--soft); line-height: 1.55; margin: 9px 0 0; }
+    .role-action { border-radius: 999px; color: var(--white); display: block; font-size: 13px; font-weight: 800; margin-top: 18px; padding: 13px 17px; text-align: center; text-decoration: none; }
+    .teacher-action { background: var(--teal-dark); }
+    .student-action { background: #d65255; }
+    .teacher-action:hover { background: var(--teal); }
+    .student-action:hover { background: #b33f43; }
+    .connection { color: var(--green); font-size: 28px; font-weight: 800; }
+
+    .quest-section { padding: 0 clamp(12px,3vw,42px) 44px; scroll-margin-top: 10px; }
+    .quest-shell { background: var(--cream); border: 1px solid rgba(14,168,160,.28); border-radius: 24px; box-shadow: 0 18px 50px rgba(16,45,55,.12); overflow: hidden; }
+    .quest-toolbar { align-items: center; background: var(--ink); color: var(--white); display: flex; gap: 18px; justify-content: space-between; padding: 14px 18px; }
+    .quest-toolbar strong { font-size: 14px; }
+    .quest-toolbar span { color: rgba(255,255,255,.58); font-size: 11px; margin-left: 8px; }
+    .toolbar-full { background: var(--teal); border-radius: 999px; color: var(--white); font-size: 12px; font-weight: 800; padding: 10px 14px; text-decoration: none; white-space: nowrap; }
+    .toolbar-full:hover { background: var(--teal-dark); }
+    .quest-frame { background: var(--cream); border: 0; display: block; height: 88vh; height: 88dvh; min-height: 700px; width: 100%; }
+
+    body.app-only { overflow: hidden; }
+    body.app-only .header,
+    body.app-only .intro,
+    body.app-only .how-it-works,
+    body.app-only .quest-toolbar,
+    body.app-only .note,
+    body.app-only footer { display: none; }
+    body.app-only .quest-section { padding: 0; }
+    body.app-only .quest-shell { border: 0; border-radius: 0; box-shadow: none; }
+    body.app-only .quest-frame { height: 100vh; height: 100dvh; min-height: 100vh; min-height: 100dvh; }
+
+    .note { color: var(--soft); font-size: 12px; line-height: 1.55; margin: 14px auto 0; max-width: 920px; text-align: center; }
+    footer { align-items: center; display: flex; gap: 24px; justify-content: space-between; padding: 30px clamp(20px,5vw,72px); }
+    footer p { color: var(--soft); font-size: 13px; margin: 0; }
+
+    .start:focus-visible, .full:focus-visible, .toolbar-full:focus-visible, .role-action:focus-visible, .nav a:focus-visible { outline: 4px solid rgba(196,239,104,.55); outline-offset: 3px; }
+
+    @media (max-width: 760px) {
+      .header { align-items: flex-start; flex-direction: column; gap: 13px; padding: 15px 18px; }
+      .brand { font-size: 24px; }
+      .nav { gap: 15px; max-width: 100%; overflow-x: auto; padding: 3px 0 4px; width: 100%; }
+      .nav a { font-size: 12px; }
+      .current { padding: 8px 12px; }
+      .intro { padding: 58px 20px 66px; }
+      h1 { font-size: clamp(50px,16vw,76px); }
+      .actions { align-items: stretch; flex-direction: column; }
+      .start, .full { text-align: center; width: 100%; }
+      .how-it-works { grid-template-columns: 1fr; padding: 24px 16px; }
+      .connection { text-align: center; transform: rotate(90deg); }
+      .quest-section { padding: 0 0 30px; }
+      .quest-shell { border-left: 0; border-radius: 0; border-right: 0; }
+      .quest-toolbar { align-items: flex-start; flex-direction: column; gap: 10px; }
+      .quest-toolbar span { display: block; margin: 3px 0 0; }
+      .toolbar-full { text-align: center; width: 100%; }
+      .quest-frame { height: 100dvh; min-height: 760px; }
+      .note { padding: 0 16px; }
+      footer { align-items: flex-start; flex-direction: column; }
+    }
+
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="../index.html" aria-label="AngolOn Learning Hub home"><span>Angol</span><strong>On</strong></a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="../index.html">Home</a>
+      <a href="../bobul/index.html">Bobül</a>
+      <a class="current" href="#quest-app">English Quest</a>
+      <a href="https://angoloniskola.hu/">Main website <span class="external-mark" aria-hidden="true">&#8599;</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <div class="intro-inner">
+        <p class="eyebrow">Live &middot; Shared &middot; Adaptable</p>
+        <h1>AngolOn<br><em>English Quest</em></h1>
+        <p class="lead">Open a Teacher Room, share the room code, and let students enter the same English adventure. Build a word bank, hear English audio, answer live challenges, earn XP, and unlock progress across the map.</p>
+        <div class="features" aria-label="English Quest features"><span>Teacher Room</span><span>Student Room</span><span>Room codes</span><span>Live answers</span><span>English audio</span><span>Word bank</span><span>XP</span><span>Map progress</span></div>
+        <div class="actions">
+          <a class="start" href="#quest-app">Start English Quest</a>
+          <a class="full" data-full-link href="?full=1#quest-app" target="_blank" rel="noopener">Open Full Screen &#8599;</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="how-it-works" aria-label="How English Quest works">
+      <article class="role"><p class="role-label">Step 1</p><h2>Teacher Room</h2><p>Set up the learning session, control the activity, and watch answers arrive live.</p><a class="role-action teacher-action" href="?open=teacher#quest-app">Open Teacher Room &darr;</a></article>
+      <div class="connection" aria-hidden="true">&harr;</div>
+      <article class="role"><p class="role-label">Step 2</p><h2>Student Room</h2><p>Join with the room code, hear and practise English, answer, earn XP, and move forward.</p><a class="role-action student-action" href="?open=student#quest-app">Join Student Room &darr;</a></article>
+    </section>
+
+    <section class="quest-section" id="quest-app" aria-labelledby="quest-app-title">
+      <div class="quest-shell">
+        <div class="quest-toolbar"><div><strong id="quest-app-title">AngolOn English Quest</strong><span>The complete live application</span></div><a class="toolbar-full" data-full-link href="?full=1#quest-app" target="_blank" rel="noopener">Open Full Screen &#8599;</a></div>
+        <iframe id="quest-frame" class="quest-frame" title="AngolOn English Quest live application" allow="autoplay; clipboard-write" allowfullscreen loading="eager"></iframe>
+      </div>
+      <p class="note">If the embedded view feels too small on a phone or classroom display, use Open Full Screen. Your Teacher Room, Student Room, room codes, live answers, word bank, XP, audio, and map progress remain inside the same live application.</p>
+    </section>
+  </main>
+
+  <footer><div class="brand"><span>Angol</span><strong>On</strong></div><p>English for real life, creativity, and confidence.</p></footer>
+
+  <script>
+    (function () {
+      var appUrl = new URL("PLAY_ENGLISH_QUEST_FINAL_V2.html", window.location.href);
+      var appOrigin = appUrl.origin;
+      var frame = document.getElementById("quest-frame");
+      var pageParams = new URLSearchParams(window.location.search);
+      var appParams = new URLSearchParams(pageParams);
+      var fullMode = appParams.get("full") === "1";
+      appParams.delete("full");
+
+      if (fullMode) document.body.classList.add("app-only");
+      frame.src = appUrl.href + (appParams.toString() ? "?" + appParams.toString() : "");
+
+      function updateFullLinks() {
+        var fullUrl = new URL(window.location.href);
+        fullUrl.searchParams.set("full", "1");
+        fullUrl.hash = "quest-app";
+        document.querySelectorAll("[data-full-link]").forEach(function (link) {
+          link.href = fullUrl.toString();
+        });
+      }
+
+      updateFullLinks();
+
+      window.addEventListener("message", function (event) {
+        if (event.origin !== appOrigin || !event.data || event.data.type !== "angolon-quest-route") return;
+
+        var nextUrl = new URL(window.location.href);
+        var nextParams = new URLSearchParams(String(event.data.search || "").replace(/^\?/, ""));
+        nextUrl.search = nextParams.toString();
+        if (fullMode) nextUrl.searchParams.set("full", "1");
+        nextUrl.hash = "quest-app";
+        window.history.replaceState({}, "", nextUrl.toString());
+        updateFullLinks();
+      });
+    }());
+  </script>
+</body>
+</html>

@@ -1,0 +1,251 @@
+{
+  "id": "AP-G-01",
+  "title": "Levers: Lift More With Less",
+  "subtitle": "The fulcrum is the secret",
+  "pathways": [
+    "G",
+    "C",
+    "A"
+  ],
+  "age": "8–adult",
+  "cefr": "A2–B1",
+  "minutes": 40,
+  "hero": "hero_lever.svg",
+  "objective": "Balance a lever using the rule effort × distance = load × distance, and find levers in everyday tools.",
+  "prior": [
+    "Multiplication"
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "title": "Three parts of a lever",
+      "body": "A lever is a stiff bar that turns around a point called the fulcrum. You push on one side — that is the effort. The thing you want to move is the load. A seesaw, a bottle opener and a pair of scissors are all levers.",
+      "id": "s1",
+      "audio": "audio/lessons/ap_g_01/s1.mp3",
+      "narration": "Three parts of a lever. A lever is a stiff bar that turns around a point called the fulcrum. You push on one side — that is the effort. The thing you want to move is the load. A seesaw, a bottle opener and a pair of scissors are all levers."
+    },
+    {
+      "type": "interactive",
+      "title": "Balance the lever",
+      "component": "lever-sim",
+      "body": "Move the fulcrum and the weights. When effort times distance equals load times distance, the lever balances.",
+      "id": "s2",
+      "audio": "audio/lessons/ap_g_01/s2.mp3",
+      "narration": "Balance the lever. Move the fulcrum and the weights. When effort times distance equals load times distance, the lever balances."
+    },
+    {
+      "type": "text",
+      "title": "Why it helps",
+      "body": "If the effort is far from the fulcrum and the load is close, a small push can lift a heavy load. You trade distance for force: you push further, but more gently.",
+      "id": "s3",
+      "audio": "audio/lessons/ap_g_01/s3.mp3",
+      "narration": "Why it helps. If the effort is far from the fulcrum and the load is close, a small push can lift a heavy load. You trade distance for force: you push further, but more gently."
+    },
+    {
+      "type": "steps",
+      "title": "Experiment with the printed lever kit",
+      "steps": [
+        "Put the beam on the fulcrum at the middle hole.",
+        "Put one weight 4 holes left. Where must one weight go on the right to balance?",
+        "Now put two weights 2 holes left. Predict, then test.",
+        "Move the fulcrum. Record what changes.",
+        "Write your results in a table."
+      ],
+      "id": "s4",
+      "audio": "audio/lessons/ap_g_01/s4.mp3",
+      "narration": "Experiment with the printed lever kit. Step 1. Put the beam on the fulcrum at the middle hole. Step 2. Put one weight 4 holes left. Where must one weight go on the right to balance? Step 3. Now put two weights 2 holes left. Predict, then test. Step 4. Move the fulcrum. Record what changes. Step 5. Write your results in a table."
+    },
+    {
+      "type": "speak",
+      "title": "Explain it",
+      "prompts": [
+        "The fulcrum is …",
+        "If I move the load closer to the fulcrum, …",
+        "A … is a lever that I use at home."
+      ],
+      "id": "s5",
+      "audio": "audio/lessons/ap_g_01/s5.mp3",
+      "narration": "Explain it. Try these: The fulcrum is something If I move the load closer to the fulcrum, something A something is a lever that I use at home."
+    }
+  ],
+  "vocab": [
+    {
+      "en": "lever",
+      "hu": "emelő",
+      "definition": "a bar that turns around a point",
+      "example": "A crowbar is a lever.",
+      "audio": "audio/vocab/lever.mp3",
+      "example_audio": "audio/vocab/lever__ex.mp3"
+    },
+    {
+      "en": "fulcrum",
+      "hu": "forgáspont, alátámasztási pont",
+      "definition": "the point a lever turns on",
+      "example": "Move the fulcrum to the left.",
+      "audio": "audio/vocab/fulcrum.mp3",
+      "example_audio": "audio/vocab/fulcrum__ex.mp3"
+    },
+    {
+      "en": "load",
+      "hu": "teher",
+      "definition": "the object you want to move",
+      "example": "The load is two weights.",
+      "audio": "audio/vocab/load.mp3",
+      "example_audio": "audio/vocab/load__ex.mp3"
+    },
+    {
+      "en": "effort",
+      "hu": "erő (kifejtett erő)",
+      "definition": "the push or pull you give",
+      "example": "I need less effort now.",
+      "audio": "audio/vocab/effort.mp3",
+      "example_audio": "audio/vocab/effort__ex.mp3"
+    },
+    {
+      "en": "balance",
+      "hu": "egyensúly; egyensúlyban van",
+      "definition": "to be level, not falling",
+      "example": "The lever is in balance.",
+      "audio": "audio/vocab/balance.mp3",
+      "example_audio": "audio/vocab/balance__ex.mp3"
+    },
+    {
+      "en": "distance",
+      "hu": "távolság",
+      "definition": "how far between two points",
+      "example": "Measure the distance from the fulcrum.",
+      "audio": "audio/vocab/distance.mp3",
+      "example_audio": "audio/vocab/distance__ex.mp3"
+    },
+    {
+      "en": "force",
+      "hu": "erő",
+      "definition": "a push or a pull",
+      "example": "Gravity is a force.",
+      "audio": "audio/vocab/force.mp3",
+      "example_audio": "audio/vocab/force__ex.mp3"
+    },
+    {
+      "en": "predict",
+      "hu": "előre jelez, megjósol",
+      "definition": "say what will happen before testing",
+      "example": "I predict it will balance.",
+      "audio": "audio/vocab/predict.mp3",
+      "example_audio": "audio/vocab/predict__ex.mp3"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "2 weights at 3 holes left. How many holes right for 1 weight to balance?",
+      "options": [
+        "3",
+        "6",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "2×3 = 1×6"
+    },
+    {
+      "q": "What is the turning point of a lever called?",
+      "options": [
+        "load",
+        "fulcrum",
+        "effort"
+      ],
+      "answer": 1,
+      "explain": "The fulcrum is the point where the lever turns."
+    },
+    {
+      "q": "To lift a heavy load easily, the effort should be…",
+      "options": [
+        "close to the fulcrum",
+        "far from the fulcrum"
+      ],
+      "answer": 1,
+      "explain": "The further the effort is from the fulcrum, the less force you need."
+    },
+    {
+      "q": "What does “force” mean in Hungarian?",
+      "options": [
+        "erő",
+        "erő (kifejtett erő)",
+        "teher"
+      ],
+      "answer": 0,
+      "explain": "force = erő. Example: Gravity is a force.",
+      "gen": "vocab"
+    },
+    {
+      "q": "Complete the sentence: “A crowbar is a _____.”",
+      "options": [
+        "lever",
+        "balance",
+        "load"
+      ],
+      "answer": 0,
+      "explain": "“A crowbar is a lever.” – lever = emelő.",
+      "gen": "vocab"
+    },
+    {
+      "q": "Which word means “say what will happen before testing”?",
+      "options": [
+        "balance",
+        "load",
+        "predict"
+      ],
+      "answer": 2,
+      "explain": "predict = előre jelez, megjósol. Example: I predict it will balance.",
+      "gen": "vocab"
+    },
+    {
+      "q": "What does “load” mean in Hungarian?",
+      "options": [
+        "erő (kifejtett erő)",
+        "teher",
+        "előre jelez, megjósol"
+      ],
+      "answer": 1,
+      "explain": "load = teher. Example: The load is two weights.",
+      "gen": "vocab"
+    }
+  ],
+  "teacher": [
+    "Print one lever kit per group, or use a ruler, a pencil and coins.",
+    "Students must predict before testing; record predictions on the board.",
+    "Link to bicycles: the crank arm is a lever."
+  ],
+  "student": [
+    "Predict, test, record.",
+    "Find three levers in the classroom or kitchen."
+  ],
+  "exercises": [
+    "Complete: 3 × 4 = 2 × ___",
+    "Draw a seesaw and label fulcrum, load, effort."
+  ],
+  "speaking": [
+    "Explain the balance rule using your own numbers (1 minute)."
+  ],
+  "competence": "The student predicts a balance point correctly in two trials and explains it with the words fulcrum, load and effort.",
+  "badges": [
+    "problem-solver",
+    "precision-master"
+  ],
+  "challenge": "Invent a lever tool that helps someone at home. Sketch it and label it in English.",
+  "followup": [
+    "AP-C-01 Bicycle (crank as lever)"
+  ],
+  "connections": [
+    "3D printer (lever_kit)"
+  ],
+  "nat": [
+    "Idegen nyelv (English) — NAT 2020 subject area",
+    "Természettudomány / Fizika",
+    "Matematika"
+  ],
+  "audio": {
+    "intro": "audio/lessons/ap_g_01/intro.mp3"
+  },
+  "safety": "",
+  "sources": [],
+  "i18n_key": "lesson.AP-G-01"
+}

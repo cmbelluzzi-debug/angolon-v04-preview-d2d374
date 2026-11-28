@@ -1,0 +1,388 @@
+{
+ "schema": "angolon-plus/recommendations@1",
+ "note": "Map keywords found in lesson notes or the daily ChatGPT/Gmail recommendation automation to Angolon Plus content. Matching rule: lowercase keyword contained in note text. Data only — the automation was not modified.",
+ "topics": [
+  {
+   "lesson": "AP-A-01",
+   "title": "Welcome to Angolon Plus",
+   "keywords": [
+    "new student",
+    "start",
+    "welcome"
+   ],
+   "cefr": "A1–B2",
+   "age": "8–adult",
+   "vocab_set": "angolon_words/AP-A-01_*__CORE.txt",
+   "speaking_challenge": "Tell a partner which pathway you chose and why (30 seconds).",
+   "listening_clip": "audio/lessons/ap_a_01/intro.mp3",
+   "textbook_link": "index.html#/lesson/AP-A-01/0",
+   "badges": [
+    "english-engineer"
+   ]
+  },
+  {
+   "lesson": "AP-C-01",
+   "title": "Bicycle Gears and Chains",
+   "keywords": [
+    "bike",
+    "bicycle",
+    "bicikli",
+    "gear",
+    "cycling",
+    "chain"
+   ],
+   "cefr": "A2–B2",
+   "age": "9–adult",
+   "vocab_set": "angolon_words/AP-C-01_*__CORE.txt",
+   "speaking_challenge": "Explain to a younger student why you use a low gear on a hill (1 minute).",
+   "listening_clip": "audio/lessons/ap_c_01/intro.mp3",
+   "textbook_link": "index.html#/lesson/AP-C-01/0",
+   "badges": [
+    "repair-apprentice",
+    "precision-master"
+   ]
+  },
+  {
+   "lesson": "AP-C-02",
+   "title": "Screws, Bolts and Nuts",
+   "keywords": [
+    "screw",
+    "bolt",
+    "nut",
+    "repair",
+    "tool",
+    "csavar"
+   ],
+   "cefr": "A2–B1",
+   "age": "8–adult",
+   "vocab_set": "angolon_words/AP-C-02_*__CORE.txt",
+   "speaking_challenge": "Give instructions to a partner who has a closed-eyes 'robot' hand: 'Turn it clockwise… stop.'",
+   "listening_clip": "audio/lessons/ap_c_02/intro.mp3",
+   "textbook_link": "index.html#/lesson/AP-C-02/0",
+   "badges": [
+    "repair-apprentice"
+   ]
+  },
+  {
+   "lesson": "AP-G-01",
+   "title": "Levers: Lift More With Less",
+   "keywords": [
+    "lever",
+    "seesaw",
+    "physics",
+    "force",
+    "tool"
+   ],
+   "cefr": "A2–B1",
+   "age": "8–adult",
+   "vocab_set": "angolon_words/AP-G-01_*__CORE.txt",
+   "speaking_challenge": "Explain the balance rule using your own numbers (1 minute).",
+   "listening_clip": "audio/lessons/ap_g_01/intro.mp3",
+   "textbook_link": "index.html#/lesson/AP-G-01/0",
+   "badges": [
+    "problem-solver",
+    "precision-master"
+   ]
+  },
+  {
+   "lesson": "AP-B-01",
+   "title": "Measure Like an Engineer",
+   "keywords": [
+    "measure",
+    "ruler",
+    "size",
+    "maths",
+    "millimetre"
+   ],
+   "cefr": "A2–B2",
+   "age": "9–adult",
+   "vocab_set": "angolon_words/AP-B-01_*__CORE.txt",
+   "speaking_challenge": "Describe an object only with its measurements; your partner guesses what it is.",
+   "listening_clip": "audio/lessons/ap_b_01/intro.mp3",
+   "textbook_link": "index.html#/lesson/AP-B-01/0",
+   "badges": [
+    "precision-master"
+   ]
+  },
+  {
+   "lesson": "AP-C-03",
+   "title": "Hinges and Household Mechanisms",
+   "keywords": [
+    "hinge",
+    "door",
+    "box",
+    "lid"
+   ],
+   "cefr": "A2–B1",
+   "age": "9–adult",
+   "vocab_set": "angolon_words/AP-C-03_*__CORE.txt",
+   "speaking_challenge": "Give a 6-step repair instruction to a partner using First, Then, Next, Finally.",
+   "listening_clip": "audio/lessons/ap_c_03/intro.mp3",
+   "textbook_link": "index.html#/lesson/AP-C-03/0",
+   "badges": [
+    "repair-apprentice"
+   ]
+  },
+  {
+   "lesson": "AP-D-01",
+   "title": "One Character, Many Uses",
+   "keywords": [
+    "character",
+    "design",
+    "story",
+    "drawing"
+   ],
+   "cefr": "A2–B2",
+   "age": "10–adult",
+   "vocab_set": "angolon_words/AP-D-01_*__CORE.txt",
+   "speaking_challenge": "Present your favourite character and how you would use it: game, miniature, board-game piece or gift.",
+   "listening_clip": "audio/lessons/ap_d_01/intro.mp3",
+   "textbook_link": "index.html#/lesson/AP-D-01/0",
+   "badges": [
+    "digital-creator",
+    "3d-designer"
+   ]
+  },
+  {
+   "lesson": "AP-E-01",
+   "title": "Bobül Character Design Studio",
+   "keywords": [
+    "bobul",
+    "bobül",
+    "fantasy",
+    "story",
+    "character"
+   ],
+   "cefr": "A1–B2",
+   "age": "8–adult",
+   "vocab_set": "angolon_words/AP-E-01_*__CORE.txt",
+   "speaking_challenge": "Hot seat: you are your character; classmates ask you questions.",
+   "listening_clip": "audio/lessons/ap_e_01/intro.mp3",
+   "textbook_link": "index.html#/lesson/AP-E-01/0",
+   "badges": [
+    "digital-creator",
+    "inventor"
+   ]
+  },
+  {
+   "lesson": "AP-E-02",
+   "title": "The Future Seven: Different Skills, One Team",
+   "keywords": [
+    "team",
+    "seven",
+    "hero",
+    "group",
+    "titan"
+   ],
+   "cefr": "A2–B2",
+   "age": "9–adult",
+   "vocab_set": "angolon_words/AP-E-02_*__CORE.txt",
+   "speaking_challenge": "Team stand-up: each member says what they did and what is next (30 s each).",
+   "listening_clip": "audio/lessons/ap_e_02/intro.mp3",
+   "textbook_link": "index.html#/lesson/AP-E-02/0",
+   "badges": [
+    "team-builder"
+   ]
+  },
+  {
+   "lesson": "AP-D-02",
+   "title": "Smart and Safe With AI",
+   "keywords": [
+    "ai",
+    "chatgpt",
+    "grok",
+    "homework help",
+    "computer"
+   ],
+   "cefr": "A2–B2",
+   "age": "10–adult",
+   "vocab_set": "angolon_words/AP-D-02_*__CORE.txt",
+   "speaking_challenge": "Debate: 'AI should write our homework.' Agree or disagree with one reason.",
+   "listening_clip": "audio/lessons/ap_d_02/intro.mp3",
+   "textbook_link": "index.html#/lesson/AP-D-02/0",
+   "badges": [
+    "digital-creator"
+   ]
+  },
+  {
+   "lesson": "AP-F-01",
+   "title": "Price It Right",
+   "keywords": [
+    "money",
+    "price",
+    "sell",
+    "business",
+    "market"
+   ],
+   "cefr": "A2–B2",
+   "age": "11–adult",
+   "vocab_set": "angolon_words/AP-F-01_*__CORE.txt",
+   "speaking_challenge": "Shark-tank style: present your product; the class asks two questions.",
+   "listening_clip": "audio/lessons/ap_f_01/intro.mp3",
+   "textbook_link": "index.html#/lesson/AP-F-01/0",
+   "badges": [
+    "entrepreneur"
+   ]
+  },
+  {
+   "lesson": "AP-A-02",
+   "title": "Explain How It Works",
+   "keywords": [
+    "explain",
+    "presentation",
+    "how it works",
+    "speaking"
+   ],
+   "cefr": "A2–B2",
+   "age": "9–adult",
+   "vocab_set": "angolon_words/AP-A-02_*__CORE.txt",
+   "speaking_challenge": "Instruction game: guide a partner to draw a shape without showing it.",
+   "listening_clip": "audio/lessons/ap_a_02/intro.mp3",
+   "textbook_link": "index.html#/lesson/AP-A-02/0",
+   "badges": [
+    "english-engineer"
+   ]
+  },
+  {
+   "lesson": "AP-B-BL1",
+   "title": "3D Printer Safety and Supervised Operation",
+   "keywords": [
+    "printer",
+    "safety",
+    "3d print"
+   ],
+   "cefr": "A2–B2",
+   "age": "8–adult (operation: adults only)",
+   "vocab_set": "angolon_words/AP-B-BL1_*__CORE.txt",
+   "speaking_challenge": "Teach the rules to a younger student.",
+   "listening_clip": "audio/lessons/ap_b_bl1/intro.mp3",
+   "textbook_link": "index.html#/lesson/AP-B-BL1/0",
+   "badges": [
+    "safety-certified"
+   ]
+  },
+  {
+   "lesson": "AP-B-BL2",
+   "title": "Meet the P1S: Parts and What They Do",
+   "keywords": [
+    "printer",
+    "bambu",
+    "p1s",
+    "machine"
+   ],
+   "cefr": "A2–B2",
+   "age": "9–adult",
+   "vocab_set": "angolon_words/AP-B-BL2_*__CORE.txt",
+   "speaking_challenge": "Guided tour: explain the printer to a visitor in 1 minute.",
+   "listening_clip": "audio/lessons/ap_b_bl2/intro.mp3",
+   "textbook_link": "index.html#/lesson/AP-B-BL2/0",
+   "badges": [
+    "3d-designer"
+   ]
+  },
+  {
+   "lesson": "AP-B-BL3",
+   "title": "From Idea to Print: CAD, STL, 3MF and Bambu Studio",
+   "keywords": [
+    "cad",
+    "tinkercad",
+    "stl",
+    "3mf",
+    "model"
+   ],
+   "cefr": "A2–B2",
+   "age": "10–adult",
+   "vocab_set": "angolon_words/AP-B-BL3_*__CORE.txt",
+   "speaking_challenge": "Explain the workflow to a parent.",
+   "listening_clip": "audio/lessons/ap_b_bl3/intro.mp3",
+   "textbook_link": "index.html#/lesson/AP-B-BL3/0",
+   "badges": [
+    "3d-designer"
+   ]
+  },
+  {
+   "lesson": "AP-B-BL4",
+   "title": "Slicing Choices: Layers, Infill, Walls, Supports, Orientation",
+   "keywords": [
+    "slicer",
+    "layer",
+    "infill",
+    "support"
+   ],
+   "cefr": "A2–B2",
+   "age": "10–adult",
+   "vocab_set": "angolon_words/AP-B-BL4_*__CORE.txt",
+   "speaking_challenge": "Convince your team which settings to use.",
+   "listening_clip": "audio/lessons/ap_b_bl4/intro.mp3",
+   "textbook_link": "index.html#/lesson/AP-B-BL4/0",
+   "badges": [
+    "precision-master",
+    "3d-designer"
+   ]
+  },
+  {
+   "lesson": "AP-B-BL5",
+   "title": "Filament, AMS Colour and Estimating Time and Material",
+   "keywords": [
+    "filament",
+    "pla",
+    "petg",
+    "cost",
+    "estimate"
+   ],
+   "cefr": "B1–B2",
+   "age": "11–adult",
+   "vocab_set": "angolon_words/AP-B-BL5_*__CORE.txt",
+   "speaking_challenge": "Present your day's printing schedule.",
+   "listening_clip": "audio/lessons/ap_b_bl5/intro.mp3",
+   "textbook_link": "index.html#/lesson/AP-B-BL5/0",
+   "badges": [
+    "precision-master",
+    "entrepreneur"
+   ]
+  },
+  {
+   "lesson": "AP-B-BL6",
+   "title": "Troubleshooting, Maintenance and Quality Control",
+   "keywords": [
+    "broken print",
+    "failed",
+    "stringing",
+    "warping",
+    "maintenance"
+   ],
+   "cefr": "B1–B2",
+   "age": "12–adult (maintenance: adults)",
+   "vocab_set": "angolon_words/AP-B-BL6_*__CORE.txt",
+   "speaking_challenge": "Write and say a problem report.",
+   "listening_clip": "audio/lessons/ap_b_bl6/intro.mp3",
+   "textbook_link": "index.html#/lesson/AP-B-BL6/0",
+   "badges": [
+    "problem-solver",
+    "master-maker"
+   ]
+  },
+  {
+   "lesson": "AP-X-01",
+   "title": "Christmas Maker Workshop",
+   "keywords": [
+    "christmas",
+    "karácsony",
+    "gift",
+    "present",
+    "ornament",
+    "december"
+   ],
+   "cefr": "A1–B2",
+   "age": "7–adult",
+   "vocab_set": "angolon_words/AP-X-01_*__CORE.txt",
+   "speaking_challenge": "30-second gift presentation.",
+   "listening_clip": "audio/lessons/ap_x_01/intro.mp3",
+   "textbook_link": "index.html#/lesson/AP-X-01/0",
+   "badges": [
+    "gift-maker",
+    "team-builder"
+   ]
+  }
+ ]
+}

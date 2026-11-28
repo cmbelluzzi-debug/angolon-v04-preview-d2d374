@@ -1,0 +1,61 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "angolon-plus/print-job@1",
+ "title": "Print job",
+ "type": "object",
+ "required": [
+  "id",
+  "student_ref",
+  "project",
+  "type",
+  "status"
+ ],
+ "properties": {
+  "id": {
+   "type": "string"
+  },
+  "student_ref": {
+   "type": "string",
+   "description": "opaque id or initials \u2014 never full name in shared views"
+  },
+  "project": {
+   "type": "string"
+  },
+  "type": {
+   "enum": [
+    "educational",
+    "collaborative",
+    "personal"
+   ]
+  },
+  "file": {
+   "type": "string"
+  },
+  "est_minutes": {
+   "type": "number"
+  },
+  "est_grams": {
+   "type": "number"
+  },
+  "credits": {
+   "type": "integer"
+  },
+  "status": {
+   "enum": [
+    "requested",
+    "approved",
+    "changes",
+    "queued",
+    "printing",
+    "done",
+    "failed"
+   ]
+  },
+  "approved_by": {
+   "type": "string"
+  },
+  "qc": {
+   "type": "object"
+  }
+ }
+}

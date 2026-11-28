@@ -1,0 +1,778 @@
+/* TITAN knowledge base (scripted, EN+HU). Pass 3: link labels may be "t:<i18n key>"; hrefs may be "ext:<config key>" or https URLs.
+   Edit texts here, then run tools/build_titan_voice.py to render clips for NEW texts only (existing clips are kept). */
+window.TITAN_KB = {
+ "greet": {
+  "home": 1,
+  "learn": 1,
+  "words": 1,
+  "test": 1,
+  "make": 1,
+  "worlds": 1,
+  "prime-kids": 1,
+  "create": 1,
+  "plus": 1,
+  "parents": 1,
+  "camps": 1,
+  "flowpoint": 1,
+  "about": 1,
+  "services": 1,
+  "media": 1,
+  "methodology": 1,
+  "levels": 1
+ },
+ "pageSuggestions": {
+  "home": [
+   "titan.q.start",
+   "titan.q.whichtest",
+   "titan.q.habit",
+   "titan.q.parents",
+   "titan.q.services",
+   "titan.q.facebook"
+  ],
+  "levels": [
+   "titan.q.after",
+   "titan.q.whichtest",
+   "titan.q.improve"
+  ],
+  "learn": [
+   "titan.q.lesson",
+   "titan.q.words",
+   "titan.q.activity",
+   "titan.q.hungarian"
+  ],
+  "words": [
+   "titan.q.words",
+   "titan.q.import",
+   "titan.q.improve"
+  ],
+  "test": [
+   "titan.q.whichtest",
+   "titan.q.after",
+   "titan.q.test"
+  ],
+  "make": [
+   "titan.q.printer",
+   "titan.q.design",
+   "titan.q.build",
+   "titan.q.safety"
+  ],
+  "worlds": [
+   "titan.q.game",
+   "titan.q.story",
+   "titan.q.activity"
+  ],
+  "create": [
+   "titan.q.story",
+   "titan.q.activity",
+   "titan.q.game"
+  ],
+  "parents": [
+   "titan.q.parents",
+   "titan.q.whichtest",
+   "titan.q.contact"
+  ],
+  "services": [
+   "titan.q.services",
+   "titan.q.register",
+   "titan.q.contact"
+  ],
+  "media": [
+   "titan.q.habit",
+   "titan.q.facebook",
+   "titan.q.register"
+  ],
+  "methodology": [
+   "titan.q.habit",
+   "titan.q.improve",
+   "titan.q.start"
+  ],
+  "camps": [
+   "titan.q.register",
+   "titan.q.contact"
+  ],
+  "flowpoint": [
+   "titan.q.register",
+   "titan.q.facebook"
+  ],
+  "prime-kids": [
+   "titan.q.build",
+   "titan.q.points",
+   "titan.q.facebook"
+  ],
+  "plus": [
+   "titan.q.services",
+   "titan.q.improve",
+   "titan.q.words"
+  ],
+  "about": [
+   "titan.q.contact",
+   "titan.q.services",
+   "titan.q.facebook"
+  ]
+ },
+ "intents": [
+  {
+   "id": "parents",
+   "keys": [
+    "parent",
+    "a parent",
+    "szulo vagyok",
+    "szulo",
+    "my child",
+    "my son",
+    "my daughter",
+    "gyermekem",
+    "gyerekem",
+    "questionnaire",
+    "kerdoiv"
+   ],
+   "en": "On the For Parents page you can read how AngolOn works and fill in an optional questionnaire about your child. Nothing is sent automatically. After that, your child can take the level test.",
+   "hu": "A Szülőknek oldalon elolvashatja, hogyan működik az AngolOn, és kitölthet egy önkéntes kérdőívet a gyermekéről. Semmi nem kerül automatikusan elküldésre. Utána a gyermeke kitöltheti a szintfelmérőt.",
+   "links": [
+    [
+     "t:nav.parents",
+     "parents/"
+    ],
+    [
+     "t:nav.test",
+     "test/"
+    ]
+   ]
+  },
+  {
+   "id": "start",
+   "keys": [
+    "start",
+    "begin",
+    "where should",
+    "first",
+    "new here",
+    "kezd",
+    "hol kezd",
+    "elso",
+    "uj vagyok",
+    "hogyan kezdjem"
+   ],
+   "en": "Welcome! Start with the level test. It takes about 15 minutes. Then open Where to go next, tap your level and start a lesson. Save new words in AngolOn Words.",
+   "hu": "Üdv! Kezdd a szintfelmérővel, körülbelül 15 perc. Utána nyisd meg a Merre tovább? oldalt, koppints a szintedre, és kezdj el egy leckét. Az új szavakat mentsd el az AngolOn Wordsbe.",
+   "links": [
+    [
+     "t:nav.test",
+     "test/"
+    ],
+    [
+     "t:nav.levels",
+     "levels/"
+    ],
+    [
+     "AngolOn Words",
+     "words/"
+    ]
+   ]
+  },
+  {
+   "id": "whichtest",
+   "keys": [
+    "which test",
+    "which one",
+    "melyik teszt",
+    "melyik szintfelmero",
+    "melyiket",
+    "v2",
+    "beginner",
+    "kezdo vagyok",
+    "two tests",
+    "ket teszt"
+   ],
+   "en": "There are two tests. Level Test V2 covers every level from A1 to C2, so choose it if you are a beginner or not sure. The current online test is for learners at B1 or higher.",
+   "hu": "Két teszt van. A Level Test V2 minden szintet lefed A1-től C2-ig, ezért ezt válaszd, ha kezdő vagy, vagy nem vagy biztos a szintedben. A jelenlegi online teszt B1-es vagy magasabb szintű tanulóknak szól.",
+   "links": [
+    [
+     "Level Test V2",
+     "test/v2/index.html"
+    ],
+    [
+     "t:nav.test",
+     "test/"
+    ]
+   ]
+  },
+  {
+   "id": "aftertest",
+   "keys": [
+    "after the test",
+    "after test",
+    "my result",
+    "eredmeny",
+    "teszt utan",
+    "what next",
+    "mi kovetkezik",
+    "next step",
+    "kovetkezo lepes",
+    "what do i do after"
+   ],
+   "en": "After the test, open Where to go next and tap your level. You will see which lessons fit, what to practice and what the next step is.",
+   "hu": "A teszt után nyisd meg a Merre tovább? oldalt, és koppints a szintedre. Ott látod, melyik leckék illenek hozzád, mit gyakorolj, és mi a következő lépés.",
+   "links": [
+    [
+     "t:nav.levels",
+     "levels/"
+    ],
+    [
+     "t:nav.lessons",
+     "learn/"
+    ]
+   ]
+  },
+  {
+   "id": "test",
+   "keys": [
+    "test",
+    "level",
+    "szint",
+    "felmero",
+    "cefr",
+    "placement",
+    "official",
+    "hivatalos"
+   ],
+   "en": "The AngolOn level test is a practice placement test. It is not an official CEFR certificate. Your result suggests where to start.",
+   "hu": "Az AngolOn szintfelmérő gyakorló besorolási teszt, nem hivatalos CEFR-bizonyítvány. Az eredmény megmutatja, hol érdemes kezdeni.",
+   "links": [
+    [
+     "t:nav.test",
+     "test/"
+    ]
+   ]
+  },
+  {
+   "id": "habit",
+   "keys": [
+    "habit",
+    "duty",
+    "szokas",
+    "kotelesseg",
+    "methodology",
+    "method",
+    "modszer",
+    "modszertan",
+    "every day",
+    "minden nap"
+   ],
+   "en": "Habit over Duty means English becomes a small, regular part of your day, not a duty. Even two minutes count. Try not to go more than two days without English, and if you miss a day, simply start again.",
+   "hu": "A Habit over Duty azt jelenti, hogy az angol a napod kis, rendszeres része lesz, nem kötelesség. Már két perc is számít. Lehetőleg ne teljen el két napnál több angol nélkül, és ha kimarad egy nap, egyszerűen kezdd újra.",
+   "links": [
+    [
+     "t:nav.methodology",
+     "methodology/"
+    ],
+    [
+     "t:nav.media",
+     "media/"
+    ]
+   ]
+  },
+  {
+   "id": "improve",
+   "keys": [
+    "improve",
+    "better",
+    "practice",
+    "practise",
+    "fejlod",
+    "gyakorol",
+    "jobb legyek",
+    "javit",
+    "fejleszt"
+   ],
+   "en": "Three habits help most: 1) ten new words a day in AngolOn Words, 2) one narrated lesson a week, listen, then repeat out loud, 3) speak: explain something you made, in English.",
+   "hu": "Három szokás segít a legtöbbet: 1) napi tíz új szó az AngolOn Words-ben, 2) heti egy hangos lecke, hallgasd meg, aztán mondd vissza hangosan, 3) beszélj: angolul magyarázd el, amit készítettél.",
+   "links": [
+    [
+     "AngolOn Words",
+     "words/"
+    ],
+    [
+     "t:nav.lessons",
+     "learn/"
+    ]
+   ],
+   "prompt": {
+    "en": "You are my friendly English coach. My level is [A2/B1/B2]. Ask me 5 short questions about [my hobby]. After each answer, correct one mistake kindly and give me one better phrase. Do not write long texts.",
+    "hu": "Te vagy a barátságos angol edzőm. A szintem [A2/B1/B2]. Tegyél fel 5 rövid kérdést angolul a [hobbim] témában. Minden válaszom után javíts ki kedvesen egy hibát, és adj egy jobb kifejezést. Ne írj hosszú szövegeket."
+   }
+  },
+  {
+   "id": "words",
+   "keys": [
+    "teach me",
+    "words",
+    "vocabulary",
+    "word",
+    "szavak",
+    "szokincs",
+    "szo",
+    "tanits"
+   ],
+   "en": "Open AngolOn Words. Every lesson has a word list you can copy in one click and paste into Words with the \"English = Hungarian\" format. Pictures help for things and animals; for verbs and phrases, use example sentences.",
+   "hu": "Nyisd meg az AngolOn Words-öt. Minden leckéhez tartozik szólista, amit egy kattintással kimásolhatsz, és „angol = magyar” formában beilleszthetsz. Tárgyakhoz és állatokhoz a képek segítenek, igékhez és kifejezésekhez a példamondatok.",
+   "links": [
+    [
+     "AngolOn Words",
+     "words/"
+    ],
+    [
+     "Lesson word lists / Szólisták",
+     "words/#lists"
+    ]
+   ]
+  },
+  {
+   "id": "import",
+   "keys": [
+    "import",
+    "paste",
+    "beilleszt",
+    "format",
+    "export",
+    "backup",
+    "mentes",
+    "illessz",
+    "szolista",
+    "word list"
+   ],
+   "en": "Use one line per word: apple = alma. Paste the lines into AngolOn Words → Add words → Paste list. Use Export in Words to keep a backup file.",
+   "hu": "Soronként egy szó: apple = alma. Illeszd be az AngolOn Words → Szavak hozzáadása → Lista beillesztése mezőbe. Biztonsági mentéshez használd a Words exportálás funkcióját.",
+   "links": [
+    [
+     "AngolOn Words",
+     "words/"
+    ]
+   ]
+  },
+  {
+   "id": "lesson",
+   "keys": [
+    "lesson",
+    "understand",
+    "explain this",
+    "lecke",
+    "megert",
+    "fejezet"
+   ],
+   "en": "In every lesson press ▶ to listen to each page. Read along, then try the activity. If a word is new, add it to AngolOn Words.",
+   "hu": "Minden leckében nyomd meg a ▶ gombot, és hallgasd meg az oldalt. Olvasd közben a szöveget, aztán próbáld ki a feladatot. Ha új szót látsz, tedd be az AngolOn Words-be.",
+   "links": [
+    [
+     "t:nav.lessons",
+     "learn/"
+    ]
+   ],
+   "prompt": {
+    "en": "I am learning English (level [A2/B1]). Explain this lesson text in simple English, then give me 3 check questions: [paste text]",
+    "hu": "Angolul tanulok ([A2/B1] szint). Magyarázd el ezt a lecke-szöveget egyszerű angolsággal, aztán adj 3 ellenőrző kérdést: [szöveg beillesztése]"
+   }
+  },
+  {
+   "id": "services",
+   "keys": [
+    "service",
+    "szolgaltatas",
+    "private lesson",
+    "maganora",
+    "group lesson",
+    "group",
+    "csoportos",
+    "angolon plus",
+    "what do you offer",
+    "mit kinal"
+   ],
+   "en": "AngolOn offers private lessons, group lessons, the optional AngolOn Plus and summer camps. Prices are shared personally. The public materials on this website are free. FlowPoint and Prime Kids are separate organizations.",
+   "hu": "Az AngolOn magánórákat, csoportos órákat, a választható AngolOn Plust és nyári táborokat kínál. Az árakról személyesen tájékoztatunk. A weboldal nyilvános anyagai ingyenesek. A FlowPoint és a Prime Kids különálló szervezetek.",
+   "links": [
+    [
+     "t:nav.services",
+     "services/"
+    ],
+    [
+     "t:nav.contact",
+     "about/#contact"
+    ]
+   ]
+  },
+  {
+   "id": "register",
+   "keys": [
+    "register",
+    "registration",
+    "jelentkez",
+    "sign up",
+    "camp",
+    "tabor",
+    "flowpoint",
+    "feliratkoz"
+   ],
+   "en": "To register for summer camp, open the Camps page and use the registration button. For FlowPoint, use the registration form on the FlowPoint page. Camp dates are still to be confirmed.",
+   "hu": "A nyári táborra a Táborok oldalon, a jelentkezés gombbal jelentkezhetsz. A FlowPointhoz a FlowPoint oldalon található jelentkezési lapot használd. A tábor időpontjai még egyeztetés alatt vannak.",
+   "links": [
+    [
+     "t:nav.camps",
+     "camps/"
+    ],
+    [
+     "t:nav.flowpoint",
+     "flowpoint/"
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "keys": [
+    "contact",
+    "price",
+    "lesson booking",
+    "book a lesson",
+    "kapcsolat",
+    "ar",
+    "oradij",
+    "email",
+    "phone",
+    "telefon",
+    "cost",
+    "how much",
+    "mennyibe",
+    "erhetem el",
+    "elerni"
+   ],
+   "en": "To contact Chris, use the Contact section on the About Me page. You can also send a message on Facebook. Prices are shared personally.",
+   "hu": "Chrisszel a Rólam oldal Kapcsolat részén veheted fel a kapcsolatot. Facebookon is írhatsz üzenetet. Az árakról személyesen tájékoztatunk.",
+   "links": [
+    [
+     "t:nav.contact",
+     "about/#contact"
+    ],
+    [
+     "Facebook",
+     "https://www.facebook.com/share/1FKAnd1ruK/?mibextid=wwXIfr"
+    ]
+   ]
+  },
+  {
+   "id": "facebook",
+   "keys": [
+    "facebook",
+    "fb",
+    "social",
+    "website",
+    "weboldal",
+    "honlap",
+    "links",
+    "primeschool",
+    "flowpointclub"
+   ],
+   "en": "AngolOn shares news and videos on Facebook. FlowPoint has its own website and Facebook page. Prime Kids is part of Prime School, at primeschool.hu, and earlier lessons live on learn.angoloniskola.hu.",
+   "hu": "Az AngolOn a Facebookon oszt meg híreket és videókat. A FlowPointnak saját weboldala és Facebook-oldala van. A Prime Kids a Prime School része, a primeschool.hu címen, a korábbi leckék pedig a learn.angoloniskola.hu oldalon vannak.",
+   "links": [
+    [
+     "AngolOn Facebook",
+     "https://www.facebook.com/share/1FKAnd1ruK/?mibextid=wwXIfr"
+    ],
+    [
+     "FlowPoint Facebook",
+     "https://www.facebook.com/share/1CSHcoLpX9/?mibextid=wwXIfr"
+    ],
+    [
+     "flowpointclub.hu",
+     "https://flowpointclub.hu"
+    ],
+    [
+     "primeschool.hu",
+     "https://primeschool.hu"
+    ],
+    [
+     "learn.angoloniskola.hu",
+     "https://learn.angoloniskola.hu"
+    ]
+   ]
+  },
+  {
+   "id": "printer",
+   "keys": [
+    "3d",
+    "printer",
+    "print",
+    "nyomtat",
+    "p1s",
+    "bambu",
+    "filament",
+    "extruder",
+    "hotend",
+    "slicing",
+    "szeletel"
+   ],
+   "en": "A 3D printer builds an object layer by layer. The P1S melts plastic filament in a hot nozzle and draws each thin layer on the build plate. Open the printer explorer and tap each part to hear what it does.",
+   "hu": "A 3D nyomtató rétegről rétegre építi fel a tárgyat. A P1S egy forró fúvókában megolvasztja a műanyag filamentet, és minden vékony réteget a tárgyasztalra rajzol. Nyisd meg a nyomtató-felfedezőt, és koppints az egyes részekre.",
+   "links": [
+    [
+     "Printer explorer / Nyomtató-felfedező",
+     "make/#printer"
+    ],
+    [
+     "Lesson: Meet the P1S",
+     "learn/textbook/index.html#/lesson/AP-B-BL2"
+    ]
+   ],
+   "withLessons": true
+  },
+  {
+   "id": "safety",
+   "keys": [
+    "safe",
+    "safety",
+    "danger",
+    "fumes",
+    "ventil",
+    "biztons",
+    "veszely",
+    "szelloz",
+    "printer safe",
+    "is the printer safe",
+    "biztonsagos"
+   ],
+   "en": "Printer safety: only trained adults operate the printer. Keep fingers away from the hot nozzle and moving parts, ventilate the room, and never print safety-critical parts. An enclosed printer reduces but does not remove emissions.",
+   "hu": "Nyomtatóbiztonság: a nyomtatót csak betanított felnőtt kezeli. A forró fúvókához és a mozgó részekhez ne nyúlj, szellőztesd a termet, és soha ne nyomtass biztonsági szempontból fontos alkatrészt. A zárt nyomtató csökkenti, de nem szünteti meg a kibocsátást.",
+   "links": [
+    [
+     "Lesson: Printer safety",
+     "learn/textbook/index.html#/lesson/AP-B-BL1"
+    ]
+   ]
+  },
+  {
+   "id": "design",
+   "keys": [
+    "design",
+    "create",
+    "model",
+    "cad",
+    "tervez",
+    "modell",
+    "alkot"
+   ],
+   "en": "Start small: sketch it, measure it, then build it in a free CAD tool such as Tinkercad or OpenSCAD. Our editable models are a good starting point, change the name tag text or the star size.",
+   "hu": "Kezdd kicsiben: rajzold le, mérd le, aztán építsd meg egy ingyenes CAD programban (pl. Tinkercad vagy OpenSCAD). A szerkeszthető modelljeink jó kiindulópontok, írd át a névtábla szövegét vagy a csillag méretét.",
+   "links": [
+    [
+     "3D models / 3D modellek",
+     "make/#models"
+    ],
+    [
+     "Lesson: Idea to print",
+     "learn/textbook/index.html#/lesson/AP-B-BL3"
+    ]
+   ],
+   "prompt": {
+    "en": "Help me design a small 3D-printable [object] for [person]. Ask me 3 questions about size and use, then give me a simple sketch description with measurements in millimeters. Use easy English (A2).",
+    "hu": "Segíts megtervezni egy kicsi, 3D-nyomtatható [tárgyat] [valakinek]. Kérdezz 3 dolgot a méretről és a használatról, aztán írj egy egyszerű vázlatleírást milliméteres méretekkel. Könnyű angolt használj (A2)."
+   }
+  },
+  {
+   "id": "build",
+   "keys": [
+    "build today",
+    "what can i build",
+    "make today",
+    "project",
+    "mit epithetek",
+    "projekt",
+    "barkacs",
+    "keszit"
+   ],
+   "en": "Today you could: make a name tag, design a Christmas ornament, explain a bicycle gear, or build a lever demo. Pick one on the Make & 3D page.",
+   "hu": "Ma készíthetsz névtáblát, tervezhetsz karácsonyi díszt, elmagyarázhatod a bicikli fogaskerekét, vagy építhetsz emelő-modellt. Válassz egyet az Alkotás és 3D oldalon.",
+   "links": [
+    [
+     "t:nav.make",
+     "make/"
+    ],
+    [
+     "Christmas workshop / Karácsonyi műhely",
+     "make/christmas/"
+    ]
+   ]
+  },
+  {
+   "id": "christmas",
+   "keys": [
+    "christmas",
+    "xmas",
+    "ornament",
+    "gift",
+    "karacsony",
+    "disz",
+    "ajandek"
+   ],
+   "en": "The Christmas Maker Workshop has ornaments, name tags, gift boxes and the English to talk about them.",
+   "hu": "A Karácsonyi Alkotóműhelyben díszek, névtáblák, ajándékdobozok és a hozzájuk tartozó angol szókincs vár.",
+   "links": [
+    [
+     "Christmas workshop / Karácsonyi műhely",
+     "make/christmas/"
+    ]
+   ]
+  },
+  {
+   "id": "game",
+   "keys": [
+    "game",
+    "play",
+    "quest",
+    "jatek",
+    "jatsz",
+    "novara",
+    "titan awakens",
+    "materials",
+    "tananyag"
+   ],
+   "en": "Our games are on the Games and Learning Materials page: The Light of Novara, the Novara Prime book reader, TITAN Awakens and older English Quest versions. Each card says how to play.",
+   "hu": "A játékaink a Játékok és tananyagok oldalon vannak: The Light of Novara, a Novara Prime könyvolvasó, a TITAN Awakens és a régebbi English Quest változatok. Minden kártyán ott van, hogyan kell játszani.",
+   "links": [
+    [
+     "t:nav.worlds",
+     "worlds/"
+    ]
+   ]
+  },
+  {
+   "id": "story",
+   "keys": [
+    "story",
+    "character",
+    "seven",
+    "book",
+    "konyv",
+    "urvara",
+    "torkvara",
+    "mese",
+    "karakter",
+    "tortenet",
+    "creative",
+    "kreativ",
+    "create a character",
+    "karaktert alkot"
+   ],
+   "en": "Go to Stories and Create. Read The Legend of Novara Prime, then create your own character: describe it in English, write its story, and later it can become a 3D-printed miniature.",
+   "hu": "Nézz be a Történetek és alkotás oldalra. Olvasd el a The Legend of Novara Prime könyvet, aztán alkoss saját szereplőt: írd le angolul, írd meg a történetét, később 3D-nyomtatott figura is lehet belőle.",
+   "links": [
+    [
+     "t:nav.create",
+     "create/"
+    ],
+    [
+     "Lesson: One character, many uses",
+     "learn/textbook/index.html#/lesson/AP-D-01"
+    ]
+   ]
+  },
+  {
+   "id": "activity",
+   "keys": [
+    "activity",
+    "find",
+    "bored",
+    "idea",
+    "tevekenyseg",
+    "unatkoz",
+    "otlet",
+    "mit csinaljak"
+   ],
+   "en": "Tell me what you like, for example \"bikes\", \"Christmas\", \"money\" or \"robots\", and I will find a lesson. For group activities, try the Adventure Portal .",
+   "hu": "Mondd meg, mit szeretsz: például „bicikli”, „karácsony”, „pénz” vagy „robot”, és keresek hozzá leckét. Csoportos tevékenységhez próbáld ki az Adventure Portalt a Történetek és alkotás oldalon.",
+   "links": [
+    [
+     "Adventure Portal",
+     "ext:adventurePortal"
+    ],
+    [
+     "t:nav.lessons",
+     "learn/"
+    ]
+   ],
+   "withLessons": true
+  },
+  {
+   "id": "hungarian",
+   "keys": [
+    "hungarian",
+    "magyar",
+    "explain in",
+    "magyaraz",
+    "nem ertem",
+    "dont understand",
+    "in hungarian"
+   ],
+   "en": "Press HU at the top right, menus and explanations switch to Hungarian. The English practice stays in English, so you keep learning.",
+   "hu": "Nyomd meg a jobb felső sarokban a HU gombot, a menük és a magyarázatok magyarra váltanak. A gyakorló feladatok angolul maradnak, így közben is tanulsz.",
+   "links": []
+  },
+  {
+   "id": "homework",
+   "keys": [
+    "homework",
+    "hazi",
+    "assignment"
+   ],
+   "en": "Your teacher shares tasks in class. I can help you understand words and lessons, but do the thinking yourself!",
+   "hu": "A feladatokat a tanár az órán adja ki. Segítek megérteni a szavakat és a leckéket, de a gondolkodást te végezd!",
+   "links": [
+    [
+     "t:nav.primekids",
+     "prime-kids/"
+    ],
+    [
+     "AngolOn Words",
+     "words/"
+    ]
+   ]
+  },
+  {
+   "id": "points",
+   "keys": [
+    "light points",
+    "points",
+    "top seven",
+    "badge",
+    "pont",
+    "jelveny",
+    "fenypont"
+   ],
+   "en": "Light Points and badges celebrate learning, creativity and teamwork. They are not grades and not money. Your teacher awards them in class.",
+   "hu": "A Fénypontok és a jelvények a tanulást, a kreativitást és a csapatmunkát ünneplik. Nem jegyek és nem pénz. A tanár osztja ki őket az órán.",
+   "links": [
+    [
+     "Badges / Jelvények",
+     "prime-kids/#badges"
+    ]
+   ]
+  },
+  {
+   "id": "who",
+   "keys": [
+    "who are you",
+    "what are you",
+    "ki vagy",
+    "mi vagy",
+    "ai",
+    "robot"
+   ],
+   "en": "I am TITAN, the AngolOn guide. I give scripted help and directions. I am not a live AI chatbot. For open questions, copy one of my prompts into an AI assistant your teacher or parent approved.",
+   "hu": "TITAN vagyok, az AngolOn kalauza. Előre megírt segítséget és útbaigazítást adok. Nem vagyok élő MI chatbot. Nyitott kérdésekhez másold ki az egyik promptomat egy tanár vagy szülő által jóváhagyott MI-asszisztensbe.",
+   "links": [
+    [
+     "TITAN",
+     "titan/"
+    ]
+   ]
+  }
+ ]
+};

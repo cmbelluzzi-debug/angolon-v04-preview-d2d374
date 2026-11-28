@@ -1,0 +1,2469 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#073b46">
+  <meta name="description" content="A local creative workspace for the visual worlds, characters, vocabulary, and artwork of AngolOn and Bobül.">
+  <title>AngolOn / Bobül Creative World Workspace</title>
+  <style>:root {
+  --navy-950: #062b35;
+  --navy-900: #073b46;
+  --navy-800: #0b4a55;
+  --teal-700: #0d7776;
+  --teal-600: #11908c;
+  --teal-500: #21a9a0;
+  --teal-100: #dff4ef;
+  --cream-50: #fffdf8;
+  --cream-100: #fbf6e9;
+  --cream-200: #f2e8d0;
+  --cream-300: #e6d6b5;
+  --gold-500: #d29a2f;
+  --gold-400: #ebb84f;
+  --gold-200: #f3deb2;
+  --ink: #152f35;
+  --muted: #65777a;
+  --danger: #a3473e;
+  --white: #ffffff;
+  --shadow-sm: 0 4px 18px rgba(9, 51, 59, .08);
+  --shadow-md: 0 16px 44px rgba(7, 43, 53, .14);
+  --shadow-lg: 0 30px 80px rgba(4, 32, 39, .22);
+  --radius-sm: 12px;
+  --radius-md: 20px;
+  --radius-lg: 30px;
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(circle at 10% 0%, rgba(33, 169, 160, .09), transparent 24rem),
+    radial-gradient(circle at 92% 14%, rgba(235, 184, 79, .1), transparent 30rem),
+    var(--cream-100);
+  color: var(--ink);
+  font-family: var(--sans);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+button, input, select, textarea { font: inherit; }
+button, label, select { -webkit-tap-highlight-color: transparent; }
+button { color: inherit; }
+img { display: block; max-width: 100%; }
+[hidden] { display: none !important; }
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  z-index: 999;
+  transform: translateY(-150%);
+  background: var(--navy-950);
+  color: white;
+  border-radius: 10px;
+  padding: 10px 14px;
+  text-decoration: none;
+}
+.skip-link:focus { transform: translateY(0); }
+
+:focus-visible {
+  outline: 3px solid rgba(17, 144, 140, .42);
+  outline-offset: 3px;
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 80;
+  min-height: 76px;
+  display: grid;
+  grid-template-columns: minmax(270px, 1fr) auto minmax(270px, 1fr);
+  align-items: center;
+  gap: 24px;
+  padding: 10px clamp(18px, 3vw, 48px);
+  background: rgba(255, 253, 248, .9);
+  border-bottom: 1px solid rgba(108, 99, 77, .14);
+  box-shadow: 0 8px 30px rgba(7, 43, 53, .05);
+  backdrop-filter: blur(18px);
+}
+
+.brand-lockup {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.brand-mark {
+  position: relative;
+  width: 46px;
+  height: 46px;
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  color: var(--gold-400);
+  background: linear-gradient(145deg, var(--navy-800), var(--navy-950));
+  border: 2px solid var(--gold-400);
+  border-radius: 50%;
+  box-shadow: 0 5px 14px rgba(7, 43, 53, .18), inset 0 0 0 3px rgba(255,255,255,.08);
+}
+.brand-mark::after {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border: 1px solid rgba(235, 184, 79, .45);
+  transform: rotate(45deg);
+}
+.brand-mark span { position: relative; z-index: 1; font-size: 21px; }
+
+.brand-line { display: flex; align-items: baseline; gap: 7px; line-height: 1; white-space: nowrap; }
+.brand-line strong { font-family: var(--serif); font-size: 20px; color: var(--navy-950); }
+.brand-line span { color: var(--gold-500); }
+.brand-lockup p { margin: 5px 0 0; color: var(--muted); font-size: 11px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; white-space: nowrap; }
+
+.desktop-nav {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px;
+  background: rgba(240, 231, 210, .68);
+  border: 1px solid rgba(107, 96, 72, .12);
+  border-radius: 17px;
+}
+
+.nav-button {
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  border-radius: 12px;
+  color: #5c6d70;
+  font-size: 13px;
+  font-weight: 800;
+  transition: .2s ease;
+}
+.desktop-nav .nav-button { display: flex; align-items: center; gap: 7px; padding: 10px 14px; }
+.nav-button:hover { color: var(--navy-950); background: rgba(255,255,255,.58); }
+.nav-button.is-active { color: white; background: linear-gradient(135deg, var(--teal-700), var(--teal-600)); box-shadow: 0 7px 18px rgba(13, 119, 118, .2); }
+.nav-icon { min-width: 19px; text-align: center; font-size: 17px; font-family: var(--serif); line-height: 1; }
+
+.topbar-actions { justify-self: end; display: flex; align-items: center; gap: 8px; }
+
+.storage-pill {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 38px;
+  padding: 0 12px;
+  border: 1px solid rgba(13, 119, 118, .14);
+  border-radius: 999px;
+  background: #fff;
+  color: #4b6568;
+  font-size: 11px;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+}
+.storage-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--teal-500); box-shadow: 0 0 0 4px rgba(33, 169, 160, .12); }
+
+.backup-wrap { position: relative; }
+.icon-button {
+  min-height: 40px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0 12px;
+  border: 1px solid rgba(7, 43, 53, .12);
+  border-radius: 12px;
+  background: white;
+  color: var(--navy-900);
+  font-size: 12px;
+  font-weight: 850;
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+}
+.icon-button:hover { border-color: rgba(13,119,118,.35); background: #fbfffd; }
+
+.backup-menu {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 9px);
+  min-width: 245px;
+  padding: 8px;
+  background: white;
+  border: 1px solid rgba(7, 43, 53, .13);
+  border-radius: 16px;
+  box-shadow: var(--shadow-md);
+}
+.backup-menu button,
+.backup-menu .menu-file-button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  padding: 10px 11px;
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 750;
+  text-align: left;
+  cursor: pointer;
+}
+.backup-menu button:hover, .backup-menu .menu-file-button:hover { background: var(--cream-100); color: var(--teal-700); }
+.backup-menu input { display: none; }
+
+#workspace-main { min-height: calc(100vh - 76px); }
+.workspace-section { display: none; }
+.workspace-section.is-active { display: block; animation: section-in .28s ease both; }
+@keyframes section-in { from { opacity: 0; transform: translateY(5px); } }
+
+.page-shell { width: min(1720px, calc(100% - clamp(24px, 4vw, 72px))); margin: 0 auto; }
+.content-page { padding: clamp(30px, 4vw, 60px) 0 80px; }
+
+.world-layout {
+  display: grid;
+  grid-template-columns: minmax(280px, .43fr) minmax(680px, 1.57fr);
+  gap: clamp(18px, 2vw, 30px);
+  min-height: calc(100vh - 76px);
+  padding: clamp(20px, 2vw, 32px) 0;
+}
+
+.world-welcome {
+  position: relative;
+  min-height: 680px;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  background: var(--navy-900);
+  box-shadow: var(--shadow-md);
+  isolation: isolate;
+}
+.world-welcome::after {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  inset: 18px;
+  border: 1px solid rgba(244, 199, 102, .38);
+  border-radius: 22px;
+  pointer-events: none;
+}
+.world-welcome-art { width: 100%; height: 100%; object-fit: cover; object-position: 54% center; }
+.world-welcome-shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(4, 29, 36, .03) 30%, rgba(4, 29, 36, .85) 73%, rgba(4, 29, 36, .97)); }
+.world-welcome-copy { position: absolute; z-index: 3; inset: auto 34px 34px; color: white; }
+.eyebrow { display: inline-block; color: var(--teal-700); font-size: 11px; font-weight: 900; letter-spacing: .15em; text-transform: uppercase; }
+.eyebrow.light { color: var(--gold-400); }
+.world-welcome h1 { margin: 10px 0 13px; font-family: var(--serif); font-size: clamp(34px, 3vw, 54px); line-height: .98; letter-spacing: -.035em; text-shadow: 0 3px 18px rgba(0,0,0,.25); }
+.world-welcome-copy > p { max-width: 430px; margin: 0; color: rgba(255,255,255,.79); font-size: 14px; line-height: 1.65; }
+.guide-pair { display: flex; align-items: center; gap: 11px; margin-top: 20px; }
+.guide-orb { width: 42px; height: 42px; display: grid; place-items: center; color: var(--gold-400); background: rgba(255,255,255,.11); border: 1px solid rgba(235,184,79,.5); border-radius: 50%; }
+.guide-pair div:last-child { display: grid; }
+.guide-pair strong { font-family: var(--serif); font-size: 14px; }
+.guide-pair span { color: rgba(255,255,255,.58); font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; }
+
+.atlas-card {
+  min-width: 0;
+  display: grid;
+  grid-template-rows: auto auto minmax(430px, 1fr) auto;
+  background: var(--cream-50);
+  border: 1px solid rgba(132, 108, 64, .17);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+}
+.atlas-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; padding: 24px clamp(22px, 2.6vw, 40px) 18px; }
+.atlas-header h2 { margin: 3px 0 3px; font-family: var(--serif); color: var(--navy-950); font-size: clamp(25px, 2vw, 36px); line-height: 1.12; letter-spacing: -.02em; }
+.atlas-header p { margin: 0; color: var(--muted); font-size: 13px; }
+
+.canon-badge { display: inline-flex; align-items: center; gap: 7px; width: max-content; border-radius: 999px; padding: 7px 10px; font-size: 10px; font-weight: 900; letter-spacing: .055em; text-transform: uppercase; white-space: nowrap; }
+.canon-badge > span { width: 7px; height: 7px; border-radius: 50%; }
+.canon-badge.approved { color: #0a6866; background: var(--teal-100); border: 1px solid rgba(13,119,118,.14); }
+.canon-badge.approved > span { background: var(--teal-500); box-shadow: 0 0 0 3px rgba(33,169,160,.12); }
+.canon-badge.temporary { color: #805e1b; background: #fff2cf; border: 1px solid rgba(210,154,47,.2); }
+.canon-badge.temporary > span { background: var(--gold-500); }
+.canon-badge.visual { color: white; background: rgba(7,59,70,.78); border: 1px solid rgba(255,255,255,.2); backdrop-filter: blur(8px); }
+.canon-badge.visual > span { background: var(--gold-400); }
+.canon-badge.concept { color: #6b5b84; background: #eee8f8; }
+.canon-badge.concept > span { background: #8b70b4; }
+.canon-badge.student { color: #3b6a48; background: #e6f3e9; }
+.canon-badge.student > span { background: #4c9b61; }
+.canon-badge.draft { color: #6c6873; background: #eeedf0; }
+.canon-badge.draft > span { background: #8b8791; }
+
+.map-tabs { display: flex; gap: 6px; padding: 0 clamp(22px, 2.6vw, 40px) 15px; }
+.map-tab { display: grid; min-width: 150px; padding: 10px 15px; border: 1px solid transparent; border-radius: 13px; background: transparent; color: var(--muted); text-align: left; cursor: pointer; }
+.map-tab strong { color: inherit; font-family: var(--serif); font-size: 15px; }
+.map-tab span { font-size: 9px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; opacity: .72; }
+.map-tab:hover { background: var(--cream-100); }
+.map-tab.is-active { color: var(--navy-900); background: var(--teal-100); border-color: rgba(13,119,118,.14); }
+
+.map-stage {
+  position: relative;
+  min-height: 430px;
+  overflow: hidden;
+  background:
+    linear-gradient(45deg, rgba(255,255,255,.035) 25%, transparent 25%, transparent 75%, rgba(255,255,255,.035) 75%),
+    #0c4450;
+  background-size: 24px 24px;
+  touch-action: none;
+  user-select: none;
+}
+.map-stage::after { content: ""; position: absolute; inset: 0; pointer-events: none; box-shadow: inset 0 0 34px rgba(3,30,37,.3); }
+.map-stage.is-draggable { cursor: grab; }
+.map-stage.is-dragging { cursor: grabbing; }
+.map-stage img { width: 100%; height: 100%; object-fit: contain; transform-origin: center center; transition: transform .18s ease; will-change: transform; }
+.map-stage.is-dragging img { transition: none; }
+.map-stage:fullscreen { background: #062f39; }
+.map-stage:fullscreen img { object-fit: contain; }
+.map-hint { position: absolute; z-index: 3; left: 16px; bottom: 17px; display: inline-flex; align-items: center; gap: 7px; padding: 8px 11px; color: rgba(255,255,255,.84); background: rgba(5,40,48,.7); border: 1px solid rgba(255,255,255,.16); border-radius: 999px; font-size: 10px; font-weight: 800; backdrop-filter: blur(8px); pointer-events: none; }
+.map-controls { position: absolute; z-index: 5; right: 16px; bottom: 16px; display: flex; gap: 3px; padding: 5px; background: rgba(255,253,248,.92); border: 1px solid rgba(7,43,53,.12); border-radius: 12px; box-shadow: 0 8px 22px rgba(0,0,0,.18); backdrop-filter: blur(10px); }
+.map-controls button { width: 35px; height: 35px; display: grid; place-items: center; border: 0; border-radius: 8px; background: transparent; color: var(--navy-900); font-size: 18px; font-weight: 700; cursor: pointer; }
+.map-controls button:hover { background: var(--teal-100); }
+.map-controls output { min-width: 52px; display: grid; place-items: center; color: var(--muted); font-size: 10px; font-weight: 900; }
+
+.atlas-footer { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 76px; padding: 16px clamp(22px, 2.6vw, 40px); background: linear-gradient(180deg, #fffdfa, #faf4e6); border-top: 1px solid rgba(126,104,61,.13); }
+.atlas-footer p { max-width: 700px; margin: 0; color: var(--muted); font-size: 12px; }
+.map-labels { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px; }
+.map-labels span, .reference-tags span { padding: 5px 8px; color: var(--navy-800); background: white; border: 1px solid rgba(7,59,70,.11); border-radius: 999px; font-size: 9px; font-weight: 800; }
+
+.page-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 30px; margin-bottom: 28px; }
+.page-heading > div:first-child { max-width: 790px; }
+.page-heading h1 { margin: 4px 0 7px; color: var(--navy-950); font-family: var(--serif); font-size: clamp(36px, 4vw, 62px); line-height: 1.02; letter-spacing: -.045em; }
+.page-heading p { max-width: 760px; margin: 0; color: var(--muted); font-size: clamp(14px, 1.3vw, 17px); line-height: 1.65; }
+
+.primary-button, .secondary-button, .small-button {
+  border-radius: 13px;
+  font-weight: 850;
+  cursor: pointer;
+  transition: .2s ease;
+}
+.primary-button {
+  min-height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 17px;
+  color: white;
+  background: linear-gradient(135deg, var(--teal-700), var(--teal-600));
+  border: 1px solid #08706e;
+  box-shadow: 0 9px 20px rgba(13,119,118,.2);
+}
+.primary-button:hover { transform: translateY(-1px); filter: brightness(1.04); box-shadow: 0 12px 25px rgba(13,119,118,.26); }
+.secondary-button { min-height: 44px; padding: 0 16px; color: var(--navy-900); background: white; border: 1px solid rgba(7,59,70,.18); }
+.secondary-button:hover { border-color: var(--teal-600); background: #fbfffd; }
+.small-button { display: inline-flex; align-items: center; justify-content: center; min-height: 36px; padding: 0 11px; color: var(--teal-700); background: var(--teal-100); border: 1px solid rgba(13,119,118,.13); font-size: 11px; }
+.small-button:hover { background: #d1eee8; }
+.primary-button input, .small-button input, .file-button input { display: none; }
+
+.reference-strip {
+  position: relative;
+  display: grid;
+  grid-template-columns: 185px 1fr auto;
+  align-items: stretch;
+  min-height: 230px;
+  margin-bottom: 34px;
+  overflow: hidden;
+  background: linear-gradient(110deg, var(--navy-950), var(--navy-800));
+  border: 1px solid rgba(235,184,79,.24);
+  border-radius: 24px;
+  box-shadow: var(--shadow-md);
+}
+.reference-strip > img { width: 100%; height: 100%; object-fit: cover; object-position: 53% 22%; border-right: 1px solid rgba(255,255,255,.1); }
+.reference-copy { align-self: center; padding: 24px 32px; color: white; }
+.reference-kicker { margin-bottom: 12px; }
+.reference-copy h2 { margin: 0 0 4px; font-family: var(--serif); font-size: 32px; }
+.reference-copy p { margin: 0 0 15px; color: rgba(255,255,255,.7); font-size: 14px; }
+.reference-tags { display: flex; flex-wrap: wrap; gap: 7px; }
+.reference-tags span { color: rgba(255,255,255,.78); background: rgba(255,255,255,.07); border-color: rgba(255,255,255,.12); }
+.reference-sigil { align-self: center; padding: 0 45px; color: var(--gold-400); font-size: 52px; text-shadow: 0 0 28px rgba(235,184,79,.35); }
+
+.character-builder {
+  margin: 0 0 42px;
+  padding: clamp(20px, 2.5vw, 36px);
+  background: rgba(255,253,248,.95);
+  border: 1px solid rgba(116,96,58,.16);
+  border-radius: 28px;
+  box-shadow: var(--shadow-lg);
+  scroll-margin-top: 92px;
+}
+.builder-topline { display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; margin-bottom: 24px; }
+.builder-topline h2, .collection-heading h2 { margin: 3px 0 0; font-family: var(--serif); color: var(--navy-950); font-size: 29px; }
+.close-button { width: 40px; height: 40px; display: grid; place-items: center; flex: 0 0 auto; border: 1px solid rgba(7,59,70,.12); border-radius: 50%; background: white; color: var(--navy-800); font-size: 24px; line-height: 1; cursor: pointer; }
+.close-button:hover { background: var(--cream-100); }
+
+.builder-grid { display: grid; grid-template-columns: minmax(280px, .72fr) minmax(520px, 1.28fr); gap: clamp(24px, 3vw, 48px); }
+.character-preview-column { min-width: 0; }
+.character-preview-card { position: relative; min-height: 535px; display: flex; flex-direction: column; overflow: hidden; background: linear-gradient(150deg, #eaf8f1, #f6e7c4); border: 1px solid rgba(116,96,58,.18); border-radius: 24px; box-shadow: var(--shadow-md); }
+.character-image-frame { position: relative; min-height: 360px; flex: 1; display: grid; place-items: end center; overflow: hidden; background: radial-gradient(circle at 50% 30%, #fffaf0 0 12%, transparent 48%), linear-gradient(180deg, #d8eee8, #f1dfba); }
+.character-image-frame::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 55%, rgba(7,59,70,.09)); }
+.character-image-frame > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.preview-identity { padding: 20px 24px 18px; background: var(--cream-50); }
+.preview-identity > span { color: var(--teal-700); font-size: 9px; font-weight: 900; letter-spacing: .12em; text-transform: uppercase; }
+.preview-identity h3 { margin: 3px 0 1px; color: var(--navy-950); font-family: var(--serif); font-size: 27px; line-height: 1.1; }
+.preview-identity p { margin: 0; color: var(--muted); font-size: 12px; }
+.preview-bond { display: flex; align-items: center; gap: 10px; padding: 13px 24px; color: white; background: var(--navy-900); }
+.preview-bond > span { font-size: 24px; }
+.preview-bond div { display: grid; }
+.preview-bond small { color: rgba(255,255,255,.55); font-size: 8px; font-weight: 900; letter-spacing: .1em; text-transform: uppercase; }
+.preview-bond strong { font-family: var(--serif); font-size: 14px; }
+.preview-flag { position: absolute; top: 15px; right: 15px; width: 62px; height: 45px; overflow: hidden; background: white; border: 3px solid white; border-radius: 8px; box-shadow: 0 7px 18px rgba(7,43,53,.2); }
+.preview-flag img { width: 100%; height: 100%; object-fit: cover; }
+
+.concept-avatar { --skin: #c98d58; --hair: #5b3521; --outfit: #147b76; position: relative; width: 230px; height: 320px; margin-bottom: 0; filter: drop-shadow(0 18px 15px rgba(7,43,53,.16)); }
+.avatar-body { position: absolute; left: 47px; bottom: 0; width: 136px; height: 154px; background: var(--outfit); border: 6px solid rgba(7,43,53,.82); border-radius: 38px 38px 16px 16px; }
+.avatar-body::before { content: "✦"; position: absolute; left: 50%; top: 34px; transform: translateX(-50%); color: var(--gold-400); font-size: 34px; text-shadow: 0 2px 0 rgba(7,43,53,.3); }
+.avatar-body::after { content: ""; position: absolute; left: -30px; right: -30px; top: 104px; height: 45px; background: var(--outfit); border: 6px solid rgba(7,43,53,.82); border-radius: 30px; z-index: -1; }
+.avatar-neck { position: absolute; left: 91px; bottom: 142px; width: 49px; height: 46px; background: var(--skin); border: 5px solid rgba(7,43,53,.82); }
+.avatar-head { position: absolute; z-index: 3; left: 54px; top: 24px; width: 122px; height: 148px; background: var(--skin); border: 6px solid rgba(7,43,53,.82); border-radius: 48% 48% 45% 45%; }
+.avatar-ear { position: absolute; top: 83px; width: 22px; height: 36px; background: var(--skin); border: 5px solid rgba(7,43,53,.82); border-radius: 50%; }
+.avatar-ear.left { left: 43px; }
+.avatar-ear.right { right: 43px; }
+.avatar-eyes { position: absolute; top: 69px; left: 24px; right: 24px; display: flex; justify-content: space-between; }
+.avatar-eyes::before, .avatar-eyes::after { content: ""; width: 14px; height: 19px; background: #213b3e; border: 4px solid white; border-radius: 50%; box-shadow: 0 0 0 2px #213b3e; }
+.avatar-smile { position: absolute; left: 43px; top: 112px; width: 29px; height: 13px; border-bottom: 4px solid #74432e; border-radius: 50%; }
+.avatar-hair-back { position: absolute; z-index: 1; left: 43px; top: 8px; width: 145px; height: 160px; background: var(--hair); border: 6px solid rgba(7,43,53,.82); border-radius: 48% 48% 42% 42%; }
+.avatar-hair-front { position: absolute; z-index: 4; left: 51px; top: 12px; width: 130px; height: 72px; background: var(--hair); border: 6px solid rgba(7,43,53,.82); border-radius: 55% 55% 35% 44%; transform: rotate(-3deg); }
+.concept-avatar[data-hair-style="swept"] .avatar-hair-front { clip-path: polygon(0 0,100% 0,91% 45%,69% 25%,45% 68%,26% 40%,0 77%); height: 91px; }
+.concept-avatar[data-hair-style="curly"] .avatar-hair-front { height: 80px; border-radius: 50% 50% 30% 30%; background: radial-gradient(circle at 12% 80%, var(--hair) 0 15px, transparent 16px), radial-gradient(circle at 32% 55%, var(--hair) 0 21px, transparent 22px), radial-gradient(circle at 54% 48%, var(--hair) 0 23px, transparent 24px), radial-gradient(circle at 76% 56%, var(--hair) 0 22px, transparent 23px), radial-gradient(circle at 94% 77%, var(--hair) 0 16px, transparent 17px), var(--hair); }
+.concept-avatar[data-hair-style="long"] .avatar-hair-back { left: 38px; width: 154px; height: 220px; border-radius: 46% 46% 34% 34%; }
+.concept-avatar[data-gender="girl"] .avatar-head { border-radius: 50% 50% 46% 46%; }
+.concept-avatar[data-outfit="scholar"] .avatar-body::before { content: "✎"; }
+.concept-avatar[data-outfit="ranger"] .avatar-body::before { content: "❧"; }
+.concept-avatar[data-outfit="guardian"] .avatar-body::before { content: "◆"; }
+
+.upload-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 12px; }
+.upload-card { min-width: 0; display: grid; gap: 8px; padding: 13px; background: white; border: 1px solid rgba(7,59,70,.12); border-radius: 15px; }
+.upload-card > div { display: grid; }
+.upload-card strong { color: var(--navy-900); font-size: 11px; }
+.upload-card span { color: var(--muted); font-size: 9px; }
+.upload-card select { width: 100%; min-width: 0; height: 34px; padding: 0 8px; border: 1px solid rgba(7,59,70,.13); border-radius: 8px; background: var(--cream-50); color: var(--muted); font-size: 9px; }
+
+.character-fields { min-width: 0; }
+.form-grid { display: grid; gap: 16px; }
+.form-grid.two { grid-template-columns: 1fr 1fr; }
+.field { display: grid; gap: 7px; min-width: 0; color: var(--navy-900); }
+.field > span, .field legend { font-size: 11px; font-weight: 850; letter-spacing: .02em; }
+.field b { color: var(--danger); }
+.field input, .field select, .field textarea {
+  width: 100%;
+  min-height: 45px;
+  padding: 10px 12px;
+  color: var(--ink);
+  background: white;
+  border: 1px solid rgba(7,59,70,.16);
+  border-radius: 11px;
+  outline: 0;
+  transition: .17s ease;
+}
+.field textarea { resize: vertical; line-height: 1.5; }
+.field input:focus, .field select:focus, .field textarea:focus { border-color: var(--teal-600); box-shadow: 0 0 0 4px rgba(17,144,140,.1); }
+.field input::placeholder, .field textarea::placeholder { color: #9aa8a8; }
+.field.compact { margin-top: 2px; }
+.field.compact select { min-height: 39px; font-size: 11px; }
+.choice-field { border: 0; padding: 0; margin: 0; }
+.choice-field legend { margin-bottom: 7px; }
+.segmented { display: grid; grid-template-columns: 1fr 1fr; padding: 4px; background: var(--cream-200); border-radius: 11px; }
+.segmented input { position: absolute; opacity: 0; }
+.segmented span { min-height: 37px; display: grid; place-items: center; border-radius: 8px; color: var(--muted); font-size: 12px; font-weight: 850; cursor: pointer; }
+.segmented input:checked + span { color: white; background: var(--teal-700); box-shadow: 0 4px 10px rgba(13,119,118,.18); }
+
+.choice-group { min-width: 0; margin: 19px 0 0; padding: 0; border: 0; }
+.choice-group legend { margin-bottom: 9px; color: var(--navy-900); font-size: 11px; font-weight: 850; }
+.swatch-row, .option-row, .outfit-row, .bond-row { display: flex; flex-wrap: wrap; gap: 9px; }
+.choice-button { position: relative; border: 1px solid rgba(7,59,70,.14); background: white; cursor: pointer; transition: .17s ease; }
+.choice-button:hover { border-color: var(--teal-600); transform: translateY(-1px); }
+.choice-button.is-selected { border-color: var(--teal-600); box-shadow: 0 0 0 3px rgba(17,144,140,.12); }
+.swatch-button { width: 38px; height: 38px; padding: 4px; border-radius: 50%; }
+.swatch-button::before { content: ""; display: block; width: 100%; height: 100%; background: var(--swatch); border: 1px solid rgba(7,43,53,.12); border-radius: 50%; }
+.option-button { min-width: 79px; min-height: 42px; border-radius: 10px; color: var(--muted); font-size: 11px; font-weight: 800; }
+.option-button.is-selected { color: var(--teal-700); background: var(--teal-100); }
+.outfit-button { min-width: 112px; display: flex; align-items: center; gap: 8px; padding: 8px 10px; border-radius: 11px; color: var(--muted); font-size: 11px; font-weight: 800; text-align: left; }
+.outfit-dot { width: 26px; height: 26px; display: grid; place-items: center; color: var(--gold-400); background: var(--outfit-color); border-radius: 8px; }
+.bond-button { width: 82px; min-height: 73px; display: grid; place-items: center; padding: 7px 5px; border-radius: 12px; color: var(--muted); font-size: 9px; font-weight: 850; }
+.bond-button span { font-size: 27px; line-height: 1; }
+.bond-button.is-selected { color: var(--teal-700); background: var(--teal-100); }
+.form-actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 22px; }
+
+.collection-section { margin-top: 36px; }
+.collection-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 18px; margin-bottom: 18px; }
+.count-badge { display: inline-flex; min-height: 31px; align-items: center; padding: 0 10px; color: var(--muted); background: white; border: 1px solid rgba(7,59,70,.11); border-radius: 999px; font-size: 10px; font-weight: 850; }
+.empty-state { display: grid; justify-items: center; padding: 56px 20px; color: var(--muted); text-align: center; background: rgba(255,253,248,.72); border: 1px dashed rgba(7,59,70,.2); border-radius: 23px; }
+.empty-orb { width: 66px; height: 66px; display: grid; place-items: center; margin-bottom: 10px; color: var(--gold-500); background: white; border: 1px solid var(--gold-200); border-radius: 50%; font-family: var(--serif); font-size: 28px; box-shadow: var(--shadow-sm); }
+.empty-state h3 { margin: 4px 0; color: var(--navy-950); font-family: var(--serif); font-size: 24px; }
+.empty-state p { max-width: 480px; margin: 0 0 17px; font-size: 13px; }
+
+.character-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+.character-card { position: relative; min-width: 0; overflow: hidden; background: white; border: 1px solid rgba(7,59,70,.13); border-radius: 20px; box-shadow: var(--shadow-sm); transition: .2s ease; }
+.character-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+.character-card-art { position: relative; height: 285px; display: grid; place-items: end center; overflow: hidden; background: linear-gradient(150deg, #e7f5ef, #f3dfb9); }
+.character-card-art > img { width: 100%; height: 100%; object-fit: cover; }
+.character-card-art .concept-avatar { transform: scale(.72); transform-origin: bottom center; margin-bottom: -2px; }
+.character-card-flag { position: absolute; top: 12px; left: 12px; width: 54px; height: 38px; overflow: hidden; background: white; border: 3px solid white; border-radius: 7px; box-shadow: 0 5px 14px rgba(7,43,53,.18); }
+.character-card-flag img { width: 100%; height: 100%; object-fit: cover; }
+.card-menu { position: absolute; z-index: 4; top: 10px; right: 10px; display: flex; gap: 5px; }
+.card-menu button { width: 34px; height: 34px; display: grid; place-items: center; border: 1px solid rgba(7,59,70,.12); border-radius: 50%; background: rgba(255,255,255,.92); color: var(--navy-900); font-size: 12px; cursor: pointer; box-shadow: 0 5px 14px rgba(7,43,53,.12); }
+.card-menu button:hover { color: var(--teal-700); }
+.card-menu button[data-delete]:hover { color: var(--danger); }
+.character-card-copy { padding: 18px; }
+.character-card-copy > span { color: var(--teal-700); font-size: 8px; font-weight: 900; letter-spacing: .1em; text-transform: uppercase; }
+.character-card-copy h3 { margin: 3px 0 2px; overflow: hidden; color: var(--navy-950); font-family: var(--serif); font-size: 23px; text-overflow: ellipsis; white-space: nowrap; }
+.character-card-copy > p { margin: 0 0 13px; color: var(--muted); font-size: 11px; }
+.bond-chip { display: inline-flex; align-items: center; gap: 7px; padding: 6px 9px; color: white; background: var(--navy-900); border-radius: 999px; font-size: 9px; font-weight: 850; }
+
+.word-heading h1 { font-size: clamp(44px, 6vw, 78px); }
+.word-toolbar { display: grid; grid-template-columns: minmax(220px, 1fr) 210px 170px auto; align-items: end; gap: 12px; margin: 26px 0 14px; padding: 13px; background: rgba(255,253,248,.92); border: 1px solid rgba(7,59,70,.12); border-radius: 18px; box-shadow: var(--shadow-sm); }
+.search-box { min-height: 46px; display: flex; align-items: center; gap: 9px; padding: 0 13px; background: white; border: 1px solid rgba(7,59,70,.15); border-radius: 11px; }
+.search-box > span:first-child { color: var(--teal-700); font-size: 22px; }
+.search-box input { width: 100%; border: 0; outline: 0; background: transparent; color: var(--ink); }
+.filter-select { display: grid; gap: 4px; }
+.filter-select span { color: var(--muted); font-size: 8px; font-weight: 900; letter-spacing: .1em; text-transform: uppercase; }
+.filter-select select { min-height: 46px; padding: 0 11px; color: var(--ink); background: white; border: 1px solid rgba(7,59,70,.15); border-radius: 11px; }
+.word-result-count { min-height: 46px; display: grid; place-items: center; padding: 0 14px; color: var(--navy-900); background: var(--teal-100); border-radius: 11px; font-size: 11px; font-weight: 900; white-space: nowrap; }
+.category-chips { display: flex; flex-wrap: wrap; gap: 7px; }
+.chip-button { min-height: 34px; padding: 0 11px; color: var(--muted); background: rgba(255,255,255,.76); border: 1px solid rgba(7,59,70,.11); border-radius: 999px; font-size: 9px; font-weight: 850; cursor: pointer; }
+.chip-button:hover { border-color: var(--teal-600); color: var(--teal-700); }
+.chip-button.is-selected { color: white; background: var(--teal-700); border-color: var(--teal-700); }
+
+.word-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 15px; margin-top: 20px; }
+.word-card { position: relative; min-width: 0; overflow: hidden; background: white; border: 1px solid rgba(116,96,58,.16); border-radius: 18px; box-shadow: var(--shadow-sm); transition: .2s ease; }
+.word-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+.word-image { position: relative; height: 165px; display: grid; place-items: center; overflow: hidden; background: var(--category-color, #dcefeb); }
+.word-image::after { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 50% 35%, rgba(255,255,255,.62), transparent 55%); pointer-events: none; }
+.word-image img { width: 100%; height: 100%; object-fit: cover; }
+.word-image .word-icon { position: relative; z-index: 1; font-size: 61px; filter: drop-shadow(0 7px 8px rgba(7,43,53,.13)); }
+.word-category-label { position: absolute; z-index: 2; left: 10px; bottom: 9px; padding: 5px 7px; color: white; background: rgba(7,43,53,.72); border-radius: 999px; font-size: 7px; font-weight: 900; letter-spacing: .08em; text-transform: uppercase; backdrop-filter: blur(5px); }
+.word-card-copy { min-height: 164px; padding: 15px; }
+.word-card-copy h3 { margin: 0; color: var(--navy-950); font-family: var(--serif); font-size: 24px; line-height: 1.12; }
+.word-card-copy .hu-word { display: block; min-height: 16px; margin-top: 2px; color: var(--teal-700); font-size: 9px; font-weight: 850; }
+.word-card-copy p { margin: 7px 0 9px; color: var(--muted); font-size: 11px; line-height: 1.45; }
+.word-example { display: block; padding-top: 9px; border-top: 1px solid rgba(7,59,70,.09); color: #697a7c; font-family: var(--serif); font-size: 10px; font-style: italic; line-height: 1.4; }
+.word-card .card-menu { opacity: 0; transition: opacity .18s ease; }
+.word-card:hover .card-menu, .word-card:focus-within .card-menu { opacity: 1; }
+.word-empty { display: grid; justify-items: center; margin-top: 20px; padding: 70px 20px; text-align: center; }
+.word-empty > div { color: var(--gold-500); font-size: 44px; }
+.word-empty h2 { margin: 4px 0; font-family: var(--serif); color: var(--navy-950); }
+.word-empty p { margin: 0; color: var(--muted); }
+
+.inspiration-feature { position: relative; aspect-ratio: 1536 / 614; min-height: 0; overflow: hidden; margin: 26px 0 30px; border-radius: 27px; background: var(--navy-900); box-shadow: var(--shadow-md); }
+.inspiration-feature img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center; }
+.inspiration-overlay { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(4,31,38,.94), rgba(4,31,38,.62) 48%, rgba(4,31,38,.03) 76%), linear-gradient(0deg, rgba(4,31,38,.3), transparent 50%); }
+.inspiration-copy { position: absolute; inset: auto auto 38px 40px; max-width: 570px; color: white; }
+.inspiration-copy h2 { margin: 13px 0 10px; font-family: var(--serif); font-size: clamp(31px, 3.4vw, 50px); line-height: 1.04; letter-spacing: -.03em; }
+.inspiration-copy p { max-width: 500px; margin: 0; color: rgba(255,255,255,.7); font-size: 13px; }
+.creation-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin-bottom: 18px; }
+.creations-empty { margin-top: 16px; }
+.creation-grid { columns: 4 260px; column-gap: 17px; }
+.creation-card { position: relative; break-inside: avoid; margin: 0 0 17px; overflow: hidden; background: white; border: 1px solid rgba(7,59,70,.13); border-radius: 18px; box-shadow: var(--shadow-sm); transition: .2s ease; }
+.creation-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+.creation-card-image { position: relative; min-height: 180px; max-height: 430px; overflow: hidden; background: var(--cream-200); }
+.creation-card-image img { width: 100%; height: auto; max-height: 430px; object-fit: cover; }
+.creation-card-copy { padding: 16px; }
+.creation-card-copy h3 { margin: 7px 0 5px; color: var(--navy-950); font-family: var(--serif); font-size: 21px; line-height: 1.12; }
+.creation-card-copy p { margin: 0; color: var(--muted); font-size: 11px; line-height: 1.5; white-space: pre-line; }
+.creation-card-type { color: var(--teal-700); font-size: 8px; font-weight: 900; letter-spacing: .1em; text-transform: uppercase; }
+
+.workspace-dialog {
+  width: min(980px, calc(100% - 30px));
+  max-height: min(90vh, 900px);
+  margin: auto;
+  padding: 0;
+  overflow: auto;
+  color: var(--ink);
+  background: var(--cream-50);
+  border: 1px solid rgba(116,96,58,.2);
+  border-radius: 25px;
+  box-shadow: var(--shadow-lg);
+}
+.workspace-dialog::backdrop { background: rgba(3,30,37,.66); backdrop-filter: blur(7px); }
+.workspace-dialog > form, .storage-dialog > div:not(.dialog-header) { margin: 0; }
+.dialog-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; padding: 24px 26px 19px; border-bottom: 1px solid rgba(7,59,70,.11); }
+.dialog-header h2 { margin: 2px 0 0; color: var(--navy-950); font-family: var(--serif); font-size: 29px; }
+.dialog-layout { display: grid; grid-template-columns: minmax(250px, .8fr) minmax(390px, 1.2fr); gap: 28px; padding: 26px; }
+.dialog-image-column { min-width: 0; }
+.asset-preview { min-height: 300px; display: grid; place-items: center; align-content: center; gap: 8px; overflow: hidden; margin-bottom: 11px; color: var(--teal-700); background: linear-gradient(145deg, var(--teal-100), #f6e7c5); border: 1px dashed rgba(7,59,70,.2); border-radius: 18px; text-align: center; }
+.asset-preview > span { font-family: var(--serif); font-size: 54px; font-weight: 800; }
+.asset-preview > p { max-width: 200px; margin: 0; color: var(--muted); font-size: 11px; }
+.asset-preview img { width: 100%; height: 100%; min-height: 300px; max-height: 390px; object-fit: cover; }
+.file-button { width: 100%; }
+.form-help { margin: 10px 2px 0; color: var(--muted); font-size: 9px; line-height: 1.5; }
+.dialog-fields { display: grid; align-content: start; gap: 15px; }
+.dialog-actions { margin: 0; padding: 18px 26px 23px; border-top: 1px solid rgba(7,59,70,.11); }
+.canon-note { display: flex; gap: 9px; margin: 0; padding: 12px; color: #765b20; background: #fff2ce; border: 1px solid rgba(210,154,47,.18); border-radius: 11px; font-size: 9px; line-height: 1.45; }
+.canon-note > span { width: 18px; height: 18px; display: grid; place-items: center; flex: 0 0 auto; color: white; background: var(--gold-500); border-radius: 50%; font-family: var(--serif); font-weight: 800; }
+
+.storage-dialog { width: min(760px, calc(100% - 30px)); }
+.storage-explainer { display: grid; grid-template-columns: 170px 1fr; gap: 28px; align-items: center; padding: 30px; }
+.storage-illustration { position: relative; width: 150px; height: 150px; display: grid; place-items: center; color: var(--teal-700); background: linear-gradient(145deg, var(--teal-100), #fff5d9); border: 1px solid rgba(13,119,118,.15); border-radius: 50%; font-size: 47px; }
+.storage-illustration span { position: absolute; right: 18px; top: 19px; color: var(--gold-500); font-size: 24px; }
+.storage-explainer p { margin-top: 0; color: var(--ink); }
+.storage-explainer ul { padding-left: 19px; color: var(--muted); font-size: 12px; line-height: 1.75; }
+.storage-meter-large { margin-top: 18px; }
+.storage-meter-large > div:first-child { display: flex; justify-content: space-between; gap: 10px; margin-bottom: 7px; color: var(--muted); font-size: 10px; font-weight: 800; }
+.storage-meter-large strong { color: var(--navy-900); }
+.meter-track { height: 8px; overflow: hidden; background: var(--cream-200); border-radius: 999px; }
+.meter-track > div { width: 2%; height: 100%; background: linear-gradient(90deg, var(--teal-500), var(--gold-400)); border-radius: inherit; transition: width .3s ease; }
+
+.toast { position: fixed; z-index: 300; left: 50%; bottom: 28px; transform: translate(-50%, 28px); max-width: min(90vw, 520px); padding: 11px 15px; color: white; background: var(--navy-950); border: 1px solid rgba(255,255,255,.14); border-radius: 12px; box-shadow: var(--shadow-lg); font-size: 12px; font-weight: 750; opacity: 0; pointer-events: none; transition: .25s ease; }
+.toast.is-visible { transform: translate(-50%, 0); opacity: 1; }
+.toast.is-error { background: #7d3732; }
+
+.mobile-nav { display: none; }
+
+@media (max-width: 1300px) {
+  .topbar { grid-template-columns: auto 1fr auto; }
+  .brand-lockup p { display: none; }
+  .desktop-nav { justify-self: center; }
+  .storage-pill { display: none; }
+  .world-layout { grid-template-columns: minmax(260px, .44fr) minmax(590px, 1.56fr); }
+  .world-welcome-copy { inset: auto 26px 28px; }
+  .character-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .word-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+@media (max-width: 1020px) {
+  .topbar { grid-template-columns: auto 1fr auto; }
+  .brand-line strong { font-size: 18px; }
+  .desktop-nav .nav-button { padding: 10px; }
+  .desktop-nav .nav-button span:last-child { display: none; }
+  .world-layout { display: block; min-height: auto; }
+  .world-welcome { min-height: 330px; margin-bottom: 18px; }
+  .world-welcome-art { object-position: 50% 36%; }
+  .world-welcome-shade { background: linear-gradient(90deg, rgba(4,29,36,.92), rgba(4,29,36,.48) 60%, rgba(4,29,36,.08)); }
+  .world-welcome-copy { inset: auto auto 30px 32px; max-width: 460px; }
+  .world-welcome h1 { font-size: 42px; }
+  .atlas-card { min-height: 720px; }
+  .builder-grid { grid-template-columns: 330px 1fr; gap: 26px; }
+  .upload-pair { grid-template-columns: 1fr; }
+  .character-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .word-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .word-toolbar { grid-template-columns: 1fr 180px 140px; }
+  .word-result-count { display: none; }
+}
+
+@media (max-width: 760px) {
+  body { padding-bottom: calc(70px + env(safe-area-inset-bottom)); }
+  .topbar { min-height: 66px; grid-template-columns: 1fr auto; gap: 10px; padding: 9px 14px; }
+  .brand-mark { width: 41px; height: 41px; }
+  .brand-line strong { font-size: 17px; }
+  .desktop-nav { display: none; }
+  .button-label { display: none; }
+  .icon-button { width: 42px; padding: 0; justify-content: center; }
+  #workspace-main { min-height: calc(100vh - 66px); }
+  .mobile-nav { position: fixed; z-index: 90; left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: repeat(4, 1fr); min-height: 67px; padding: 5px 7px calc(5px + env(safe-area-inset-bottom)); background: rgba(255,253,248,.95); border-top: 1px solid rgba(7,59,70,.13); box-shadow: 0 -7px 25px rgba(7,43,53,.08); backdrop-filter: blur(16px); }
+  .mobile-nav .nav-button { display: grid; justify-items: center; align-content: center; gap: 4px; padding: 5px 2px; font-size: 9px; }
+  .mobile-nav .nav-icon { font-size: 18px; }
+  .page-shell { width: calc(100% - 24px); }
+  .content-page { padding: 27px 0 45px; }
+  .world-layout { padding: 12px 0 26px; }
+  .world-welcome { min-height: 285px; border-radius: 22px; }
+  .world-welcome::after { inset: 11px; border-radius: 16px; }
+  .world-welcome-art { object-position: 52% 32%; }
+  .world-welcome-shade { background: linear-gradient(90deg, rgba(4,29,36,.88), rgba(4,29,36,.46) 66%, rgba(4,29,36,.08)); }
+  .world-welcome-copy { inset: auto 22px 23px; }
+  .world-welcome h1 { margin-top: 6px; font-size: 34px; }
+  .world-welcome-copy > p { max-width: 300px; font-size: 11px; line-height: 1.5; }
+  .guide-pair { display: none; }
+  .atlas-card { min-height: auto; grid-template-rows: auto auto minmax(300px, 54vh) auto; border-radius: 22px; }
+  .atlas-header { display: block; padding: 19px 17px 12px; }
+  .atlas-header h2 { font-size: 24px; }
+  .atlas-header p { font-size: 11px; }
+  .atlas-header .canon-badge { margin-top: 11px; }
+  .map-tabs { padding: 0 15px 11px; }
+  .map-tab { min-width: 0; flex: 1; padding: 8px 10px; }
+  .map-stage { min-height: 300px; }
+  .map-hint { display: none; }
+  .map-controls { right: 8px; bottom: 8px; }
+  .map-controls button { width: 33px; height: 33px; }
+  .map-controls output { display: none; }
+  .atlas-footer { display: block; padding: 13px 16px; }
+  .atlas-footer p { font-size: 10px; }
+  .map-labels { display: none; }
+  .page-heading { display: block; margin-bottom: 21px; }
+  .page-heading h1 { font-size: 40px; }
+  .page-heading p { font-size: 13px; }
+  .page-heading > .primary-button { width: 100%; margin-top: 17px; }
+  .reference-strip { grid-template-columns: 104px 1fr; min-height: 178px; border-radius: 18px; }
+  .reference-copy { padding: 17px; }
+  .reference-copy h2 { font-size: 24px; }
+  .reference-copy p { font-size: 10px; }
+  .reference-sigil { display: none; }
+  .reference-tags span:nth-child(n+3) { display: none; }
+  .character-builder { padding: 17px; border-radius: 20px; }
+  .builder-grid { display: block; }
+  .character-preview-card { min-height: 490px; }
+  .character-image-frame { min-height: 320px; }
+  .upload-pair { grid-template-columns: 1fr 1fr; margin-bottom: 24px; }
+  .form-grid.two { grid-template-columns: 1fr; }
+  .appearance-grid { display: block; }
+  .outfit-button { flex: 1 1 44%; }
+  .bond-button { width: calc(25% - 7px); }
+  .form-actions { display: grid; grid-template-columns: 1fr 1fr; }
+  .collection-heading { align-items: center; }
+  .collection-heading h2 { font-size: 23px; }
+  .character-grid { grid-template-columns: 1fr 1fr; gap: 11px; }
+  .character-card-art { height: 215px; }
+  .character-card-art .concept-avatar { transform: scale(.56); }
+  .character-card-copy { padding: 13px; }
+  .character-card-copy h3 { font-size: 19px; }
+  .word-heading h1 { font-size: 54px; }
+  .word-toolbar { grid-template-columns: 1fr 1fr; gap: 9px; padding: 10px; }
+  .search-box { grid-column: 1 / -1; }
+  .filter-select select { width: 100%; }
+  .category-chips { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 5px; scrollbar-width: none; }
+  .category-chips::-webkit-scrollbar { display: none; }
+  .chip-button { flex: 0 0 auto; }
+  .word-grid { grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 14px; }
+  .word-image { height: 134px; }
+  .word-image .word-icon { font-size: 48px; }
+  .word-card-copy { min-height: 145px; padding: 12px; }
+  .word-card-copy h3 { font-size: 21px; }
+  .word-card-copy p { font-size: 10px; }
+  .word-example { display: none; }
+  .word-card .card-menu { opacity: 1; }
+  .card-menu button { width: 31px; height: 31px; }
+  .inspiration-feature { min-height: 0; border-radius: 21px; }
+  .inspiration-feature img { object-position: center; }
+  .inspiration-overlay { background: linear-gradient(90deg, rgba(4,31,38,.92), rgba(4,31,38,.55) 75%, rgba(4,31,38,.12)); }
+  .inspiration-copy { inset: auto 23px 25px; }
+  .inspiration-copy h2 { font-size: 32px; }
+  .creation-grid { columns: 2 150px; column-gap: 11px; }
+  .creation-card { margin-bottom: 11px; }
+  .creation-card-copy { padding: 12px; }
+  .creation-card-copy h3 { font-size: 18px; }
+  .creation-card-copy p { font-size: 9px; }
+  .workspace-dialog { width: calc(100% - 16px); max-height: calc(100vh - 18px); border-radius: 20px; }
+  .dialog-header { padding: 18px; }
+  .dialog-layout { display: block; padding: 18px; }
+  .asset-preview { min-height: 230px; }
+  .asset-preview img { min-height: 230px; max-height: 300px; }
+  .dialog-image-column { margin-bottom: 22px; }
+  .dialog-actions { padding: 14px 18px 18px; }
+  .storage-explainer { display: block; padding: 22px; }
+  .storage-illustration { width: 100px; height: 100px; margin: 0 auto 20px; font-size: 34px; }
+  .toast { bottom: calc(82px + env(safe-area-inset-bottom)); }
+}
+
+@media (max-width: 420px) {
+  .brand-line strong { font-size: 15px; }
+  .world-welcome h1 { font-size: 31px; }
+  .upload-pair { grid-template-columns: 1fr; }
+  .character-grid { grid-template-columns: 1fr; }
+  .character-card-art { height: 280px; }
+  .character-card-art .concept-avatar { transform: scale(.72); }
+  .word-grid { grid-template-columns: 1fr 1fr; }
+  .word-image { height: 116px; }
+  .creation-grid { columns: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
+
+/* 2026 bilingual creative-workspace upgrade */
+.language-switch{display:flex;gap:4px;padding:4px;border-radius:999px;background:#eee7d9;border:1px solid rgba(7,59,70,.12)}
+.language-switch button{border:0;background:transparent;border-radius:999px;padding:7px 11px;font-weight:800;cursor:pointer;color:#31515a}.language-switch button.is-active{background:#159a9c;color:white;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.ai-guide{margin:18px 0 26px;padding:20px;border:1px solid rgba(7,59,70,.14);border-radius:22px;background:linear-gradient(135deg,#fffaf0,#f3fbf9);box-shadow:0 10px 28px rgba(7,43,53,.06)}
+.ai-guide h2{margin:.25rem 0 .4rem}.ai-guide p{margin:.35rem 0}.ai-guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:14px}.ai-guide-card{background:#fff;border:1px solid rgba(7,59,70,.12);border-radius:16px;padding:14px}.ai-guide textarea{width:100%;min-height:145px;resize:vertical;margin-top:9px}.ai-guide .copy-ai{margin-top:9px}.prompt-lab img{height:auto!important;aspect-ratio:auto!important;object-fit:contain!important;background:#efe8da}.prompt-lab textarea{font-size:.9rem;line-height:1.45}
+@media(max-width:760px){.language-switch{order:-1}.topbar-actions{gap:6px}.ai-guide{padding:15px}}
+
+
+/* v2.1 world layout fix: keep the guide beside the intro, then give the atlas the full page width. */
+#section-world .world-welcome { grid-column: 1; grid-row: 1; }
+#section-world .ai-guide[data-guide="world"] { grid-column: 2; grid-row: 1; align-self: start; }
+#section-world .atlas-card { grid-column: 1 / -1; grid-row: 2; width: 100%; }
+#section-world .map-stage { min-height: clamp(520px, 67vw, 980px); }
+#section-world .map-stage img { width: 100%; height: 100%; object-fit: contain; }
+@media (max-width: 980px) {
+  #section-world .world-welcome, #section-world .ai-guide[data-guide="world"], #section-world .atlas-card { grid-column: 1; grid-row: auto; }
+  #section-world .map-stage { min-height: clamp(360px, 72vw, 720px); }
+}
+</style>
+</head>
+<body>
+  <a class="skip-link" href="#workspace-main">Skip to workspace</a>
+
+  <header class="topbar">
+    <div class="brand-lockup" aria-label="AngolOn Bobül Creative World Workspace">
+      <div class="brand-mark" aria-hidden="true"><span>✦</span></div>
+      <div>
+        <div class="brand-line"><strong>AngolOn</strong><span>/</span><strong>Bobül</strong></div>
+        <p>Creative World Workspace</p>
+      </div>
+    </div>
+
+    <nav class="desktop-nav" aria-label="Primary workspace navigation">
+      <button class="nav-button is-active" data-section="world" aria-current="page">
+        <span class="nav-icon" aria-hidden="true">⌖</span><span>World</span>
+      </button>
+      <button class="nav-button" data-section="characters">
+        <span class="nav-icon" aria-hidden="true">♙</span><span>Characters</span>
+      </button>
+      <button class="nav-button" data-section="words">
+        <span class="nav-icon" aria-hidden="true">Aa</span><span>Word Bank</span>
+      </button>
+      <button class="nav-button" data-section="creations">
+        <span class="nav-icon" aria-hidden="true">◇</span><span>Creations</span>
+      </button>
+    </nav>
+
+    <div class="topbar-actions">
+      <div class="language-switch" aria-label="Language / Nyelv"><button type="button" class="global-lang is-active" data-lang="en">EN</button><button type="button" class="global-lang" data-lang="hu">HU</button></div>
+      <button class="storage-pill" id="storageInfoButton" type="button" aria-label="View local storage information">
+        <span class="storage-dot" aria-hidden="true"></span>
+        <span id="storageLabel">Preparing local workspace…</span>
+      </button>
+      <div class="backup-wrap">
+        <button class="icon-button" id="backupMenuButton" type="button" aria-expanded="false" aria-controls="backupMenu" title="Backup and restore">
+          <span aria-hidden="true">⇩</span><span class="button-label">Backup</span>
+        </button>
+        <div class="backup-menu" id="backupMenu" hidden>
+          <button type="button" id="exportBackupButton"><span aria-hidden="true">↓</span> Export workspace backup</button>
+          <label class="menu-file-button"><span aria-hidden="true">↑</span> Import workspace backup<input id="importBackupInput" type="file" accept="application/json,.json"></label>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="workspace-main">
+    <section class="workspace-section is-active" id="section-world" data-section-panel="world">
+      <div class="world-layout page-shell">
+        <aside class="world-welcome">
+          <img class="world-welcome-art" data-static-asset="chrisler" alt="Chrisler holding his staff beside Cini Mini in Torkvara">
+          <div class="world-welcome-shade"></div>
+          <div class="world-welcome-copy">
+            <span class="eyebrow light">Enter the world forge</span>
+            <h1>Imagine it.<br>Create it.<br>Make it matter.</h1>
+            <p>Develop Bobül and AngolOn through maps, characters, useful English, and original artwork.</p>
+            <div class="guide-pair">
+              <div class="guide-orb" aria-hidden="true">✦</div>
+              <div><strong>Chrisler &amp; Cini Mini</strong><span>Established visual references</span></div>
+            </div>
+          </div>
+        </aside>
+
+        <section class="ai-guide" data-guide="world"><span class="eyebrow">CREATE YOUR OWN WORLD</span><h2>Build a map with ChatGPT</h2><p>Use Urvara and Torkvara as examples, then invent your own continent, country, city, village, or region.</p><div class="ai-guide-grid"><div class="ai-guide-card"><strong>Map prompt</strong><textarea class="ai-template" readonly>Create an illustrated fantasy map for my own original world. Use the uploaded Urvara/Torkvara map only as a visual reference for the level of detail and presentation, not as a map to copy. My place is called [NAME]. It is a [CONTINENT / COUNTRY / CITY / VILLAGE]. Include [LANDMARKS / REGIONS / ROADS / RIVERS]. Make the labels clear and readable. Keep the geography coherent and make it feel like a real place that could belong in a fantasy story or game. No copyrighted logos.</textarea><button type="button" class="secondary-button copy-ai">Copy prompt</button></div><div class="ai-guide-card"><strong>How to use it</strong><p>Open ChatGPT → upload a map reference if you want → paste the prompt → replace the words in [brackets] with your ideas → generate your map → save it here.</p></div></div></section>
+        <article class="atlas-card" aria-labelledby="atlas-title">
+          <header class="atlas-header">
+            <div>
+              <span class="eyebrow">World atlas</span>
+              <h2 id="atlas-title">Urvara, the Great Continent</h2>
+              <p id="atlasSubtitle">The approved broader world reference for Bobül.</p>
+            </div>
+            <span class="canon-badge approved" id="mapStatusBadge"><span></span> Approved reference</span>
+          </header>
+
+          <div class="map-tabs" role="tablist" aria-label="Choose a world map">
+            <button class="map-tab is-active" type="button" role="tab" aria-selected="true" data-map="urvara">
+              <strong>Urvara</strong><span>Great Continent</span>
+            </button>
+            <button class="map-tab" type="button" role="tab" aria-selected="false" data-map="torkvara">
+              <strong>Torkvara</strong><span>Detailed reference</span>
+            </button>
+          </div>
+
+          <div class="map-stage" id="mapStage" tabindex="0" aria-label="Map viewer. Use zoom controls to inspect the map.">
+            <img id="mapImage" alt="Illustrated map of Urvara, the Great Continent of Bobül" draggable="false">
+            <div class="map-hint" id="mapHint"><span aria-hidden="true">⌖</span> Zoom in, then drag to explore</div>
+            <div class="map-controls" aria-label="Map controls">
+              <button type="button" id="zoomOutButton" aria-label="Zoom out">−</button>
+              <output id="zoomOutput" aria-live="polite">100%</output>
+              <button type="button" id="zoomInButton" aria-label="Zoom in">+</button>
+              <button type="button" id="resetMapButton" aria-label="Reset map view">↺</button>
+              <button type="button" id="fullscreenMapButton" aria-label="View map fullscreen">⛶</button>
+            </div>
+          </div>
+
+          <footer class="atlas-footer">
+            <p id="mapDescription">Use this map to understand the wider geography and visual relationships between Urvara’s current territories.</p>
+            <div class="map-labels" id="mapLabels" aria-label="Visible map references">
+              <span>Novara</span><span>Rovar</span><span>Polvara</span><span>Osvara</span><span>Nigara</span>
+            </div>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <section class="workspace-section" id="section-characters" data-section-panel="characters">
+      <div class="page-shell content-page">
+        <header class="page-heading">
+          <div>
+            <span class="eyebrow">Character workshop</span>
+            <h1>Heroes begin as ideas.</h1>
+            <p>Record the choices that define a character, then replace the concept with a finished AI portrait whenever it is ready.</p>
+          </div>
+          <button class="primary-button" id="newCharacterButton" type="button"><span aria-hidden="true">＋</span> New character concept</button>
+        </header><section class="ai-guide" data-guide="characters"><span class="eyebrow">CREATE YOUR OWN CHARACTER</span><h2>Turn your character idea into an AI portrait</h2><p>Build the character below first. Then use the prompt with a photo or one of the Chrisler style references.</p><div class="ai-guide-grid"><div class="ai-guide-card"><strong>Character prompt</strong><textarea class="ai-template" readonly>Create an original full-body fantasy character portrait based on my description: name [NAME], role [ROLE], home [HOME], appearance [APPEARANCE], clothing/equipment [DETAILS], Spirit Bond [ANIMAL]. If I upload a photo of myself, use it as the PERSON REFERENCE and keep my recognizable features. If I upload a Chrisler image, use it only as the STYLE REFERENCE. Do not copy the reference person's face. Make the final image polished, adventurous, age-appropriate, and suitable for a fantasy story/game. No text in the image.</textarea><button type="button" class="secondary-button copy-ai">Copy prompt</button></div><div class="ai-guide-card"><strong>Easy method</strong><p>Upload the style picture first, your own photo second, then paste the prompt. Tell ChatGPT what role, clothes, equipment, home, and Spirit Bond you want.</p></div></div></section>
+
+        <div class="reference-strip">
+          <img data-static-asset="chrisler" alt="Established portrait of Chrisler and Cini Mini">
+          <div class="reference-copy">
+            <div class="reference-kicker"><span class="canon-badge approved"><span></span> Established reference</span></div>
+            <h2>The Chrisler</h2>
+            <p>Guide, Staff-bearer, and carrier of the Light. His Spirit Bond is Cini Mini.</p>
+            <div class="reference-tags"><span>Torkvara</span><span>Guide &amp; mentor</span><span>Cini Mini</span></div>
+          </div>
+          <div class="reference-sigil" aria-hidden="true">✦</div>
+        </div>
+
+        <section class="character-builder" id="characterBuilder" hidden aria-labelledby="character-builder-title">
+          <div class="builder-topline">
+            <div><span class="eyebrow">Concept builder</span><h2 id="character-builder-title">Create a new character</h2></div>
+            <button class="close-button" id="closeCharacterBuilder" type="button" aria-label="Close character builder">×</button>
+          </div>
+          <form id="characterForm" class="builder-grid">
+            <div class="character-preview-column">
+              <div class="character-preview-card" id="characterPreviewCard">
+                <div class="character-image-frame" id="characterImageFrame"></div>
+                <div class="preview-identity">
+                  <span id="previewTerritory">Unassigned home</span>
+                  <h3 id="previewName">New Explorer</h3>
+                  <p id="previewRole">Character concept</p>
+                </div>
+                <div class="preview-bond" id="previewBond"><span aria-hidden="true">🐾</span><div><small>Spirit Bond</small><strong>Not chosen</strong></div></div>
+                <div class="preview-flag" id="previewFlag" hidden><img alt="Uploaded character flag"></div>
+              </div>
+
+              <div class="upload-pair">
+                <div class="upload-card">
+                  <div><strong>Final AI portrait</strong><span>Becomes the main portrait</span></div>
+                  <label class="small-button">Upload image<input id="characterPortraitInput" type="file" accept="image/*"></label>
+                  <select id="characterPortraitReuse" aria-label="Reuse an existing uploaded image"><option value="">Reuse an image…</option></select>
+                </div>
+                <div class="upload-card">
+                  <div><strong>Character flag</strong><span>Upload or reuse a flag</span></div>
+                  <label class="small-button">Upload flag<input id="characterFlagInput" type="file" accept="image/*"></label>
+                  <select id="characterFlagReuse" aria-label="Reuse an existing uploaded flag"><option value="">Reuse an image…</option></select>
+                </div>
+              </div>
+            </div>
+
+            <div class="character-fields">
+              <input type="hidden" id="characterId">
+              <div class="form-grid two">
+                <label class="field"><span>Character name <b>*</b></span><input id="characterName" required maxlength="50" placeholder="e.g. Lara"></label>
+                <label class="field"><span>Territory / home</span><select id="characterTerritory"></select></label>
+                <label class="field"><span>Archetype / role</span><input id="characterRole" maxlength="60" placeholder="e.g. Explorer, Builder, Guardian"></label>
+                <fieldset class="field choice-field"><legend>Boy / girl</legend><div class="segmented"><label><input type="radio" name="characterGender" value="boy" checked><span>Boy</span></label><label><input type="radio" name="characterGender" value="girl"><span>Girl</span></label></div></fieldset>
+              </div>
+
+              <fieldset class="choice-group"><legend>Skin tone</legend><div class="swatch-row" id="skinChoices"></div></fieldset>
+              <div class="form-grid two appearance-grid">
+                <fieldset class="choice-group"><legend>Hair style</legend><div class="option-row" id="hairStyleChoices"></div></fieldset>
+                <fieldset class="choice-group"><legend>Hair color</legend><div class="swatch-row" id="hairColorChoices"></div></fieldset>
+              </div>
+              <fieldset class="choice-group"><legend>Basic outfit / style</legend><div class="outfit-row" id="outfitChoices"></div></fieldset>
+              <fieldset class="choice-group"><legend>Spirit Bond</legend><div class="bond-row" id="bondChoices"></div></fieldset>
+              <label class="field"><span>Character notes</span><textarea id="characterNotes" rows="4" maxlength="700" placeholder="Personality, motto, skills, story ideas, visual details…"></textarea></label>
+
+              <div class="form-actions">
+                <button class="secondary-button" id="cancelCharacterButton" type="button">Cancel</button>
+                <button class="primary-button" type="submit"><span aria-hidden="true">✦</span> Save character concept</button>
+              </div>
+            </div>
+          </form>
+        </section>
+
+        <section class="collection-section" aria-labelledby="saved-characters-title">
+          <div class="collection-heading"><div><span class="eyebrow">Saved roster</span><h2 id="saved-characters-title">Your character concepts</h2></div><span class="count-badge" id="characterCount">0 characters</span></div>
+          <div class="empty-state" id="charactersEmpty">
+            <div class="empty-orb" aria-hidden="true">♙</div><h3>Your next hero belongs here.</h3><p>Create a character concept, choose a Spirit Bond, and add a portrait when the artwork is ready.</p><button class="secondary-button" type="button" data-create-character>Create the first character</button>
+          </div>
+          <div class="character-grid" id="characterGrid"></div>
+        </section>
+      </div>
+    </section>
+
+    <section class="workspace-section" id="section-words" data-section-panel="words">
+      <div class="page-shell content-page">
+        <header class="page-heading word-heading">
+          <div>
+            <span class="eyebrow">Visual language library</span>
+            <h1>Word Bank</h1>
+            <p>Collect the useful English that helps learners describe, create, explore, and communicate inside the world.</p>
+          </div>
+          <button class="primary-button" id="newWordButton" type="button"><span aria-hidden="true">＋</span> Add a word</button>
+        </header><section class="ai-guide" data-guide="words"><span class="eyebrow">CREATE YOUR OWN WORD BANK</span><h2>Build useful vocabulary from your world</h2><p>Save English words you actually want to use. Add a Hungarian meaning, example sentence, category, notes, and an image when helpful.</p><div class="ai-guide-grid"><div class="ai-guide-card"><strong>Vocabulary prompt</strong><textarea class="ai-template" readonly>I am building an English–Hungarian vocabulary bank for my own fantasy world/project. Give me 10 useful English words connected to [TOPIC]. For each word give: 1) simple Hungarian meaning, 2) one natural B1–B2 English example sentence, 3) a short category, and 4) one memory tip. Keep the English practical and reusable in real life.</textarea><button type="button" class="secondary-button copy-ai">Copy prompt</button></div><div class="ai-guide-card"><strong>Make it yours</strong><p>Choose a topic from your world—travel, forests, friendship, technology, animals, cities, adventure, school, or anything else—then add the best words below.</p></div></div></section>
+
+        <div class="word-toolbar">
+          <label class="search-box"><span aria-hidden="true">⌕</span><span class="sr-only">Search words</span><input id="wordSearch" type="search" placeholder="Search words, meanings, notes…"></label>
+          <label class="filter-select"><span>Category</span><select id="wordCategoryFilter"><option value="all">All categories</option></select></label>
+          <label class="filter-select"><span>Sort</span><select id="wordSort"><option value="az">A–Z</option><option value="za">Z–A</option><option value="newest">Newest first</option></select></label>
+          <div class="word-result-count" id="wordResultCount">0 words</div>
+        </div>
+
+        <div class="category-chips" id="wordCategoryChips" aria-label="Quick category filters"></div>
+
+        <div class="word-empty" id="wordEmpty" hidden><div aria-hidden="true">⌕</div><h2>No matching words</h2><p>Try another search or category.</p></div>
+        <div class="word-grid" id="wordGrid"></div>
+      </div>
+    </section>
+
+    <section class="workspace-section" id="section-creations" data-section-panel="creations">
+      <div class="page-shell content-page">
+        <header class="page-heading">
+          <div>
+            <span class="eyebrow">Visual creation gallery</span>
+            <h1>Give every idea a place.</h1>
+            <p>Collect portraits, flags, Spirit Bonds, equipment, locations, and board-game visual concepts without locking unfinished ideas into canon.</p>
+          </div>
+          <button class="primary-button" id="newCreationButton" type="button"><span aria-hidden="true">＋</span> Add a creation</button>
+        </header>
+
+        <section class="inspiration-feature">
+          <img data-static-asset="hero" alt="Visual Creations banner overlooking Torkvara with Cini Mini beside character sketches">
+        </section>
+
+        <section class="prompt-lab" id="imagePromptLab" style="margin:22px 0 28px;padding:22px;border:1px solid rgba(7,59,70,.14);border-radius:22px;background:#fffaf0;box-shadow:0 12px 30px rgba(7,43,53,.08)">
+          <div style="display:flex;gap:14px;justify-content:space-between;align-items:flex-start;flex-wrap:wrap">
+            <div style="max-width:720px">
+              <span class="eyebrow" data-prompt-en="AI image helper" data-prompt-hu="AI képkészítő segítség">AI image helper</span>
+              <h2 style="margin:.3rem 0 .45rem" data-prompt-en="Create yourself in the Chrisler world" data-prompt-hu="Készíts magadról képet a Chrisler világában">Create yourself in the Chrisler world</h2>
+              <p data-prompt-en="Choose a style, copy the prompt, then open ChatGPT. Upload the style reference and a clear photo of yourself with the prompt." data-prompt-hu="Válassz stílust, másold ki a promptot, majd nyisd meg a ChatGPT-t. Töltsd fel a stílusmintát és egy jól látható fényképet magadról a prompttal együtt.">Choose a style, copy the prompt, then open ChatGPT. Upload the style reference and a clear photo of yourself with the prompt.</p>
+            </div>
+            <div style="display:flex;gap:6px;background:#e9e2d3;padding:4px;border-radius:999px" aria-label="Prompt language">
+              <button type="button" class="secondary-button prompt-lang is-selected" data-prompt-lang="en" style="padding:7px 12px">EN</button>
+              <button type="button" class="secondary-button prompt-lang" data-prompt-lang="hu" style="padding:7px 12px">HU</button>
+            </div>
+          </div>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px;margin-top:18px">
+            <article style="padding:15px;border-radius:18px;background:white;border:1px solid rgba(7,59,70,.12)">
+              <img src="assets/chrisler-illustrated-reference.jpeg" alt="Illustrated Chrisler fantasy style reference" style="width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:14px">
+              <h3 data-prompt-en="Style 1 — Illustrated fantasy" data-prompt-hu="1. stílus — Illusztrált fantasy">Style 1 — Illustrated fantasy</h3>
+              <p data-prompt-en="Best for a bold, colorful storybook / game-art look." data-prompt-hu="Erős, színes mesekönyv- vagy játékillusztrációs megjelenéshez.">Best for a bold, colorful storybook / game-art look.</p>
+              <textarea class="prompt-text" data-en="Use the first uploaded image as the STYLE REFERENCE only. Use my second uploaded photo as the PERSON REFERENCE. Create a new full-body fantasy character portrait of me in the same illustrated Chrisler-world visual style: clearly stylized cartoon fantasy illustration, NOT photorealistic: clean bold outlines, simplified friendly facial shapes, slightly exaggerated proportions, bright warm colors, polished digital storybook/game art, warm sunset lighting, rich forest environment, rugged leather-and-fur adventurer clothing, heroic but friendly presence. Keep my recognizable facial features, age and general appearance from my photo. Do not copy the reference person's face. Adapt the clothing, pose, equipment and background naturally to me. No text in the image." data-hu="Az első feltöltött képet csak STÍLUSREFERENCIAKÉNT használd. A második feltöltött fénykép rólam készült, ezt SZEMÉLYREFERENCIAKÉNT használd. Készíts rólam egy új, egész alakos fantasy karakterportrét ugyanebben az illusztrált Chrisler-világ stílusban: egyértelműen stilizált, rajzfilmes fantasy illusztráció, NEM fotórealisztikus: tiszta, erős kontúrok, egyszerűsített barátságos arcvonások, enyhén eltúlzott arányok, élénk meleg színek, igényes digitális mesekönyv-/játékgrafika, meleg naplementefény, gazdag erdei környezet, masszív bőr- és szőrmeruházat, hősies, de barátságos megjelenés. Őrizd meg a saját arcvonásaimat, életkoromat és általános megjelenésemet a fényképem alapján. Ne másold le a referenciaképen szereplő személy arcát. A ruhát, pózt, felszerelést és hátteret természetesen igazítsd hozzám. Ne legyen szöveg a képen." readonly style="width:100%;min-height:165px"></textarea>
+              <button type="button" class="primary-button copy-prompt" style="margin-top:10px" data-prompt-en="Copy prompt" data-prompt-hu="Prompt másolása">Copy prompt</button>
+            </article>
+            <article style="padding:15px;border-radius:18px;background:white;border:1px solid rgba(7,59,70,.12)">
+              <img src="assets/chrisler-cinematic-reference.jpeg" alt="Cinematic realistic Chrisler fantasy style reference" style="width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:14px">
+              <h3 data-prompt-en="Style 2 — Cinematic realistic" data-prompt-hu="2. stílus — Filmes, realisztikus">Style 2 — Cinematic realistic</h3>
+              <p data-prompt-en="Best for a realistic fantasy-film poster look." data-prompt-hu="Realisztikus fantasy-filmplakát jellegű megjelenéshez.">Best for a realistic fantasy-film poster look.</p>
+              <textarea class="prompt-text" data-en="Use the first uploaded image as the STYLE REFERENCE only. Use my second uploaded photo as the PERSON REFERENCE. Create a new full-body cinematic fantasy portrait of me with the same overall visual direction: photorealistic fantasy-film look, dramatic warm sunset light, deep forest, detailed rugged leather-and-fur adventurer clothing, natural textures, strong cinematic composition and believable lighting. Keep my recognizable facial features, age and general appearance from my photo. Do not copy the reference person's face. Adapt the pose, clothing, equipment and environment naturally to me. No text in the image." data-hu="Az első feltöltött képet csak STÍLUSREFERENCIAKÉNT használd. A második feltöltött fénykép rólam készült, ezt SZEMÉLYREFERENCIAKÉNT használd. Készíts rólam egy új, egész alakos, filmes fantasy portrét hasonló vizuális irányban: fotórealisztikus fantasy-film megjelenés, drámai meleg naplementefény, mély erdő, részletgazdag masszív bőr- és szőrmeruházat, természetes textúrák, erős filmes kompozíció és hihető megvilágítás. Őrizd meg a saját arcvonásaimat, életkoromat és általános megjelenésemet a fényképem alapján. Ne másold le a referenciaképen szereplő személy arcát. A pózt, ruhát, felszerelést és környezetet természetesen igazítsd hozzám. Ne legyen szöveg a képen." readonly style="width:100%;min-height:165px"></textarea>
+              <button type="button" class="primary-button copy-prompt" style="margin-top:10px" data-prompt-en="Copy prompt" data-prompt-hu="Prompt másolása">Copy prompt</button>
+            </article>
+          </div>
+          <p style="margin:14px 2px 0;font-size:.92rem" data-prompt-en="Tip: for the clearest result, upload the style reference first and your own photo second. You can then add one sentence describing what you want changed — for example: ‘Make me a mountain explorer with a wooden staff.’" data-prompt-hu="Tipp: a legegyértelműbb eredményhez először a stílusreferenciát, másodszor a saját fényképedet töltsd fel. Ezután egy mondatban írd le, mit szeretnél megváltoztatni — például: „Legyek hegyi felfedező egy fa bottal.”">Tip: for the clearest result, upload the style reference first and your own photo second. You can then add one sentence describing what you want changed — for example: ‘Make me a mountain explorer with a wooden staff.’</p>
+        </section>
+
+        <div class="creation-toolbar">
+          <div class="category-chips" id="creationTypeChips" aria-label="Filter creations"></div>
+          <span class="count-badge" id="creationCount">0 creations</span>
+        </div>
+
+        <div class="empty-state creations-empty" id="creationsEmpty">
+          <div class="empty-orb" aria-hidden="true">◇</div><h3>Your gallery is ready.</h3><p>Add an AI portrait, flag, Spirit Bond, location, piece of equipment, or another visual idea.</p><button class="secondary-button" type="button" data-create-creation>Add the first creation</button>
+        </div>
+        <div class="creation-grid" id="creationGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <nav class="mobile-nav" aria-label="Primary workspace navigation">
+    <button class="nav-button is-active" data-section="world" aria-current="page"><span class="nav-icon" aria-hidden="true">⌖</span><span>World</span></button>
+    <button class="nav-button" data-section="characters"><span class="nav-icon" aria-hidden="true">♙</span><span>Characters</span></button>
+    <button class="nav-button" data-section="words"><span class="nav-icon" aria-hidden="true">Aa</span><span>Words</span></button>
+    <button class="nav-button" data-section="creations"><span class="nav-icon" aria-hidden="true">◇</span><span>Creations</span></button>
+  </nav>
+
+  <dialog class="workspace-dialog" id="wordDialog" aria-labelledby="word-dialog-title">
+    <form id="wordForm">
+      <div class="dialog-header"><div><span class="eyebrow">Word Bank entry</span><h2 id="word-dialog-title">Add a word</h2></div><button class="close-button" type="button" data-close-dialog="wordDialog" aria-label="Close">×</button></div>
+      <input type="hidden" id="wordId">
+      <div class="dialog-layout">
+        <div class="dialog-image-column">
+          <div class="asset-preview" id="wordImagePreview"><span aria-hidden="true">Aa</span><p>Add a picture to make this word visual.</p></div>
+          <label class="primary-button file-button">Upload / replace image<input id="wordImageInput" type="file" accept="image/*"></label>
+          <label class="field compact"><span>Or reuse an uploaded image</span><select id="wordImageReuse"><option value="">Choose from shared images…</option></select></label>
+          <p class="form-help">Uploaded pictures enter the shared image library, so they can be reused in characters, words, and creations.</p>
+        </div>
+        <div class="dialog-fields">
+          <div class="form-grid two">
+            <label class="field"><span>English word <b>*</b></span><input id="wordText" required maxlength="60" autocomplete="off" placeholder="e.g. compass"></label>
+            <label class="field"><span>Category <b>*</b></span><select id="wordCategory" required></select></label>
+          </div>
+          <label class="field"><span>Short meaning / description</span><textarea id="wordMeaning" rows="2" maxlength="260" placeholder="A tool that shows direction."></textarea></label>
+          <label class="field"><span>Hungarian meaning (optional)</span><input id="wordHungarian" maxlength="120" placeholder="iránytű"></label>
+          <label class="field"><span>Example sentence</span><textarea id="wordExample" rows="2" maxlength="300" placeholder="The explorer checks the compass."></textarea></label>
+          <label class="field"><span>Notes / context</span><textarea id="wordNotes" rows="3" maxlength="500" placeholder="Useful for maps, travel, and giving directions."></textarea></label>
+        </div>
+      </div>
+      <div class="form-actions dialog-actions"><button class="secondary-button" type="button" data-close-dialog="wordDialog">Cancel</button><button class="primary-button" type="submit"><span aria-hidden="true">✦</span> Save word</button></div>
+    </form>
+  </dialog>
+
+  <dialog class="workspace-dialog" id="creationDialog" aria-labelledby="creation-dialog-title">
+    <form id="creationForm">
+      <div class="dialog-header"><div><span class="eyebrow">Gallery entry</span><h2 id="creation-dialog-title">Add a creation</h2></div><button class="close-button" type="button" data-close-dialog="creationDialog" aria-label="Close">×</button></div>
+      <input type="hidden" id="creationId">
+      <div class="dialog-layout">
+        <div class="dialog-image-column">
+          <div class="asset-preview creation-preview" id="creationImagePreview"><span aria-hidden="true">◇</span><p>Choose the artwork for this creation.</p></div>
+          <label class="primary-button file-button">Upload image<input id="creationImageInput" type="file" accept="image/*"></label>
+          <label class="field compact"><span>Or reuse an uploaded image</span><select id="creationImageReuse"><option value="">Choose from shared images…</option></select></label>
+        </div>
+        <div class="dialog-fields">
+          <label class="field"><span>Title <b>*</b></span><input id="creationTitle" required maxlength="80" placeholder="e.g. Osvara gate flag"></label>
+          <div class="form-grid two">
+            <label class="field"><span>Type <b>*</b></span><select id="creationType" required></select></label>
+            <label class="field"><span>World status</span><select id="creationStatus"></select></label>
+          </div>
+          <label class="field"><span>Notes</span><textarea id="creationNotes" rows="6" maxlength="900" placeholder="What is this? What should be kept, changed, or explored next?"></textarea></label>
+          <p class="canon-note"><span aria-hidden="true">i</span> New uploads are concepts unless you deliberately classify them otherwise. This keeps experimental ideas separate from established Bobül material.</p>
+        </div>
+      </div>
+      <div class="form-actions dialog-actions"><button class="secondary-button" type="button" data-close-dialog="creationDialog">Cancel</button><button class="primary-button" type="submit"><span aria-hidden="true">✦</span> Save creation</button></div>
+    </form>
+  </dialog>
+
+  <dialog class="workspace-dialog storage-dialog" id="storageDialog" aria-labelledby="storage-dialog-title">
+    <div class="dialog-header"><div><span class="eyebrow">Local workspace</span><h2 id="storage-dialog-title">Your work stays in this browser.</h2></div><button class="close-button" type="button" data-close-dialog="storageDialog" aria-label="Close">×</button></div>
+    <div class="storage-explainer">
+      <div class="storage-illustration" aria-hidden="true">⇩<span>✦</span></div>
+      <div><p>Characters, words, uploaded pictures, and creations save automatically on this device. Images are compressed before saving to make the available space last longer.</p><ul><li>Browser storage is not unlimited and the quota varies by browser.</li><li>Private browsing or clearing website data can remove local work.</li><li>Export a backup before changing computers or browsers.</li></ul><div class="storage-meter-large"><div><span>Approximate workspace size</span><strong id="storageSizeLarge">0 KB</strong></div><div class="meter-track"><div id="storageMeterFill"></div></div></div></div>
+    </div>
+    <div class="form-actions dialog-actions"><button class="secondary-button" type="button" data-close-dialog="storageDialog">Close</button><button class="primary-button" type="button" id="exportBackupFromDialog">Export backup</button></div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    window.WORKSPACE_ASSETS = {
+      urvara: "assets/urvara-reference.jpg",
+      torkvara: "assets/torkvara-reference.jpg",
+      chrisler: "assets/chrisler-reference.jpg",
+      hero: "assets/hero-reference.jpg"
+    };
+  </script>
+  <script>(() => {
+  "use strict";
+
+  const STATIC_ASSETS = window.WORKSPACE_ASSETS || {};
+  const DB_NAME = "angolon-bobul-creative-workspace";
+  const DB_VERSION = 1;
+  const FALLBACK_KEY = "angolon-bobul-creative-workspace-v1";
+  const STORES = ["characters", "words", "creations", "assets"];
+
+  const territories = [
+    "Unassigned",
+    "Torkvara",
+    "Novara",
+    "Rovar",
+    "Polvara",
+    "Osvara",
+    "Nigara",
+    "Lumara",
+    "Vashara",
+    "Kinara",
+    "Swizara",
+    "Varkara",
+    "Marivara Isles",
+    "Urvaran Northwatch",
+    "New user-created territory"
+  ];
+
+  const wordCategories = [
+    "People",
+    "Appearance & Clothing",
+    "Animals & Bonds",
+    "Places",
+    "Objects & Equipment",
+    "Movement & Actions",
+    "Building & Strategy",
+    "Communication & Creation"
+  ];
+
+  const creationTypes = [
+    "Character portrait",
+    "Flag",
+    "Territory",
+    "Spirit Bond",
+    "Equipment",
+    "Object",
+    "Location",
+    "Board-game concept",
+    "Other artwork"
+  ];
+
+  const creationStatuses = [
+    "Concept",
+    "Draft",
+    "Student-created",
+    "Temporary reference",
+    "Established reference",
+    "Non-canon"
+  ];
+
+  const skinOptions = [
+    { id: "porcelain", color: "#f2cfb5", label: "Light" },
+    { id: "sand", color: "#dfa777", label: "Sand" },
+    { id: "amber", color: "#c98d58", label: "Amber" },
+    { id: "copper", color: "#a9633f", label: "Copper" },
+    { id: "umber", color: "#79462f", label: "Umber" },
+    { id: "deep", color: "#4d2c24", label: "Deep" }
+  ];
+
+  const hairColors = [
+    { id: "brown", color: "#5b3521", label: "Brown" },
+    { id: "black", color: "#231f22", label: "Black" },
+    { id: "gold", color: "#c58b2c", label: "Golden" },
+    { id: "red", color: "#8d3822", label: "Red" },
+    { id: "chestnut", color: "#773f29", label: "Chestnut" },
+    { id: "silver", color: "#b8bab7", label: "Silver" }
+  ];
+
+  const hairStyles = [
+    { id: "short", label: "Short" },
+    { id: "swept", label: "Swept" },
+    { id: "curly", label: "Curly" },
+    { id: "long", label: "Long" }
+  ];
+
+  const outfitOptions = [
+    { id: "explorer", label: "Explorer", color: "#147b76", icon: "✦" },
+    { id: "ranger", label: "Ranger", color: "#4c7141", icon: "❧" },
+    { id: "scholar", label: "Scholar", color: "#315a7a", icon: "✎" },
+    { id: "guardian", label: "Guardian", color: "#8b4a32", icon: "◆" }
+  ];
+
+  const spiritBonds = [
+    { id: "cat", label: "Cat", icon: "🐈" },
+    { id: "fox", label: "Fox", icon: "🦊" },
+    { id: "owl", label: "Owl", icon: "🦉" },
+    { id: "wolf", label: "Wolf", icon: "🐺" },
+    { id: "rabbit", label: "Rabbit", icon: "🐇" },
+    { id: "deer", label: "Deer", icon: "🦌" },
+    { id: "dragon", label: "Dragon", icon: "🐉" },
+    { id: "tiger", label: "Tiger", icon: "🐅" },
+    { id: "lion", label: "Lion", icon: "🦁" },
+    { id: "dog", label: "Dog", icon: "🐕" },
+    { id: "crocodile", label: "Crocodile", icon: "🐊" },
+    { id: "flamingo", label: "Flamingo", icon: "🦩" }
+  ];
+
+  const categoryColors = {
+    "People": "#dceee9",
+    "Appearance & Clothing": "#eee4d7",
+    "Animals & Bonds": "#e4efd8",
+    "Places": "#d9e9ef",
+    "Objects & Equipment": "#ece1cf",
+    "Movement & Actions": "#f3e5bf",
+    "Building & Strategy": "#dddfe9",
+    "Communication & Creation": "#e8dded"
+  };
+
+  const seedWords = [
+    {
+      id: "seed-explorer", word: "explorer", category: "People", icon: "🧭",
+      meaning: "A person who travels to discover and understand new places.",
+      hungarian: "felfedező", example: "The explorer studies the map before the journey.",
+      notes: "Useful for character roles and world exploration."
+    },
+    {
+      id: "seed-friend", word: "friend", category: "People", icon: "🤝",
+      meaning: "A person you know, like, and trust.",
+      hungarian: "barát", example: "A good friend helps the team.",
+      notes: "Relationship and cooperation vocabulary."
+    },
+    {
+      id: "seed-brave", word: "brave", category: "Appearance & Clothing", icon: "🦁",
+      meaning: "Ready to face something difficult even when you feel afraid.",
+      hungarian: "bátor", example: "She is brave enough to enter the forest.",
+      notes: "A character quality connected to courage."
+    },
+    {
+      id: "seed-cloak", word: "cloak", category: "Appearance & Clothing", icon: "🧥",
+      meaning: "A loose outer piece of clothing worn over the shoulders.",
+      hungarian: "köpeny", example: "The traveler pulls his cloak around his shoulders.",
+      notes: "Useful for describing fantasy clothing."
+    },
+    {
+      id: "seed-cat", word: "cat", category: "Animals & Bonds", icon: "🐈",
+      meaning: "A small animal with soft fur, whiskers, and a long tail.",
+      hungarian: "macska", example: "The cat follows the guide along the path.",
+      notes: "Cini Mini is Chrisler’s established cat companion."
+    },
+    {
+      id: "seed-spirit-bond", word: "Spirit Bond", category: "Animals & Bonds", icon: "🐾",
+      meaning: "A meaningful connection between a character and an animal in Bobül.",
+      hungarian: "szellemi kötelék", example: "Her Spirit Bond reflects her courage and loyalty.",
+      notes: "World concept. A Bond may express personality, protection, ability, or emotional connection."
+    },
+    {
+      id: "seed-harbor", word: "harbor", category: "Places", icon: "⚓",
+      meaning: "A protected place by the water where ships can stop.",
+      hungarian: "kikötő", example: "The ship arrives at the harbor before sunset.",
+      notes: "Useful for coastal places and journey openings."
+    },
+    {
+      id: "seed-tower", word: "tower", category: "Places", icon: "🗼",
+      meaning: "A tall, narrow building or structure.",
+      hungarian: "torony", example: "The old tower stands above the lake.",
+      notes: "A general English word also useful when discussing Torkvara references."
+    },
+    {
+      id: "seed-forest", word: "forest", category: "Places", icon: "🌲",
+      meaning: "A large area covered with trees.",
+      hungarian: "erdő", example: "Blue lights move quietly through the forest.",
+      notes: "Useful for places, animals, movement, and atmosphere."
+    },
+    {
+      id: "seed-map", word: "map", category: "Objects & Equipment", icon: "🗺️",
+      meaning: "A drawing that shows where places are.",
+      hungarian: "térkép", example: "Show me Torkvara on the map.",
+      notes: "Core geography and navigation vocabulary."
+    },
+    {
+      id: "seed-staff", word: "staff", category: "Objects & Equipment", icon: "🪄",
+      meaning: "A long stick carried for support, guidance, or as a symbol.",
+      hungarian: "bot; pásztorbot", example: "The guide carries a wooden staff.",
+      notes: "The Staff is an established central object in Bobül lore; this entry teaches the ordinary English word."
+    },
+    {
+      id: "seed-flag", word: "flag", category: "Objects & Equipment", icon: "🚩",
+      meaning: "A piece of cloth with colors or symbols that represents a place or group.",
+      hungarian: "zászló", example: "Their flag shows the values of the territory.",
+      notes: "Useful for character, territory, and team creation."
+    },
+    {
+      id: "seed-compass", word: "compass", category: "Objects & Equipment", icon: "🧭",
+      meaning: "A tool that shows direction.",
+      hungarian: "iránytű", example: "Use the compass to find north.",
+      notes: "Map, direction, and movement vocabulary."
+    },
+    {
+      id: "seed-explore", word: "explore", category: "Movement & Actions", icon: "🥾",
+      meaning: "To travel through a place and learn about it.",
+      hungarian: "felfedez", example: "We will explore the town together.",
+      notes: "Core AngolOn English Quest action."
+    },
+    {
+      id: "seed-travel", word: "travel", category: "Movement & Actions", icon: "⛵",
+      meaning: "To go from one place to another.",
+      hungarian: "utazik", example: "The group will travel across the lake.",
+      notes: "Useful for routes, stories, and map work."
+    },
+    {
+      id: "seed-build", word: "build", category: "Building & Strategy", icon: "🧱",
+      meaning: "To make something by putting parts or materials together.",
+      hungarian: "épít", example: "They build a safe shelter near the wall.",
+      notes: "Useful for Minecraft, structures, defenses, and creative projects."
+    },
+    {
+      id: "seed-protect", word: "protect", category: "Building & Strategy", icon: "🛡️",
+      meaning: "To keep a person or thing safe from harm.",
+      hungarian: "megvéd", example: "The team must protect the bridge.",
+      notes: "Mission and cooperation vocabulary."
+    },
+    {
+      id: "seed-strategy", word: "strategy", category: "Building & Strategy", icon: "♟️",
+      meaning: "A careful plan for reaching a goal.",
+      hungarian: "stratégia", example: "Explain why your strategy will work.",
+      notes: "Useful for games, missions, planning, and debate."
+    },
+    {
+      id: "seed-explain", word: "explain", category: "Communication & Creation", icon: "💬",
+      meaning: "To make an idea clear by giving details or reasons.",
+      hungarian: "elmagyaráz", example: "Can you explain your design in English?",
+      notes: "Core communication and presentation language."
+    },
+    {
+      id: "seed-create", word: "create", category: "Communication & Creation", icon: "✨",
+      meaning: "To make something new using ideas, skill, or imagination.",
+      hungarian: "alkot; létrehoz", example: "Create a flag for your character.",
+      notes: "A core AngolOn principle: create, do not only consume."
+    }
+  ].map((word, index) => ({
+    ...word,
+    createdAt: new Date(Date.UTC(2026, 7, 9, 10, index)).toISOString(),
+    updatedAt: new Date(Date.UTC(2026, 7, 9, 10, index)).toISOString(),
+    imageAssetId: ""
+  }));
+
+  const state = {
+    characters: [],
+    words: [],
+    creations: [],
+    assets: [],
+    meta: {}
+  };
+
+  const storage = {
+    mode: "memory",
+    db: null,
+    warning: ""
+  };
+
+  let characterDraft = null;
+  let wordDraftAssetId = "";
+  let creationDraftAssetId = "";
+  let wordFilter = "all";
+  let creationFilter = "all";
+  let toastTimer = null;
+  let mapState = { key: "urvara", zoom: 1, x: 0, y: 0, dragging: false, pointerId: null, lastX: 0, lastY: 0 };
+
+  const $ = (selector, root = document) => root.querySelector(selector);
+  const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
+
+  function escapeHtml(value) {
+    return String(value ?? "")
+      .replaceAll("&", "&amp;")
+      .replaceAll("<", "&lt;")
+      .replaceAll(">", "&gt;")
+      .replaceAll('"', "&quot;")
+      .replaceAll("'", "&#039;");
+  }
+
+  function makeId(prefix) {
+    if (globalThis.crypto && typeof globalThis.crypto.randomUUID === "function") {
+      return `${prefix}-${globalThis.crypto.randomUUID()}`;
+    }
+    const bytes = new Uint32Array(3);
+    if (globalThis.crypto && typeof globalThis.crypto.getRandomValues === "function") {
+      globalThis.crypto.getRandomValues(bytes);
+      return `${prefix}-${Array.from(bytes, number => number.toString(36)).join("")}`;
+    }
+    return `${prefix}-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 10)}`;
+  }
+
+  function showToast(message, kind = "success") {
+    const toast = $("#toast");
+    clearTimeout(toastTimer);
+    toast.textContent = message;
+    toast.classList.toggle("is-error", kind === "error");
+    toast.classList.add("is-visible");
+    toastTimer = setTimeout(() => toast.classList.remove("is-visible"), 3300);
+  }
+
+  function formatBytes(bytes) {
+    if (!Number.isFinite(bytes) || bytes <= 0) return "0 KB";
+    const units = ["B", "KB", "MB", "GB"];
+    let value = bytes;
+    let unit = 0;
+    while (value >= 1024 && unit < units.length - 1) {
+      value /= 1024;
+      unit += 1;
+    }
+    return `${value >= 10 || unit === 0 ? value.toFixed(0) : value.toFixed(1)} ${units[unit]}`;
+  }
+
+  function approximateWorkspaceBytes() {
+    try {
+      return new Blob([JSON.stringify({
+        characters: state.characters,
+        words: state.words,
+        creations: state.creations,
+        assets: state.assets
+      })]).size;
+    } catch {
+      return 0;
+    }
+  }
+
+  function updateStorageDisplay() {
+    const bytes = approximateWorkspaceBytes();
+    const modeLabel = storage.mode === "indexeddb" ? "Local workspace" : storage.mode === "localstorage" ? "Local fallback" : "Memory only";
+    $("#storageLabel").textContent = `${modeLabel} · ${formatBytes(bytes)}`;
+    $("#storageSizeLarge").textContent = formatBytes(bytes);
+    const assumedComfortableSize = 50 * 1024 * 1024;
+    const percent = Math.max(2, Math.min(100, (bytes / assumedComfortableSize) * 100));
+    $("#storageMeterFill").style.width = `${percent}%`;
+  }
+
+  function openDatabase() {
+    return new Promise((resolve, reject) => {
+      if (!("indexedDB" in window)) {
+        reject(new Error("IndexedDB is not available."));
+        return;
+      }
+      const request = indexedDB.open(DB_NAME, DB_VERSION);
+      request.onupgradeneeded = () => {
+        const db = request.result;
+        for (const storeName of STORES) {
+          if (!db.objectStoreNames.contains(storeName)) db.createObjectStore(storeName, { keyPath: "id" });
+        }
+        if (!db.objectStoreNames.contains("meta")) db.createObjectStore("meta", { keyPath: "key" });
+      };
+      request.onsuccess = () => resolve(request.result);
+      request.onerror = () => reject(request.error || new Error("Could not open local database."));
+      request.onblocked = () => reject(new Error("The local database is blocked by another tab."));
+    });
+  }
+
+  function idbRequest(storeName, mode, operation) {
+    return new Promise((resolve, reject) => {
+      const transaction = storage.db.transaction(storeName, mode);
+      const store = transaction.objectStore(storeName);
+      const request = operation(store);
+      request.onsuccess = () => resolve(request.result);
+      request.onerror = () => reject(request.error || new Error(`Local ${storeName} operation failed.`));
+      transaction.onerror = () => reject(transaction.error || new Error(`Local ${storeName} transaction failed.`));
+    });
+  }
+
+  const idbGetAll = storeName => idbRequest(storeName, "readonly", store => store.getAll());
+  const idbGet = (storeName, key) => idbRequest(storeName, "readonly", store => store.get(key));
+  const idbPut = (storeName, value) => idbRequest(storeName, "readwrite", store => store.put(value));
+  const idbDelete = (storeName, key) => idbRequest(storeName, "readwrite", store => store.delete(key));
+  const idbClear = storeName => idbRequest(storeName, "readwrite", store => store.clear());
+
+  function loadFallbackState() {
+    try {
+      const parsed = JSON.parse(localStorage.getItem(FALLBACK_KEY) || "null");
+      if (parsed && typeof parsed === "object") {
+        for (const storeName of STORES) state[storeName] = Array.isArray(parsed[storeName]) ? parsed[storeName] : [];
+        state.meta = parsed.meta && typeof parsed.meta === "object" ? parsed.meta : {};
+      }
+      storage.mode = "localstorage";
+      return true;
+    } catch (error) {
+      storage.warning = error?.message || "Local browser storage is unavailable.";
+      storage.mode = "memory";
+      return false;
+    }
+  }
+
+  function saveFallbackState() {
+    if (storage.mode !== "localstorage") return;
+    try {
+      localStorage.setItem(FALLBACK_KEY, JSON.stringify({
+        characters: state.characters,
+        words: state.words,
+        creations: state.creations,
+        assets: state.assets,
+        meta: state.meta
+      }));
+    } catch {
+      storage.mode = "memory";
+      storage.warning = "This browser could not save more local data. Export a backup before closing the page.";
+      showToast(storage.warning, "error");
+    }
+  }
+
+  async function seedStarterWordsIfNeeded() {
+    if (state.meta.seededWords) return;
+    state.words = [...seedWords];
+    state.meta.seededWords = true;
+    if (storage.mode === "indexeddb") {
+      for (const word of seedWords) await idbPut("words", word);
+      await idbPut("meta", { key: "seededWords", value: true });
+    } else {
+      saveFallbackState();
+    }
+  }
+
+  async function loadWorkspace() {
+    try {
+      storage.db = await openDatabase();
+      storage.mode = "indexeddb";
+      const [characters, words, creations, assets, seededRecord] = await Promise.all([
+        idbGetAll("characters"),
+        idbGetAll("words"),
+        idbGetAll("creations"),
+        idbGetAll("assets"),
+        idbGet("meta", "seededWords")
+      ]);
+      state.characters = characters;
+      state.words = words;
+      state.creations = creations;
+      state.assets = assets;
+      state.meta.seededWords = Boolean(seededRecord?.value);
+    } catch (error) {
+      storage.warning = error?.message || "The main local database could not be opened.";
+      loadFallbackState();
+    }
+    await seedStarterWordsIfNeeded();
+  }
+
+  async function persistEntity(storeName, value) {
+    if (storage.mode === "indexeddb") {
+      try {
+        await idbPut(storeName, value);
+      } catch (error) {
+        showToast(`Could not save locally: ${error?.message || "unknown error"}`, "error");
+        throw error;
+      }
+    } else {
+      saveFallbackState();
+    }
+    updateStorageDisplay();
+  }
+
+  async function deleteEntity(storeName, id) {
+    if (storage.mode === "indexeddb") {
+      await idbDelete(storeName, id);
+    } else {
+      saveFallbackState();
+    }
+    updateStorageDisplay();
+  }
+
+  function getAsset(assetId) {
+    return state.assets.find(asset => asset.id === assetId) || null;
+  }
+
+  function getAssetSrc(assetId) {
+    return getAsset(assetId)?.dataUrl || "";
+  }
+
+  async function fileToDataUrl(file) {
+    return new Promise((resolve, reject) => {
+      const reader = new FileReader();
+      reader.onload = () => resolve(reader.result);
+      reader.onerror = () => reject(reader.error || new Error("Could not read the image."));
+      reader.readAsDataURL(file);
+    });
+  }
+
+  async function loadImage(dataUrl) {
+    return new Promise((resolve, reject) => {
+      const image = new Image();
+      image.onload = () => resolve(image);
+      image.onerror = () => reject(new Error("The selected image could not be opened."));
+      image.src = dataUrl;
+    });
+  }
+
+  function canvasDataUrl(image, maxDimension, quality) {
+    const scale = Math.min(1, maxDimension / Math.max(image.naturalWidth, image.naturalHeight));
+    const width = Math.max(1, Math.round(image.naturalWidth * scale));
+    const height = Math.max(1, Math.round(image.naturalHeight * scale));
+    const canvas = document.createElement("canvas");
+    canvas.width = width;
+    canvas.height = height;
+    const context = canvas.getContext("2d", { alpha: false });
+    context.fillStyle = "#fbf6e9";
+    context.fillRect(0, 0, width, height);
+    context.drawImage(image, 0, 0, width, height);
+    return canvas.toDataURL("image/jpeg", quality);
+  }
+
+  async function processImage(file) {
+    if (!file || !file.type.startsWith("image/")) throw new Error("Choose an image file.");
+    if (file.size > 15 * 1024 * 1024) throw new Error("Please choose an image smaller than 15 MB.");
+    const originalData = await fileToDataUrl(file);
+    const image = await loadImage(originalData);
+    let dataUrl = canvasDataUrl(image, 1800, .84);
+    if (new Blob([dataUrl]).size > 2.8 * 1024 * 1024) dataUrl = canvasDataUrl(image, 1300, .78);
+    return dataUrl;
+  }
+
+  async function createSharedAsset(file, kind) {
+    const dataUrl = await processImage(file);
+    const asset = {
+      id: makeId("asset"),
+      name: file.name || "Uploaded image",
+      kind,
+      mimeType: "image/jpeg",
+      dataUrl,
+      createdAt: new Date().toISOString()
+    };
+    state.assets.unshift(asset);
+    await persistEntity("assets", asset);
+    refreshAssetSelects();
+    return asset;
+  }
+
+  function populateAssetSelect(select, selectedId = "") {
+    if (!select) return;
+    const firstLabel = select.dataset.firstLabel || select.options[0]?.textContent || "Choose from shared images…";
+    select.dataset.firstLabel = firstLabel;
+    const options = state.assets
+      .slice()
+      .sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt))
+      .map(asset => `<option value="${escapeHtml(asset.id)}">${escapeHtml(asset.name)} · ${escapeHtml(asset.kind || "image")}</option>`)
+      .join("");
+    select.innerHTML = `<option value="">${escapeHtml(firstLabel)}</option>${options}`;
+    select.value = selectedId || "";
+  }
+
+  function refreshAssetSelects() {
+    populateAssetSelect($("#characterPortraitReuse"), characterDraft?.portraitAssetId || "");
+    populateAssetSelect($("#characterFlagReuse"), characterDraft?.flagAssetId || "");
+    populateAssetSelect($("#wordImageReuse"), wordDraftAssetId);
+    populateAssetSelect($("#creationImageReuse"), creationDraftAssetId);
+  }
+
+  function navigateTo(section) {
+    const valid = ["world", "characters", "words", "creations"];
+    const target = valid.includes(section) ? section : "world";
+    $$("[data-section-panel]").forEach(panel => panel.classList.toggle("is-active", panel.dataset.sectionPanel === target));
+    $$(".nav-button[data-section]").forEach(button => {
+      const active = button.dataset.section === target;
+      button.classList.toggle("is-active", active);
+      if (active) button.setAttribute("aria-current", "page");
+      else button.removeAttribute("aria-current");
+    });
+    if (location.hash !== `#${target}`) history.replaceState(null, "", `#${target}`);
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  function hydrateStaticImages() {
+    $$('[data-static-asset]').forEach(image => {
+      const source = STATIC_ASSETS[image.dataset.staticAsset];
+      if (source) image.src = source;
+    });
+  }
+
+  const mapDefinitions = {
+    urvara: {
+      title: "Urvara, the Great Continent",
+      subtitle: "The approved broader world reference for Bobül.",
+      status: "Approved reference",
+      statusClass: "approved",
+      image: STATIC_ASSETS.urvara,
+      alt: "Illustrated map of Urvara, the Great Continent of Bobül",
+      description: "Use this map to understand the wider geography and visual relationships between Urvara’s current territories.",
+      labels: ["Novara", "Rovar", "Polvara", "Osvara", "Nigara"]
+    },
+    torkvara: {
+      title: "Torkvara",
+      subtitle: "The current detailed town and location reference.",
+      status: "Temporary reference",
+      statusClass: "temporary",
+      image: STATIC_ASSETS.torkvara,
+      alt: "Current illustrated reference map of Torkvara",
+      description: "This map is approved for current creative use but remains temporary while Torkvara’s final geography and labels continue to develop.",
+      labels: ["Torkvara Lake", "Tower of Torkvara", "Market Square", "Prime Academy", "Chrisler’s Castle"]
+    }
+  };
+
+  function applyMapTransform() {
+    const image = $("#mapImage");
+    image.style.transform = `translate(${mapState.x}px, ${mapState.y}px) scale(${mapState.zoom})`;
+    $("#zoomOutput").textContent = `${Math.round(mapState.zoom * 100)}%`;
+    $("#mapStage").classList.toggle("is-draggable", mapState.zoom > 1);
+    $("#mapHint").hidden = mapState.zoom <= 1;
+  }
+
+  function clampMapPosition() {
+    const stage = $("#mapStage");
+    const maxX = stage.clientWidth * (mapState.zoom - 1) * .48;
+    const maxY = stage.clientHeight * (mapState.zoom - 1) * .48;
+    mapState.x = Math.max(-maxX, Math.min(maxX, mapState.x));
+    mapState.y = Math.max(-maxY, Math.min(maxY, mapState.y));
+  }
+
+  function setMapZoom(nextZoom) {
+    mapState.zoom = Math.max(1, Math.min(3.2, Number(nextZoom.toFixed(2))));
+    if (mapState.zoom === 1) {
+      mapState.x = 0;
+      mapState.y = 0;
+    }
+    clampMapPosition();
+    applyMapTransform();
+  }
+
+  function selectMap(key) {
+    const definition = mapDefinitions[key] || mapDefinitions.urvara;
+    mapState = { ...mapState, key, zoom: 1, x: 0, y: 0, dragging: false, pointerId: null };
+    $("#atlas-title").textContent = definition.title;
+    $("#atlasSubtitle").textContent = definition.subtitle;
+    const badge = $("#mapStatusBadge");
+    badge.className = `canon-badge ${definition.statusClass}`;
+    badge.innerHTML = `<span></span>${escapeHtml(definition.status)}`;
+    const image = $("#mapImage");
+    image.src = definition.image;
+    image.alt = definition.alt;
+    $("#mapDescription").textContent = definition.description;
+    $("#mapLabels").innerHTML = definition.labels.map(label => `<span>${escapeHtml(label)}</span>`).join("");
+    $$(".map-tab").forEach(tab => {
+      const active = tab.dataset.map === key;
+      tab.classList.toggle("is-active", active);
+      tab.setAttribute("aria-selected", String(active));
+    });
+    applyMapTransform();
+  }
+
+  function defaultCharacter() {
+    return {
+      id: "",
+      name: "",
+      territory: "Unassigned",
+      role: "",
+      gender: "boy",
+      skin: "amber",
+      hairStyle: "short",
+      hairColor: "brown",
+      outfit: "explorer",
+      spiritBond: "",
+      notes: "",
+      portraitAssetId: "",
+      flagAssetId: "",
+      createdAt: "",
+      updatedAt: ""
+    };
+  }
+
+  function optionById(options, id, fallbackIndex = 0) {
+    return options.find(option => option.id === id) || options[fallbackIndex];
+  }
+
+  function conceptAvatarMarkup(character) {
+    const skin = optionById(skinOptions, character.skin);
+    const hair = optionById(hairColors, character.hairColor);
+    const outfit = optionById(outfitOptions, character.outfit);
+    return `
+      <div class="concept-avatar" data-gender="${escapeHtml(character.gender || "boy")}" data-hair-style="${escapeHtml(character.hairStyle || "short")}" data-outfit="${escapeHtml(character.outfit || "explorer")}" style="--skin:${skin.color};--hair:${hair.color};--outfit:${outfit.color}">
+        <div class="avatar-hair-back"></div>
+        <div class="avatar-neck"></div>
+        <div class="avatar-ear left"></div><div class="avatar-ear right"></div>
+        <div class="avatar-head"><div class="avatar-eyes"></div><div class="avatar-smile"></div></div>
+        <div class="avatar-hair-front"></div>
+        <div class="avatar-body"></div>
+      </div>`;
+  }
+
+  function renderChoiceButtons() {
+    $("#skinChoices").innerHTML = skinOptions.map(option => `<button class="choice-button swatch-button" type="button" data-character-choice="skin" data-value="${option.id}" title="${option.label}" aria-label="Skin tone: ${option.label}" style="--swatch:${option.color}"></button>`).join("");
+    $("#hairColorChoices").innerHTML = hairColors.map(option => `<button class="choice-button swatch-button" type="button" data-character-choice="hairColor" data-value="${option.id}" title="${option.label}" aria-label="Hair color: ${option.label}" style="--swatch:${option.color}"></button>`).join("");
+    $("#hairStyleChoices").innerHTML = hairStyles.map(option => `<button class="choice-button option-button" type="button" data-character-choice="hairStyle" data-value="${option.id}">${option.label}</button>`).join("");
+    $("#outfitChoices").innerHTML = outfitOptions.map(option => `<button class="choice-button outfit-button" type="button" data-character-choice="outfit" data-value="${option.id}"><span class="outfit-dot" style="--outfit-color:${option.color}">${option.icon}</span>${option.label}</button>`).join("");
+    $("#bondChoices").innerHTML = spiritBonds.map(option => `<button class="choice-button bond-button" type="button" data-character-choice="spiritBond" data-value="${option.id}"><span aria-hidden="true">${option.icon}</span>${option.label}</button>`).join("");
+  }
+
+  function updateSelectedChoices() {
+    if (!characterDraft) return;
+    $$('[data-character-choice]').forEach(button => {
+      button.classList.toggle("is-selected", characterDraft[button.dataset.characterChoice] === button.dataset.value);
+    });
+  }
+
+  function syncCharacterDraftFromForm() {
+    if (!characterDraft) return;
+    characterDraft.name = $("#characterName").value.trim();
+    characterDraft.territory = $("#characterTerritory").value;
+    characterDraft.role = $("#characterRole").value.trim();
+    characterDraft.gender = $('input[name="characterGender"]:checked')?.value || "boy";
+    characterDraft.notes = $("#characterNotes").value.trim();
+  }
+
+  function updateCharacterPreview() {
+    if (!characterDraft) return;
+    syncCharacterDraftFromForm();
+    const portraitSrc = getAssetSrc(characterDraft.portraitAssetId);
+    $("#characterImageFrame").innerHTML = portraitSrc ? `<img src="${portraitSrc}" alt="Uploaded character portrait preview">` : conceptAvatarMarkup(characterDraft);
+    $("#previewName").textContent = characterDraft.name || "New Explorer";
+    $("#previewTerritory").textContent = characterDraft.territory === "Unassigned" ? "Unassigned home" : characterDraft.territory;
+    $("#previewRole").textContent = characterDraft.role || "Character concept";
+    const bond = optionById(spiritBonds, characterDraft.spiritBond, -1);
+    $("#previewBond").innerHTML = bond
+      ? `<span aria-hidden="true">${bond.icon}</span><div><small>Spirit Bond</small><strong>${escapeHtml(bond.label)}</strong></div>`
+      : `<span aria-hidden="true">🐾</span><div><small>Spirit Bond</small><strong>Not chosen</strong></div>`;
+    const flagSrc = getAssetSrc(characterDraft.flagAssetId);
+    const flagWrap = $("#previewFlag");
+    flagWrap.hidden = !flagSrc;
+    if (flagSrc) flagWrap.querySelector("img").src = flagSrc;
+    updateSelectedChoices();
+  }
+
+  function fillCharacterForm() {
+    const character = characterDraft;
+    $("#characterId").value = character.id || "";
+    $("#characterName").value = character.name || "";
+    $("#characterTerritory").value = character.territory || "Unassigned";
+    $("#characterRole").value = character.role || "";
+    const genderRadio = $(`input[name="characterGender"][value="${character.gender || "boy"}"]`);
+    if (genderRadio) genderRadio.checked = true;
+    $("#characterNotes").value = character.notes || "";
+    $("#character-builder-title").textContent = character.id ? "Edit character concept" : "Create a new character";
+    refreshAssetSelects();
+    updateCharacterPreview();
+  }
+
+  function openCharacterBuilder(characterId = "") {
+    const existing = state.characters.find(character => character.id === characterId);
+    characterDraft = existing ? { ...existing } : defaultCharacter();
+    fillCharacterForm();
+    $("#characterBuilder").hidden = false;
+    requestAnimationFrame(() => $("#characterBuilder").scrollIntoView({ behavior: "smooth", block: "start" }));
+    setTimeout(() => $("#characterName").focus({ preventScroll: true }), 350);
+  }
+
+  function closeCharacterBuilder() {
+    $("#characterBuilder").hidden = true;
+    characterDraft = null;
+    $("#characterForm").reset();
+  }
+
+  function renderCharacters() {
+    const characters = state.characters.slice().sort((a, b) => new Date(b.updatedAt) - new Date(a.updatedAt));
+    $("#characterCount").textContent = `${characters.length} ${characters.length === 1 ? "character" : "characters"}`;
+    $("#charactersEmpty").hidden = characters.length > 0;
+    $("#characterGrid").innerHTML = characters.map(character => {
+      const portraitSrc = getAssetSrc(character.portraitAssetId);
+      const flagSrc = getAssetSrc(character.flagAssetId);
+      const bond = spiritBonds.find(option => option.id === character.spiritBond);
+      return `
+        <article class="character-card">
+          <div class="character-card-art">
+            ${portraitSrc ? `<img src="${portraitSrc}" alt="Portrait of ${escapeHtml(character.name)}">` : conceptAvatarMarkup(character)}
+            ${flagSrc ? `<div class="character-card-flag"><img src="${flagSrc}" alt="Flag for ${escapeHtml(character.name)}"></div>` : ""}
+            <div class="card-menu"><button type="button" data-edit-character="${escapeHtml(character.id)}" aria-label="Edit ${escapeHtml(character.name)}">✎</button><button type="button" data-delete-character="${escapeHtml(character.id)}" aria-label="Delete ${escapeHtml(character.name)}">×</button></div>
+          </div>
+          <div class="character-card-copy">
+            <span>${escapeHtml(character.territory || "Unassigned")}</span>
+            <h3>${escapeHtml(character.name)}</h3>
+            <p>${escapeHtml(character.role || "Character concept")}</p>
+            <span class="bond-chip">${bond?.icon || "🐾"} ${escapeHtml(bond?.label || "No Spirit Bond yet")}</span>
+          </div>
+        </article>`;
+    }).join("");
+  }
+
+  function statusBadgeMarkup(status) {
+    const classes = {
+      "Concept": "concept",
+      "Draft": "draft",
+      "Student-created": "student",
+      "Temporary reference": "temporary",
+      "Established reference": "approved",
+      "Non-canon": "draft"
+    };
+    return `<span class="canon-badge ${classes[status] || "concept"}"><span></span>${escapeHtml(status || "Concept")}</span>`;
+  }
+
+  function renderWordCategoryControls() {
+    const filterSelect = $("#wordCategoryFilter");
+    filterSelect.innerHTML = `<option value="all">All categories</option>${wordCategories.map(category => `<option value="${escapeHtml(category)}">${escapeHtml(category)}</option>`).join("")}`;
+    $("#wordCategory").innerHTML = wordCategories.map(category => `<option value="${escapeHtml(category)}">${escapeHtml(category)}</option>`).join("");
+    $("#wordCategoryChips").innerHTML = [`<button class="chip-button is-selected" type="button" data-word-filter="all">All words</button>`, ...wordCategories.map(category => `<button class="chip-button" type="button" data-word-filter="${escapeHtml(category)}">${escapeHtml(category)}</button>`)].join("");
+  }
+
+  function renderWords() {
+    const query = $("#wordSearch").value.trim().toLowerCase();
+    const sort = $("#wordSort").value;
+    let words = state.words.filter(word => {
+      const matchesCategory = wordFilter === "all" || word.category === wordFilter;
+      const haystack = [word.word, word.meaning, word.hungarian, word.example, word.notes, word.category].join(" ").toLowerCase();
+      return matchesCategory && (!query || haystack.includes(query));
+    });
+    words.sort((a, b) => {
+      if (sort === "za") return b.word.localeCompare(a.word);
+      if (sort === "newest") return new Date(b.createdAt) - new Date(a.createdAt);
+      return a.word.localeCompare(b.word);
+    });
+    $("#wordResultCount").textContent = `${words.length} ${words.length === 1 ? "word" : "words"}`;
+    $("#wordEmpty").hidden = words.length > 0;
+    $("#wordGrid").hidden = words.length === 0;
+    $("#wordGrid").innerHTML = words.map(word => {
+      const imageSrc = getAssetSrc(word.imageAssetId);
+      const meaning = word.meaning || "Add a short meaning or description.";
+      return `
+        <article class="word-card" style="--category-color:${categoryColors[word.category] || "#dcefeb"}">
+          <div class="word-image">
+            ${imageSrc ? `<img src="${imageSrc}" alt="Visual for ${escapeHtml(word.word)}">` : `<span class="word-icon" aria-hidden="true">${escapeHtml(word.icon || "✦")}</span>`}
+            <span class="word-category-label">${escapeHtml(word.category)}</span>
+            <div class="card-menu"><button type="button" data-edit-word="${escapeHtml(word.id)}" aria-label="Edit ${escapeHtml(word.word)}">✎</button><button type="button" data-delete-word="${escapeHtml(word.id)}" aria-label="Delete ${escapeHtml(word.word)}">×</button></div>
+          </div>
+          <div class="word-card-copy">
+            <h3>${escapeHtml(word.word)}</h3>
+            <span class="hu-word">${escapeHtml(word.hungarian || "")}</span>
+            <p>${escapeHtml(meaning)}</p>
+            <span class="word-example">${escapeHtml(word.example || "Add an example sentence.")}</span>
+          </div>
+        </article>`;
+    }).join("");
+  }
+
+  function updateWordImagePreview() {
+    const preview = $("#wordImagePreview");
+    const src = getAssetSrc(wordDraftAssetId);
+    preview.innerHTML = src ? `<img src="${src}" alt="Vocabulary image preview">` : `<span aria-hidden="true">Aa</span><p>Add a picture to make this word visual.</p>`;
+  }
+
+  function openWordDialog(wordId = "") {
+    const word = state.words.find(item => item.id === wordId) || null;
+    $("#wordForm").reset();
+    $("#wordId").value = word?.id || "";
+    $("#wordText").value = word?.word || "";
+    $("#wordCategory").value = word?.category || wordCategories[0];
+    $("#wordMeaning").value = word?.meaning || "";
+    $("#wordHungarian").value = word?.hungarian || "";
+    $("#wordExample").value = word?.example || "";
+    $("#wordNotes").value = word?.notes || "";
+    wordDraftAssetId = word?.imageAssetId || "";
+    $("#word-dialog-title").textContent = word ? "Edit Word Bank entry" : "Add a word";
+    populateAssetSelect($("#wordImageReuse"), wordDraftAssetId);
+    updateWordImagePreview();
+    $("#wordDialog").showModal();
+    setTimeout(() => $("#wordText").focus(), 80);
+  }
+
+  function renderCreationTypeControls() {
+    $("#creationType").innerHTML = creationTypes.map(type => `<option value="${escapeHtml(type)}">${escapeHtml(type)}</option>`).join("");
+    $("#creationStatus").innerHTML = creationStatuses.map(status => `<option value="${escapeHtml(status)}">${escapeHtml(status)}</option>`).join("");
+    $("#creationTypeChips").innerHTML = [`<button class="chip-button is-selected" type="button" data-creation-filter="all">All creations</button>`, ...creationTypes.map(type => `<button class="chip-button" type="button" data-creation-filter="${escapeHtml(type)}">${escapeHtml(type)}</button>`)].join("");
+  }
+
+  function renderCreations() {
+    const creations = state.creations
+      .filter(item => creationFilter === "all" || item.type === creationFilter)
+      .sort((a, b) => new Date(b.updatedAt) - new Date(a.updatedAt));
+    $("#creationCount").textContent = `${creations.length} ${creations.length === 1 ? "creation" : "creations"}`;
+    $("#creationsEmpty").hidden = state.creations.length > 0;
+    $("#creationGrid").innerHTML = creations.map(creation => {
+      const imageSrc = getAssetSrc(creation.imageAssetId);
+      return `
+        <article class="creation-card">
+          <div class="creation-card-image">
+            ${imageSrc ? `<img src="${imageSrc}" alt="${escapeHtml(creation.title)}">` : ""}
+            <div class="card-menu"><button type="button" data-edit-creation="${escapeHtml(creation.id)}" aria-label="Edit ${escapeHtml(creation.title)}">✎</button><button type="button" data-delete-creation="${escapeHtml(creation.id)}" aria-label="Delete ${escapeHtml(creation.title)}">×</button></div>
+          </div>
+          <div class="creation-card-copy">
+            <span class="creation-card-type">${escapeHtml(creation.type)}</span>
+            <h3>${escapeHtml(creation.title)}</h3>
+            ${statusBadgeMarkup(creation.status)}
+            ${creation.notes ? `<p>${escapeHtml(creation.notes)}</p>` : ""}
+          </div>
+        </article>`;
+    }).join("");
+  }
+
+  function updateCreationImagePreview() {
+    const preview = $("#creationImagePreview");
+    const src = getAssetSrc(creationDraftAssetId);
+    preview.innerHTML = src ? `<img src="${src}" alt="Creation image preview">` : `<span aria-hidden="true">◇</span><p>Choose the artwork for this creation.</p>`;
+  }
+
+  function openCreationDialog(creationId = "") {
+    const creation = state.creations.find(item => item.id === creationId) || null;
+    $("#creationForm").reset();
+    $("#creationId").value = creation?.id || "";
+    $("#creationTitle").value = creation?.title || "";
+    $("#creationType").value = creation?.type || creationTypes[0];
+    $("#creationStatus").value = creation?.status || "Concept";
+    $("#creationNotes").value = creation?.notes || "";
+    creationDraftAssetId = creation?.imageAssetId || "";
+    $("#creation-dialog-title").textContent = creation ? "Edit gallery entry" : "Add a creation";
+    populateAssetSelect($("#creationImageReuse"), creationDraftAssetId);
+    updateCreationImagePreview();
+    $("#creationDialog").showModal();
+    setTimeout(() => $("#creationTitle").focus(), 80);
+  }
+
+  async function exportBackup() {
+    const payload = {
+      format: "angolon-bobul-creative-workspace",
+      version: 1,
+      exportedAt: new Date().toISOString(),
+      characters: state.characters,
+      words: state.words,
+      creations: state.creations,
+      assets: state.assets,
+      meta: state.meta
+    };
+    const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+    const date = new Date().toISOString().slice(0, 10);
+    link.href = url;
+    link.download = `angolon-bobul-workspace-backup-${date}.json`;
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    $("#backupMenu").hidden = true;
+    $("#backupMenuButton").setAttribute("aria-expanded", "false");
+    showToast("Workspace backup exported.");
+  }
+
+  async function replaceWorkspaceFromBackup(payload) {
+    const nextState = {
+      characters: Array.isArray(payload.characters) ? payload.characters : [],
+      words: Array.isArray(payload.words) ? payload.words : [],
+      creations: Array.isArray(payload.creations) ? payload.creations : [],
+      assets: Array.isArray(payload.assets) ? payload.assets : [],
+      meta: payload.meta && typeof payload.meta === "object" ? payload.meta : { seededWords: true }
+    };
+    if (!nextState.meta.seededWords) nextState.meta.seededWords = true;
+
+    if (storage.mode === "indexeddb") {
+      for (const storeName of STORES) await idbClear(storeName);
+      await idbClear("meta");
+      for (const storeName of STORES) {
+        for (const item of nextState[storeName]) await idbPut(storeName, item);
+      }
+      await idbPut("meta", { key: "seededWords", value: true });
+    }
+
+    for (const storeName of STORES) state[storeName] = nextState[storeName];
+    state.meta = nextState.meta;
+    if (storage.mode !== "indexeddb") saveFallbackState();
+    renderAll();
+  }
+
+  async function importBackup(file) {
+    if (!file) return;
+    try {
+      const payload = JSON.parse(await file.text());
+      if (payload?.format !== "angolon-bobul-creative-workspace" || payload?.version !== 1) {
+        throw new Error("This is not a compatible AngolOn / Bobül workspace backup.");
+      }
+      const confirmed = confirm("Importing this backup will replace the characters, words, creations, and images currently saved in this browser. Continue?");
+      if (!confirmed) return;
+      await replaceWorkspaceFromBackup(payload);
+      showToast("Workspace backup imported.");
+    } catch (error) {
+      showToast(error?.message || "The backup could not be imported.", "error");
+    } finally {
+      $("#importBackupInput").value = "";
+      $("#backupMenu").hidden = true;
+      $("#backupMenuButton").setAttribute("aria-expanded", "false");
+    }
+  }
+
+  function renderAll() {
+    renderCharacters();
+    renderWords();
+    renderCreations();
+    refreshAssetSelects();
+    updateStorageDisplay();
+  }
+
+  function bindEvents() {
+    $$(".nav-button[data-section]").forEach(button => button.addEventListener("click", () => navigateTo(button.dataset.section)));
+
+    $$(".map-tab").forEach(tab => tab.addEventListener("click", () => selectMap(tab.dataset.map)));
+    $("#zoomInButton").addEventListener("click", () => setMapZoom(mapState.zoom + .25));
+    $("#zoomOutButton").addEventListener("click", () => setMapZoom(mapState.zoom - .25));
+    $("#resetMapButton").addEventListener("click", () => setMapZoom(1));
+    $("#fullscreenMapButton").addEventListener("click", async () => {
+      try {
+        if (!document.fullscreenElement) await $("#mapStage").requestFullscreen();
+        else await document.exitFullscreen();
+      } catch {
+        showToast("Fullscreen view is not available in this browser.", "error");
+      }
+    });
+
+    const mapStage = $("#mapStage");
+    mapStage.addEventListener("pointerdown", event => {
+      if (mapState.zoom <= 1) return;
+      mapState.dragging = true;
+      mapState.pointerId = event.pointerId;
+      mapState.lastX = event.clientX;
+      mapState.lastY = event.clientY;
+      mapStage.setPointerCapture(event.pointerId);
+      mapStage.classList.add("is-dragging");
+    });
+    mapStage.addEventListener("pointermove", event => {
+      if (!mapState.dragging || event.pointerId !== mapState.pointerId) return;
+      mapState.x += event.clientX - mapState.lastX;
+      mapState.y += event.clientY - mapState.lastY;
+      mapState.lastX = event.clientX;
+      mapState.lastY = event.clientY;
+      clampMapPosition();
+      applyMapTransform();
+    });
+    const endMapDrag = event => {
+      if (!mapState.dragging || event.pointerId !== mapState.pointerId) return;
+      mapState.dragging = false;
+      mapState.pointerId = null;
+      mapStage.classList.remove("is-dragging");
+    };
+    mapStage.addEventListener("pointerup", endMapDrag);
+    mapStage.addEventListener("pointercancel", endMapDrag);
+
+    $("#newCharacterButton").addEventListener("click", () => openCharacterBuilder());
+    $$('[data-create-character]').forEach(button => button.addEventListener("click", () => openCharacterBuilder()));
+    $("#closeCharacterBuilder").addEventListener("click", closeCharacterBuilder);
+    $("#cancelCharacterButton").addEventListener("click", closeCharacterBuilder);
+    $("#characterForm").addEventListener("input", event => {
+      if (event.target.matches("input, textarea, select")) updateCharacterPreview();
+    });
+    $("#characterForm").addEventListener("change", event => {
+      if (event.target.matches("input, textarea, select")) updateCharacterPreview();
+    });
+    $$('[data-character-choice]').forEach(button => button.addEventListener("click", () => {
+      if (!characterDraft) return;
+      characterDraft[button.dataset.characterChoice] = button.dataset.value;
+      updateCharacterPreview();
+    }));
+    $("#characterPortraitInput").addEventListener("change", async event => {
+      const file = event.target.files?.[0];
+      if (!file || !characterDraft) return;
+      try {
+        const asset = await createSharedAsset(file, "character portrait");
+        characterDraft.portraitAssetId = asset.id;
+        populateAssetSelect($("#characterPortraitReuse"), asset.id);
+        updateCharacterPreview();
+        showToast("Portrait added to the character and shared image library.");
+      } catch (error) { showToast(error?.message || "Could not add the portrait.", "error"); }
+      event.target.value = "";
+    });
+    $("#characterFlagInput").addEventListener("change", async event => {
+      const file = event.target.files?.[0];
+      if (!file || !characterDraft) return;
+      try {
+        const asset = await createSharedAsset(file, "flag");
+        characterDraft.flagAssetId = asset.id;
+        populateAssetSelect($("#characterFlagReuse"), asset.id);
+        updateCharacterPreview();
+        showToast("Flag added to the character and shared image library.");
+      } catch (error) { showToast(error?.message || "Could not add the flag.", "error"); }
+      event.target.value = "";
+    });
+    $("#characterPortraitReuse").addEventListener("change", event => { if (characterDraft) { characterDraft.portraitAssetId = event.target.value; updateCharacterPreview(); } });
+    $("#characterFlagReuse").addEventListener("change", event => { if (characterDraft) { characterDraft.flagAssetId = event.target.value; updateCharacterPreview(); } });
+    $("#characterForm").addEventListener("submit", async event => {
+      event.preventDefault();
+      if (!characterDraft) return;
+      syncCharacterDraftFromForm();
+      if (!characterDraft.name) { $("#characterName").focus(); return; }
+      const now = new Date().toISOString();
+      characterDraft.id = characterDraft.id || makeId("character");
+      characterDraft.createdAt = characterDraft.createdAt || now;
+      characterDraft.updatedAt = now;
+      const index = state.characters.findIndex(item => item.id === characterDraft.id);
+      if (index >= 0) state.characters[index] = { ...characterDraft };
+      else state.characters.unshift({ ...characterDraft });
+      await persistEntity("characters", { ...characterDraft });
+      renderCharacters();
+      closeCharacterBuilder();
+      showToast("Character concept saved.");
+    });
+    $("#characterGrid").addEventListener("click", async event => {
+      const editButton = event.target.closest("[data-edit-character]");
+      const deleteButton = event.target.closest("[data-delete-character]");
+      if (editButton) openCharacterBuilder(editButton.dataset.editCharacter);
+      if (deleteButton) {
+        const character = state.characters.find(item => item.id === deleteButton.dataset.deleteCharacter);
+        if (!character || !confirm(`Delete ${character.name}? This removes the character card but keeps uploaded images available for reuse.`)) return;
+        state.characters = state.characters.filter(item => item.id !== character.id);
+        await deleteEntity("characters", character.id);
+        renderCharacters();
+        showToast("Character deleted.");
+      }
+    });
+
+    $("#newWordButton").addEventListener("click", () => openWordDialog());
+    $("#wordSearch").addEventListener("input", renderWords);
+    $("#wordSort").addEventListener("change", renderWords);
+    $("#wordCategoryFilter").addEventListener("change", event => {
+      wordFilter = event.target.value;
+      $$('[data-word-filter]').forEach(button => button.classList.toggle("is-selected", button.dataset.wordFilter === wordFilter));
+      renderWords();
+    });
+    $("#wordCategoryChips").addEventListener("click", event => {
+      const button = event.target.closest("[data-word-filter]");
+      if (!button) return;
+      wordFilter = button.dataset.wordFilter;
+      $("#wordCategoryFilter").value = wordFilter;
+      $$('[data-word-filter]').forEach(item => item.classList.toggle("is-selected", item === button));
+      renderWords();
+    });
+    $("#wordImageInput").addEventListener("change", async event => {
+      const file = event.target.files?.[0];
+      if (!file) return;
+      try {
+        const asset = await createSharedAsset(file, "vocabulary image");
+        wordDraftAssetId = asset.id;
+        populateAssetSelect($("#wordImageReuse"), asset.id);
+        updateWordImagePreview();
+        showToast("Vocabulary image added to the shared image library.");
+      } catch (error) { showToast(error?.message || "Could not add the image.", "error"); }
+      event.target.value = "";
+    });
+    $("#wordImageReuse").addEventListener("change", event => { wordDraftAssetId = event.target.value; updateWordImagePreview(); });
+    $("#wordForm").addEventListener("submit", async event => {
+      event.preventDefault();
+      const existing = state.words.find(item => item.id === $("#wordId").value);
+      const now = new Date().toISOString();
+      const word = {
+        id: existing?.id || makeId("word"),
+        word: $("#wordText").value.trim(),
+        category: $("#wordCategory").value,
+        meaning: $("#wordMeaning").value.trim(),
+        hungarian: $("#wordHungarian").value.trim(),
+        example: $("#wordExample").value.trim(),
+        notes: $("#wordNotes").value.trim(),
+        icon: existing?.icon || "✦",
+        imageAssetId: wordDraftAssetId,
+        createdAt: existing?.createdAt || now,
+        updatedAt: now
+      };
+      if (!word.word) return;
+      const index = state.words.findIndex(item => item.id === word.id);
+      if (index >= 0) state.words[index] = word; else state.words.unshift(word);
+      await persistEntity("words", word);
+      $("#wordDialog").close();
+      renderWords();
+      showToast("Word Bank entry saved.");
+    });
+    $("#wordGrid").addEventListener("click", async event => {
+      const editButton = event.target.closest("[data-edit-word]");
+      const deleteButton = event.target.closest("[data-delete-word]");
+      if (editButton) openWordDialog(editButton.dataset.editWord);
+      if (deleteButton) {
+        const word = state.words.find(item => item.id === deleteButton.dataset.deleteWord);
+        if (!word || !confirm(`Delete “${word.word}” from the Word Bank?`)) return;
+        state.words = state.words.filter(item => item.id !== word.id);
+        await deleteEntity("words", word.id);
+        renderWords();
+        showToast("Word deleted.");
+      }
+    });
+
+    $("#newCreationButton").addEventListener("click", () => openCreationDialog());
+    $$('[data-create-creation]').forEach(button => button.addEventListener("click", () => openCreationDialog()));
+    $("#creationTypeChips").addEventListener("click", event => {
+      const button = event.target.closest("[data-creation-filter]");
+      if (!button) return;
+      creationFilter = button.dataset.creationFilter;
+      $$('[data-creation-filter]').forEach(item => item.classList.toggle("is-selected", item === button));
+      renderCreations();
+    });
+    $("#creationImageInput").addEventListener("change", async event => {
+      const file = event.target.files?.[0];
+      if (!file) return;
+      try {
+        const asset = await createSharedAsset(file, "creation artwork");
+        creationDraftAssetId = asset.id;
+        populateAssetSelect($("#creationImageReuse"), asset.id);
+        updateCreationImagePreview();
+        showToast("Artwork added to the shared image library.");
+      } catch (error) { showToast(error?.message || "Could not add the artwork.", "error"); }
+      event.target.value = "";
+    });
+    $("#creationImageReuse").addEventListener("change", event => { creationDraftAssetId = event.target.value; updateCreationImagePreview(); });
+    $("#creationForm").addEventListener("submit", async event => {
+      event.preventDefault();
+      if (!creationDraftAssetId) { showToast("Add or reuse an image for this creation.", "error"); return; }
+      const existing = state.creations.find(item => item.id === $("#creationId").value);
+      const now = new Date().toISOString();
+      const creation = {
+        id: existing?.id || makeId("creation"),
+        title: $("#creationTitle").value.trim(),
+        type: $("#creationType").value,
+        status: $("#creationStatus").value,
+        notes: $("#creationNotes").value.trim(),
+        imageAssetId: creationDraftAssetId,
+        createdAt: existing?.createdAt || now,
+        updatedAt: now
+      };
+      if (!creation.title) return;
+      const index = state.creations.findIndex(item => item.id === creation.id);
+      if (index >= 0) state.creations[index] = creation; else state.creations.unshift(creation);
+      await persistEntity("creations", creation);
+      $("#creationDialog").close();
+      renderCreations();
+      showToast("Creation saved to the gallery.");
+    });
+    $("#creationGrid").addEventListener("click", async event => {
+      const editButton = event.target.closest("[data-edit-creation]");
+      const deleteButton = event.target.closest("[data-delete-creation]");
+      if (editButton) openCreationDialog(editButton.dataset.editCreation);
+      if (deleteButton) {
+        const creation = state.creations.find(item => item.id === deleteButton.dataset.deleteCreation);
+        if (!creation || !confirm(`Delete “${creation.title}” from the gallery? The image will remain available for reuse.`)) return;
+        state.creations = state.creations.filter(item => item.id !== creation.id);
+        await deleteEntity("creations", creation.id);
+        renderCreations();
+        showToast("Creation deleted.");
+      }
+    });
+
+    $$('[data-close-dialog]').forEach(button => button.addEventListener("click", () => document.getElementById(button.dataset.closeDialog)?.close()));
+    $$("dialog").forEach(dialog => dialog.addEventListener("click", event => { if (event.target === dialog) dialog.close(); }));
+    $("#storageInfoButton").addEventListener("click", () => $("#storageDialog").showModal());
+    $("#backupMenuButton").addEventListener("click", event => {
+      event.stopPropagation();
+      const menu = $("#backupMenu");
+      menu.hidden = !menu.hidden;
+      $("#backupMenuButton").setAttribute("aria-expanded", String(!menu.hidden));
+    });
+    document.addEventListener("click", event => {
+      if (!event.target.closest(".backup-wrap")) {
+        $("#backupMenu").hidden = true;
+        $("#backupMenuButton").setAttribute("aria-expanded", "false");
+      }
+    });
+    $("#exportBackupButton").addEventListener("click", exportBackup);
+    $("#exportBackupFromDialog").addEventListener("click", exportBackup);
+    $("#importBackupInput").addEventListener("change", event => importBackup(event.target.files?.[0]));
+  }
+
+  async function initialize() {
+    hydrateStaticImages();
+    $("#characterTerritory").innerHTML = territories.map(territory => `<option value="${escapeHtml(territory)}">${escapeHtml(territory)}</option>`).join("");
+    renderChoiceButtons();
+    renderWordCategoryControls();
+    renderCreationTypeControls();
+    bindEvents();
+    selectMap("urvara");
+    await loadWorkspace();
+    renderAll();
+    navigateTo(location.hash.replace("#", "") || "world");
+    if (storage.warning) showToast(`${storage.warning} The workspace is using ${storage.mode === "memory" ? "temporary memory" : "a limited fallback"}.`, "error");
+  }
+
+  initialize().catch(error => {
+    console.error(error);
+    showToast("The workspace could not finish loading. Please reopen the file.", "error");
+  });
+})();
+</script>
+
+<script>
+(() => {
+  let promptLang = "en";
+  const applyPromptLanguage = (lang) => {
+    promptLang = lang;
+    document.querySelectorAll(".prompt-lang").forEach(b => b.classList.toggle("is-selected", b.dataset.promptLang === lang));
+    document.querySelectorAll("[data-prompt-en]").forEach(el => { el.textContent = el.dataset[lang === "hu" ? "promptHu" : "promptEn"]; });
+    document.querySelectorAll(".prompt-text").forEach(el => { el.value = el.dataset[lang]; });
+  };
+  document.querySelectorAll(".prompt-lang").forEach(b => b.addEventListener("click", () => applyPromptLanguage(b.dataset.promptLang)));
+  document.querySelectorAll(".copy-prompt").forEach(b => b.addEventListener("click", async () => {
+    const text = b.parentElement.querySelector(".prompt-text").value;
+    try { await navigator.clipboard.writeText(text); b.textContent = promptLang === "hu" ? "Másolva ✓" : "Copied ✓"; setTimeout(() => applyPromptLanguage(promptLang), 1200); }
+    catch { const box=b.parentElement.querySelector(".prompt-text"); box.focus(); box.select(); document.execCommand("copy"); }
+  }));
+  applyPromptLanguage("en");
+})();
+</script>
+<script>
+(() => {
+ const HU={
+ 'Skip to workspace':'Ugrás a munkaterületre','Creative World Workspace':'Kreatív Világ Munkaterület','World':'Világ','Characters':'Karakterek','Word Bank':'Szóbank','Creations':'Alkotások','Backup':'Biztonsági mentés','Preparing local workspace…':'Helyi munkaterület előkészítése…','Enter the world forge':'Lépj be a világműhelybe','Imagine it. Create it. Make it matter.':'Képzeld el. Alkoss. Adj neki jelentést.','Develop Bobül and AngolOn through maps, characters, useful English, and original artwork.':'Fejleszd Bobült és az AngolOnt térképekkel, karakterekkel, hasznos angollal és saját alkotásokkal.','Established visual references':'Rögzített vizuális referenciák','World atlas':'Világatlasz','Urvara, the Great Continent':'Urvara, a Nagy Kontinens','The approved broader world reference for Bobül.':'Bobül jóváhagyott tágabb világreferenciája.','Approved reference':'Jóváhagyott referencia','Great Continent':'Nagy Kontinens','Detailed reference':'Részletes referencia','Zoom in, then drag to explore':'Nagyíts, majd húzd a térképet a felfedezéshez','Character workshop':'Karakterműhely','Heroes begin as ideas.':'A hősök ötletekként születnek.','Record the choices that define a character, then replace the concept with a finished AI portrait whenever it is ready.':'Rögzítsd a karaktert meghatározó döntéseket, majd amikor elkészült, cseréld le a koncepciót a kész AI-portréra.','New character concept':'Új karakterkoncepció','Established reference':'Rögzített referencia','Guide, Staff-bearer, and carrier of the Light. His Spirit Bond is Cini Mini.':'Vezető, a Bot hordozója és a Fény továbbvivője. Szellemi társa Cini Mini.','Guide & mentor':'Vezető és mentor','Concept builder':'Koncepciókészítő','Create a new character':'Új karakter készítése','Final AI portrait':'Végleges AI-portré','Becomes the main portrait':'Ez lesz a fő portré','Upload image':'Kép feltöltése','Character flag':'Karakterzászló','Upload or reuse a flag':'Tölts fel vagy használj újra egy zászlót','Upload flag':'Zászló feltöltése','Character name':'Karakter neve','Territory / home':'Terület / otthon','Archetype / role':'Archetípus / szerep','Boy / girl':'Fiú / lány','Boy':'Fiú','Girl':'Lány','Skin tone':'Bőrtónus','Hair style':'Hajstílus','Hair color':'Hajszín','Basic outfit / style':'Alapruha / stílus','Spirit Bond':'Szellemi társ','Not chosen':'Nincs kiválasztva','Unassigned home':'Nincs kijelölt otthon','New Explorer':'Új felfedező','Character concept':'Karakterkoncepció','Explorer':'Felfedező','Ranger':'Vándor','Scholar':'Tudós','Guardian':'Őrző','Word workshop':'Szóműhely','Build a living vocabulary.':'Építs élő szókincset.','Add word':'Szó hozzáadása','Category':'Kategória','Sort':'Rendezés','All categories':'Minden kategória','Newest first':'Legújabb elöl','No matching words':'Nincs találat','Try another search or category.':'Próbálj másik keresést vagy kategóriát.','Visual creation gallery':'Vizuális alkotásgaléria','Give every idea a place.':'Adj helyet minden ötletnek.','Collect portraits, flags, Spirit Bonds, equipment, locations, and board-game visual concepts without locking unfinished ideas into canon.':'Gyűjts portrékat, zászlókat, szellemi társakat, felszereléseket, helyszíneket és társasjáték-vizuálokat anélkül, hogy a félkész ötleteket véglegesítenéd.','Add a creation':'Alkotás hozzáadása','Your gallery is ready.':'A galériád készen áll.','Add an AI portrait, flag, Spirit Bond, location, piece of equipment, or another visual idea.':'Adj hozzá AI-portrét, zászlót, szellemi társat, helyszínt, felszerelést vagy bármilyen más vizuális ötletet.','Add the first creation':'Első alkotás hozzáadása','CREATE YOUR OWN WORLD':'ALKOSD MEG A SAJÁT VILÁGOD','Build a map with ChatGPT':'Készíts térképet a ChatGPT-vel','Use Urvara and Torkvara as examples, then invent your own continent, country, city, village, or region.':'Használd Urvarát és Torkvarát példaként, majd találd ki a saját kontinensedet, országodat, városodat, faludat vagy régiódat.','Map prompt':'Térképprompt','How to use it':'Hogyan használd','CREATE YOUR OWN CHARACTER':'ALKOSD MEG A SAJÁT KARAKTERED','Turn your character idea into an AI portrait':'Alakítsd a karakterötletedet AI-portrévá','Build the character below first. Then use the prompt with a photo or one of the Chrisler style references.':'Először építsd fel lent a karaktert. Ezután használd a promptot egy fényképpel vagy valamelyik Chrisler stílusreferenciával.','Character prompt':'Karakterprompt','Easy method':'Egyszerű módszer','CREATE YOUR OWN WORD BANK':'KÉSZÍTSD EL A SAJÁT SZÓBANKOD','Build useful vocabulary from your world':'Építs hasznos szókincset a saját világodból','Save English words you actually want to use. Add a Hungarian meaning, example sentence, category, notes, and an image when helpful.':'Ments el olyan angol szavakat, amelyeket valóban használni szeretnél. Adj hozzá magyar jelentést, példamondatot, kategóriát, jegyzetet és szükség esetén képet.','Vocabulary prompt':'Szókincsprompt','Make it yours':'Tedd a sajátoddá','Copy prompt':'Prompt másolása','AI image helper':'AI képkészítő segítség','Create yourself in the Chrisler world':'Készíts magadról képet a Chrisler világában','Style 1 — Illustrated fantasy':'1. stílus — Rajzfilmes fantasy','Best for a bold, colorful storybook / game-art look.':'Erős, színes, egyértelműen rajzfilmes mesekönyv-/játékgrafikához.','Style 2 — Cinematic realistic':'2. stílus — Filmes, realisztikus','Best for a realistic fantasy-film poster look.':'Realisztikus fantasy-filmplakát jellegű megjelenéshez.'};
+ const templatesHU=[
+ 'Készíts illusztrált fantasy térképet a saját eredeti világomhoz. A feltöltött Urvara/Torkvara térképet csak a részletesség és a megjelenítés vizuális referenciájaként használd, ne másold le. A helyem neve [NÉV]. Ez egy [KONTINENS / ORSZÁG / VÁROS / FALU]. Legyen rajta [LÁTVÁNYOSSÁGOK / RÉGIÓK / UTAK / FOLYÓK]. A feliratok legyenek tiszták és olvashatók. A földrajz legyen következetes, és olyan érzést keltsen, mintha egy valódi fantasy történet vagy játék helyszíne lenne. Ne használj jogvédett logókat.',
+ 'Készíts eredeti, egész alakos fantasy karakterportrét a leírásom alapján: név [NÉV], szerep [SZEREP], otthon [OTTHON], megjelenés [MEGJELENÉS], ruha/felszerelés [RÉSZLETEK], szellemi társ [ÁLLAT]. Ha feltöltök egy fényképet magamról, azt SZEMÉLYREFERENCIAKÉNT használd, és őrizd meg felismerhető vonásaimat. Ha Chrisler-képet töltök fel, azt csak STÍLUSREFERENCIAKÉNT használd. Ne másold le a referenciaképen szereplő személy arcát. A végső kép legyen igényes, kalandos, életkornak megfelelő és fantasy történethez/játékhoz illő. Ne legyen szöveg a képen.',
+ 'Angol–magyar szókincsbankot építek a saját fantasy világomhoz/projektemhez. Adj 10 hasznos angol szót a következő témához: [TÉMA]. Minden szóhoz adj: 1) egyszerű magyar jelentést, 2) egy természetes B1–B2 szintű angol példamondatot, 3) rövid kategóriát és 4) egy memóriatippet. Az angol legyen gyakorlatias és a való életben is használható.'
+ ];
+ const templateEN=[...document.querySelectorAll('.ai-guide .ai-template')].map(x=>x.value);
+ function textNodes(root=document.body){const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);const a=[];while(w.nextNode())a.push(w.currentNode);return a}
+ const originals=new WeakMap();
+ function apply(lang){localStorage.setItem('angolonWorkspaceLang',lang);document.documentElement.lang=lang;document.querySelectorAll('.global-lang').forEach(b=>b.classList.toggle('is-active',b.dataset.lang===lang));
+  textNodes().forEach(n=>{if(!n.parentElement||['SCRIPT','STYLE','TEXTAREA'].includes(n.parentElement.tagName))return; if(!originals.has(n)) originals.set(n,n.nodeValue); const en=originals.get(n); const trimmed=en.trim(); if(lang==='hu'&&HU[trimmed]) n.nodeValue=en.replace(trimmed,HU[trimmed]); else n.nodeValue=en;});
+  document.querySelectorAll('[data-prompt-en]').forEach(el=>el.textContent=el.dataset[lang==='hu'?'promptHu':'promptEn']);document.querySelectorAll('.prompt-text').forEach(el=>el.value=el.dataset[lang]);
+  document.querySelectorAll('.ai-guide .ai-template').forEach((el,i)=>el.value=lang==='hu'?templatesHU[i]:templateEN[i]);
+  const ph={'Search words, meanings, notes…':'Szavak, jelentések, jegyzetek keresése…','e.g. Lara':'pl. Lara','e.g. Explorer, Builder, Guardian':'pl. Felfedező, Építő, Őrző'};document.querySelectorAll('[placeholder]').forEach(el=>{if(!el.dataset.enPlaceholder)el.dataset.enPlaceholder=el.placeholder;el.placeholder=lang==='hu'?(ph[el.dataset.enPlaceholder]||el.dataset.enPlaceholder):el.dataset.enPlaceholder});
+ }
+ document.querySelectorAll('.global-lang').forEach(b=>b.addEventListener('click',()=>apply(b.dataset.lang)));
+ document.querySelectorAll('.copy-ai').forEach(b=>b.addEventListener('click',async()=>{const t=b.parentElement.querySelector('textarea');try{await navigator.clipboard.writeText(t.value)}catch{t.select();document.execCommand('copy')}const lang=localStorage.getItem('angolonWorkspaceLang')||'en';b.textContent=lang==='hu'?'Másolva ✓':'Copied ✓';setTimeout(()=>apply(lang),1000)}));
+ // one language switch controls the whole workspace, including the creations prompts
+ document.querySelectorAll('.prompt-lang').forEach(b=>b.closest('div').style.display='none');
+ const lang=localStorage.getItem('angolonWorkspaceLang')||'en'; setTimeout(()=>apply(lang),0);
+ const mo=new MutationObserver(()=>{clearTimeout(window.__langTimer);window.__langTimer=setTimeout(()=>apply(localStorage.getItem('angolonWorkspaceLang')||'en'),30)});mo.observe(document.querySelector('main'),{childList:true,subtree:true});
+})();
+</script>
+</body>
+</html>

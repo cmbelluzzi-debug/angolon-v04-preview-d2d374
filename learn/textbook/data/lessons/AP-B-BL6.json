@@ -1,0 +1,259 @@
+{
+  "id": "AP-B-BL6",
+  "title": "Troubleshooting, Maintenance and Quality Control",
+  "subtitle": "Bambu Lab Level 3–4",
+  "pathways": [
+    "B",
+    "C",
+    "A"
+  ],
+  "age": "12–adult (maintenance: adults)",
+  "cefr": "B1–B2",
+  "minutes": 60,
+  "hero": "hero_maintenance.svg",
+  "objective": "Diagnose common print problems from a photo, choose the right fix, and understand the official maintenance schedule.",
+  "prior": [
+    "AP-B-BL4"
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "title": "Read the print like a detective",
+      "body": "Every failed print tells a story. Spaghetti means the print came loose from the plate. Gaps and thin lines mean under-extrusion. Thin hairs between parts are stringing. Corners lifting is warping. Find the cause before you change anything.",
+      "id": "s1",
+      "audio": "audio/lessons/ap_b_bl6/s1.mp3",
+      "narration": "Read the print like a detective. Every failed print tells a story. Spaghetti means the print came loose from the plate. Gaps and thin lines mean under-extrusion. Thin hairs between parts are stringing. Corners lifting is warping. Find the cause before you change anything."
+    },
+    {
+      "type": "interactive",
+      "title": "Problem and fix",
+      "component": "trouble-matcher",
+      "body": "Match each problem with the most likely cause and fix.",
+      "id": "s2",
+      "audio": "audio/lessons/ap_b_bl6/s2.mp3",
+      "narration": "Problem and fix. Match each problem with the most likely cause and fix."
+    },
+    {
+      "type": "steps",
+      "title": "Official maintenance (adults only)",
+      "safety": "Power off and unplug the printer before any maintenance (Bambu Lab wiki).",
+      "steps": [
+        "Every print: check the plate is clean; wash the textured PEI plate with warm water and dish soap when prints stop sticking; avoid touching the surface.",
+        "Monthly: check the X-axis carbon rods and wipe with isopropyl alcohol (IPA). Never grease the carbon rods.",
+        "Monthly: clean the Y and Z linear rods; every 3 months apply a thin coat of anti-rust oil or grease as the wiki describes.",
+        "Every 3 months: grease the three Z-axis lead screws.",
+        "When dirty or under-extruding: clean the nozzle (heated to 200 °C, heat-resistant gloves) or do a cold pull, following the official guide.",
+        "Log every maintenance task with date and initials."
+      ],
+      "id": "s3",
+      "audio": "audio/lessons/ap_b_bl6/s3.mp3",
+      "narration": "Official maintenance (adults only). Safety: Power off and unplug the printer before any maintenance (Bambu Lab wiki). Step 1. Every print: check the plate is clean; wash the textured PEI plate with warm water and dish soap when prints stop sticking; avoid touching the surface. Step 2. Monthly: check the X-axis carbon rods and wipe with isopropyl alcohol (IPA). Never grease the carbon rods. Step 3. Monthly: clean the Y and Z linear rods; every 3 months apply a thin coat of anti-rust oil or grease as the wiki describes. Step 4. Every 3 months: grease the three Z-axis lead screws. Step 5. When dirty or under-extruding: clean the nozzle (heated to 200  degrees, heat-resistant gloves) or do a cold pull, following the official guide. Step 6. Log every maintenance task with date and initials."
+    },
+    {
+      "type": "text",
+      "title": "Quality control",
+      "body": "Before a print goes to its owner, check it: Does it match the size? Measure one key size with the caliper. Are there stringing hairs, sharp edges or loose support pieces? Is it safe for the age of the person receiving it? Record pass or fail.",
+      "id": "s4",
+      "audio": "audio/lessons/ap_b_bl6/s4.mp3",
+      "narration": "Quality control. Before a print goes to its owner, check it: Does it match the size? Measure one key size with the caliper. Are there stringing hairs, sharp edges or loose support pieces? Is it safe for the age of the person receiving it? Record pass or fail."
+    },
+    {
+      "type": "speak",
+      "title": "Report a problem",
+      "prompts": [
+        "The print failed because …",
+        "I think the cause is … so we should …",
+        "Quality check: the width is … mm, which is within tolerance."
+      ],
+      "id": "s5",
+      "audio": "audio/lessons/ap_b_bl6/s5.mp3",
+      "narration": "Report a problem. Try these: The print failed because something I think the cause is something so we should something Quality check: the width is something mm, which is within tolerance."
+    }
+  ],
+  "vocab": [
+    {
+      "en": "troubleshoot",
+      "hu": "hibát elhárít",
+      "definition": "find and fix a problem",
+      "example": "Let's troubleshoot the print.",
+      "audio": "audio/vocab/troubleshoot.mp3",
+      "example_audio": "audio/vocab/troubleshoot__ex.mp3"
+    },
+    {
+      "en": "warping",
+      "hu": "vetemedés",
+      "definition": "corners lifting from the plate",
+      "example": "ABS warping is common.",
+      "audio": "audio/vocab/warping.mp3",
+      "example_audio": "audio/vocab/warping__ex.mp3"
+    },
+    {
+      "en": "stringing",
+      "hu": "szálhúzás",
+      "definition": "thin plastic hairs between parts",
+      "example": "Drying the filament reduces stringing.",
+      "audio": "audio/vocab/stringing.mp3",
+      "example_audio": "audio/vocab/stringing__ex.mp3"
+    },
+    {
+      "en": "under-extrusion",
+      "hu": "alulextrudálás",
+      "definition": "too little plastic comes out",
+      "example": "Under-extrusion makes gaps.",
+      "audio": "audio/vocab/under_extrusion.mp3",
+      "example_audio": "audio/vocab/under_extrusion__ex.mp3"
+    },
+    {
+      "en": "adhesion",
+      "hu": "tapadás",
+      "definition": "how well the print sticks to the plate",
+      "example": "Clean the plate for better adhesion.",
+      "audio": "audio/vocab/adhesion.mp3",
+      "example_audio": "audio/vocab/adhesion__ex.mp3"
+    },
+    {
+      "en": "clog",
+      "hu": "dugulás",
+      "definition": "a blocked nozzle",
+      "example": "A cold pull can clear a clog.",
+      "audio": "audio/vocab/clog.mp3",
+      "example_audio": "audio/vocab/clog__ex.mp3"
+    },
+    {
+      "en": "maintenance",
+      "hu": "karbantartás",
+      "definition": "regular care to keep a machine working",
+      "example": "Maintenance is logged.",
+      "audio": "audio/vocab/maintenance.mp3",
+      "example_audio": "audio/vocab/maintenance__ex.mp3"
+    },
+    {
+      "en": "inspect",
+      "hu": "megvizsgál",
+      "definition": "look carefully",
+      "example": "Inspect the first layer.",
+      "audio": "audio/vocab/inspect.mp3",
+      "example_audio": "audio/vocab/inspect__ex.mp3"
+    },
+    {
+      "en": "defect",
+      "hu": "hiba",
+      "definition": "a fault in a product",
+      "example": "This defect fails quality control.",
+      "audio": "audio/vocab/defect.mp3",
+      "example_audio": "audio/vocab/defect__ex.mp3"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "The print became 'spaghetti'. Most likely?",
+      "options": [
+        "Lost adhesion to the plate",
+        "Too many colours"
+      ],
+      "answer": 0,
+      "explain": "'Spaghetti' usually means the print came loose from the build plate (lost adhesion)."
+    },
+    {
+      "q": "Which must NEVER be greased on the P1S?",
+      "options": [
+        "X-axis carbon rods",
+        "Z lead screws"
+      ],
+      "answer": 0,
+      "explain": "The carbon rods must stay clean and dry. Grease only the Z lead screws, as the manual says."
+    },
+    {
+      "q": "Before maintenance you must…",
+      "options": [
+        "power off and unplug",
+        "heat the bed"
+      ],
+      "answer": 0,
+      "explain": "Always power off and unplug before maintenance – it is a safety rule."
+    },
+    {
+      "q": "Thin hairs between parts are called…",
+      "options": [
+        "warping",
+        "stringing"
+      ],
+      "answer": 1,
+      "explain": "Thin plastic hairs between parts are called stringing. Warping is when corners lift."
+    },
+    {
+      "q": "What does “stringing” mean in Hungarian?",
+      "options": [
+        "szálhúzás",
+        "megvizsgál",
+        "vetemedés"
+      ],
+      "answer": 0,
+      "explain": "stringing = szálhúzás. Example: Drying the filament reduces stringing.",
+      "gen": "vocab"
+    },
+    {
+      "q": "Complete the sentence: “_____ makes gaps.”",
+      "options": [
+        "troubleshoot",
+        "adhesion",
+        "under-extrusion"
+      ],
+      "answer": 2,
+      "explain": "“Under-extrusion makes gaps.” – under-extrusion = alulextrudálás.",
+      "gen": "vocab"
+    },
+    {
+      "q": "Which word means “look carefully”?",
+      "options": [
+        "inspect",
+        "clog",
+        "maintenance"
+      ],
+      "answer": 0,
+      "explain": "inspect = megvizsgál. Example: Inspect the first layer.",
+      "gen": "vocab"
+    }
+  ],
+  "teacher": [
+    "Maintenance facts from the official Bambu Lab P1 maintenance page (wiki.bambulab.com/en/p1/maintenance/p1p-maintenance) and carbon-rod and cold-pull guides, checked 2026-11-28. Always follow the current wiki over this summary.",
+    "Students may diagnose from photos and observe; adults perform maintenance."
+  ],
+  "student": [
+    "Match problems to fixes.",
+    "Perform a QC check on a finished print."
+  ],
+  "exercises": [
+    "QC sheet for 3 prints."
+  ],
+  "speaking": [
+    "Write and say a problem report."
+  ],
+  "competence": "Diagnoses 5 of 6 problems correctly and completes a QC sheet.",
+  "badges": [
+    "problem-solver",
+    "master-maker"
+  ],
+  "challenge": "Create a 'failed prints museum' board with labels in English.",
+  "followup": [
+    "Printing operations"
+  ],
+  "connections": [
+    "Maintenance log",
+    "QC sheet"
+  ],
+  "nat": [
+    "Idegen nyelv (English) — NAT 2020 subject area",
+    "Technika és tervezés"
+  ],
+  "sources": [
+    "https://wiki.bambulab.com/en/p1/maintenance/p1p-maintenance",
+    "https://wiki.bambulab.com/en/general/carbon-rods-clearance",
+    "https://wiki.bambulab.com/en/p1/manual/p1s-cold-pull"
+  ],
+  "audio": {
+    "intro": "audio/lessons/ap_b_bl6/intro.mp3"
+  },
+  "safety": "",
+  "i18n_key": "lesson.AP-B-BL6"
+}

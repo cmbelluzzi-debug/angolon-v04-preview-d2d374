@@ -1,0 +1,268 @@
+{
+  "id": "AP-B-BL1",
+  "title": "3D Printer Safety and Supervised Operation",
+  "subtitle": "Bambu Lab Level 1 — Safety Certified",
+  "pathways": [
+    "B"
+  ],
+  "age": "8–adult (operation: adults only)",
+  "cefr": "A2–B2",
+  "minutes": 45,
+  "hero": "hero_safety.svg",
+  "objective": "Explain the main hazards of a 3D printer and the classroom rules, and pass the safety check to earn Safety Certified.",
+  "prior": [
+    "None"
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "title": "An enclosed printer is not automatically safe",
+      "body": "The P1S has a closed box, a glass door and a carbon air filter. That helps, but it does not make the printer safe for anyone to use alone. The nozzle reaches up to 300 degrees. The bed reaches up to 100 degrees. The tool head moves fast. Plastic gives off fumes and tiny particles when it melts.",
+      "id": "s1",
+      "audio": "audio/lessons/ap_b_bl1/s1.mp3",
+      "narration": "An enclosed printer is not automatically safe. The P1S has a closed box, a glass door and a carbon air filter. That helps, but it does not make the printer safe for anyone to use alone. The nozzle reaches up to 300 degrees. The bed reaches up to 100 degrees. The tool head moves fast. Plastic gives off fumes and tiny particles when it melts."
+    },
+    {
+      "type": "interactive",
+      "title": "Spot the hazard",
+      "component": "hazard-spotter",
+      "body": "Tap each hazard on the printer picture to learn the rule.",
+      "id": "s2",
+      "audio": "audio/lessons/ap_b_bl1/s2.mp3",
+      "narration": "Spot the hazard. Tap each hazard on the printer picture to learn the rule."
+    },
+    {
+      "type": "steps",
+      "title": "Our classroom printer rules",
+      "steps": [
+        "Only authorised adults start, stop or maintain the printer.",
+        "Students never open the door or reach in while it is printing or hot.",
+        "Keep the room ventilated; the printer stays away from where students sit for long periods.",
+        "Print with PLA or PETG in class. ABS and ASA only with strong ventilation and adult decision.",
+        "Never leave a print running in an empty school without the adult in charge agreeing.",
+        "Hot parts: wait until the bed is cool before removing prints.",
+        "Report any smell of burning, strange noise or smoke immediately to an adult; the adult switches off and unplugs.",
+        "Keep long hair, sleeves and lanyards away from the machine.",
+        "Use the scraper away from your body.",
+        "Small printed parts are not for children under 3."
+      ],
+      "id": "s3",
+      "audio": "audio/lessons/ap_b_bl1/s3.mp3",
+      "narration": "Our classroom printer rules. Step 1. Only authorised adults start, stop or maintain the printer. Step 2. Students never open the door or reach in while it is printing or hot. Step 3. Keep the room ventilated; the printer stays away from where students sit for long periods. Step 4. Print with PLA or PETG in class. ABS and ASA only with strong ventilation and adult decision. Step 5. Never leave a print running in an empty school without the adult in charge agreeing. Step 6. Hot parts: wait until the bed is cool before removing prints. Step 7. Report any smell of burning, strange noise or smoke immediately to an adult; the adult switches off and unplugs. Step 8. Keep long hair, sleeves and lanyards away from the machine. Step 9. Use the scraper away from your body. Step 10. Small printed parts are not for children under 3."
+    },
+    {
+      "type": "speak",
+      "title": "Say the rules",
+      "prompts": [
+        "I must never … while the printer is …",
+        "If I smell burning, I …",
+        "Only … can start the printer."
+      ],
+      "id": "s4",
+      "audio": "audio/lessons/ap_b_bl1/s4.mp3",
+      "narration": "Say the rules. Try these: I must never something while the printer is something If I smell burning, I something Only something can start the printer."
+    },
+    {
+      "type": "text",
+      "title": "Safety check",
+      "body": "Answer the quiz. You need all answers correct to earn the Safety Certified badge. The teacher then signs your assessment sheet.",
+      "id": "s5",
+      "audio": "audio/lessons/ap_b_bl1/s5.mp3",
+      "narration": "Safety check. Answer the quiz. You need all answers correct to earn the Safety Certified badge. The teacher then signs your assessment sheet."
+    }
+  ],
+  "vocab": [
+    {
+      "en": "hazard",
+      "hu": "veszélyforrás",
+      "definition": "something that can hurt you",
+      "example": "Hot surfaces are a hazard.",
+      "audio": "audio/vocab/hazard.mp3",
+      "example_audio": "audio/vocab/hazard__ex.mp3"
+    },
+    {
+      "en": "nozzle",
+      "hu": "fúvóka",
+      "definition": "the hot tip that melts plastic",
+      "example": "The nozzle is 300 degrees.",
+      "audio": "audio/vocab/nozzle.mp3",
+      "example_audio": "audio/vocab/nozzle__ex.mp3"
+    },
+    {
+      "en": "fumes",
+      "hu": "gőzök, füst",
+      "definition": "gas from melting plastic",
+      "example": "Open the window for the fumes.",
+      "audio": "audio/vocab/fumes.mp3",
+      "example_audio": "audio/vocab/fumes__ex.mp3"
+    },
+    {
+      "en": "ventilation",
+      "hu": "szellőzés",
+      "definition": "fresh air moving through a room",
+      "example": "Good ventilation is important.",
+      "audio": "audio/vocab/ventilation.mp3",
+      "example_audio": "audio/vocab/ventilation__ex.mp3"
+    },
+    {
+      "en": "enclosure",
+      "hu": "burkolat, zárt ház",
+      "definition": "the box around the printer",
+      "example": "The enclosure keeps heat in.",
+      "audio": "audio/vocab/enclosure.mp3",
+      "example_audio": "audio/vocab/enclosure__ex.mp3"
+    },
+    {
+      "en": "supervise",
+      "hu": "felügyel",
+      "definition": "to watch and be responsible",
+      "example": "An adult supervises the printer.",
+      "audio": "audio/vocab/supervise.mp3",
+      "example_audio": "audio/vocab/supervise__ex.mp3"
+    },
+    {
+      "en": "authorised",
+      "hu": "jogosult, felhatalmazott",
+      "definition": "allowed officially",
+      "example": "Only authorised adults use it.",
+      "audio": "audio/vocab/authorised.mp3",
+      "example_audio": "audio/vocab/authorised__ex.mp3"
+    },
+    {
+      "en": "heated bed",
+      "hu": "fűtött tálca",
+      "definition": "the hot plate the print sits on",
+      "example": "Wait for the heated bed to cool.",
+      "audio": "audio/vocab/heated_bed.mp3",
+      "example_audio": "audio/vocab/heated_bed__ex.mp3"
+    },
+    {
+      "en": "scraper",
+      "hu": "kaparó",
+      "definition": "a flat tool to remove prints",
+      "example": "Use the scraper carefully.",
+      "audio": "audio/vocab/scraper.mp3",
+      "example_audio": "audio/vocab/scraper__ex.mp3"
+    },
+    {
+      "en": "emergency",
+      "hu": "vészhelyzet",
+      "definition": "a sudden dangerous situation",
+      "example": "In an emergency, call an adult.",
+      "audio": "audio/vocab/emergency.mp3",
+      "example_audio": "audio/vocab/emergency__ex.mp3"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Who may start the school printer?",
+      "options": [
+        "Any student",
+        "Only authorised adults"
+      ],
+      "answer": 1,
+      "explain": "Only trained, authorised adults start and operate the school printer."
+    },
+    {
+      "q": "How hot can the P1S nozzle get?",
+      "options": [
+        "about 60 °C",
+        "up to 300 °C"
+      ],
+      "answer": 1,
+      "explain": "The nozzle can reach up to 300 °C – never touch it."
+    },
+    {
+      "q": "You smell burning. What do you do?",
+      "options": [
+        "Open the door and look",
+        "Tell an adult immediately"
+      ],
+      "answer": 1,
+      "explain": "Do not open it yourself. Tell an adult immediately – they will stop the printer safely."
+    },
+    {
+      "q": "Does the enclosure make unsupervised use safe?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "answer": 1,
+      "explain": "The enclosure reduces fumes and keeps fingers away, but an adult must still supervise."
+    },
+    {
+      "q": "When can you remove a print?",
+      "options": [
+        "When the bed has cooled",
+        "Immediately"
+      ],
+      "answer": 0,
+      "explain": "The bed is hot after printing. Wait until it has cooled, then remove the print."
+    },
+    {
+      "q": "What does “ventilation” mean in Hungarian?",
+      "options": [
+        "fúvóka",
+        "szellőzés",
+        "kaparó"
+      ],
+      "answer": 1,
+      "explain": "ventilation = szellőzés. Example: Good ventilation is important.",
+      "gen": "vocab"
+    },
+    {
+      "q": "Complete the sentence: “Use the _____ carefully.”",
+      "options": [
+        "scraper",
+        "heated bed",
+        "supervise"
+      ],
+      "answer": 0,
+      "explain": "“Use the scraper carefully.” – scraper = kaparó.",
+      "gen": "vocab"
+    }
+  ],
+  "teacher": [
+    "Bambu Lab P1S official specs (wiki.bambulab.com/en/p1/manual/unboxing-p1s, checked 2026-11-28): build volume 256×256×256 mm (Bambu Studio default printable height 250 mm), all-metal hot end up to 300 °C, 0.4 mm stainless-steel nozzle (0.2/0.6/0.8 optional), 1.75 mm filament, build plate up to 100 °C, activated carbon air filter, chamber camera, filament run-out sensor, power-loss recovery. Ideal filaments: PLA, PETG, TPU, PVA, PET, ABS, ASA; capable: PA, PC; carbon/glass-fibre-filled not recommended with the standard nozzle.",
+    "Before first use read the official Quick Start Guide and Safety notes on https://wiki.bambulab.com/en/p1.",
+    "Place the printer on a stable surface, with the recommended clearance, in a ventilated room; check the school's own fire and electrical rules.",
+    "Emissions: PLA/PETG are preferred for classrooms; the carbon filter reduces odours but does not make all emissions harmless.",
+    "Record each student's Safety Certified date in the private printing log."
+  ],
+  "student": [
+    "Learn the 10 rules.",
+    "Pass the safety quiz with 100%.",
+    "Explain three rules to a parent."
+  ],
+  "exercises": [
+    "Make a safety poster with 5 rules in English and Hungarian."
+  ],
+  "speaking": [
+    "Teach the rules to a younger student."
+  ],
+  "competence": "100% on the safety quiz and the student explains 5 rules orally. Teacher signs the Safety Certified sheet.",
+  "badges": [
+    "safety-certified"
+  ],
+  "challenge": "Design a printed sign 'HOT — ADULTS ONLY' for the printer.",
+  "followup": [
+    "AP-B-BL2 Meet the P1S"
+  ],
+  "connections": [
+    "Printing operations",
+    "Achievement system"
+  ],
+  "nat": [
+    "Idegen nyelv (English) — NAT 2020 subject area",
+    "Technika és tervezés"
+  ],
+  "safety": "Printer operation is restricted to authorised adults. This lesson does not authorise students to operate the machine.",
+  "sources": [
+    "https://wiki.bambulab.com/en/p1",
+    "https://wiki.bambulab.com/en/p1/manual/unboxing-p1s"
+  ],
+  "audio": {
+    "intro": "audio/lessons/ap_b_bl1/intro.mp3"
+  },
+  "i18n_key": "lesson.AP-B-BL1"
+}

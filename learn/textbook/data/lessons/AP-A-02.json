@@ -1,0 +1,236 @@
+{
+  "id": "AP-A-02",
+  "title": "Explain How It Works",
+  "subtitle": "The language of instructions and presentations",
+  "pathways": [
+    "A"
+  ],
+  "age": "9–adult",
+  "cefr": "A2–B2",
+  "minutes": 40,
+  "hero": "hero_present.svg",
+  "objective": "Give clear spoken instructions and a 1-minute explanation of a mechanism using sequence words and the present simple passive.",
+  "prior": [
+    "Any one practical lesson (bike, lever, hinge, printer)"
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "title": "Clear instructions",
+      "body": "Good instructions are short, in the right order and use command verbs: turn, press, hold, check. Sequence words help the listener: first, then, next, after that, finally.",
+      "id": "s1",
+      "audio": "audio/lessons/ap_a_02/s1.mp3",
+      "narration": "Clear instructions. Good instructions are short, in the right order and use command verbs: turn, press, hold, check. Sequence words help the listener: first, then, next, after that, finally."
+    },
+    {
+      "type": "interactive",
+      "title": "Put the steps in order",
+      "component": "sequence-sorter",
+      "props": {
+        "lesson": "AP-C-01"
+      },
+      "body": "The steps are mixed up. Tap them in the correct order.",
+      "id": "s2",
+      "audio": "audio/lessons/ap_a_02/s2.mp3",
+      "narration": "Put the steps in order. The steps are mixed up. Tap them in the correct order."
+    },
+    {
+      "type": "text",
+      "title": "Explaining a mechanism",
+      "body": "To explain how something works, say what it is, what it does, its main parts and how they move. Engineers often use the passive: 'The chain is moved by the derailleur.' 'The filament is melted in the nozzle.'",
+      "id": "s3",
+      "audio": "audio/lessons/ap_a_02/s3.mp3",
+      "narration": "Explaining a mechanism. To explain how something works, say what it is, what it does, its main parts and how they move. Engineers often use the passive: 'The chain is moved by the derailleur.' 'The filament is melted in the nozzle.'"
+    },
+    {
+      "type": "speak",
+      "title": "One-minute talk",
+      "prompts": [
+        "This is a … It is used for …",
+        "It has three main parts: …",
+        "First … Then … Finally …",
+        "The most important thing to remember is …"
+      ],
+      "body": "Record yourself for one minute. Listen back. Did you use sequence words?",
+      "id": "s4",
+      "audio": "audio/lessons/ap_a_02/s4.mp3",
+      "narration": "One-minute talk. Record yourself for one minute. Listen back. Did you use sequence words? Try these: This is a something It is used for something It has three main parts: something First something Then something Finally something The most important thing to remember is something"
+    }
+  ],
+  "vocab": [
+    {
+      "en": "instruction",
+      "hu": "utasítás",
+      "definition": "a sentence telling you what to do",
+      "example": "Follow the instructions.",
+      "audio": "audio/vocab/instruction.mp3",
+      "example_audio": "audio/vocab/instruction__ex.mp3"
+    },
+    {
+      "en": "first",
+      "hu": "először",
+      "definition": "at the beginning",
+      "example": "First, close the jaws.",
+      "audio": "audio/vocab/first.mp3",
+      "example_audio": "audio/vocab/first__ex.mp3"
+    },
+    {
+      "en": "then",
+      "hu": "aztán",
+      "definition": "after that",
+      "example": "Then press zero.",
+      "audio": "audio/vocab/then.mp3",
+      "example_audio": "audio/vocab/then__ex.mp3"
+    },
+    {
+      "en": "finally",
+      "hu": "végül",
+      "definition": "at the end",
+      "example": "Finally, test it.",
+      "audio": "audio/vocab/finally.mp3",
+      "example_audio": "audio/vocab/finally__ex.mp3"
+    },
+    {
+      "en": "explain",
+      "hu": "elmagyaráz",
+      "definition": "make something clear",
+      "example": "Explain how it works.",
+      "audio": "audio/vocab/explain.mp3",
+      "example_audio": "audio/vocab/explain__ex.mp3"
+    },
+    {
+      "en": "mechanism",
+      "hu": "szerkezet, mechanizmus",
+      "definition": "moving parts that work together",
+      "example": "A hinge is a simple mechanism.",
+      "audio": "audio/vocab/mechanism.mp3",
+      "example_audio": "audio/vocab/mechanism__ex.mp3"
+    },
+    {
+      "en": "function",
+      "hu": "funkció, rendeltetés",
+      "definition": "what something is for",
+      "example": "The function of the nozzle is to melt plastic.",
+      "audio": "audio/vocab/function.mp3",
+      "example_audio": "audio/vocab/function__ex.mp3"
+    },
+    {
+      "en": "is used for",
+      "hu": "arra használják, hogy",
+      "definition": "(passive) the purpose",
+      "example": "A caliper is used for measuring.",
+      "audio": "audio/vocab/is_used_for.mp3",
+      "example_audio": "audio/vocab/is_used_for__ex.mp3"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Which is a sequence word?",
+      "options": [
+        "finally",
+        "blue"
+      ],
+      "answer": 0,
+      "explain": "Sequence words (first, then, next, finally) show the order of steps. 'Blue' is a colour."
+    },
+    {
+      "q": "Passive: 'The derailleur moves the chain.' →",
+      "options": [
+        "The chain is moved by the derailleur.",
+        "The chain moves the derailleur."
+      ],
+      "answer": 0,
+      "explain": "In the passive, the object comes first: the chain is moved by the derailleur."
+    },
+    {
+      "q": "What does “function” mean in Hungarian?",
+      "options": [
+        "funkció, rendeltetés",
+        "végül",
+        "utasítás"
+      ],
+      "answer": 0,
+      "explain": "function = funkció, rendeltetés. Example: The function of the nozzle is to melt plastic.",
+      "gen": "vocab"
+    },
+    {
+      "q": "Complete the sentence: “A hinge is a simple _____.”",
+      "options": [
+        "first",
+        "instruction",
+        "mechanism"
+      ],
+      "answer": 2,
+      "explain": "“A hinge is a simple mechanism.” – mechanism = szerkezet, mechanizmus.",
+      "gen": "vocab"
+    },
+    {
+      "q": "Which word means “at the end”?",
+      "options": [
+        "function",
+        "finally",
+        "instruction"
+      ],
+      "answer": 1,
+      "explain": "finally = végül. Example: Finally, test it.",
+      "gen": "vocab"
+    },
+    {
+      "q": "What does “is used for” mean in Hungarian?",
+      "options": [
+        "szerkezet, mechanizmus",
+        "először",
+        "arra használják, hogy"
+      ],
+      "answer": 2,
+      "explain": "is used for = arra használják, hogy. Example: A caliper is used for measuring.",
+      "gen": "vocab"
+    },
+    {
+      "q": "Complete the sentence: “_____ press zero.”",
+      "options": [
+        "mechanism",
+        "then",
+        "is used for"
+      ],
+      "answer": 1,
+      "explain": "“Then press zero.” – then = aztán.",
+      "gen": "vocab"
+    }
+  ],
+  "teacher": [
+    "Use any mechanism the student learned — this lesson is the 'Speaking' partner to every practical lesson.",
+    "Students may record on their phone; recordings stay private to the student and teacher and are never uploaded to AI tools or shared."
+  ],
+  "student": [
+    "Order the steps.",
+    "Give a 1-minute explanation."
+  ],
+  "exercises": [
+    "Rewrite three active sentences in the passive."
+  ],
+  "speaking": [
+    "Instruction game: guide a partner to draw a shape without showing it."
+  ],
+  "competence": "The student gives a 1-minute explanation with at least 4 sequence words and one passive sentence.",
+  "badges": [
+    "english-engineer"
+  ],
+  "challenge": "Script and narrate a 60-second 'How it works' clip for a younger class.",
+  "followup": [
+    "Any lesson's Speaking section"
+  ],
+  "connections": [
+    "Angolon Words",
+    "Story Studio (narrate your script)"
+  ],
+  "nat": [
+    "Idegen nyelv (English) — NAT 2020 subject area"
+  ],
+  "audio": {
+    "intro": "audio/lessons/ap_a_02/intro.mp3"
+  },
+  "safety": "",
+  "sources": [],
+  "i18n_key": "lesson.AP-A-02"
+}

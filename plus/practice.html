@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="hu" data-root="../" data-page="plus" data-title-key="plus.practice">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>AngolOn</title>
+<meta name="theme-color" content="#07122e">
+<link rel="icon" href="../shared/img/portal.webp">
+<link rel="stylesheet" href="../shared/css/angolon.css">
+</head>
+<body>
+<main id="main">
+<div class="wrap page-head"><h1 id="ptitle" data-i18n="plus.practice"></h1><p class="lead" data-i18n="plus.practice.lead"></p></div>
+<section class="section" style="padding-top:4px"><div class="wrap">
+  <div id="empty" class="note info" hidden data-i18n="plus.empty"></div>
+  <div id="say" class="card" hidden style="border-left:6px solid var(--gold)"><h3 data-i18n="plus.say"></h3><p id="saytext"></p></div>
+  <h2 id="wh" hidden data-i18n="plus.words"></h2>
+  <div id="cards" class="grid"></div>
+  <p id="wbtn" hidden style="margin-top:12px"><a class="btn btn-teal" id="toWords" data-i18n="words.add"></a> <button class="btn btn-ghost" id="quizbtn" data-i18n="plus.quiz"></button></p>
+  <div id="quiz" class="card" hidden></div>
+  <h2 id="lh" hidden data-i18n="plus.lessons"></h2>
+  <div id="lessons" class="grid"></div>
+</div></section>
+</main>
+<script src="../config/site.config.js"></script>
+<script src="../i18n/i18n.bundle.js"></script>
+<script src="../data/site-index.js"></script>
+<script src="../shared/js/angolon.js"></script>
+<script src="../shared/js/titan-kb.js"></script>
+<script src="../shared/js/titan.js"></script>
+<script>
+(function(){
+  const A = Angolon, q = new URLSearchParams(location.search);
+  function words(){
+    let w = [];
+    if (q.get('words')) w = q.get('words').split('|').map(p => { const [en, hu] = p.split('='); return {en:(en||'').trim(), hu:(hu||'').trim()}; }).filter(x => x.en);
+    (q.get('lesson') ? [q.get('lesson')] : []).forEach(id => { const l = ANGOLON_INDEX.lessons.find(x => x.id === id); if (l) w = w.concat(l.vocab); });
+    return w;
+  }
+  function render(){
+    const W = words(), ids = (q.get('lessons') || q.get('lesson') || '').split(',').filter(Boolean);
+    if (q.get('title')) document.getElementById('ptitle').textContent = q.get('title');
+    document.getElementById('empty').hidden = !!(W.length || ids.length);
+    if (q.get('say')) { document.getElementById('say').hidden = false; document.getElementById('saytext').textContent = q.get('say'); }
+    const c = document.getElementById('cards'); c.innerHTML = '';
+    document.getElementById('wh').hidden = document.getElementById('wbtn').hidden = !W.length;
+    W.forEach(v => { const d = document.createElement('div'); d.className = 'card';
+      d.innerHTML = `<h3>${A.esc(v.en)}</h3><p>${A.esc(v.hu)}</p><span class="ag-audio" style="align-self:flex-start"><button aria-label="Listen">▶</button><small>${A.esc(A.t('ui.listen'))}</small></span>`;
+      d.querySelector('.ag-audio').onclick = () => A.play(v.audio ? A.root + v.audio : null, v.en); c.append(d); });
+    document.getElementById('toWords').href = A.href('words/app/index.html') + '#import=' + encodeURIComponent(W.map(v => v.en + ' = ' + v.hu).join('\n')) + '&name=' + encodeURIComponent(q.get('title') || 'Angolon Plus');
+    const L = document.getElementById('lessons'); L.innerHTML = ''; document.getElementById('lh').hidden = !ids.length;
+    ids.forEach(id => { const l = ANGOLON_INDEX.lessons.find(x => x.id === id); if (!l) return; const a = document.createElement('a'); a.className = 'card'; a.href = A.href(l.href);
+      a.innerHTML = `<span class="tag">${A.esc(l.id)}</span><h3>${A.esc(l.title)}</h3><p>${A.esc(l.subtitle)}</p><span class="go">${A.esc(A.t('learn.open'))}</span>`; L.append(a); });
+    document.getElementById('quizbtn').onclick = () => quiz(W);
+  }
+  function quiz(W){
+    const box = document.getElementById('quiz'); box.hidden = false; if (W.length < 2) { box.textContent = A.t('plus.quiz.few'); return; }
+    let i = 0, ok = 0; const order = W.slice().sort(() => Math.random() - .5);
+    const next = () => { if (i >= order.length) { box.innerHTML = `<h3>${A.esc(A.t('plus.quiz.done', {ok, n: order.length}))}</h3>`; return; }
+      const v = order[i]; const opts = [v].concat(W.filter(x => x !== v).sort(() => Math.random() - .5).slice(0, 2)).sort(() => Math.random() - .5);
+      box.innerHTML = `<p>${A.esc(A.t('plus.quiz.q'))}</p><h3>${A.esc(v.hu || v.en)}</h3><div style="display:flex;gap:8px;flex-wrap:wrap"></div>`;
+      opts.forEach(o => { const b = document.createElement('button'); b.className = 'btn btn-ghost'; b.textContent = o.en;
+        b.onclick = () => { if (o === v) { ok++; b.className = 'btn btn-teal'; } else b.className = 'btn btn-ghost'; A.speak(v.en, 'en'); i++; setTimeout(next, 700); }; box.querySelector('div').append(b); }); };
+    next();
+  }
+  window.addEventListener('angolon:ready', render); window.addEventListener('angolon:lang', render);
+})();
+</script>
+</body>
+</html>

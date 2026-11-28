@@ -1,0 +1,283 @@
+{
+  "id": "AP-E-01",
+  "title": "Bobül Character Design Studio",
+  "subtitle": "From story to drawing to miniature",
+  "pathways": [
+    "E",
+    "A",
+    "B",
+    "D"
+  ],
+  "age": "8–adult",
+  "cefr": "A1–B2",
+  "minutes": 60,
+  "hero": "hero_bobul.svg",
+  "objective": "Create a character card for a new Bobül citizen of Novara — appearance, skill, voice and story hook — and plan it as a drawing, a voice line and a printable miniature.",
+  "prior": [
+    "Describing people: adjectives",
+    "Present simple"
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "title": "The world of Bobül",
+      "body": "Bobül is the world where all the stories of the Chrisler take place. In the country of Novara is the city of Torkvara, and on Mirror Hill stands Prime Academy. The Light is the true source of power. Hoofkoff turned against the Light, and his shadow spreads. Beni, the Chrisler's son, travels with his robot Titan.",
+      "id": "s1",
+      "audio": "audio/lessons/ap_e_01/s1.mp3",
+      "narration": "The world of Bobül. Bobül is the world where all the stories of the Chrisler take place. In the country of Novara is the city of Torkvara, and on Mirror Hill stands Prime Academy. The Light is the true source of power. Hoofkoff turned against the Light, and his shadow spreads. Beni, the Chrisler's son, travels with his robot Titan."
+    },
+    {
+      "type": "interactive",
+      "title": "Build a character card",
+      "component": "character-card",
+      "body": "Choose a name, a skill, a look and a voice. The card fills in as you choose. Then say your character's first line out loud.",
+      "id": "s2",
+      "audio": "audio/lessons/ap_e_01/s2.mp3",
+      "narration": "Build a character card. Choose a name, a skill, a look and a voice. The card fills in as you choose. Then say your character's first line out loud."
+    },
+    {
+      "type": "text",
+      "title": "Show, don't tell",
+      "body": "Good writers show a character through actions. Do not write 'She is brave.' Write 'She stepped in front of the shadow and raised her lantern.' Use strong verbs and three clear adjectives.",
+      "id": "s3",
+      "audio": "audio/lessons/ap_e_01/s3.mp3",
+      "narration": "Show, don't tell. Good writers show a character through actions. Do not write 'She is brave.' Write 'She stepped in front of the shadow and raised her lantern.' Use strong verbs and three clear adjectives."
+    },
+    {
+      "type": "steps",
+      "title": "From card to object",
+      "steps": [
+        "Write the character card in English.",
+        "Draw the character from the front and side.",
+        "Choose a voice from the Angolon Voice Library and write one line of dialogue.",
+        "Choose a model to start from: a pawn for a board game, or a miniature.",
+        "Plan the colours you will paint.",
+        "Present your character to the class."
+      ],
+      "id": "s4",
+      "audio": "audio/lessons/ap_e_01/s4.mp3",
+      "narration": "From card to object. Step 1. Write the character card in English. Step 2. Draw the character from the front and side. Step 3. Choose a voice from the Angolon Voice Library and write one line of dialogue. Step 4. Choose a model to start from: a pawn for a board game, or a miniature. Step 5. Plan the colours you will paint. Step 6. Present your character to the class."
+    },
+    {
+      "type": "speak",
+      "title": "Introduce your character",
+      "prompts": [
+        "This is … from Torkvara.",
+        "Her greatest skill is …",
+        "She is afraid of …",
+        "One day she …"
+      ],
+      "id": "s5",
+      "audio": "audio/lessons/ap_e_01/s5.mp3",
+      "narration": "Introduce your character. Try these: This is something from Torkvara. Her greatest skill is something She is afraid of something One day she something"
+    },
+    {
+      "type": "make",
+      "title": "Make a board-game piece",
+      "model": "game_pawn",
+      "body": "Print a pawn in your character's colour, or print one of the existing miniatures and paint it.",
+      "id": "s6",
+      "audio": "audio/lessons/ap_e_01/s6.mp3",
+      "narration": "Make a board-game piece. Print a pawn in your character's colour, or print one of the existing miniatures and paint it."
+    }
+  ],
+  "vocab": [
+    {
+      "en": "character",
+      "hu": "szereplő",
+      "definition": "a person in a story",
+      "example": "My character lives in Torkvara.",
+      "audio": "audio/vocab/character.mp3",
+      "example_audio": "audio/vocab/character__ex.mp3"
+    },
+    {
+      "en": "brave",
+      "hu": "bátor",
+      "definition": "not afraid to do something dangerous",
+      "example": "Beni is brave.",
+      "audio": "audio/vocab/brave.mp3",
+      "example_audio": "audio/vocab/brave__ex.mp3"
+    },
+    {
+      "en": "curious",
+      "hu": "kíváncsi",
+      "definition": "wanting to know or learn",
+      "example": "Titan is curious about the past.",
+      "audio": "audio/vocab/curious.mp3",
+      "example_audio": "audio/vocab/curious__ex.mp3"
+    },
+    {
+      "en": "villain",
+      "hu": "gonosz szereplő",
+      "definition": "the bad character in a story",
+      "example": "Hoofkoff is the villain.",
+      "audio": "audio/vocab/villain.mp3",
+      "example_audio": "audio/vocab/villain__ex.mp3"
+    },
+    {
+      "en": "hero",
+      "hu": "hős",
+      "definition": "the main good character",
+      "example": "Every hero has a weakness.",
+      "audio": "audio/vocab/hero.mp3",
+      "example_audio": "audio/vocab/hero__ex.mp3"
+    },
+    {
+      "en": "skill",
+      "hu": "képesség, készség",
+      "definition": "something a person can do well",
+      "example": "His skill is building.",
+      "audio": "audio/vocab/skill.mp3",
+      "example_audio": "audio/vocab/skill__ex.mp3"
+    },
+    {
+      "en": "appearance",
+      "hu": "külső",
+      "definition": "how someone looks",
+      "example": "Describe her appearance.",
+      "audio": "audio/vocab/appearance.mp3",
+      "example_audio": "audio/vocab/appearance__ex.mp3"
+    },
+    {
+      "en": "dialogue",
+      "hu": "párbeszéd",
+      "definition": "the words characters say",
+      "example": "Write one line of dialogue.",
+      "audio": "audio/vocab/dialogue.mp3",
+      "example_audio": "audio/vocab/dialogue__ex.mp3"
+    },
+    {
+      "en": "setting",
+      "hu": "helyszín",
+      "definition": "where and when a story happens",
+      "example": "The setting is Prime Academy.",
+      "audio": "audio/vocab/setting.mp3",
+      "example_audio": "audio/vocab/setting__ex.mp3"
+    },
+    {
+      "en": "plot",
+      "hu": "cselekmény",
+      "definition": "what happens in a story",
+      "example": "The plot has a problem and a solution.",
+      "audio": "audio/vocab/plot.mp3",
+      "example_audio": "audio/vocab/plot__ex.mp3"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Where does Prime Academy stand?",
+      "options": [
+        "On Mirror Hill in Torkvara",
+        "In a cave"
+      ],
+      "answer": 0,
+      "explain": "Bobül Encyclopedia V1 §22 [CONFIRMED]"
+    },
+    {
+      "q": "Who is Beni's time-travel partner?",
+      "options": [
+        "Titan",
+        "Hoofkoff"
+      ],
+      "answer": 0,
+      "explain": "In the story, Titan travels through time with Beni."
+    },
+    {
+      "q": "Which sentence SHOWS bravery?",
+      "options": [
+        "She is brave.",
+        "She stepped in front of the shadow."
+      ],
+      "answer": 1,
+      "explain": "Good writing shows, not tells: an action shows that she is brave."
+    },
+    {
+      "q": "What does “plot” mean in Hungarian?",
+      "options": [
+        "párbeszéd",
+        "helyszín",
+        "cselekmény"
+      ],
+      "answer": 2,
+      "explain": "plot = cselekmény. Example: The plot has a problem and a solution.",
+      "gen": "vocab"
+    },
+    {
+      "q": "Complete the sentence: “His _____ is building.”",
+      "options": [
+        "hero",
+        "skill",
+        "appearance"
+      ],
+      "answer": 1,
+      "explain": "“His skill is building.” – skill = képesség, készség.",
+      "gen": "vocab"
+    },
+    {
+      "q": "Which word means “the main good character”?",
+      "options": [
+        "plot",
+        "hero",
+        "brave"
+      ],
+      "answer": 1,
+      "explain": "hero = hős. Example: Every hero has a weakness.",
+      "gen": "vocab"
+    },
+    {
+      "q": "What does “curious” mean in Hungarian?",
+      "options": [
+        "képesség, készség",
+        "kíváncsi",
+        "szereplő"
+      ],
+      "answer": 1,
+      "explain": "curious = kíváncsi. Example: Titan is curious about the past.",
+      "gen": "vocab"
+    }
+  ],
+  "teacher": [
+    "Canon used here is from Bobül Encyclopedia V1 (24 Sept 2026): Bobül, Novara, Torkvara, Prime Academy on Mirror Hill, Hoofkoff, Beni and Titan, the Light [CONFIRMED]. New student characters are student creations, not canon, unless Chris adopts them.",
+    "Do not settle open canon questions (e.g. spellings in Register Q1–Q8) in class.",
+    "Pair with a reading from The Legend of Novara Prime if available."
+  ],
+  "student": [
+    "Fill the character card.",
+    "Draw two views.",
+    "Record or speak one line."
+  ],
+  "exercises": [
+    "Write 5 'show, don't tell' sentences about your character.",
+    "Write a 3-sentence story hook."
+  ],
+  "speaking": [
+    "Hot seat: you are your character; classmates ask you questions."
+  ],
+  "competence": "The student presents an original character with appearance, skill, a story hook and one line of dialogue in English.",
+  "badges": [
+    "digital-creator",
+    "inventor"
+  ],
+  "challenge": "Turn your character into a painted miniature or a board-game card.",
+  "followup": [
+    "AP-E-02 The Future Seven",
+    "Story Studio: narrate your scene"
+  ],
+  "connections": [
+    "Bobül and The Seven",
+    "Legend of Novara Prime",
+    "Angolon Voice Library",
+    "3D printer"
+  ],
+  "nat": [
+    "Idegen nyelv (English) — NAT 2020 subject area",
+    "Magyar nyelv és irodalom (kreatív írás) — cross-curricular",
+    "Vizuális kultúra"
+  ],
+  "audio": {
+    "intro": "audio/lessons/ap_e_01/intro.mp3"
+  },
+  "safety": "",
+  "sources": [],
+  "i18n_key": "lesson.AP-E-01"
+}

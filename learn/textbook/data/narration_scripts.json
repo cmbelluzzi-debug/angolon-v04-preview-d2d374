@@ -1,0 +1,3243 @@
+[
+ {
+  "id": "ap_a_01__intro",
+  "file": "audio/lessons/ap_a_01/intro.mp3",
+  "text": "Welcome to Angolon Plus. How this textbook works — and your learning map. Today's goal: Find your English level, choose a learning pathway and set one real goal you can show in 4 weeks.",
+  "kind": "lesson_intro",
+  "lesson": "AP-A-01"
+ },
+ {
+  "id": "ap_a_01__s1",
+  "file": "audio/lessons/ap_a_01/s1.mp3",
+  "text": "One textbook, many skills. In Angolon Plus you learn English while you learn real skills: how a bicycle works, how to design and 3D-print an object, how to tell a story, how to use AI safely and how to sell a product. English is the language you use to do all of it.",
+  "kind": "lesson_text",
+  "lesson": "AP-A-01"
+ },
+ {
+  "id": "ap_a_01__s2",
+  "file": "audio/lessons/ap_a_01/s2.mp3",
+  "text": "Choose your pathway. Tap a pathway to see the lessons inside. The pathways overlap — a bicycle lesson is also a science and an English lesson.",
+  "kind": "lesson_interactive",
+  "lesson": "AP-A-01"
+ },
+ {
+  "id": "ap_a_01__s3",
+  "file": "audio/lessons/ap_a_01/s3.mp3",
+  "text": "Quick level check. Answer eight short questions. This is a quick guide only. Your teacher uses the full Angolon level test for your official level.",
+  "kind": "lesson_interactive",
+  "lesson": "AP-A-01"
+ },
+ {
+  "id": "ap_a_01__s4",
+  "file": "audio/lessons/ap_a_01/s4.mp3",
+  "text": "How every lesson works. Step 1. Listen: press ▶ to hear each part read aloud. Step 2. Learn the words: every lesson has an Angolon Words list (English = Hungarian). Step 3. Try it: use the interactive model. Step 4. Speak: explain it in your own words. Step 5. Show it: complete the challenge and earn a badge.",
+  "kind": "lesson_steps",
+  "lesson": "AP-A-01"
+ },
+ {
+  "id": "ap_a_01__s5",
+  "file": "audio/lessons/ap_a_01/s5.mp3",
+  "text": "Set your goal. Say your goal out loud, then write it in your notebook. Try these: I want to learn how to something In four weeks I will be able to something I will show my teacher by something",
+  "kind": "lesson_speak",
+  "lesson": "AP-A-01"
+ },
+ {
+  "id": "vocab__pathway",
+  "file": "audio/vocab/pathway.mp3",
+  "text": "pathway",
+  "kind": "vocab_word",
+  "lesson": "AP-A-01"
+ },
+ {
+  "id": "vocab__pathway__ex",
+  "file": "audio/vocab/pathway__ex.mp3",
+  "text": "I chose the engineering pathway.",
+  "kind": "vocab_example",
+  "lesson": "AP-A-01"
+ },
+ {
+  "id": "vocab__goal",
+  "file": "audio/vocab/goal.mp3",
+  "text": "goal",
+  "kind": "vocab_word",
+  "lesson": "AP-A-01"
+ },
+ {
+  "id": "vocab__goal__ex",
+  "file": "audio/vocab/goal__ex.mp3",
+  "text": "My goal is to print my own name tag.",
+  "kind": "vocab_example",
+  "lesson": "AP-A-01"
+ },
+ {
+  "id": "vocab__skill",
+  "file": "audio/vocab/skill.mp3",
+  "text": "skill",
+  "kind": "vocab_word",
+  "lesson": "AP-A-01"
+ },
+ {
+  "id": "vocab__skill__ex",
+  "file": "audio/vocab/skill__ex.mp3",
+  "text": "Measuring is a useful skill.",
+  "kind": "vocab_example",
+  "lesson": "AP-A-01"
+ },
+ {
+  "id": "vocab__level",
+  "file": "audio/vocab/level.mp3",
+  "text": "level",
+  "kind": "vocab_word",
+  "lesson": "AP-A-01"
+ },
+ {
+  "id": "vocab__level__ex",
+  "file": "audio/vocab/level__ex.mp3",
+  "text": "My English level is A2.",
+  "kind": "vocab_example",
+  "lesson": "AP-A-01"
+ },
+ {
+  "id": "vocab__badge",
+  "file": "audio/vocab/badge.mp3",
+  "text": "badge",
+  "kind": "vocab_word",
+  "lesson": "AP-A-01"
+ },
+ {
+  "id": "vocab__badge__ex",
+  "file": "audio/vocab/badge__ex.mp3",
+  "text": "I earned the Safety Certified badge.",
+  "kind": "vocab_example",
+  "lesson": "AP-A-01"
+ },
+ {
+  "id": "vocab__progress",
+  "file": "audio/vocab/progress.mp3",
+  "text": "progress",
+  "kind": "vocab_word",
+  "lesson": "AP-A-01"
+ },
+ {
+  "id": "vocab__progress__ex",
+  "file": "audio/vocab/progress__ex.mp3",
+  "text": "My teacher can see my progress.",
+  "kind": "vocab_example",
+  "lesson": "AP-A-01"
+ },
+ {
+  "id": "vocab__challenge",
+  "file": "audio/vocab/challenge.mp3",
+  "text": "challenge",
+  "kind": "vocab_word",
+  "lesson": "AP-A-01"
+ },
+ {
+  "id": "vocab__challenge__ex",
+  "file": "audio/vocab/challenge__ex.mp3",
+  "text": "The challenge is to explain it in English.",
+  "kind": "vocab_example",
+  "lesson": "AP-A-01"
+ },
+ {
+  "id": "vocab__achieve",
+  "file": "audio/vocab/achieve.mp3",
+  "text": "achieve",
+  "kind": "vocab_word",
+  "lesson": "AP-A-01"
+ },
+ {
+  "id": "vocab__achieve__ex",
+  "file": "audio/vocab/achieve__ex.mp3",
+  "text": "I achieved my goal.",
+  "kind": "vocab_example",
+  "lesson": "AP-A-01"
+ },
+ {
+  "id": "ap_c_01__intro",
+  "file": "audio/lessons/ap_c_01/intro.mp3",
+  "text": "Bicycle Gears and Chains. Why some gears are easy and some are fast. Today's goal: Explain how gear size changes speed and effort, calculate a gear ratio and do a supervised chain check on a real bicycle.",
+  "kind": "lesson_intro",
+  "lesson": "AP-C-01"
+ },
+ {
+  "id": "ap_c_01__s1",
+  "file": "audio/lessons/ap_c_01/s1.mp3",
+  "text": "The drivetrain. The drivetrain moves your bicycle forward. Your feet push the pedals. The pedals turn the crank and the front chainring. The chain carries the movement to the rear cog, and the rear cog turns the back wheel.",
+  "kind": "lesson_text",
+  "lesson": "AP-C-01"
+ },
+ {
+  "id": "ap_c_01__s2",
+  "file": "audio/lessons/ap_c_01/s2.mp3",
+  "text": "Try the gears. Change the number of teeth. Watch how many times the small gear turns for one turn of the big gear. This number is the gear ratio.",
+  "kind": "lesson_interactive",
+  "lesson": "AP-C-01"
+ },
+ {
+  "id": "ap_c_01__s3",
+  "file": "audio/lessons/ap_c_01/s3.mp3",
+  "text": "Easy or fast?. A big chainring at the front and a small cog at the back give a high ratio: every pedal turn moves you far, but pushing is hard. A small chainring and a big cog give a low ratio: pushing is easy, so it is good for climbing hills.",
+  "kind": "lesson_text",
+  "lesson": "AP-C-01"
+ },
+ {
+  "id": "ap_c_01__s4",
+  "file": "audio/lessons/ap_c_01/s4.mp3",
+  "text": "Supervised chain check. Safety: Do this only with an adult. Keep fingers away from the chainring teeth. Turn the pedals by hand, slowly. Step 1. Put the bike on a stand or turn it upside down on a mat. Step 2. Look at the chain: is it dry, rusty or very dirty? Step 3. Turn the pedals backwards slowly and listen for clicking. Step 4. Wipe the chain with a cloth. Step 5. Put one small drop of chain oil on each link while turning the pedals. Step 6. Wipe off the extra oil so dirt does not stick. Step 7. Shift through the gears and say the gear ratio aloud.",
+  "kind": "lesson_steps",
+  "lesson": "AP-C-01"
+ },
+ {
+  "id": "ap_c_01__s5",
+  "file": "audio/lessons/ap_c_01/s5.mp3",
+  "text": "Explain it. Try these: When I use a small cog, the bike goes something but pedalling is something I use a low gear when something The gear ratio of 40 to 20 is something because something",
+  "kind": "lesson_speak",
+  "lesson": "AP-C-01"
+ },
+ {
+  "id": "ap_c_01__s6",
+  "file": "audio/lessons/ap_c_01/s6.mp3",
+  "text": "Print a gear demonstrator. Print the gear pair (12 and 24 teeth). Mark one tooth on each gear and count the turns. Prediction first, then test.",
+  "kind": "lesson_make",
+  "lesson": "AP-C-01"
+ },
+ {
+  "id": "vocab__gear",
+  "file": "audio/vocab/gear.mp3",
+  "text": "gear",
+  "kind": "vocab_word",
+  "lesson": "AP-C-01"
+ },
+ {
+  "id": "vocab__gear__ex",
+  "file": "audio/vocab/gear__ex.mp3",
+  "text": "I changed to a lower gear on the hill.",
+  "kind": "vocab_example",
+  "lesson": "AP-C-01"
+ },
+ {
+  "id": "vocab__chain",
+  "file": "audio/vocab/chain.mp3",
+  "text": "chain",
+  "kind": "vocab_word",
+  "lesson": "AP-C-01"
+ },
+ {
+  "id": "vocab__chain__ex",
+  "file": "audio/vocab/chain__ex.mp3",
+  "text": "The chain needs oil.",
+  "kind": "vocab_example",
+  "lesson": "AP-C-01"
+ },
+ {
+  "id": "vocab__chainring",
+  "file": "audio/vocab/chainring.mp3",
+  "text": "chainring",
+  "kind": "vocab_word",
+  "lesson": "AP-C-01"
+ },
+ {
+  "id": "vocab__chainring__ex",
+  "file": "audio/vocab/chainring__ex.mp3",
+  "text": "My chainring has 40 teeth.",
+  "kind": "vocab_example",
+  "lesson": "AP-C-01"
+ },
+ {
+  "id": "vocab__cog",
+  "file": "audio/vocab/cog.mp3",
+  "text": "cog",
+  "kind": "vocab_word",
+  "lesson": "AP-C-01"
+ },
+ {
+  "id": "vocab__cog__ex",
+  "file": "audio/vocab/cog__ex.mp3",
+  "text": "The smallest cog makes me fast.",
+  "kind": "vocab_example",
+  "lesson": "AP-C-01"
+ },
+ {
+  "id": "vocab__pedal",
+  "file": "audio/vocab/pedal.mp3",
+  "text": "pedal",
+  "kind": "vocab_word",
+  "lesson": "AP-C-01"
+ },
+ {
+  "id": "vocab__pedal__ex",
+  "file": "audio/vocab/pedal__ex.mp3",
+  "text": "Push the pedal down.",
+  "kind": "vocab_example",
+  "lesson": "AP-C-01"
+ },
+ {
+  "id": "vocab__ratio",
+  "file": "audio/vocab/ratio.mp3",
+  "text": "ratio",
+  "kind": "vocab_word",
+  "lesson": "AP-C-01"
+ },
+ {
+  "id": "vocab__ratio__ex",
+  "file": "audio/vocab/ratio__ex.mp3",
+  "text": "The ratio is 2 to 1.",
+  "kind": "vocab_example",
+  "lesson": "AP-C-01"
+ },
+ {
+  "id": "vocab__teeth",
+  "file": "audio/vocab/teeth.mp3",
+  "text": "teeth",
+  "kind": "vocab_word",
+  "lesson": "AP-C-01"
+ },
+ {
+  "id": "vocab__teeth__ex",
+  "file": "audio/vocab/teeth__ex.mp3",
+  "text": "Count the teeth on the cog.",
+  "kind": "vocab_example",
+  "lesson": "AP-C-01"
+ },
+ {
+  "id": "vocab__lubricate",
+  "file": "audio/vocab/lubricate.mp3",
+  "text": "lubricate",
+  "kind": "vocab_word",
+  "lesson": "AP-C-01"
+ },
+ {
+  "id": "vocab__lubricate__ex",
+  "file": "audio/vocab/lubricate__ex.mp3",
+  "text": "Lubricate the chain once a month.",
+  "kind": "vocab_example",
+  "lesson": "AP-C-01"
+ },
+ {
+  "id": "vocab__derailleur",
+  "file": "audio/vocab/derailleur.mp3",
+  "text": "derailleur",
+  "kind": "vocab_word",
+  "lesson": "AP-C-01"
+ },
+ {
+  "id": "vocab__derailleur__ex",
+  "file": "audio/vocab/derailleur__ex.mp3",
+  "text": "The derailleur moves the chain.",
+  "kind": "vocab_example",
+  "lesson": "AP-C-01"
+ },
+ {
+  "id": "vocab__effort",
+  "file": "audio/vocab/effort.mp3",
+  "text": "effort",
+  "kind": "vocab_word",
+  "lesson": "AP-C-01"
+ },
+ {
+  "id": "vocab__effort__ex",
+  "file": "audio/vocab/effort__ex.mp3",
+  "text": "A low gear needs less effort.",
+  "kind": "vocab_example",
+  "lesson": "AP-C-01"
+ },
+ {
+  "id": "ap_c_02__intro",
+  "file": "audio/lessons/ap_c_02/intro.mp3",
+  "text": "Screws, Bolts and Nuts. Threads hold our world together. Today's goal: Identify common fasteners, choose the right tool, and tighten or loosen them correctly (righty-tighty, lefty-loosey).",
+  "kind": "lesson_intro",
+  "lesson": "AP-C-02"
+ },
+ {
+  "id": "ap_c_02__s1",
+  "file": "audio/lessons/ap_c_02/s1.mp3",
+  "text": "What is a thread?. A thread is a ramp that goes round and round a cylinder, like a spiral staircase. When you turn a screw, the ramp pulls it into the material. A bolt goes through a hole and a nut holds it on the other side.",
+  "kind": "lesson_text",
+  "lesson": "AP-C-02"
+ },
+ {
+  "id": "ap_c_02__s2",
+  "file": "audio/lessons/ap_c_02/s2.mp3",
+  "text": "Righty-tighty, lefty-loosey. Turn the bolt clockwise to tighten it and anticlockwise to loosen it. Watch the nut move along the thread.",
+  "kind": "lesson_interactive",
+  "lesson": "AP-C-02"
+ },
+ {
+  "id": "ap_c_02__s3",
+  "file": "audio/lessons/ap_c_02/s3.mp3",
+  "text": "The right tool. Use a screwdriver for screws with a slot or a cross: flat-head or Phillips. Use a spanner or a wrench for hexagon bolts. Use an Allen key for bolts with a hexagon hole. The wrong tool damages the head of the screw.",
+  "kind": "lesson_text",
+  "lesson": "AP-C-02"
+ },
+ {
+  "id": "ap_c_02__s4",
+  "file": "audio/lessons/ap_c_02/s4.mp3",
+  "text": "Tighten a loose chair screw. Safety: Ask an adult first. Do not over-tighten — snug is enough. Step 1. Find the loose joint. Step 2. Look at the screw head and choose the tool. Step 3. Hold the tool straight in the head. Step 4. Turn clockwise until it is snug. Step 5. Test the chair gently. Step 6. Put the tool back where it belongs.",
+  "kind": "lesson_steps",
+  "lesson": "AP-C-02"
+ },
+ {
+  "id": "ap_c_02__s5",
+  "file": "audio/lessons/ap_c_02/s5.mp3",
+  "text": "Explain it. Try these: This is a something I need a something to turn it. To loosen it, I turn it something A bolt is different from a screw because something",
+  "kind": "lesson_speak",
+  "lesson": "AP-C-02"
+ },
+ {
+  "id": "ap_c_02__s6",
+  "file": "audio/lessons/ap_c_02/s6.mp3",
+  "text": "Print the giant bolt and nut. Print the oversized bolt and nut. Feel the thread. Count how many turns it takes for the nut to travel 4 mm (one pitch).",
+  "kind": "lesson_make",
+  "lesson": "AP-C-02"
+ },
+ {
+  "id": "vocab__screw",
+  "file": "audio/vocab/screw.mp3",
+  "text": "screw",
+  "kind": "vocab_word",
+  "lesson": "AP-C-02"
+ },
+ {
+  "id": "vocab__screw__ex",
+  "file": "audio/vocab/screw__ex.mp3",
+  "text": "Turn the screw clockwise.",
+  "kind": "vocab_example",
+  "lesson": "AP-C-02"
+ },
+ {
+  "id": "vocab__bolt",
+  "file": "audio/vocab/bolt.mp3",
+  "text": "bolt",
+  "kind": "vocab_word",
+  "lesson": "AP-C-02"
+ },
+ {
+  "id": "vocab__bolt__ex",
+  "file": "audio/vocab/bolt__ex.mp3",
+  "text": "The bolt goes through both holes.",
+  "kind": "vocab_example",
+  "lesson": "AP-C-02"
+ },
+ {
+  "id": "vocab__nut",
+  "file": "audio/vocab/nut.mp3",
+  "text": "nut",
+  "kind": "vocab_word",
+  "lesson": "AP-C-02"
+ },
+ {
+  "id": "vocab__nut__ex",
+  "file": "audio/vocab/nut__ex.mp3",
+  "text": "Hold the nut with a spanner.",
+  "kind": "vocab_example",
+  "lesson": "AP-C-02"
+ },
+ {
+  "id": "vocab__thread",
+  "file": "audio/vocab/thread.mp3",
+  "text": "thread",
+  "kind": "vocab_word",
+  "lesson": "AP-C-02"
+ },
+ {
+  "id": "vocab__thread__ex",
+  "file": "audio/vocab/thread__ex.mp3",
+  "text": "The thread is damaged.",
+  "kind": "vocab_example",
+  "lesson": "AP-C-02"
+ },
+ {
+  "id": "vocab__screwdriver",
+  "file": "audio/vocab/screwdriver.mp3",
+  "text": "screwdriver",
+  "kind": "vocab_word",
+  "lesson": "AP-C-02"
+ },
+ {
+  "id": "vocab__screwdriver__ex",
+  "file": "audio/vocab/screwdriver__ex.mp3",
+  "text": "Use a Phillips screwdriver.",
+  "kind": "vocab_example",
+  "lesson": "AP-C-02"
+ },
+ {
+  "id": "vocab__spanner",
+  "file": "audio/vocab/spanner.mp3",
+  "text": "spanner",
+  "kind": "vocab_word",
+  "lesson": "AP-C-02"
+ },
+ {
+  "id": "vocab__spanner__ex",
+  "file": "audio/vocab/spanner__ex.mp3",
+  "text": "Pass me the 10 mm spanner.",
+  "kind": "vocab_example",
+  "lesson": "AP-C-02"
+ },
+ {
+  "id": "vocab__allen_key",
+  "file": "audio/vocab/allen_key.mp3",
+  "text": "Allen key",
+  "kind": "vocab_word",
+  "lesson": "AP-C-02"
+ },
+ {
+  "id": "vocab__allen_key__ex",
+  "file": "audio/vocab/allen_key__ex.mp3",
+  "text": "Furniture often needs an Allen key.",
+  "kind": "vocab_example",
+  "lesson": "AP-C-02"
+ },
+ {
+  "id": "vocab__tighten",
+  "file": "audio/vocab/tighten.mp3",
+  "text": "tighten",
+  "kind": "vocab_word",
+  "lesson": "AP-C-02"
+ },
+ {
+  "id": "vocab__tighten__ex",
+  "file": "audio/vocab/tighten__ex.mp3",
+  "text": "Tighten the screw until it is snug.",
+  "kind": "vocab_example",
+  "lesson": "AP-C-02"
+ },
+ {
+  "id": "vocab__loosen",
+  "file": "audio/vocab/loosen.mp3",
+  "text": "loosen",
+  "kind": "vocab_word",
+  "lesson": "AP-C-02"
+ },
+ {
+  "id": "vocab__loosen__ex",
+  "file": "audio/vocab/loosen__ex.mp3",
+  "text": "Loosen the nut anticlockwise.",
+  "kind": "vocab_example",
+  "lesson": "AP-C-02"
+ },
+ {
+  "id": "vocab__clockwise",
+  "file": "audio/vocab/clockwise.mp3",
+  "text": "clockwise",
+  "kind": "vocab_word",
+  "lesson": "AP-C-02"
+ },
+ {
+  "id": "vocab__clockwise__ex",
+  "file": "audio/vocab/clockwise__ex.mp3",
+  "text": "Turn it clockwise.",
+  "kind": "vocab_example",
+  "lesson": "AP-C-02"
+ },
+ {
+  "id": "ap_g_01__intro",
+  "file": "audio/lessons/ap_g_01/intro.mp3",
+  "text": "Levers: Lift More With Less. The fulcrum is the secret. Today's goal: Balance a lever using the rule effort × distance = load × distance, and find levers in everyday tools.",
+  "kind": "lesson_intro",
+  "lesson": "AP-G-01"
+ },
+ {
+  "id": "ap_g_01__s1",
+  "file": "audio/lessons/ap_g_01/s1.mp3",
+  "text": "Three parts of a lever. A lever is a stiff bar that turns around a point called the fulcrum. You push on one side — that is the effort. The thing you want to move is the load. A seesaw, a bottle opener and a pair of scissors are all levers.",
+  "kind": "lesson_text",
+  "lesson": "AP-G-01"
+ },
+ {
+  "id": "ap_g_01__s2",
+  "file": "audio/lessons/ap_g_01/s2.mp3",
+  "text": "Balance the lever. Move the fulcrum and the weights. When effort times distance equals load times distance, the lever balances.",
+  "kind": "lesson_interactive",
+  "lesson": "AP-G-01"
+ },
+ {
+  "id": "ap_g_01__s3",
+  "file": "audio/lessons/ap_g_01/s3.mp3",
+  "text": "Why it helps. If the effort is far from the fulcrum and the load is close, a small push can lift a heavy load. You trade distance for force: you push further, but more gently.",
+  "kind": "lesson_text",
+  "lesson": "AP-G-01"
+ },
+ {
+  "id": "ap_g_01__s4",
+  "file": "audio/lessons/ap_g_01/s4.mp3",
+  "text": "Experiment with the printed lever kit. Step 1. Put the beam on the fulcrum at the middle hole. Step 2. Put one weight 4 holes left. Where must one weight go on the right to balance? Step 3. Now put two weights 2 holes left. Predict, then test. Step 4. Move the fulcrum. Record what changes. Step 5. Write your results in a table.",
+  "kind": "lesson_steps",
+  "lesson": "AP-G-01"
+ },
+ {
+  "id": "ap_g_01__s5",
+  "file": "audio/lessons/ap_g_01/s5.mp3",
+  "text": "Explain it. Try these: The fulcrum is something If I move the load closer to the fulcrum, something A something is a lever that I use at home.",
+  "kind": "lesson_speak",
+  "lesson": "AP-G-01"
+ },
+ {
+  "id": "vocab__lever",
+  "file": "audio/vocab/lever.mp3",
+  "text": "lever",
+  "kind": "vocab_word",
+  "lesson": "AP-G-01"
+ },
+ {
+  "id": "vocab__lever__ex",
+  "file": "audio/vocab/lever__ex.mp3",
+  "text": "A crowbar is a lever.",
+  "kind": "vocab_example",
+  "lesson": "AP-G-01"
+ },
+ {
+  "id": "vocab__fulcrum",
+  "file": "audio/vocab/fulcrum.mp3",
+  "text": "fulcrum",
+  "kind": "vocab_word",
+  "lesson": "AP-G-01"
+ },
+ {
+  "id": "vocab__fulcrum__ex",
+  "file": "audio/vocab/fulcrum__ex.mp3",
+  "text": "Move the fulcrum to the left.",
+  "kind": "vocab_example",
+  "lesson": "AP-G-01"
+ },
+ {
+  "id": "vocab__load",
+  "file": "audio/vocab/load.mp3",
+  "text": "load",
+  "kind": "vocab_word",
+  "lesson": "AP-G-01"
+ },
+ {
+  "id": "vocab__load__ex",
+  "file": "audio/vocab/load__ex.mp3",
+  "text": "The load is two weights.",
+  "kind": "vocab_example",
+  "lesson": "AP-G-01"
+ },
+ {
+  "id": "vocab__balance",
+  "file": "audio/vocab/balance.mp3",
+  "text": "balance",
+  "kind": "vocab_word",
+  "lesson": "AP-G-01"
+ },
+ {
+  "id": "vocab__balance__ex",
+  "file": "audio/vocab/balance__ex.mp3",
+  "text": "The lever is in balance.",
+  "kind": "vocab_example",
+  "lesson": "AP-G-01"
+ },
+ {
+  "id": "vocab__distance",
+  "file": "audio/vocab/distance.mp3",
+  "text": "distance",
+  "kind": "vocab_word",
+  "lesson": "AP-G-01"
+ },
+ {
+  "id": "vocab__distance__ex",
+  "file": "audio/vocab/distance__ex.mp3",
+  "text": "Measure the distance from the fulcrum.",
+  "kind": "vocab_example",
+  "lesson": "AP-G-01"
+ },
+ {
+  "id": "vocab__force",
+  "file": "audio/vocab/force.mp3",
+  "text": "force",
+  "kind": "vocab_word",
+  "lesson": "AP-G-01"
+ },
+ {
+  "id": "vocab__force__ex",
+  "file": "audio/vocab/force__ex.mp3",
+  "text": "Gravity is a force.",
+  "kind": "vocab_example",
+  "lesson": "AP-G-01"
+ },
+ {
+  "id": "vocab__predict",
+  "file": "audio/vocab/predict.mp3",
+  "text": "predict",
+  "kind": "vocab_word",
+  "lesson": "AP-G-01"
+ },
+ {
+  "id": "vocab__predict__ex",
+  "file": "audio/vocab/predict__ex.mp3",
+  "text": "I predict it will balance.",
+  "kind": "vocab_example",
+  "lesson": "AP-G-01"
+ },
+ {
+  "id": "ap_b_01__intro",
+  "file": "audio/lessons/ap_b_01/intro.mp3",
+  "text": "Measure Like an Engineer. Rulers, calipers and tolerances. Today's goal: Measure objects to 0.1 mm with a caliper, record measurements correctly and understand why tolerance matters for 3D printing.",
+  "kind": "lesson_intro",
+  "lesson": "AP-B-01"
+ },
+ {
+  "id": "ap_b_01__s1",
+  "file": "audio/lessons/ap_b_01/s1.mp3",
+  "text": "Why measure?. Before you design anything, you need exact sizes. If a lid is 0.3 millimetres too small, it will not fit. Engineers measure carefully and write every size in millimetres.",
+  "kind": "lesson_text",
+  "lesson": "AP-B-01"
+ },
+ {
+  "id": "ap_b_01__s2",
+  "file": "audio/lessons/ap_b_01/s2.mp3",
+  "text": "Read the ruler. A red line appears on the ruler. Read the measurement in millimetres and type it in. Try five in a row.",
+  "kind": "lesson_interactive",
+  "lesson": "AP-B-01"
+ },
+ {
+  "id": "ap_b_01__s3",
+  "file": "audio/lessons/ap_b_01/s3.mp3",
+  "text": "Using a digital caliper. Step 1. Close the jaws and press ZERO. Step 2. Open the jaws and place the object between them. Step 3. Close gently — do not squeeze. Step 4. Read the number in millimetres. Step 5. Measure three times and write the average. Step 6. Measure the outside with the big jaws, the inside of a hole with the small top jaws, and the depth with the rod at the end.",
+  "kind": "lesson_steps",
+  "lesson": "AP-B-01"
+ },
+ {
+  "id": "ap_b_01__s4",
+  "file": "audio/lessons/ap_b_01/s4.mp3",
+  "text": "Tolerance. Tolerance is the small gap we plan so that parts fit. For a 3D-printed lid, we often add 0.2 to 0.4 millimetres. Our gift box model uses a tolerance of 0.35 millimetres.",
+  "kind": "lesson_text",
+  "lesson": "AP-B-01"
+ },
+ {
+  "id": "ap_b_01__s5",
+  "file": "audio/lessons/ap_b_01/s5.mp3",
+  "text": "Report a measurement. Try these: The outside diameter is something millimetres. I measured three times. The average is something I added a tolerance of something so the parts fit.",
+  "kind": "lesson_speak",
+  "lesson": "AP-B-01"
+ },
+ {
+  "id": "ap_b_01__s6",
+  "file": "audio/lessons/ap_b_01/s6.mp3",
+  "text": "Print and measure the 20 mm cube. Print the cube and measure X, Y and Z. Is each side exactly 20.0 mm? Record the error.",
+  "kind": "lesson_make",
+  "lesson": "AP-B-01"
+ },
+ {
+  "id": "vocab__measure",
+  "file": "audio/vocab/measure.mp3",
+  "text": "measure",
+  "kind": "vocab_word",
+  "lesson": "AP-B-01"
+ },
+ {
+  "id": "vocab__measure__ex",
+  "file": "audio/vocab/measure__ex.mp3",
+  "text": "Measure the width.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-01"
+ },
+ {
+  "id": "vocab__caliper",
+  "file": "audio/vocab/caliper.mp3",
+  "text": "caliper",
+  "kind": "vocab_word",
+  "lesson": "AP-B-01"
+ },
+ {
+  "id": "vocab__caliper__ex",
+  "file": "audio/vocab/caliper__ex.mp3",
+  "text": "Close the caliper jaws.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-01"
+ },
+ {
+  "id": "vocab__ruler",
+  "file": "audio/vocab/ruler.mp3",
+  "text": "ruler",
+  "kind": "vocab_word",
+  "lesson": "AP-B-01"
+ },
+ {
+  "id": "vocab__ruler__ex",
+  "file": "audio/vocab/ruler__ex.mp3",
+  "text": "Use a ruler for long lines.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-01"
+ },
+ {
+  "id": "vocab__millimetre",
+  "file": "audio/vocab/millimetre.mp3",
+  "text": "millimetre",
+  "kind": "vocab_word",
+  "lesson": "AP-B-01"
+ },
+ {
+  "id": "vocab__millimetre__ex",
+  "file": "audio/vocab/millimetre__ex.mp3",
+  "text": "It is 20 millimetres wide.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-01"
+ },
+ {
+  "id": "vocab__diameter",
+  "file": "audio/vocab/diameter.mp3",
+  "text": "diameter",
+  "kind": "vocab_word",
+  "lesson": "AP-B-01"
+ },
+ {
+  "id": "vocab__diameter__ex",
+  "file": "audio/vocab/diameter__ex.mp3",
+  "text": "The hole has a diameter of 5 mm.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-01"
+ },
+ {
+  "id": "vocab__width",
+  "file": "audio/vocab/width.mp3",
+  "text": "width",
+  "kind": "vocab_word",
+  "lesson": "AP-B-01"
+ },
+ {
+  "id": "vocab__width__ex",
+  "file": "audio/vocab/width__ex.mp3",
+  "text": "The width is 70 mm.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-01"
+ },
+ {
+  "id": "vocab__depth",
+  "file": "audio/vocab/depth.mp3",
+  "text": "depth",
+  "kind": "vocab_word",
+  "lesson": "AP-B-01"
+ },
+ {
+  "id": "vocab__depth__ex",
+  "file": "audio/vocab/depth__ex.mp3",
+  "text": "Measure the depth of the hole.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-01"
+ },
+ {
+  "id": "vocab__tolerance",
+  "file": "audio/vocab/tolerance.mp3",
+  "text": "tolerance",
+  "kind": "vocab_word",
+  "lesson": "AP-B-01"
+ },
+ {
+  "id": "vocab__tolerance__ex",
+  "file": "audio/vocab/tolerance__ex.mp3",
+  "text": "Add a tolerance of 0.3 mm.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-01"
+ },
+ {
+  "id": "vocab__accurate",
+  "file": "audio/vocab/accurate.mp3",
+  "text": "accurate",
+  "kind": "vocab_word",
+  "lesson": "AP-B-01"
+ },
+ {
+  "id": "vocab__accurate__ex",
+  "file": "audio/vocab/accurate__ex.mp3",
+  "text": "My measurement is accurate.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-01"
+ },
+ {
+  "id": "vocab__average",
+  "file": "audio/vocab/average.mp3",
+  "text": "average",
+  "kind": "vocab_word",
+  "lesson": "AP-B-01"
+ },
+ {
+  "id": "vocab__average__ex",
+  "file": "audio/vocab/average__ex.mp3",
+  "text": "The average is 19.9 mm.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-01"
+ },
+ {
+  "id": "ap_c_03__intro",
+  "file": "audio/lessons/ap_c_03/intro.mp3",
+  "text": "Hinges and Household Mechanisms. Doors, cupboards and how to fix a squeak. Today's goal: Name the parts of a hinge, explain how it rotates and safely fix a squeaky or loose cupboard door.",
+  "kind": "lesson_intro",
+  "lesson": "AP-C-03"
+ },
+ {
+  "id": "ap_c_03__s1",
+  "file": "audio/lessons/ap_c_03/s1.mp3",
+  "text": "How a hinge works. A hinge has two leaves joined by a pin. The leaves are screwed to the door and the frame. The door rotates around the pin, like a lever turning around a fulcrum.",
+  "kind": "lesson_text",
+  "lesson": "AP-C-03"
+ },
+ {
+  "id": "ap_c_03__s2",
+  "file": "audio/lessons/ap_c_03/s2.mp3",
+  "text": "Open and close. Drag the slider to open the door. Watch the angle. Most cupboard doors open to about 95 to 110 degrees.",
+  "kind": "lesson_interactive",
+  "lesson": "AP-C-03"
+ },
+ {
+  "id": "ap_c_03__s3",
+  "file": "audio/lessons/ap_c_03/s3.mp3",
+  "text": "Fix a squeaky or loose door. Safety: Ask an adult. Keep fingers away from the gap on the hinge side. Step 1. Open the door and listen: where is the squeak? Step 2. Check the screws on both leaves. Step 3. Tighten loose screws clockwise — snug, not too tight. Step 4. If it squeaks, put one drop of oil on the pin. Step 5. Open and close the door ten times. Step 6. Wipe off extra oil.",
+  "kind": "lesson_steps",
+  "lesson": "AP-C-03"
+ },
+ {
+  "id": "ap_c_03__s4",
+  "file": "audio/lessons/ap_c_03/s4.mp3",
+  "text": "Explain it. Try these: The door squeaks because something First I something then I something The hinge works like a lever because something",
+  "kind": "lesson_speak",
+  "lesson": "AP-C-03"
+ },
+ {
+  "id": "ap_c_03__s5",
+  "file": "audio/lessons/ap_c_03/s5.mp3",
+  "text": "Print the hinge demonstrator. Print the two leaves and the pin. Assemble them and measure the opening angle with a protractor.",
+  "kind": "lesson_make",
+  "lesson": "AP-C-03"
+ },
+ {
+  "id": "vocab__hinge",
+  "file": "audio/vocab/hinge.mp3",
+  "text": "hinge",
+  "kind": "vocab_word",
+  "lesson": "AP-C-03"
+ },
+ {
+  "id": "vocab__hinge__ex",
+  "file": "audio/vocab/hinge__ex.mp3",
+  "text": "The hinge is loose.",
+  "kind": "vocab_example",
+  "lesson": "AP-C-03"
+ },
+ {
+  "id": "vocab__leaf",
+  "file": "audio/vocab/leaf.mp3",
+  "text": "leaf",
+  "kind": "vocab_word",
+  "lesson": "AP-C-03"
+ },
+ {
+  "id": "vocab__leaf__ex",
+  "file": "audio/vocab/leaf__ex.mp3",
+  "text": "Each leaf has two screws.",
+  "kind": "vocab_example",
+  "lesson": "AP-C-03"
+ },
+ {
+  "id": "vocab__pin",
+  "file": "audio/vocab/pin.mp3",
+  "text": "pin",
+  "kind": "vocab_word",
+  "lesson": "AP-C-03"
+ },
+ {
+  "id": "vocab__pin__ex",
+  "file": "audio/vocab/pin__ex.mp3",
+  "text": "Oil the pin.",
+  "kind": "vocab_example",
+  "lesson": "AP-C-03"
+ },
+ {
+  "id": "vocab__squeak",
+  "file": "audio/vocab/squeak.mp3",
+  "text": "squeak",
+  "kind": "vocab_word",
+  "lesson": "AP-C-03"
+ },
+ {
+  "id": "vocab__squeak__ex",
+  "file": "audio/vocab/squeak__ex.mp3",
+  "text": "The door squeaks.",
+  "kind": "vocab_example",
+  "lesson": "AP-C-03"
+ },
+ {
+  "id": "vocab__rotate",
+  "file": "audio/vocab/rotate.mp3",
+  "text": "rotate",
+  "kind": "vocab_word",
+  "lesson": "AP-C-03"
+ },
+ {
+  "id": "vocab__rotate__ex",
+  "file": "audio/vocab/rotate__ex.mp3",
+  "text": "The door rotates on the hinge.",
+  "kind": "vocab_example",
+  "lesson": "AP-C-03"
+ },
+ {
+  "id": "vocab__angle",
+  "file": "audio/vocab/angle.mp3",
+  "text": "angle",
+  "kind": "vocab_word",
+  "lesson": "AP-C-03"
+ },
+ {
+  "id": "vocab__angle__ex",
+  "file": "audio/vocab/angle__ex.mp3",
+  "text": "The angle is 90 degrees.",
+  "kind": "vocab_example",
+  "lesson": "AP-C-03"
+ },
+ {
+  "id": "vocab__frame",
+  "file": "audio/vocab/frame.mp3",
+  "text": "frame",
+  "kind": "vocab_word",
+  "lesson": "AP-C-03"
+ },
+ {
+  "id": "vocab__frame__ex",
+  "file": "audio/vocab/frame__ex.mp3",
+  "text": "The hinge is screwed to the frame.",
+  "kind": "vocab_example",
+  "lesson": "AP-C-03"
+ },
+ {
+  "id": "vocab__handle",
+  "file": "audio/vocab/handle.mp3",
+  "text": "handle",
+  "kind": "vocab_word",
+  "lesson": "AP-C-03"
+ },
+ {
+  "id": "vocab__handle__ex",
+  "file": "audio/vocab/handle__ex.mp3",
+  "text": "Turn the handle.",
+  "kind": "vocab_example",
+  "lesson": "AP-C-03"
+ },
+ {
+  "id": "ap_d_01__intro",
+  "file": "audio/lessons/ap_d_01/intro.mp3",
+  "text": "One Character, Many Uses. Game-ready, printable, rigged — what is the difference?. Today's goal: Explain the difference between game-ready, printable, textured, rigged and parametric 3D models, and follow how one TITAN Awakens character became a printable miniature.",
+  "kind": "lesson_intro",
+  "lesson": "AP-D-01"
+ },
+ {
+  "id": "ap_d_01__s1",
+  "file": "audio/lessons/ap_d_01/s1.mp3",
+  "text": "The same Chrisler, two different files. In the TITAN Awakens game, Chrisler is a game-ready model: it has colours painted on as a texture, a skeleton for animation, and it only needs to look good from outside. A 3D printer needs something different: a closed, solid shape with no holes, standing on a flat base.",
+  "kind": "lesson_text",
+  "lesson": "AP-D-01"
+ },
+ {
+  "id": "ap_d_01__s2",
+  "file": "audio/lessons/ap_d_01/s2.mp3",
+  "text": "Look at the models. Rotate the model with your finger or mouse. The miniature was converted from the game file: it was made solid, smoothed and given a round base.",
+  "kind": "lesson_interactive",
+  "lesson": "AP-D-01"
+ },
+ {
+  "id": "ap_d_01__s3",
+  "file": "audio/lessons/ap_d_01/s3.mp3",
+  "text": "Five kinds of 3D model. Game-ready geometry is light and fast to draw on screen. Printable geometry is watertight — a closed solid. A textured model has an image wrapped on it for colour. A rigged model has bones so it can move. A parametric model is built from numbers you can change, like the name tag where you type a new name.",
+  "kind": "lesson_text",
+  "lesson": "AP-D-01"
+ },
+ {
+  "id": "ap_d_01__s4",
+  "file": "audio/lessons/ap_d_01/s4.mp3",
+  "text": "Our conversion pipeline. Step 1. Start from the original game file (never overwrite it). Step 2. Remove animation and keep one pose. Step 3. Turn the model upright and scale it to 50 mm. Step 4. Make it solid (voxelise) so there are no holes. Step 5. Smooth the surface and add a 3 mm base. Step 6. Check it in Bambu Studio: is it watertight? Does it need supports? Step 7. Print a test, then improve.",
+  "kind": "lesson_steps",
+  "lesson": "AP-D-01"
+ },
+ {
+  "id": "ap_d_01__s5",
+  "file": "audio/lessons/ap_d_01/s5.mp3",
+  "text": "Explain it. Try these: A game model is different from a printable model because something A parametric model is useful when something I would print something as a miniature because something",
+  "kind": "lesson_speak",
+  "lesson": "AP-D-01"
+ },
+ {
+  "id": "ap_d_01__s6",
+  "file": "audio/lessons/ap_d_01/s6.mp3",
+  "text": "Print a character miniature. Print the Chrisler, Beni, Ezra, Titan, Murka or Hoofkoff miniature at 0.12 mm layer height with tree supports. Paint it with acrylics.",
+  "kind": "lesson_make",
+  "lesson": "AP-D-01"
+ },
+ {
+  "id": "vocab__model",
+  "file": "audio/vocab/model.mp3",
+  "text": "model",
+  "kind": "vocab_word",
+  "lesson": "AP-D-01"
+ },
+ {
+  "id": "vocab__model__ex",
+  "file": "audio/vocab/model__ex.mp3",
+  "text": "I opened the model.",
+  "kind": "vocab_example",
+  "lesson": "AP-D-01"
+ },
+ {
+  "id": "vocab__mesh",
+  "file": "audio/vocab/mesh.mp3",
+  "text": "mesh",
+  "kind": "vocab_word",
+  "lesson": "AP-D-01"
+ },
+ {
+  "id": "vocab__mesh__ex",
+  "file": "audio/vocab/mesh__ex.mp3",
+  "text": "The mesh has holes.",
+  "kind": "vocab_example",
+  "lesson": "AP-D-01"
+ },
+ {
+  "id": "vocab__watertight",
+  "file": "audio/vocab/watertight.mp3",
+  "text": "watertight",
+  "kind": "vocab_word",
+  "lesson": "AP-D-01"
+ },
+ {
+  "id": "vocab__watertight__ex",
+  "file": "audio/vocab/watertight__ex.mp3",
+  "text": "Printable models must be watertight.",
+  "kind": "vocab_example",
+  "lesson": "AP-D-01"
+ },
+ {
+  "id": "vocab__texture",
+  "file": "audio/vocab/texture.mp3",
+  "text": "texture",
+  "kind": "vocab_word",
+  "lesson": "AP-D-01"
+ },
+ {
+  "id": "vocab__texture__ex",
+  "file": "audio/vocab/texture__ex.mp3",
+  "text": "The texture shows his coat.",
+  "kind": "vocab_example",
+  "lesson": "AP-D-01"
+ },
+ {
+  "id": "vocab__rig",
+  "file": "audio/vocab/rig.mp3",
+  "text": "rig",
+  "kind": "vocab_word",
+  "lesson": "AP-D-01"
+ },
+ {
+  "id": "vocab__rig__ex",
+  "file": "audio/vocab/rig__ex.mp3",
+  "text": "The rig makes him walk.",
+  "kind": "vocab_example",
+  "lesson": "AP-D-01"
+ },
+ {
+  "id": "vocab__parametric",
+  "file": "audio/vocab/parametric.mp3",
+  "text": "parametric",
+  "kind": "vocab_word",
+  "lesson": "AP-D-01"
+ },
+ {
+  "id": "vocab__parametric__ex",
+  "file": "audio/vocab/parametric__ex.mp3",
+  "text": "The name tag is parametric.",
+  "kind": "vocab_example",
+  "lesson": "AP-D-01"
+ },
+ {
+  "id": "vocab__export",
+  "file": "audio/vocab/export.mp3",
+  "text": "export",
+  "kind": "vocab_word",
+  "lesson": "AP-D-01"
+ },
+ {
+  "id": "vocab__export__ex",
+  "file": "audio/vocab/export__ex.mp3",
+  "text": "Export the model as STL.",
+  "kind": "vocab_example",
+  "lesson": "AP-D-01"
+ },
+ {
+  "id": "vocab__scale",
+  "file": "audio/vocab/scale.mp3",
+  "text": "scale",
+  "kind": "vocab_word",
+  "lesson": "AP-D-01"
+ },
+ {
+  "id": "vocab__scale__ex",
+  "file": "audio/vocab/scale__ex.mp3",
+  "text": "Scale it to 50 mm.",
+  "kind": "vocab_example",
+  "lesson": "AP-D-01"
+ },
+ {
+  "id": "vocab__support",
+  "file": "audio/vocab/support.mp3",
+  "text": "support",
+  "kind": "vocab_word",
+  "lesson": "AP-D-01"
+ },
+ {
+  "id": "vocab__support__ex",
+  "file": "audio/vocab/support__ex.mp3",
+  "text": "The arms need supports.",
+  "kind": "vocab_example",
+  "lesson": "AP-D-01"
+ },
+ {
+  "id": "vocab__base",
+  "file": "audio/vocab/base.mp3",
+  "text": "base",
+  "kind": "vocab_word",
+  "lesson": "AP-D-01"
+ },
+ {
+  "id": "vocab__base__ex",
+  "file": "audio/vocab/base__ex.mp3",
+  "text": "The base keeps it standing.",
+  "kind": "vocab_example",
+  "lesson": "AP-D-01"
+ },
+ {
+  "id": "ap_e_01__intro",
+  "file": "audio/lessons/ap_e_01/intro.mp3",
+  "text": "Bobül Character Design Studio. From story to drawing to miniature. Today's goal: Create a character card for a new Bobül citizen of Novara — appearance, skill, voice and story hook — and plan it as a drawing, a voice line and a printable miniature.",
+  "kind": "lesson_intro",
+  "lesson": "AP-E-01"
+ },
+ {
+  "id": "ap_e_01__s1",
+  "file": "audio/lessons/ap_e_01/s1.mp3",
+  "text": "The world of Bobül. Bobül is the world where all the stories of the Chrisler take place. In the country of Novara is the city of Torkvara, and on Mirror Hill stands Prime Academy. The Light is the true source of power. Hoofkoff turned against the Light, and his shadow spreads. Beni, the Chrisler's son, travels with his robot Titan.",
+  "kind": "lesson_text",
+  "lesson": "AP-E-01"
+ },
+ {
+  "id": "ap_e_01__s2",
+  "file": "audio/lessons/ap_e_01/s2.mp3",
+  "text": "Build a character card. Choose a name, a skill, a look and a voice. The card fills in as you choose. Then say your character's first line out loud.",
+  "kind": "lesson_interactive",
+  "lesson": "AP-E-01"
+ },
+ {
+  "id": "ap_e_01__s3",
+  "file": "audio/lessons/ap_e_01/s3.mp3",
+  "text": "Show, don't tell. Good writers show a character through actions. Do not write 'She is brave.' Write 'She stepped in front of the shadow and raised her lantern.' Use strong verbs and three clear adjectives.",
+  "kind": "lesson_text",
+  "lesson": "AP-E-01"
+ },
+ {
+  "id": "ap_e_01__s4",
+  "file": "audio/lessons/ap_e_01/s4.mp3",
+  "text": "From card to object. Step 1. Write the character card in English. Step 2. Draw the character from the front and side. Step 3. Choose a voice from the Angolon Voice Library and write one line of dialogue. Step 4. Choose a model to start from: a pawn for a board game, or a miniature. Step 5. Plan the colours you will paint. Step 6. Present your character to the class.",
+  "kind": "lesson_steps",
+  "lesson": "AP-E-01"
+ },
+ {
+  "id": "ap_e_01__s5",
+  "file": "audio/lessons/ap_e_01/s5.mp3",
+  "text": "Introduce your character. Try these: This is something from Torkvara. Her greatest skill is something She is afraid of something One day she something",
+  "kind": "lesson_speak",
+  "lesson": "AP-E-01"
+ },
+ {
+  "id": "ap_e_01__s6",
+  "file": "audio/lessons/ap_e_01/s6.mp3",
+  "text": "Make a board-game piece. Print a pawn in your character's colour, or print one of the existing miniatures and paint it.",
+  "kind": "lesson_make",
+  "lesson": "AP-E-01"
+ },
+ {
+  "id": "vocab__character",
+  "file": "audio/vocab/character.mp3",
+  "text": "character",
+  "kind": "vocab_word",
+  "lesson": "AP-E-01"
+ },
+ {
+  "id": "vocab__character__ex",
+  "file": "audio/vocab/character__ex.mp3",
+  "text": "My character lives in Torkvara.",
+  "kind": "vocab_example",
+  "lesson": "AP-E-01"
+ },
+ {
+  "id": "vocab__brave",
+  "file": "audio/vocab/brave.mp3",
+  "text": "brave",
+  "kind": "vocab_word",
+  "lesson": "AP-E-01"
+ },
+ {
+  "id": "vocab__brave__ex",
+  "file": "audio/vocab/brave__ex.mp3",
+  "text": "Beni is brave.",
+  "kind": "vocab_example",
+  "lesson": "AP-E-01"
+ },
+ {
+  "id": "vocab__curious",
+  "file": "audio/vocab/curious.mp3",
+  "text": "curious",
+  "kind": "vocab_word",
+  "lesson": "AP-E-01"
+ },
+ {
+  "id": "vocab__curious__ex",
+  "file": "audio/vocab/curious__ex.mp3",
+  "text": "Titan is curious about the past.",
+  "kind": "vocab_example",
+  "lesson": "AP-E-01"
+ },
+ {
+  "id": "vocab__villain",
+  "file": "audio/vocab/villain.mp3",
+  "text": "villain",
+  "kind": "vocab_word",
+  "lesson": "AP-E-01"
+ },
+ {
+  "id": "vocab__villain__ex",
+  "file": "audio/vocab/villain__ex.mp3",
+  "text": "Hoofkoff is the villain.",
+  "kind": "vocab_example",
+  "lesson": "AP-E-01"
+ },
+ {
+  "id": "vocab__hero",
+  "file": "audio/vocab/hero.mp3",
+  "text": "hero",
+  "kind": "vocab_word",
+  "lesson": "AP-E-01"
+ },
+ {
+  "id": "vocab__hero__ex",
+  "file": "audio/vocab/hero__ex.mp3",
+  "text": "Every hero has a weakness.",
+  "kind": "vocab_example",
+  "lesson": "AP-E-01"
+ },
+ {
+  "id": "vocab__appearance",
+  "file": "audio/vocab/appearance.mp3",
+  "text": "appearance",
+  "kind": "vocab_word",
+  "lesson": "AP-E-01"
+ },
+ {
+  "id": "vocab__appearance__ex",
+  "file": "audio/vocab/appearance__ex.mp3",
+  "text": "Describe her appearance.",
+  "kind": "vocab_example",
+  "lesson": "AP-E-01"
+ },
+ {
+  "id": "vocab__dialogue",
+  "file": "audio/vocab/dialogue.mp3",
+  "text": "dialogue",
+  "kind": "vocab_word",
+  "lesson": "AP-E-01"
+ },
+ {
+  "id": "vocab__dialogue__ex",
+  "file": "audio/vocab/dialogue__ex.mp3",
+  "text": "Write one line of dialogue.",
+  "kind": "vocab_example",
+  "lesson": "AP-E-01"
+ },
+ {
+  "id": "vocab__setting",
+  "file": "audio/vocab/setting.mp3",
+  "text": "setting",
+  "kind": "vocab_word",
+  "lesson": "AP-E-01"
+ },
+ {
+  "id": "vocab__setting__ex",
+  "file": "audio/vocab/setting__ex.mp3",
+  "text": "The setting is Prime Academy.",
+  "kind": "vocab_example",
+  "lesson": "AP-E-01"
+ },
+ {
+  "id": "vocab__plot",
+  "file": "audio/vocab/plot.mp3",
+  "text": "plot",
+  "kind": "vocab_word",
+  "lesson": "AP-E-01"
+ },
+ {
+  "id": "vocab__plot__ex",
+  "file": "audio/vocab/plot__ex.mp3",
+  "text": "The plot has a problem and a solution.",
+  "kind": "vocab_example",
+  "lesson": "AP-E-01"
+ },
+ {
+  "id": "ap_e_02__intro",
+  "file": "audio/lessons/ap_e_02/intro.mp3",
+  "text": "The Future Seven: Different Skills, One Team. Teamwork the Bobül way. Today's goal: Form a project team of seven roles with different skills, agree a plan in English and divide the work fairly.",
+  "kind": "lesson_intro",
+  "lesson": "AP-E-02"
+ },
+ {
+  "id": "ap_e_02__s1",
+  "file": "audio/lessons/ap_e_02/s1.mp3",
+  "text": "Why the Seven are different. In the Bobül stories, Hoofkoff's shadow spreads again. Beni and Titan travel through lands and times to gather people with different abilities: builders, scientists, explorers, historians, leaders, technologists and people who understand nature. They do not all know each other at first. Their strength is that they are different.",
+  "kind": "lesson_text",
+  "lesson": "AP-E-02"
+ },
+ {
+  "id": "ap_e_02__s2",
+  "file": "audio/lessons/ap_e_02/s2.mp3",
+  "text": "Build your team. Drag a role to each of the seven places. Every project needs a builder, a researcher, a speaker, a designer, a tester, a planner and a helper.",
+  "kind": "lesson_interactive",
+  "lesson": "AP-E-02"
+ },
+ {
+  "id": "ap_e_02__s3",
+  "file": "audio/lessons/ap_e_02/s3.mp3",
+  "text": "Run a team project. Step 1. Agree the goal in one sentence. Step 2. Give everyone a role that uses their strength. Step 3. Make a plan with three steps and a date. Step 4. Check in: What did you do? What is next? Do you need help? Step 5. Test the result together. Step 6. Present it — everyone speaks.",
+  "kind": "lesson_steps",
+  "lesson": "AP-E-02"
+ },
+ {
+  "id": "ap_e_02__s4",
+  "file": "audio/lessons/ap_e_02/s4.mp3",
+  "text": "Team language. Try these: I'm good at something so I can something Could you help me with something? I agree because something / I see it differently because something Let's decide by something",
+  "kind": "lesson_speak",
+  "lesson": "AP-E-02"
+ },
+ {
+  "id": "ap_e_02__s5",
+  "file": "audio/lessons/ap_e_02/s5.mp3",
+  "text": "Make a team token set. Print seven pawns in different colours — one for each team role. Use them on the planning board.",
+  "kind": "lesson_make",
+  "lesson": "AP-E-02"
+ },
+ {
+  "id": "vocab__team",
+  "file": "audio/vocab/team.mp3",
+  "text": "team",
+  "kind": "vocab_word",
+  "lesson": "AP-E-02"
+ },
+ {
+  "id": "vocab__team__ex",
+  "file": "audio/vocab/team__ex.mp3",
+  "text": "Our team has seven members.",
+  "kind": "vocab_example",
+  "lesson": "AP-E-02"
+ },
+ {
+  "id": "vocab__role",
+  "file": "audio/vocab/role.mp3",
+  "text": "role",
+  "kind": "vocab_word",
+  "lesson": "AP-E-02"
+ },
+ {
+  "id": "vocab__role__ex",
+  "file": "audio/vocab/role__ex.mp3",
+  "text": "My role is tester.",
+  "kind": "vocab_example",
+  "lesson": "AP-E-02"
+ },
+ {
+  "id": "vocab__strength",
+  "file": "audio/vocab/strength.mp3",
+  "text": "strength",
+  "kind": "vocab_word",
+  "lesson": "AP-E-02"
+ },
+ {
+  "id": "vocab__strength__ex",
+  "file": "audio/vocab/strength__ex.mp3",
+  "text": "Drawing is my strength.",
+  "kind": "vocab_example",
+  "lesson": "AP-E-02"
+ },
+ {
+  "id": "vocab__agree",
+  "file": "audio/vocab/agree.mp3",
+  "text": "agree",
+  "kind": "vocab_word",
+  "lesson": "AP-E-02"
+ },
+ {
+  "id": "vocab__agree__ex",
+  "file": "audio/vocab/agree__ex.mp3",
+  "text": "I agree with Anna.",
+  "kind": "vocab_example",
+  "lesson": "AP-E-02"
+ },
+ {
+  "id": "vocab__disagree",
+  "file": "audio/vocab/disagree.mp3",
+  "text": "disagree",
+  "kind": "vocab_word",
+  "lesson": "AP-E-02"
+ },
+ {
+  "id": "vocab__disagree__ex",
+  "file": "audio/vocab/disagree__ex.mp3",
+  "text": "I disagree, because…",
+  "kind": "vocab_example",
+  "lesson": "AP-E-02"
+ },
+ {
+  "id": "vocab__plan",
+  "file": "audio/vocab/plan.mp3",
+  "text": "plan",
+  "kind": "vocab_word",
+  "lesson": "AP-E-02"
+ },
+ {
+  "id": "vocab__plan__ex",
+  "file": "audio/vocab/plan__ex.mp3",
+  "text": "Our plan has three steps.",
+  "kind": "vocab_example",
+  "lesson": "AP-E-02"
+ },
+ {
+  "id": "vocab__responsible",
+  "file": "audio/vocab/responsible.mp3",
+  "text": "responsible",
+  "kind": "vocab_word",
+  "lesson": "AP-E-02"
+ },
+ {
+  "id": "vocab__responsible__ex",
+  "file": "audio/vocab/responsible__ex.mp3",
+  "text": "I am responsible for the poster.",
+  "kind": "vocab_example",
+  "lesson": "AP-E-02"
+ },
+ {
+  "id": "vocab__cooperate",
+  "file": "audio/vocab/cooperate.mp3",
+  "text": "cooperate",
+  "kind": "vocab_word",
+  "lesson": "AP-E-02"
+ },
+ {
+  "id": "vocab__cooperate__ex",
+  "file": "audio/vocab/cooperate__ex.mp3",
+  "text": "We cooperate to finish faster.",
+  "kind": "vocab_example",
+  "lesson": "AP-E-02"
+ },
+ {
+  "id": "ap_d_02__intro",
+  "file": "audio/lessons/ap_d_02/intro.mp3",
+  "text": "Smart and Safe With AI. Ask, check, credit. Today's goal: Use an AI assistant responsibly: write a clear request, check the answer against a reliable source, protect private information and say when AI helped.",
+  "kind": "lesson_intro",
+  "lesson": "AP-D-02"
+ },
+ {
+  "id": "ap_d_02__s1",
+  "file": "audio/lessons/ap_d_02/s1.mp3",
+  "text": "AI is a tool, not a teacher. An AI assistant can explain, translate and give ideas very fast. But it can also be wrong, and it can sound sure when it is wrong. You stay the thinker. Ask clearly, check carefully and always say when AI helped you.",
+  "kind": "lesson_text",
+  "lesson": "AP-D-02"
+ },
+ {
+  "id": "ap_d_02__s2",
+  "file": "audio/lessons/ap_d_02/s2.mp3",
+  "text": "Safe or not safe?. Sort each situation: is it a good use of AI, or a risky one?",
+  "kind": "lesson_interactive",
+  "lesson": "AP-D-02"
+ },
+ {
+  "id": "ap_d_02__s3",
+  "file": "audio/lessons/ap_d_02/s3.mp3",
+  "text": "Ask, check, credit. Step 1. ASK: say who you are, what you need and the format. Example: 'I am 11. Explain gear ratios in 3 short sentences.' Step 2. CHECK: compare the answer with your textbook, your teacher or an official website. Step 3. PROTECT: never type passwords, addresses, phone numbers or other people's private information. Step 4. CREDIT: write 'I used AI to help with …' on your work.",
+  "kind": "lesson_steps",
+  "lesson": "AP-D-02"
+ },
+ {
+  "id": "ap_d_02__s4",
+  "file": "audio/lessons/ap_d_02/s4.mp3",
+  "text": "Explain it. Try these: I used AI to something and then I checked it by something You should never type something into an AI. AI can be wrong because something",
+  "kind": "lesson_speak",
+  "lesson": "AP-D-02"
+ },
+ {
+  "id": "vocab__artificial_intelligence",
+  "file": "audio/vocab/artificial_intelligence.mp3",
+  "text": "artificial intelligence",
+  "kind": "vocab_word",
+  "lesson": "AP-D-02"
+ },
+ {
+  "id": "vocab__artificial_intelligence__ex",
+  "file": "audio/vocab/artificial_intelligence__ex.mp3",
+  "text": "AI can help me practise English.",
+  "kind": "vocab_example",
+  "lesson": "AP-D-02"
+ },
+ {
+  "id": "vocab__prompt",
+  "file": "audio/vocab/prompt.mp3",
+  "text": "prompt",
+  "kind": "vocab_word",
+  "lesson": "AP-D-02"
+ },
+ {
+  "id": "vocab__prompt__ex",
+  "file": "audio/vocab/prompt__ex.mp3",
+  "text": "My prompt was too short.",
+  "kind": "vocab_example",
+  "lesson": "AP-D-02"
+ },
+ {
+  "id": "vocab__reliable",
+  "file": "audio/vocab/reliable.mp3",
+  "text": "reliable",
+  "kind": "vocab_word",
+  "lesson": "AP-D-02"
+ },
+ {
+  "id": "vocab__reliable__ex",
+  "file": "audio/vocab/reliable__ex.mp3",
+  "text": "Use a reliable source.",
+  "kind": "vocab_example",
+  "lesson": "AP-D-02"
+ },
+ {
+  "id": "vocab__source",
+  "file": "audio/vocab/source.mp3",
+  "text": "source",
+  "kind": "vocab_word",
+  "lesson": "AP-D-02"
+ },
+ {
+  "id": "vocab__source__ex",
+  "file": "audio/vocab/source__ex.mp3",
+  "text": "What is your source?",
+  "kind": "vocab_example",
+  "lesson": "AP-D-02"
+ },
+ {
+  "id": "vocab__private",
+  "file": "audio/vocab/private.mp3",
+  "text": "private",
+  "kind": "vocab_word",
+  "lesson": "AP-D-02"
+ },
+ {
+  "id": "vocab__private__ex",
+  "file": "audio/vocab/private__ex.mp3",
+  "text": "My address is private.",
+  "kind": "vocab_example",
+  "lesson": "AP-D-02"
+ },
+ {
+  "id": "vocab__check",
+  "file": "audio/vocab/check.mp3",
+  "text": "check",
+  "kind": "vocab_word",
+  "lesson": "AP-D-02"
+ },
+ {
+  "id": "vocab__check__ex",
+  "file": "audio/vocab/check__ex.mp3",
+  "text": "Check the answer.",
+  "kind": "vocab_example",
+  "lesson": "AP-D-02"
+ },
+ {
+  "id": "vocab__mistake",
+  "file": "audio/vocab/mistake.mp3",
+  "text": "mistake",
+  "kind": "vocab_word",
+  "lesson": "AP-D-02"
+ },
+ {
+  "id": "vocab__mistake__ex",
+  "file": "audio/vocab/mistake__ex.mp3",
+  "text": "The AI made a mistake.",
+  "kind": "vocab_example",
+  "lesson": "AP-D-02"
+ },
+ {
+  "id": "vocab__credit",
+  "file": "audio/vocab/credit.mp3",
+  "text": "credit",
+  "kind": "vocab_word",
+  "lesson": "AP-D-02"
+ },
+ {
+  "id": "vocab__credit__ex",
+  "file": "audio/vocab/credit__ex.mp3",
+  "text": "I credit the AI tool I used.",
+  "kind": "vocab_example",
+  "lesson": "AP-D-02"
+ },
+ {
+  "id": "ap_f_01__intro",
+  "file": "audio/lessons/ap_f_01/intro.mp3",
+  "text": "Price It Right. What does a 3D-printed product really cost?. Today's goal: Calculate the material, energy and time cost of a printed product, set a fair price and present its value in English.",
+  "kind": "lesson_intro",
+  "lesson": "AP-F-01"
+ },
+ {
+  "id": "ap_f_01__s1",
+  "file": "audio/lessons/ap_f_01/s1.mp3",
+  "text": "Cost is more than plastic. A printed star ornament uses about 5 grams of plastic. But the real cost also includes electricity, the printer's wear, failed prints, packaging and your time designing it. Profit is what is left after all costs.",
+  "kind": "lesson_text",
+  "lesson": "AP-F-01"
+ },
+ {
+  "id": "ap_f_01__s2",
+  "file": "audio/lessons/ap_f_01/s2.mp3",
+  "text": "Cost calculator. Enter grams, filament price, print time and your time. See the cost, a suggested price and the profit.",
+  "kind": "lesson_interactive",
+  "lesson": "AP-F-01"
+ },
+ {
+  "id": "ap_f_01__s3",
+  "file": "audio/lessons/ap_f_01/s3.mp3",
+  "text": "Plan a product. Step 1. Choose a product: name tag, ornament, phone stand or gift box. Step 2. Find grams and print time in Bambu Studio. Step 3. Calculate the cost with the calculator. Step 4. Add 10% for failed prints. Step 5. Decide a price. Compare with shops. Step 6. Write a one-sentence value promise: 'Our ornament is personalised, so …'",
+  "kind": "lesson_steps",
+  "lesson": "AP-F-01"
+ },
+ {
+  "id": "ap_f_01__s4",
+  "file": "audio/lessons/ap_f_01/s4.mp3",
+  "text": "Pitch it. Try these: Our product is something It costs us something to make, and we sell it for something It is special because something Who is it for?",
+  "kind": "lesson_speak",
+  "lesson": "AP-F-01"
+ },
+ {
+  "id": "vocab__cost",
+  "file": "audio/vocab/cost.mp3",
+  "text": "cost",
+  "kind": "vocab_word",
+  "lesson": "AP-F-01"
+ },
+ {
+  "id": "vocab__cost__ex",
+  "file": "audio/vocab/cost__ex.mp3",
+  "text": "The cost is 120 forints.",
+  "kind": "vocab_example",
+  "lesson": "AP-F-01"
+ },
+ {
+  "id": "vocab__price",
+  "file": "audio/vocab/price.mp3",
+  "text": "price",
+  "kind": "vocab_word",
+  "lesson": "AP-F-01"
+ },
+ {
+  "id": "vocab__price__ex",
+  "file": "audio/vocab/price__ex.mp3",
+  "text": "The price is 800 forints.",
+  "kind": "vocab_example",
+  "lesson": "AP-F-01"
+ },
+ {
+  "id": "vocab__profit",
+  "file": "audio/vocab/profit.mp3",
+  "text": "profit",
+  "kind": "vocab_word",
+  "lesson": "AP-F-01"
+ },
+ {
+  "id": "vocab__profit__ex",
+  "file": "audio/vocab/profit__ex.mp3",
+  "text": "Our profit is 500 forints.",
+  "kind": "vocab_example",
+  "lesson": "AP-F-01"
+ },
+ {
+  "id": "vocab__customer",
+  "file": "audio/vocab/customer.mp3",
+  "text": "customer",
+  "kind": "vocab_word",
+  "lesson": "AP-F-01"
+ },
+ {
+  "id": "vocab__customer__ex",
+  "file": "audio/vocab/customer__ex.mp3",
+  "text": "Our customers are parents.",
+  "kind": "vocab_example",
+  "lesson": "AP-F-01"
+ },
+ {
+  "id": "vocab__budget",
+  "file": "audio/vocab/budget.mp3",
+  "text": "budget",
+  "kind": "vocab_word",
+  "lesson": "AP-F-01"
+ },
+ {
+  "id": "vocab__budget__ex",
+  "file": "audio/vocab/budget__ex.mp3",
+  "text": "Our budget is 5000 forints.",
+  "kind": "vocab_example",
+  "lesson": "AP-F-01"
+ },
+ {
+  "id": "vocab__value",
+  "file": "audio/vocab/value.mp3",
+  "text": "value",
+  "kind": "vocab_word",
+  "lesson": "AP-F-01"
+ },
+ {
+  "id": "vocab__value__ex",
+  "file": "audio/vocab/value__ex.mp3",
+  "text": "Personalisation adds value.",
+  "kind": "vocab_example",
+  "lesson": "AP-F-01"
+ },
+ {
+  "id": "vocab__material",
+  "file": "audio/vocab/material.mp3",
+  "text": "material",
+  "kind": "vocab_word",
+  "lesson": "AP-F-01"
+ },
+ {
+  "id": "vocab__material__ex",
+  "file": "audio/vocab/material__ex.mp3",
+  "text": "PLA is the material.",
+  "kind": "vocab_example",
+  "lesson": "AP-F-01"
+ },
+ {
+  "id": "vocab__estimate",
+  "file": "audio/vocab/estimate.mp3",
+  "text": "estimate",
+  "kind": "vocab_word",
+  "lesson": "AP-F-01"
+ },
+ {
+  "id": "vocab__estimate__ex",
+  "file": "audio/vocab/estimate__ex.mp3",
+  "text": "My estimate is 40 minutes.",
+  "kind": "vocab_example",
+  "lesson": "AP-F-01"
+ },
+ {
+  "id": "ap_a_02__intro",
+  "file": "audio/lessons/ap_a_02/intro.mp3",
+  "text": "Explain How It Works. The language of instructions and presentations. Today's goal: Give clear spoken instructions and a 1-minute explanation of a mechanism using sequence words and the present simple passive.",
+  "kind": "lesson_intro",
+  "lesson": "AP-A-02"
+ },
+ {
+  "id": "ap_a_02__s1",
+  "file": "audio/lessons/ap_a_02/s1.mp3",
+  "text": "Clear instructions. Good instructions are short, in the right order and use command verbs: turn, press, hold, check. Sequence words help the listener: first, then, next, after that, finally.",
+  "kind": "lesson_text",
+  "lesson": "AP-A-02"
+ },
+ {
+  "id": "ap_a_02__s2",
+  "file": "audio/lessons/ap_a_02/s2.mp3",
+  "text": "Put the steps in order. The steps are mixed up. Tap them in the correct order.",
+  "kind": "lesson_interactive",
+  "lesson": "AP-A-02"
+ },
+ {
+  "id": "ap_a_02__s3",
+  "file": "audio/lessons/ap_a_02/s3.mp3",
+  "text": "Explaining a mechanism. To explain how something works, say what it is, what it does, its main parts and how they move. Engineers often use the passive: 'The chain is moved by the derailleur.' 'The filament is melted in the nozzle.'",
+  "kind": "lesson_text",
+  "lesson": "AP-A-02"
+ },
+ {
+  "id": "ap_a_02__s4",
+  "file": "audio/lessons/ap_a_02/s4.mp3",
+  "text": "One-minute talk. Record yourself for one minute. Listen back. Did you use sequence words? Try these: This is a something It is used for something It has three main parts: something First something Then something Finally something The most important thing to remember is something",
+  "kind": "lesson_speak",
+  "lesson": "AP-A-02"
+ },
+ {
+  "id": "vocab__instruction",
+  "file": "audio/vocab/instruction.mp3",
+  "text": "instruction",
+  "kind": "vocab_word",
+  "lesson": "AP-A-02"
+ },
+ {
+  "id": "vocab__instruction__ex",
+  "file": "audio/vocab/instruction__ex.mp3",
+  "text": "Follow the instructions.",
+  "kind": "vocab_example",
+  "lesson": "AP-A-02"
+ },
+ {
+  "id": "vocab__first",
+  "file": "audio/vocab/first.mp3",
+  "text": "first",
+  "kind": "vocab_word",
+  "lesson": "AP-A-02"
+ },
+ {
+  "id": "vocab__first__ex",
+  "file": "audio/vocab/first__ex.mp3",
+  "text": "First, close the jaws.",
+  "kind": "vocab_example",
+  "lesson": "AP-A-02"
+ },
+ {
+  "id": "vocab__then",
+  "file": "audio/vocab/then.mp3",
+  "text": "then",
+  "kind": "vocab_word",
+  "lesson": "AP-A-02"
+ },
+ {
+  "id": "vocab__then__ex",
+  "file": "audio/vocab/then__ex.mp3",
+  "text": "Then press zero.",
+  "kind": "vocab_example",
+  "lesson": "AP-A-02"
+ },
+ {
+  "id": "vocab__finally",
+  "file": "audio/vocab/finally.mp3",
+  "text": "finally",
+  "kind": "vocab_word",
+  "lesson": "AP-A-02"
+ },
+ {
+  "id": "vocab__finally__ex",
+  "file": "audio/vocab/finally__ex.mp3",
+  "text": "Finally, test it.",
+  "kind": "vocab_example",
+  "lesson": "AP-A-02"
+ },
+ {
+  "id": "vocab__explain",
+  "file": "audio/vocab/explain.mp3",
+  "text": "explain",
+  "kind": "vocab_word",
+  "lesson": "AP-A-02"
+ },
+ {
+  "id": "vocab__explain__ex",
+  "file": "audio/vocab/explain__ex.mp3",
+  "text": "Explain how it works.",
+  "kind": "vocab_example",
+  "lesson": "AP-A-02"
+ },
+ {
+  "id": "vocab__mechanism",
+  "file": "audio/vocab/mechanism.mp3",
+  "text": "mechanism",
+  "kind": "vocab_word",
+  "lesson": "AP-A-02"
+ },
+ {
+  "id": "vocab__mechanism__ex",
+  "file": "audio/vocab/mechanism__ex.mp3",
+  "text": "A hinge is a simple mechanism.",
+  "kind": "vocab_example",
+  "lesson": "AP-A-02"
+ },
+ {
+  "id": "vocab__function",
+  "file": "audio/vocab/function.mp3",
+  "text": "function",
+  "kind": "vocab_word",
+  "lesson": "AP-A-02"
+ },
+ {
+  "id": "vocab__function__ex",
+  "file": "audio/vocab/function__ex.mp3",
+  "text": "The function of the nozzle is to melt plastic.",
+  "kind": "vocab_example",
+  "lesson": "AP-A-02"
+ },
+ {
+  "id": "vocab__is_used_for",
+  "file": "audio/vocab/is_used_for.mp3",
+  "text": "is used for",
+  "kind": "vocab_word",
+  "lesson": "AP-A-02"
+ },
+ {
+  "id": "vocab__is_used_for__ex",
+  "file": "audio/vocab/is_used_for__ex.mp3",
+  "text": "A caliper is used for measuring.",
+  "kind": "vocab_example",
+  "lesson": "AP-A-02"
+ },
+ {
+  "id": "ap_b_bl1__intro",
+  "file": "audio/lessons/ap_b_bl1/intro.mp3",
+  "text": "3D Printer Safety and Supervised Operation. Bambu Lab Level 1 — Safety Certified. Today's goal: Explain the main hazards of a 3D printer and the classroom rules, and pass the safety check to earn Safety Certified.",
+  "kind": "lesson_intro",
+  "lesson": "AP-B-BL1"
+ },
+ {
+  "id": "ap_b_bl1__s1",
+  "file": "audio/lessons/ap_b_bl1/s1.mp3",
+  "text": "An enclosed printer is not automatically safe. The P1S has a closed box, a glass door and a carbon air filter. That helps, but it does not make the printer safe for anyone to use alone. The nozzle reaches up to 300 degrees. The bed reaches up to 100 degrees. The tool head moves fast. Plastic gives off fumes and tiny particles when it melts.",
+  "kind": "lesson_text",
+  "lesson": "AP-B-BL1"
+ },
+ {
+  "id": "ap_b_bl1__s2",
+  "file": "audio/lessons/ap_b_bl1/s2.mp3",
+  "text": "Spot the hazard. Tap each hazard on the printer picture to learn the rule.",
+  "kind": "lesson_interactive",
+  "lesson": "AP-B-BL1"
+ },
+ {
+  "id": "ap_b_bl1__s3",
+  "file": "audio/lessons/ap_b_bl1/s3.mp3",
+  "text": "Our classroom printer rules. Step 1. Only authorised adults start, stop or maintain the printer. Step 2. Students never open the door or reach in while it is printing or hot. Step 3. Keep the room ventilated; the printer stays away from where students sit for long periods. Step 4. Print with PLA or PETG in class. ABS and ASA only with strong ventilation and adult decision. Step 5. Never leave a print running in an empty school without the adult in charge agreeing. Step 6. Hot parts: wait until the bed is cool before removing prints. Step 7. Report any smell of burning, strange noise or smoke immediately to an adult; the adult switches off and unplugs. Step 8. Keep long hair, sleeves and lanyards away from the machine. Step 9. Use the scraper away from your body. Step 10. Small printed parts are not for children under 3.",
+  "kind": "lesson_steps",
+  "lesson": "AP-B-BL1"
+ },
+ {
+  "id": "ap_b_bl1__s4",
+  "file": "audio/lessons/ap_b_bl1/s4.mp3",
+  "text": "Say the rules. Try these: I must never something while the printer is something If I smell burning, I something Only something can start the printer.",
+  "kind": "lesson_speak",
+  "lesson": "AP-B-BL1"
+ },
+ {
+  "id": "ap_b_bl1__s5",
+  "file": "audio/lessons/ap_b_bl1/s5.mp3",
+  "text": "Safety check. Answer the quiz. You need all answers correct to earn the Safety Certified badge. The teacher then signs your assessment sheet.",
+  "kind": "lesson_text",
+  "lesson": "AP-B-BL1"
+ },
+ {
+  "id": "vocab__hazard",
+  "file": "audio/vocab/hazard.mp3",
+  "text": "hazard",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL1"
+ },
+ {
+  "id": "vocab__hazard__ex",
+  "file": "audio/vocab/hazard__ex.mp3",
+  "text": "Hot surfaces are a hazard.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL1"
+ },
+ {
+  "id": "vocab__nozzle",
+  "file": "audio/vocab/nozzle.mp3",
+  "text": "nozzle",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL1"
+ },
+ {
+  "id": "vocab__nozzle__ex",
+  "file": "audio/vocab/nozzle__ex.mp3",
+  "text": "The nozzle is 300 degrees.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL1"
+ },
+ {
+  "id": "vocab__fumes",
+  "file": "audio/vocab/fumes.mp3",
+  "text": "fumes",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL1"
+ },
+ {
+  "id": "vocab__fumes__ex",
+  "file": "audio/vocab/fumes__ex.mp3",
+  "text": "Open the window for the fumes.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL1"
+ },
+ {
+  "id": "vocab__ventilation",
+  "file": "audio/vocab/ventilation.mp3",
+  "text": "ventilation",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL1"
+ },
+ {
+  "id": "vocab__ventilation__ex",
+  "file": "audio/vocab/ventilation__ex.mp3",
+  "text": "Good ventilation is important.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL1"
+ },
+ {
+  "id": "vocab__enclosure",
+  "file": "audio/vocab/enclosure.mp3",
+  "text": "enclosure",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL1"
+ },
+ {
+  "id": "vocab__enclosure__ex",
+  "file": "audio/vocab/enclosure__ex.mp3",
+  "text": "The enclosure keeps heat in.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL1"
+ },
+ {
+  "id": "vocab__supervise",
+  "file": "audio/vocab/supervise.mp3",
+  "text": "supervise",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL1"
+ },
+ {
+  "id": "vocab__supervise__ex",
+  "file": "audio/vocab/supervise__ex.mp3",
+  "text": "An adult supervises the printer.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL1"
+ },
+ {
+  "id": "vocab__authorised",
+  "file": "audio/vocab/authorised.mp3",
+  "text": "authorised",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL1"
+ },
+ {
+  "id": "vocab__authorised__ex",
+  "file": "audio/vocab/authorised__ex.mp3",
+  "text": "Only authorised adults use it.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL1"
+ },
+ {
+  "id": "vocab__heated_bed",
+  "file": "audio/vocab/heated_bed.mp3",
+  "text": "heated bed",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL1"
+ },
+ {
+  "id": "vocab__heated_bed__ex",
+  "file": "audio/vocab/heated_bed__ex.mp3",
+  "text": "Wait for the heated bed to cool.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL1"
+ },
+ {
+  "id": "vocab__scraper",
+  "file": "audio/vocab/scraper.mp3",
+  "text": "scraper",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL1"
+ },
+ {
+  "id": "vocab__scraper__ex",
+  "file": "audio/vocab/scraper__ex.mp3",
+  "text": "Use the scraper carefully.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL1"
+ },
+ {
+  "id": "vocab__emergency",
+  "file": "audio/vocab/emergency.mp3",
+  "text": "emergency",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL1"
+ },
+ {
+  "id": "vocab__emergency__ex",
+  "file": "audio/vocab/emergency__ex.mp3",
+  "text": "In an emergency, call an adult.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL1"
+ },
+ {
+  "id": "ap_b_bl2__intro",
+  "file": "audio/lessons/ap_b_bl2/intro.mp3",
+  "text": "Meet the P1S: Parts and What They Do. Bambu Lab Level 1. Today's goal: Name the main parts of the P1S and AMS and explain the job of each part in English.",
+  "kind": "lesson_intro",
+  "lesson": "AP-B-BL2"
+ },
+ {
+  "id": "ap_b_bl2__s1",
+  "file": "audio/lessons/ap_b_bl2/s1.mp3",
+  "text": "How an FDM printer builds. The P1S is an FDM printer: Fused Deposition Modelling. Plastic filament is pushed into a hot nozzle, melted and drawn in thin lines, layer by layer, until the object is complete.",
+  "kind": "lesson_text",
+  "lesson": "AP-B-BL2"
+ },
+ {
+  "id": "ap_b_bl2__s2",
+  "file": "audio/lessons/ap_b_bl2/s2.mp3",
+  "text": "Explore the parts. Tap each part of the printer to hear its name and job.",
+  "kind": "lesson_interactive",
+  "lesson": "AP-B-BL2"
+ },
+ {
+  "id": "ap_b_bl2__s3",
+  "file": "audio/lessons/ap_b_bl2/s3.mp3",
+  "text": "The AMS. The AMS — Automatic Material System — holds four spools of filament. The printer can switch between them automatically, so one print can have up to four colours, or more with extra AMS units. Every colour change pushes some waste plastic out, so multicolour prints use more filament and more time.",
+  "kind": "lesson_text",
+  "lesson": "AP-B-BL2"
+ },
+ {
+  "id": "ap_b_bl2__s4",
+  "file": "audio/lessons/ap_b_bl2/s4.mp3",
+  "text": "Explain it. Try these: The something is used for something Filament goes from the something to the something and then something The AMS lets us something",
+  "kind": "lesson_speak",
+  "lesson": "AP-B-BL2"
+ },
+ {
+  "id": "vocab__filament",
+  "file": "audio/vocab/filament.mp3",
+  "text": "filament",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL2"
+ },
+ {
+  "id": "vocab__filament__ex",
+  "file": "audio/vocab/filament__ex.mp3",
+  "text": "The filament is 1.75 mm thick.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL2"
+ },
+ {
+  "id": "vocab__spool",
+  "file": "audio/vocab/spool.mp3",
+  "text": "spool",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL2"
+ },
+ {
+  "id": "vocab__spool__ex",
+  "file": "audio/vocab/spool__ex.mp3",
+  "text": "Put the spool in the AMS.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL2"
+ },
+ {
+  "id": "vocab__extruder",
+  "file": "audio/vocab/extruder.mp3",
+  "text": "extruder",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL2"
+ },
+ {
+  "id": "vocab__extruder__ex",
+  "file": "audio/vocab/extruder__ex.mp3",
+  "text": "The extruder pushes the filament.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL2"
+ },
+ {
+  "id": "vocab__hot_end",
+  "file": "audio/vocab/hot_end.mp3",
+  "text": "hot end",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL2"
+ },
+ {
+  "id": "vocab__hot_end__ex",
+  "file": "audio/vocab/hot_end__ex.mp3",
+  "text": "The hot end is all metal.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL2"
+ },
+ {
+  "id": "vocab__tool_head",
+  "file": "audio/vocab/tool_head.mp3",
+  "text": "tool head",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL2"
+ },
+ {
+  "id": "vocab__tool_head__ex",
+  "file": "audio/vocab/tool_head__ex.mp3",
+  "text": "The tool head moves fast.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL2"
+ },
+ {
+  "id": "vocab__build_plate",
+  "file": "audio/vocab/build_plate.mp3",
+  "text": "build plate",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL2"
+ },
+ {
+  "id": "vocab__build_plate__ex",
+  "file": "audio/vocab/build_plate__ex.mp3",
+  "text": "Clean the build plate.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL2"
+ },
+ {
+  "id": "vocab__layer",
+  "file": "audio/vocab/layer.mp3",
+  "text": "layer",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL2"
+ },
+ {
+  "id": "vocab__layer__ex",
+  "file": "audio/vocab/layer__ex.mp3",
+  "text": "Each layer is 0.2 mm.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL2"
+ },
+ {
+  "id": "vocab__camera",
+  "file": "audio/vocab/camera.mp3",
+  "text": "camera",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL2"
+ },
+ {
+  "id": "vocab__camera__ex",
+  "file": "audio/vocab/camera__ex.mp3",
+  "text": "Check the camera in the app.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL2"
+ },
+ {
+  "id": "vocab__cooling_fan",
+  "file": "audio/vocab/cooling_fan.mp3",
+  "text": "cooling fan",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL2"
+ },
+ {
+  "id": "vocab__cooling_fan__ex",
+  "file": "audio/vocab/cooling_fan__ex.mp3",
+  "text": "The cooling fan is loud.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL2"
+ },
+ {
+  "id": "ap_b_bl3__intro",
+  "file": "audio/lessons/ap_b_bl3/intro.mp3",
+  "text": "From Idea to Print: CAD, STL, 3MF and Bambu Studio. Bambu Lab Level 2. Today's goal: Design a simple object in a CAD tool, export it, open it in Bambu Studio and prepare a print file.",
+  "kind": "lesson_intro",
+  "lesson": "AP-B-BL3"
+ },
+ {
+  "id": "ap_b_bl3__s1",
+  "file": "audio/lessons/ap_b_bl3/s1.mp3",
+  "text": "The workflow. Every print follows the same path. Idea and sketch. CAD model. Export to STL or 3MF. Slice in Bambu Studio. The adult sends the job to the printer. Print, remove, check quality.",
+  "kind": "lesson_text",
+  "lesson": "AP-B-BL3"
+ },
+ {
+  "id": "ap_b_bl3__s2",
+  "file": "audio/lessons/ap_b_bl3/s2.mp3",
+  "text": "Which file is which?. Sort each file type into the right box.",
+  "kind": "lesson_interactive",
+  "lesson": "AP-B-BL3"
+ },
+ {
+  "id": "ap_b_bl3__s3",
+  "file": "audio/lessons/ap_b_bl3/s3.mp3",
+  "text": "File formats. STL stores only the shape as triangles — no colour, no units, no settings. 3MF stores the shape and can also store colours, several parts and print settings, which is why Bambu Studio saves projects as 3MF. OBJ and GLB are mostly used for games and 3D viewers. SCAD is an OpenSCAD source file: change the numbers and the model updates. STEP is used in engineering CAD.",
+  "kind": "lesson_text",
+  "lesson": "AP-B-BL3"
+ },
+ {
+  "id": "ap_b_bl3__s4",
+  "file": "audio/lessons/ap_b_bl3/s4.mp3",
+  "text": "Make your first name tag. Step 1. Open Tinkercad (free, browser) or OpenSCAD (free, offline). Step 2. Option A — Tinkercad: drag a box 70 by 22 by 3 mm, add text 1.2 mm high, add a 5 mm hole. Step 3. Option B — OpenSCAD: open name_tag.scad, change name = \"ANNA\", press F6 then export STL. Step 4. Open the STL or 3MF in Bambu Studio. Step 5. Choose the printer P1S, plate and filament (PLA). Step 6. Press Slice. Read the time and grams. Step 7. Save the project (.3mf) with your name and give it to the teacher.",
+  "kind": "lesson_steps",
+  "lesson": "AP-B-BL3"
+ },
+ {
+  "id": "ap_b_bl3__s5",
+  "file": "audio/lessons/ap_b_bl3/s5.mp3",
+  "text": "Name tag. The parametric name tag is the first project for every student.",
+  "kind": "lesson_make",
+  "lesson": "AP-B-BL3"
+ },
+ {
+  "id": "ap_b_bl3__s6",
+  "file": "audio/lessons/ap_b_bl3/s6.mp3",
+  "text": "Explain it. Try these: I exported my model as something because something STL is different from 3MF because something Bambu Studio told me it will take something minutes and something grams.",
+  "kind": "lesson_speak",
+  "lesson": "AP-B-BL3"
+ },
+ {
+  "id": "vocab__cad",
+  "file": "audio/vocab/cad.mp3",
+  "text": "CAD",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL3"
+ },
+ {
+  "id": "vocab__cad__ex",
+  "file": "audio/vocab/cad__ex.mp3",
+  "text": "I designed it in CAD.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL3"
+ },
+ {
+  "id": "vocab__sketch",
+  "file": "audio/vocab/sketch.mp3",
+  "text": "sketch",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL3"
+ },
+ {
+  "id": "vocab__sketch__ex",
+  "file": "audio/vocab/sketch__ex.mp3",
+  "text": "Start with a sketch.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL3"
+ },
+ {
+  "id": "vocab__slicer",
+  "file": "audio/vocab/slicer.mp3",
+  "text": "slicer",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL3"
+ },
+ {
+  "id": "vocab__slicer__ex",
+  "file": "audio/vocab/slicer__ex.mp3",
+  "text": "Bambu Studio is a slicer.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL3"
+ },
+ {
+  "id": "vocab__slice",
+  "file": "audio/vocab/slice.mp3",
+  "text": "slice",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL3"
+ },
+ {
+  "id": "vocab__slice__ex",
+  "file": "audio/vocab/slice__ex.mp3",
+  "text": "Slice the model.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL3"
+ },
+ {
+  "id": "vocab__file_format",
+  "file": "audio/vocab/file_format.mp3",
+  "text": "file format",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL3"
+ },
+ {
+  "id": "vocab__file_format__ex",
+  "file": "audio/vocab/file_format__ex.mp3",
+  "text": "STL is a file format.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL3"
+ },
+ {
+  "id": "vocab__project",
+  "file": "audio/vocab/project.mp3",
+  "text": "project",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL3"
+ },
+ {
+  "id": "vocab__project__ex",
+  "file": "audio/vocab/project__ex.mp3",
+  "text": "Save the project as 3MF.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL3"
+ },
+ {
+  "id": "vocab__plate",
+  "file": "audio/vocab/plate.mp3",
+  "text": "plate",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL3"
+ },
+ {
+  "id": "vocab__plate__ex",
+  "file": "audio/vocab/plate__ex.mp3",
+  "text": "Put two tags on the plate.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL3"
+ },
+ {
+  "id": "vocab__preview",
+  "file": "audio/vocab/preview.mp3",
+  "text": "preview",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL3"
+ },
+ {
+  "id": "vocab__preview__ex",
+  "file": "audio/vocab/preview__ex.mp3",
+  "text": "Check the preview for problems.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL3"
+ },
+ {
+  "id": "ap_b_bl4__intro",
+  "file": "audio/lessons/ap_b_bl4/intro.mp3",
+  "text": "Slicing Choices: Layers, Infill, Walls, Supports, Orientation. Bambu Lab Level 2. Today's goal: Choose layer height, infill, walls, supports and orientation for a given object and predict how each choice changes time, strength and quality.",
+  "kind": "lesson_intro",
+  "lesson": "AP-B-BL4"
+ },
+ {
+  "id": "ap_b_bl4__s1",
+  "file": "audio/lessons/ap_b_bl4/s1.mp3",
+  "text": "Every choice is a trade-off. Thinner layers look smoother but take longer. More infill is stronger but uses more plastic. Supports let you print overhangs but leave marks and waste. A good maker chooses on purpose.",
+  "kind": "lesson_text",
+  "lesson": "AP-B-BL4"
+ },
+ {
+  "id": "ap_b_bl4__s2",
+  "file": "audio/lessons/ap_b_bl4/s2.mp3",
+  "text": "Slicer simulator. Move the sliders and watch the estimated time, grams and strength change. This is a teaching model, not Bambu Studio — always check the real numbers in Bambu Studio.",
+  "kind": "lesson_interactive",
+  "lesson": "AP-B-BL4"
+ },
+ {
+  "id": "ap_b_bl4__s3",
+  "file": "audio/lessons/ap_b_bl4/s3.mp3",
+  "text": "Orientation and overhangs. Plastic cannot be printed in the air. Parts that lean out more than about 45 degrees usually need support. Turn the model so that the flattest, largest face is on the plate, and so that the strongest direction matches how it will be used: layers are weakest when pulled apart.",
+  "kind": "lesson_text",
+  "lesson": "AP-B-BL4"
+ },
+ {
+  "id": "ap_b_bl4__s4",
+  "file": "audio/lessons/ap_b_bl4/s4.mp3",
+  "text": "Decide like an engineer. Step 1. What is it for? Decoration, toy, tool? Step 2. Choose orientation: big flat face down; fewest overhangs. Step 3. Choose layer height: 0.2 mm standard; 0.12–0.16 mm for miniatures; 0.28 mm for quick drafts. Step 4. Choose walls and infill: decoration 2 walls / 10–15%; useful object 3–4 walls / 15–25%. Step 5. Supports: only where needed; try tree supports for miniatures. Step 6. Slice, read time and grams, adjust.",
+  "kind": "lesson_steps",
+  "lesson": "AP-B-BL4"
+ },
+ {
+  "id": "ap_b_bl4__s5",
+  "file": "audio/lessons/ap_b_bl4/s5.mp3",
+  "text": "Justify your settings. Try these: I chose 0.12 mm layers because something I didn't use supports because something If I increase the infill, the print will be something",
+  "kind": "lesson_speak",
+  "lesson": "AP-B-BL4"
+ },
+ {
+  "id": "vocab__layer_height",
+  "file": "audio/vocab/layer_height.mp3",
+  "text": "layer height",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL4"
+ },
+ {
+  "id": "vocab__layer_height__ex",
+  "file": "audio/vocab/layer_height__ex.mp3",
+  "text": "The layer height is 0.2 mm.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL4"
+ },
+ {
+  "id": "vocab__infill",
+  "file": "audio/vocab/infill.mp3",
+  "text": "infill",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL4"
+ },
+ {
+  "id": "vocab__infill__ex",
+  "file": "audio/vocab/infill__ex.mp3",
+  "text": "15% infill is enough.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL4"
+ },
+ {
+  "id": "vocab__wall",
+  "file": "audio/vocab/wall.mp3",
+  "text": "wall",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL4"
+ },
+ {
+  "id": "vocab__wall__ex",
+  "file": "audio/vocab/wall__ex.mp3",
+  "text": "Use three walls for strength.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL4"
+ },
+ {
+  "id": "vocab__overhang",
+  "file": "audio/vocab/overhang.mp3",
+  "text": "overhang",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL4"
+ },
+ {
+  "id": "vocab__overhang__ex",
+  "file": "audio/vocab/overhang__ex.mp3",
+  "text": "This overhang needs support.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL4"
+ },
+ {
+  "id": "vocab__orientation",
+  "file": "audio/vocab/orientation.mp3",
+  "text": "orientation",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL4"
+ },
+ {
+  "id": "vocab__orientation__ex",
+  "file": "audio/vocab/orientation__ex.mp3",
+  "text": "Change the orientation.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL4"
+ },
+ {
+  "id": "vocab__trade_off",
+  "file": "audio/vocab/trade_off.mp3",
+  "text": "trade-off",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL4"
+ },
+ {
+  "id": "vocab__trade_off__ex",
+  "file": "audio/vocab/trade_off__ex.mp3",
+  "text": "Speed versus quality is a trade-off.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL4"
+ },
+ {
+  "id": "vocab__draft",
+  "file": "audio/vocab/draft.mp3",
+  "text": "draft",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL4"
+ },
+ {
+  "id": "vocab__draft__ex",
+  "file": "audio/vocab/draft__ex.mp3",
+  "text": "Print a draft first.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL4"
+ },
+ {
+  "id": "ap_b_bl5__intro",
+  "file": "audio/lessons/ap_b_bl5/intro.mp3",
+  "text": "Filament, AMS Colour and Estimating Time and Material. Bambu Lab Level 3. Today's goal: Choose a suitable filament, plan an AMS colour print and estimate print time, grams and cost before printing.",
+  "kind": "lesson_intro",
+  "lesson": "AP-B-BL5"
+ },
+ {
+  "id": "ap_b_bl5__s1",
+  "file": "audio/lessons/ap_b_bl5/s1.mp3",
+  "text": "Which plastic?. PLA is easy, low-odour and great for classroom models, but it softens in a hot car. PETG is tougher and more heat-resistant. TPU is flexible like rubber. ABS and ASA resist heat and sunlight but give off more fumes, so in school they need strong ventilation and an adult's decision. Always store filament dry.",
+  "kind": "lesson_text",
+  "lesson": "AP-B-BL5"
+ },
+ {
+  "id": "ap_b_bl5__s2",
+  "file": "audio/lessons/ap_b_bl5/s2.mp3",
+  "text": "Choose the filament. Pick the object and its use. The chooser suggests a material and explains why.",
+  "kind": "lesson_interactive",
+  "lesson": "AP-B-BL5"
+ },
+ {
+  "id": "ap_b_bl5__s3",
+  "file": "audio/lessons/ap_b_bl5/s3.mp3",
+  "text": "Estimating. Bambu Studio shows the time and the grams after slicing. Grams times price per gram gives material cost. Multicolour prints add purge waste and time for every colour change; Bambu Studio shows this as flushed filament. Planning a full day: add the times, leave gaps for plate removal and cooling, and keep the longest prints for when an adult is present.",
+  "kind": "lesson_text",
+  "lesson": "AP-B-BL5"
+ },
+ {
+  "id": "ap_b_bl5__s4",
+  "file": "audio/lessons/ap_b_bl5/s4.mp3",
+  "text": "Plan a two-colour ornament. Step 1. Open star_ornament in Bambu Studio. Step 2. Paint the name in a second colour (or use the colour change at layer height). Step 3. Slice and compare grams with the one-colour version. Step 4. Note the extra purge grams. Step 5. Decide: is the second colour worth it?",
+  "kind": "lesson_steps",
+  "lesson": "AP-B-BL5"
+ },
+ {
+  "id": "ap_b_bl5__s5",
+  "file": "audio/lessons/ap_b_bl5/s5.mp3",
+  "text": "Explain your choice. Try these: I chose PETG because something The second colour adds something grams and something minutes. It is (not) worth it because something",
+  "kind": "lesson_speak",
+  "lesson": "AP-B-BL5"
+ },
+ {
+  "id": "vocab__pla",
+  "file": "audio/vocab/pla.mp3",
+  "text": "PLA",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL5"
+ },
+ {
+  "id": "vocab__pla__ex",
+  "file": "audio/vocab/pla__ex.mp3",
+  "text": "We use PLA in class.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL5"
+ },
+ {
+  "id": "vocab__petg",
+  "file": "audio/vocab/petg.mp3",
+  "text": "PETG",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL5"
+ },
+ {
+  "id": "vocab__petg__ex",
+  "file": "audio/vocab/petg__ex.mp3",
+  "text": "The phone stand is PETG.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL5"
+ },
+ {
+  "id": "vocab__flexible",
+  "file": "audio/vocab/flexible.mp3",
+  "text": "flexible",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL5"
+ },
+ {
+  "id": "vocab__flexible__ex",
+  "file": "audio/vocab/flexible__ex.mp3",
+  "text": "TPU is flexible.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL5"
+ },
+ {
+  "id": "vocab__moisture",
+  "file": "audio/vocab/moisture.mp3",
+  "text": "moisture",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL5"
+ },
+ {
+  "id": "vocab__moisture__ex",
+  "file": "audio/vocab/moisture__ex.mp3",
+  "text": "Moisture ruins filament.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL5"
+ },
+ {
+  "id": "vocab__purge",
+  "file": "audio/vocab/purge.mp3",
+  "text": "purge",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL5"
+ },
+ {
+  "id": "vocab__purge__ex",
+  "file": "audio/vocab/purge__ex.mp3",
+  "text": "Purge waste is plastic we throw away.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL5"
+ },
+ {
+  "id": "vocab__schedule",
+  "file": "audio/vocab/schedule.mp3",
+  "text": "schedule",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL5"
+ },
+ {
+  "id": "vocab__schedule__ex",
+  "file": "audio/vocab/schedule__ex.mp3",
+  "text": "The printing schedule is on the wall.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL5"
+ },
+ {
+  "id": "vocab__consumption",
+  "file": "audio/vocab/consumption.mp3",
+  "text": "consumption",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL5"
+ },
+ {
+  "id": "vocab__consumption__ex",
+  "file": "audio/vocab/consumption__ex.mp3",
+  "text": "Filament consumption is 12 grams.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL5"
+ },
+ {
+  "id": "ap_b_bl6__intro",
+  "file": "audio/lessons/ap_b_bl6/intro.mp3",
+  "text": "Troubleshooting, Maintenance and Quality Control. Bambu Lab Level 3–4. Today's goal: Diagnose common print problems from a photo, choose the right fix, and understand the official maintenance schedule.",
+  "kind": "lesson_intro",
+  "lesson": "AP-B-BL6"
+ },
+ {
+  "id": "ap_b_bl6__s1",
+  "file": "audio/lessons/ap_b_bl6/s1.mp3",
+  "text": "Read the print like a detective. Every failed print tells a story. Spaghetti means the print came loose from the plate. Gaps and thin lines mean under-extrusion. Thin hairs between parts are stringing. Corners lifting is warping. Find the cause before you change anything.",
+  "kind": "lesson_text",
+  "lesson": "AP-B-BL6"
+ },
+ {
+  "id": "ap_b_bl6__s2",
+  "file": "audio/lessons/ap_b_bl6/s2.mp3",
+  "text": "Problem and fix. Match each problem with the most likely cause and fix.",
+  "kind": "lesson_interactive",
+  "lesson": "AP-B-BL6"
+ },
+ {
+  "id": "ap_b_bl6__s3",
+  "file": "audio/lessons/ap_b_bl6/s3.mp3",
+  "text": "Official maintenance (adults only). Safety: Power off and unplug the printer before any maintenance (Bambu Lab wiki). Step 1. Every print: check the plate is clean; wash the textured PEI plate with warm water and dish soap when prints stop sticking; avoid touching the surface. Step 2. Monthly: check the X-axis carbon rods and wipe with isopropyl alcohol (IPA). Never grease the carbon rods. Step 3. Monthly: clean the Y and Z linear rods; every 3 months apply a thin coat of anti-rust oil or grease as the wiki describes. Step 4. Every 3 months: grease the three Z-axis lead screws. Step 5. When dirty or under-extruding: clean the nozzle (heated to 200  degrees, heat-resistant gloves) or do a cold pull, following the official guide. Step 6. Log every maintenance task with date and initials.",
+  "kind": "lesson_steps",
+  "lesson": "AP-B-BL6"
+ },
+ {
+  "id": "ap_b_bl6__s4",
+  "file": "audio/lessons/ap_b_bl6/s4.mp3",
+  "text": "Quality control. Before a print goes to its owner, check it: Does it match the size? Measure one key size with the caliper. Are there stringing hairs, sharp edges or loose support pieces? Is it safe for the age of the person receiving it? Record pass or fail.",
+  "kind": "lesson_text",
+  "lesson": "AP-B-BL6"
+ },
+ {
+  "id": "ap_b_bl6__s5",
+  "file": "audio/lessons/ap_b_bl6/s5.mp3",
+  "text": "Report a problem. Try these: The print failed because something I think the cause is something so we should something Quality check: the width is something mm, which is within tolerance.",
+  "kind": "lesson_speak",
+  "lesson": "AP-B-BL6"
+ },
+ {
+  "id": "vocab__troubleshoot",
+  "file": "audio/vocab/troubleshoot.mp3",
+  "text": "troubleshoot",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL6"
+ },
+ {
+  "id": "vocab__troubleshoot__ex",
+  "file": "audio/vocab/troubleshoot__ex.mp3",
+  "text": "Let's troubleshoot the print.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL6"
+ },
+ {
+  "id": "vocab__warping",
+  "file": "audio/vocab/warping.mp3",
+  "text": "warping",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL6"
+ },
+ {
+  "id": "vocab__warping__ex",
+  "file": "audio/vocab/warping__ex.mp3",
+  "text": "ABS warping is common.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL6"
+ },
+ {
+  "id": "vocab__stringing",
+  "file": "audio/vocab/stringing.mp3",
+  "text": "stringing",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL6"
+ },
+ {
+  "id": "vocab__stringing__ex",
+  "file": "audio/vocab/stringing__ex.mp3",
+  "text": "Drying the filament reduces stringing.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL6"
+ },
+ {
+  "id": "vocab__under_extrusion",
+  "file": "audio/vocab/under_extrusion.mp3",
+  "text": "under-extrusion",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL6"
+ },
+ {
+  "id": "vocab__under_extrusion__ex",
+  "file": "audio/vocab/under_extrusion__ex.mp3",
+  "text": "Under-extrusion makes gaps.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL6"
+ },
+ {
+  "id": "vocab__adhesion",
+  "file": "audio/vocab/adhesion.mp3",
+  "text": "adhesion",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL6"
+ },
+ {
+  "id": "vocab__adhesion__ex",
+  "file": "audio/vocab/adhesion__ex.mp3",
+  "text": "Clean the plate for better adhesion.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL6"
+ },
+ {
+  "id": "vocab__clog",
+  "file": "audio/vocab/clog.mp3",
+  "text": "clog",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL6"
+ },
+ {
+  "id": "vocab__clog__ex",
+  "file": "audio/vocab/clog__ex.mp3",
+  "text": "A cold pull can clear a clog.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL6"
+ },
+ {
+  "id": "vocab__maintenance",
+  "file": "audio/vocab/maintenance.mp3",
+  "text": "maintenance",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL6"
+ },
+ {
+  "id": "vocab__maintenance__ex",
+  "file": "audio/vocab/maintenance__ex.mp3",
+  "text": "Maintenance is logged.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL6"
+ },
+ {
+  "id": "vocab__inspect",
+  "file": "audio/vocab/inspect.mp3",
+  "text": "inspect",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL6"
+ },
+ {
+  "id": "vocab__inspect__ex",
+  "file": "audio/vocab/inspect__ex.mp3",
+  "text": "Inspect the first layer.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL6"
+ },
+ {
+  "id": "vocab__defect",
+  "file": "audio/vocab/defect.mp3",
+  "text": "defect",
+  "kind": "vocab_word",
+  "lesson": "AP-B-BL6"
+ },
+ {
+  "id": "vocab__defect__ex",
+  "file": "audio/vocab/defect__ex.mp3",
+  "text": "This defect fails quality control.",
+  "kind": "vocab_example",
+  "lesson": "AP-B-BL6"
+ },
+ {
+  "id": "ap_x_01__intro",
+  "file": "audio/lessons/ap_x_01/intro.mp3",
+  "text": "Christmas Maker Workshop. Make meaningful gifts — 4 sessions. Today's goal: Design, print and give a personalised gift, practising measuring, CAD, English and teamwork — with modest print times and filament.",
+  "kind": "lesson_intro",
+  "lesson": "AP-X-01"
+ },
+ {
+  "id": "ap_x_01__s1",
+  "file": "audio/lessons/ap_x_01/s1.mp3",
+  "text": "The plan. Over four sessions every student designs one personal gift, the class makes one shared creation, and an adult prints everything on a fair schedule. We choose designs that print in under one hour and use less than 15 grams each.",
+  "kind": "lesson_text",
+  "lesson": "AP-X-01"
+ },
+ {
+  "id": "ap_x_01__s2",
+  "file": "audio/lessons/ap_x_01/s2.mp3",
+  "text": "Session 1 — Ideas and measuring (60 min). Step 1. Warm-up: Christmas vocabulary game (Angolon Words list). Step 2. Who is your gift for? Write: 'I am making a … for my … because …' Step 3. Choose: name tag, star ornament, snowflake, gift box or a character miniature. Step 4. Measure: where will it hang or stand? Write the sizes. Step 5. Sign the print request form.",
+  "kind": "lesson_steps",
+  "lesson": "AP-X-01"
+ },
+ {
+  "id": "ap_x_01__s3",
+  "file": "audio/lessons/ap_x_01/s3.mp3",
+  "text": "Session 2 — Design (60 min). Step 1. Open the parametric file (name_tag / star_ornament / snowflake_ornament / gift_box). Step 2. Change the name or the numbers. Step 3. Check size: under 70 mm, thickness 2–4 mm. Step 4. Teacher checks and slices; record time and grams. Step 5. Collaborative creation: each student designs one snowflake for a class garland or tree.",
+  "kind": "lesson_steps",
+  "lesson": "AP-X-01"
+ },
+ {
+  "id": "ap_x_01__s4",
+  "file": "audio/lessons/ap_x_01/s4.mp3",
+  "text": "Session 3 — Printing and English (60 min). Step 1. Watch the camera / printer at a safe distance with the adult. Step 2. Listening: the narrated 'How a printer works' audio. Step 3. Write a gift card in English (template). Step 4. Quality control: check edges and hole.",
+  "kind": "lesson_steps",
+  "lesson": "AP-X-01"
+ },
+ {
+  "id": "ap_x_01__s5",
+  "file": "audio/lessons/ap_x_01/s5.mp3",
+  "text": "Session 4 — Finish, present and give (60 min). Step 1. Paint or add ribbon. Step 2. Present your gift in English: what, for whom, how you made it. Step 3. Wrap the gift. Step 4. Reflection: what would you improve?",
+  "kind": "lesson_steps",
+  "lesson": "AP-X-01"
+ },
+ {
+  "id": "ap_x_01__s6",
+  "file": "audio/lessons/ap_x_01/s6.mp3",
+  "text": "Print schedule planner. Add the class's jobs. The planner packs them onto plates and shows the total time and grams.",
+  "kind": "lesson_interactive",
+  "lesson": "AP-X-01"
+ },
+ {
+  "id": "vocab__ornament",
+  "file": "audio/vocab/ornament.mp3",
+  "text": "ornament",
+  "kind": "vocab_word",
+  "lesson": "AP-X-01"
+ },
+ {
+  "id": "vocab__ornament__ex",
+  "file": "audio/vocab/ornament__ex.mp3",
+  "text": "I printed a star ornament.",
+  "kind": "vocab_example",
+  "lesson": "AP-X-01"
+ },
+ {
+  "id": "vocab__decoration",
+  "file": "audio/vocab/decoration.mp3",
+  "text": "decoration",
+  "kind": "vocab_word",
+  "lesson": "AP-X-01"
+ },
+ {
+  "id": "vocab__decoration__ex",
+  "file": "audio/vocab/decoration__ex.mp3",
+  "text": "We made decorations.",
+  "kind": "vocab_example",
+  "lesson": "AP-X-01"
+ },
+ {
+  "id": "vocab__gift",
+  "file": "audio/vocab/gift.mp3",
+  "text": "gift",
+  "kind": "vocab_word",
+  "lesson": "AP-X-01"
+ },
+ {
+  "id": "vocab__gift__ex",
+  "file": "audio/vocab/gift__ex.mp3",
+  "text": "This gift is for my grandma.",
+  "kind": "vocab_example",
+  "lesson": "AP-X-01"
+ },
+ {
+  "id": "vocab__wrap",
+  "file": "audio/vocab/wrap.mp3",
+  "text": "wrap",
+  "kind": "vocab_word",
+  "lesson": "AP-X-01"
+ },
+ {
+  "id": "vocab__wrap__ex",
+  "file": "audio/vocab/wrap__ex.mp3",
+  "text": "Wrap the gift carefully.",
+  "kind": "vocab_example",
+  "lesson": "AP-X-01"
+ },
+ {
+  "id": "vocab__personalised",
+  "file": "audio/vocab/personalised.mp3",
+  "text": "personalised",
+  "kind": "vocab_word",
+  "lesson": "AP-X-01"
+ },
+ {
+  "id": "vocab__personalised__ex",
+  "file": "audio/vocab/personalised__ex.mp3",
+  "text": "It is a personalised name tag.",
+  "kind": "vocab_example",
+  "lesson": "AP-X-01"
+ },
+ {
+  "id": "vocab__ribbon",
+  "file": "audio/vocab/ribbon.mp3",
+  "text": "ribbon",
+  "kind": "vocab_word",
+  "lesson": "AP-X-01"
+ },
+ {
+  "id": "vocab__ribbon__ex",
+  "file": "audio/vocab/ribbon__ex.mp3",
+  "text": "Thread a ribbon through the hole.",
+  "kind": "vocab_example",
+  "lesson": "AP-X-01"
+ },
+ {
+  "id": "vocab__snowflake",
+  "file": "audio/vocab/snowflake.mp3",
+  "text": "snowflake",
+  "kind": "vocab_word",
+  "lesson": "AP-X-01"
+ },
+ {
+  "id": "vocab__snowflake__ex",
+  "file": "audio/vocab/snowflake__ex.mp3",
+  "text": "Every snowflake is different.",
+  "kind": "vocab_example",
+  "lesson": "AP-X-01"
+ },
+ {
+  "id": "vocab__grateful",
+  "file": "audio/vocab/grateful.mp3",
+  "text": "grateful",
+  "kind": "vocab_word",
+  "lesson": "AP-X-01"
+ },
+ {
+  "id": "vocab__grateful__ex",
+  "file": "audio/vocab/grateful__ex.mp3",
+  "text": "I am grateful for my family.",
+  "kind": "vocab_example",
+  "lesson": "AP-X-01"
+ },
+ {
+  "id": "vocab__celebrate",
+  "file": "audio/vocab/celebrate.mp3",
+  "text": "celebrate",
+  "kind": "vocab_word",
+  "lesson": "AP-X-01"
+ },
+ {
+  "id": "vocab__celebrate__ex",
+  "file": "audio/vocab/celebrate__ex.mp3",
+  "text": "We celebrate Christmas together.",
+  "kind": "vocab_example",
+  "lesson": "AP-X-01"
+ },
+ {
+  "id": "vocab__handmade",
+  "file": "audio/vocab/handmade.mp3",
+  "text": "handmade",
+  "kind": "vocab_word",
+  "lesson": "AP-X-01"
+ },
+ {
+  "id": "vocab__handmade__ex",
+  "file": "audio/vocab/handmade__ex.mp3",
+  "text": "Handmade gifts are special.",
+  "kind": "vocab_example",
+  "lesson": "AP-X-01"
+ },
+ {
+  "id": "badge__safety-certified",
+  "file": "audio/feedback/badge_safety_certified.mp3",
+  "text": "Safety first! You are Safety Certified.",
+  "kind": "achievement_feedback",
+  "lesson": ""
+ },
+ {
+  "id": "badge__3d-designer",
+  "file": "audio/feedback/badge_3d_designer.mp3",
+  "text": "Wonderful! You designed your own 3D model.",
+  "kind": "achievement_feedback",
+  "lesson": ""
+ },
+ {
+  "id": "badge__precision-master",
+  "file": "audio/feedback/badge_precision_master.mp3",
+  "text": "Precise and careful. Well done, Precision Master!",
+  "kind": "achievement_feedback",
+  "lesson": ""
+ },
+ {
+  "id": "badge__english-engineer",
+  "file": "audio/feedback/badge_english_engineer.mp3",
+  "text": "You explained it like a real engineer — in English!",
+  "kind": "achievement_feedback",
+  "lesson": ""
+ },
+ {
+  "id": "badge__inventor",
+  "file": "audio/feedback/badge_inventor.mp3",
+  "text": "A new idea is born. Great inventing!",
+  "kind": "achievement_feedback",
+  "lesson": ""
+ },
+ {
+  "id": "badge__digital-creator",
+  "file": "audio/feedback/badge_digital_creator.mp3",
+  "text": "Creative and responsible — a true Digital Creator.",
+  "kind": "achievement_feedback",
+  "lesson": ""
+ },
+ {
+  "id": "badge__repair-apprentice",
+  "file": "audio/feedback/badge_repair_apprentice.mp3",
+  "text": "You fixed something real. Excellent work!",
+  "kind": "achievement_feedback",
+  "lesson": ""
+ },
+ {
+  "id": "badge__problem-solver",
+  "file": "audio/feedback/badge_problem_solver.mp3",
+  "text": "You found the cause and solved it!",
+  "kind": "achievement_feedback",
+  "lesson": ""
+ },
+ {
+  "id": "badge__gift-maker",
+  "file": "audio/feedback/badge_gift_maker.mp3",
+  "text": "Your gift will make someone happy. Beautiful!",
+  "kind": "achievement_feedback",
+  "lesson": ""
+ },
+ {
+  "id": "badge__team-builder",
+  "file": "audio/feedback/badge_team_builder.mp3",
+  "text": "Together we are stronger. Great teamwork!",
+  "kind": "achievement_feedback",
+  "lesson": ""
+ },
+ {
+  "id": "badge__entrepreneur",
+  "file": "audio/feedback/badge_entrepreneur.mp3",
+  "text": "Smart thinking! You are a young entrepreneur.",
+  "kind": "achievement_feedback",
+  "lesson": ""
+ },
+ {
+  "id": "badge__master-maker",
+  "file": "audio/feedback/badge_master_maker.mp3",
+  "text": "Master Maker! You can design, make, check and explain.",
+  "kind": "achievement_feedback",
+  "lesson": ""
+ },
+ {
+  "id": "ui__welcome",
+  "file": "audio/ui/welcome.mp3",
+  "text": "Welcome to Angolon Plus. Choose a pathway or a lesson to begin.",
+  "kind": "ui_feedback",
+  "lesson": ""
+ },
+ {
+  "id": "ui__correct",
+  "file": "audio/ui/correct.mp3",
+  "text": "Correct! Well done.",
+  "kind": "ui_feedback",
+  "lesson": ""
+ },
+ {
+  "id": "ui__try_again",
+  "file": "audio/ui/try_again.mp3",
+  "text": "Not quite. Have another try.",
+  "kind": "ui_feedback",
+  "lesson": ""
+ },
+ {
+  "id": "ui__quiz_done",
+  "file": "audio/ui/quiz_done.mp3",
+  "text": "You finished the quiz. Check your score and talk about it with your teacher.",
+  "kind": "ui_feedback",
+  "lesson": ""
+ },
+ {
+  "id": "ui__challenge",
+  "file": "audio/ui/challenge.mp3",
+  "text": "Here is your challenge. Plan it, make it and show it.",
+  "kind": "ui_feedback",
+  "lesson": ""
+ },
+ {
+  "id": "ui__listen_repeat",
+  "file": "audio/ui/listen_repeat.mp3",
+  "text": "Listen and repeat.",
+  "kind": "ui_feedback",
+  "lesson": ""
+ }
+]

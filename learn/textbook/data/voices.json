@@ -1,0 +1,182 @@
+[
+ {
+  "voice_id": "kokoro-bf_emma",
+  "display_name": "Emma",
+  "description": "clear, warm, measured; best British female quality",
+  "roles": "narrator, teacher, guide",
+  "license": "Apache-2.0",
+  "usage_restrictions": "yes (Apache-2.0: include LICENSE + NOTICE)",
+  "sample_file": "audio/voices/kokoro-bf_emma.mp3"
+ },
+ {
+  "voice_id": "kokoro-bm_george",
+  "display_name": "George",
+  "description": "steady, authoritative, formal",
+  "roles": "narrator, scholar, magistrate",
+  "license": "Apache-2.0",
+  "usage_restrictions": "yes (Apache-2.0: include LICENSE + NOTICE)",
+  "sample_file": "audio/voices/kokoro-bm_george.mp3"
+ },
+ {
+  "voice_id": "kokoro-bm_lewis",
+  "display_name": "Lewis",
+  "description": "deep, gravelly, slow",
+  "roles": "elder, merchant, gatekeeper",
+  "license": "Apache-2.0",
+  "usage_restrictions": "yes (Apache-2.0: include LICENSE + NOTICE)",
+  "sample_file": "audio/voices/kokoro-bm_lewis.mp3"
+ },
+ {
+  "voice_id": "kokoro-bm_fable",
+  "display_name": "Fable",
+  "description": "expressive storyteller, dramatic",
+  "roles": "storyteller, actor, dramatic villain",
+  "license": "Apache-2.0",
+  "usage_restrictions": "yes (Apache-2.0: include LICENSE + NOTICE)",
+  "sample_file": "audio/voices/kokoro-bm_fable.mp3"
+ },
+ {
+  "voice_id": "kokoro-bm_daniel",
+  "display_name": "Daniel",
+  "description": "calm, precise, quiet",
+  "roles": "investigator, clerk, scholar",
+  "license": "Apache-2.0",
+  "usage_restrictions": "yes (Apache-2.0: include LICENSE + NOTICE)",
+  "sample_file": "audio/voices/kokoro-bm_daniel.mp3"
+ },
+ {
+  "voice_id": "kokoro-bf_isabella",
+  "display_name": "Isabella",
+  "description": "bright, brisk, confident",
+  "roles": "merchant, innkeeper, captain",
+  "license": "Apache-2.0",
+  "usage_restrictions": "yes (Apache-2.0: include LICENSE + NOTICE)",
+  "sample_file": "audio/voices/kokoro-bf_isabella.mp3"
+ },
+ {
+  "voice_id": "kokoro-bf_alice",
+  "display_name": "Alice",
+  "description": "light, higher-pitched, youthful-sounding (adult voice)",
+  "roles": "apprentice, young villager, student",
+  "license": "Apache-2.0",
+  "usage_restrictions": "yes (Apache-2.0: include LICENSE + NOTICE)",
+  "sample_file": "audio/voices/kokoro-bf_alice.mp3"
+ },
+ {
+  "voice_id": "kokoro-bf_lily",
+  "display_name": "Lily",
+  "description": "soft, gentle, youthful-sounding (adult voice)",
+  "roles": "shy helper, maid, young witness",
+  "license": "Apache-2.0",
+  "usage_restrictions": "yes (Apache-2.0: include LICENSE + NOTICE)",
+  "sample_file": "audio/voices/kokoro-bf_lily.mp3"
+ },
+ {
+  "voice_id": "kokoro-af_heart",
+  "display_name": "Heart",
+  "description": "warm, natural; highest-rated Kokoro voice",
+  "roles": "narrator, tutor, friendly guide",
+  "license": "Apache-2.0",
+  "usage_restrictions": "yes (Apache-2.0: include LICENSE + NOTICE)",
+  "sample_file": "audio/voices/kokoro-af_heart.mp3"
+ },
+ {
+  "voice_id": "kokoro-af_bella",
+  "display_name": "Bella",
+  "description": "expressive, energetic",
+  "roles": "hero, cheerful villager, host",
+  "license": "Apache-2.0",
+  "usage_restrictions": "yes (Apache-2.0: include LICENSE + NOTICE)",
+  "sample_file": "audio/voices/kokoro-af_bella.mp3"
+ },
+ {
+  "voice_id": "kokoro-af_sky",
+  "display_name": "Sky",
+  "description": "light, airy, youthful-sounding (adult voice)",
+  "roles": "young adventurer, sprite, apprentice",
+  "license": "Apache-2.0",
+  "usage_restrictions": "yes (Apache-2.0: include LICENSE + NOTICE)",
+  "sample_file": "audio/voices/kokoro-af_sky.mp3"
+ },
+ {
+  "voice_id": "kokoro-am_michael",
+  "display_name": "Michael",
+  "description": "friendly, even, clear",
+  "roles": "instructions, guide, shopkeeper",
+  "license": "Apache-2.0",
+  "usage_restrictions": "yes (Apache-2.0: include LICENSE + NOTICE)",
+  "sample_file": "audio/voices/kokoro-am_michael.mp3"
+ },
+ {
+  "voice_id": "kokoro-am_fenrir",
+  "display_name": "Fenrir",
+  "description": "strong, dramatic, intense",
+  "roles": "captain, rival, dramatic announcer",
+  "license": "Apache-2.0",
+  "usage_restrictions": "yes (Apache-2.0: include LICENSE + NOTICE)",
+  "sample_file": "audio/voices/kokoro-am_fenrir.mp3"
+ },
+ {
+  "voice_id": "kokoro-am_puck",
+  "display_name": "Puck",
+  "description": "playful, bouncy, humorous",
+  "roles": "jester, trickster, comic sidekick",
+  "license": "Apache-2.0",
+  "usage_restrictions": "yes (Apache-2.0: include LICENSE + NOTICE)",
+  "sample_file": "audio/voices/kokoro-am_puck.mp3"
+ },
+ {
+  "voice_id": "kokoro-am_onyx",
+  "display_name": "Onyx",
+  "description": "very deep, slow, imposing",
+  "roles": "guard, giant, mysterious stranger",
+  "license": "Apache-2.0",
+  "usage_restrictions": "yes (Apache-2.0: include LICENSE + NOTICE)",
+  "sample_file": "audio/voices/kokoro-am_onyx.mp3"
+ },
+ {
+  "voice_id": "piper-alba",
+  "display_name": "Alba",
+  "description": "clear, friendly Scottish accent",
+  "roles": "villager, witness, traveller, healer",
+  "license": "MIT (rhasspy/piper-voices repository)",
+  "usage_restrictions": "yes",
+  "sample_file": "audio/voices/piper-alba.mp3"
+ },
+ {
+  "voice_id": "piper-norman",
+  "display_name": "Norman",
+  "description": "mature, unhurried, audiobook reader",
+  "roles": "old scholar, archivist, grandfather, narrator",
+  "license": "MIT (rhasspy/piper-voices repository)",
+  "usage_restrictions": "yes",
+  "sample_file": "audio/voices/piper-norman.mp3"
+ },
+ {
+  "voice_id": "piper-joe",
+  "display_name": "Joe",
+  "description": "deep, steady, plain-spoken",
+  "roles": "blacksmith, sailor, villager, guard",
+  "license": "MIT (rhasspy/piper-voices repository)",
+  "usage_restrictions": "yes",
+  "sample_file": "audio/voices/piper-joe.mp3"
+ },
+ {
+  "voice_id": "qwen-boy_a",
+  "display_name": "Boy A (age ~6–8)",
+  "description": "young boy; used for Ezra in TITAN Awakens B006–B007T",
+  "roles": "Ezra; younger boy characters",
+  "license": "Apache-2.0 (Qwen3-TTS)",
+  "usage_restrictions": "synthetic designed voice; not a clone",
+  "sample_file": "audio/voices/01_qwen-design_boyA_age7.mp3"
+ },
+ {
+  "voice_id": "qwen-boy_b",
+  "display_name": "Boy B (age ~9–12)",
+  "description": "older boy; used for Beni in TITAN Awakens B006–B007T",
+  "roles": "Beni, Timmy, Brad; older boy characters",
+  "license": "Apache-2.0 (Qwen3-TTS)",
+  "usage_restrictions": "synthetic designed voice; not a clone",
+  "sample_file": "audio/voices/03_qwen-design_boyB_age11.mp3"
+ }
+]

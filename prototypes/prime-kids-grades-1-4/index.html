@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AngolOn Prime Kids Curriculum</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --secondary: #18bc9c;
+            --bg-color: #f4f7f6;
+            --text-dark: #333;
+            --card-bg: #fff;
+            --border-radius: 8px;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Language Toggle Classes */
+        body.lang-en .hu { display: none; }
+        body.lang-hu .en { display: none; }
+
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 2rem 1rem;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            position: relative;
+        }
+
+        .lang-toggle-btn {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background-color: rgba(255, 255, 255, 0.2);
+            color: white;
+            border: 2px solid white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .lang-toggle-btn:hover {
+            background-color: white;
+            color: var(--primary);
+        }
+
+        header h1 { margin: 0; font-size: 2.2rem; }
+        header p { margin-top: 10px; font-size: 1.1rem; opacity: 0.9; }
+
+        .container {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .grade-nav {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .grade-btn {
+            background-color: var(--card-bg);
+            color: var(--primary);
+            border: 2px solid var(--secondary);
+            padding: 1rem 2rem;
+            font-size: 1.1rem;
+            font-weight: bold;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        .grade-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .grade-btn.active {
+            background-color: var(--secondary);
+            color: white;
+        }
+
+        .grade-content {
+            display: none;
+            background: var(--card-bg);
+            border-radius: var(--border-radius);
+            padding: 2rem;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            animation: fadeIn 0.4s ease-in-out;
+        }
+
+        .grade-content.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .grade-content h2 {
+            color: var(--primary);
+            border-bottom: 3px solid var(--secondary);
+            padding-bottom: 0.5rem;
+            margin-top: 0;
+        }
+
+        .needs-list {
+            margin-top: 1.5rem;
+        }
+
+        .needs-list h3 {
+            color: #d35400;
+            margin-bottom: 0.5rem;
+        }
+
+        .needs-list ul {
+            padding-left: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .needs-list li {
+            margin-bottom: 0.5rem;
+        }
+
+        .books-section {
+            background-color: #e8f4f8;
+            border-left: 5px solid #3498db;
+            padding: 1.5rem;
+            border-radius: 4px;
+            margin-top: 2rem;
+        }
+
+        .books-section h3 {
+            margin-top: 0;
+            color: #2980b9;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .book-list {
+            list-style-type: square;
+            padding-left: 1.2rem;
+        }
+
+    </style>
+</head>
+<body class="lang-en">
+
+    <header>
+        <button class="lang-toggle-btn" onclick="toggleLanguage()">
+            <span class="en">🇭🇺 Váltás Magyarra</span>
+            <span class="hu">🇬🇧 Switch to English</span>
+        </button>
+        <h1>
+            <span class="en">Prime Kids Education Framework</span>
+            <span class="hu">Prime Kids Oktatási Keretrendszer</span>
+        </h1>
+        <p>
+            <span class="en">Developmental Needs & Curriculum Focus (Grades 1-4)</span>
+            <span class="hu">Fejlődési szükségletek és tantervi fókusz (1-4. évfolyam)</span>
+        </p>
+    </header>
+
+    <div class="container">
+        
+        <div class="grade-nav">
+            <button class="grade-btn active" onclick="showGrade('grade1', this)">
+                <span class="en">Grade 1</span><span class="hu">1. Osztály</span>
+            </button>
+            <button class="grade-btn" onclick="showGrade('grade2', this)">
+                <span class="en">Grade 2</span><span class="hu">2. Osztály</span>
+            </button>
+            <button class="grade-btn" onclick="showGrade('grade3', this)">
+                <span class="en">Grade 3</span><span class="hu">3. Osztály</span>
+            </button>
+            <button class="grade-btn" onclick="showGrade('grade4', this)">
+                <span class="en">Grade 4</span><span class="hu">4. Osztály</span>
+            </button>
+        </div>
+
+        <!-- GRADE 1 CONTENT -->
+        <div id="grade1" class="grade-content active">
+            <h2>
+                <span class="en">Grade 1: The Transition Year</span>
+                <span class="hu">1. Osztály: Az átmenet éve</span>
+            </h2>
+            <p>
+                <span class="en">The primary developmental need for first graders is a smooth transition from the play-based environment of kindergarten to the structured learning environment of school. Patience, positive reinforcement, and play-integrated learning are crucial.</span>
+                <span class="hu">Az első osztályosok elsődleges fejlődési szükséglete a zökkenőmentes átmenet az óvodai játékos környezetből az iskola strukturált tanulási környezetébe. A türelem, a pozitív megerősítés és a játékba ágyazott tanulás elengedhetetlen.</span>
+            </p>
+            
+            <div class="needs-list">
+                <h3>
+                    <span class="en">Cognitive & Academic Needs</span>
+                    <span class="hu">Kognitív és tanulmányi szükségletek</span>
+                </h3>
+                <ul>
+                    <li>
+                        <span class="en"><strong>Foundational Literacy:</strong> Learning the alphabet, phonemic awareness, and forming basic letters/words.</span>
+                        <span class="hu"><strong>Alapvető írás-olvasás:</strong> Az ábécé elsajátítása, fonématudatosság, alapvető betűk/szavak formálása.</span>
+                    </li>
+                    <li>
+                        <span class="en"><strong>Basic Numeracy:</strong> Understanding the concept of numbers, counting up to 20, and simple addition/subtraction.</span>
+                        <span class="hu"><strong>Alapvető számolás:</strong> A számfogalom megértése, számolás 20-ig, egyszerű összeadás/kivonás.</span>
+                    </li>
+                    <li>
+                        <span class="en"><strong>Attention Span:</strong> Activities must be kept relatively short (15-20 minutes) as sustained focus is still developing.</span>
+                        <span class="hu"><strong>Figyelem:</strong> A tevékenységeket viszonylag röviden (15-20 perc) kell tartani, mivel a tartós figyelem még fejlődik.</span>
+                    </li>
+                </ul>
+
+                <h3>
+                    <span class="en">Social & Emotional Needs</span>
+                    <span class="hu">Szociális és érzelmi szükségletek</span>
+                </h3>
+                <ul>
+                    <li>
+                        <span class="en">Learning to follow classroom rules, routines, and raising hands.</span>
+                        <span class="hu">Az osztálytermi szabályok, rutinok követésének és a jelentkezésnek az elsajátítása.</span>
+                    </li>
+                    <li>
+                        <span class="en">Developing sharing skills and conflict resolution with peers.</span>
+                        <span class="hu">A megosztás képességének és a kortársakkal való konfliktuskezelésnek a fejlesztése.</span>
+                    </li>
+                    <li>
+                        <span class="en">Building self-confidence in their new identity as a "student."</span>
+                        <span class="hu">Önbizalom építése az új, "tanulói" identitásukban.</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="books-section">
+                <h3>
+                    📚 <span class="en">Assigned Books & Materials</span><span class="hu">Kijelölt tankönyvek és eszközök</span>
+                </h3>
+                <ul class="book-list">
+                    <li>Az én ábécém</li>
+                    <li>Betűbarangoló – Ábécés munkatankönyv I. kötet</li>
+                    <li>Betűbarangoló – Ábécés munkatankönyv II. kötet</li>
+                    <li>Betűbarangoló – Kisbetűs írás munkafüzet 1.</li>
+                    <li>Egy lépés a betű – Olvasás-írás előkészítő munkafüzet</li>
+                    <li>Ének-zene 1.</li>
+                    <li>Etika 1.</li>
+                    <li>Gyöngybetűk munkafüzet 1.</li>
+                    <li>Sokszínű matematika 1. – I. félév</li>
+                    <li>Sokszínű matematika 1. – II. félév</li>
+                    <li>Számolófüzet 1.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- GRADE 2 CONTENT -->
+        <div id="grade2" class="grade-content">
+            <h2>
+                <span class="en">Grade 2: Automating Skills</span>
+                <span class="hu">2. Osztály: A készségek automatizálása</span>
+            </h2>
+            <p>
+                <span class="en">Second graders are moving past the initial shock of school. The primary need here is practice and automation. Skills that required intense concentration in Grade 1 should start becoming second nature.</span>
+                <span class="hu">A másodikosok már túljutottak az iskola kezdeti sokkján. Itt az elsődleges szükséglet a gyakorlás és az automatizálás. Azok a készségek, amelyek az első osztályban intenzív koncentrációt igényeltek, kezdenek második természetté válni.</span>
+            </p>
+            
+            <div class="needs-list">
+                <h3>
+                    <span class="en">Cognitive & Academic Needs</span>
+                    <span class="hu">Kognitív és tanulmányi szükségletek</span>
+                </h3>
+                <ul>
+                    <li>
+                        <span class="en"><strong>Reading Fluency:</strong> Moving from decoding individual words to reading sentences with natural rhythm and comprehension.</span>
+                        <span class="hu"><strong>Olvasási folyékonyság:</strong> Átmenet az egyes szavak dekódolásától a mondatok természetes ritmusú, értő olvasásáig.</span>
+                    </li>
+                    <li>
+                        <span class="en"><strong>Expanding Math:</strong> Expanding the number range to 100. Introduction to the concepts of multiplication and division.</span>
+                        <span class="hu"><strong>Bővülő matematika:</strong> A számkör kiterjesztése 100-ig. A szorzás és osztás fogalmának bevezetése.</span>
+                    </li>
+                    <li>
+                        <span class="en"><strong>Writing Stamina:</strong> Writing longer sentences and basic short paragraphs. Improving handwriting legibility.</span>
+                        <span class="hu"><strong>Írási állóképesség:</strong> Hosszabb mondatok és alapvető rövid bekezdések írása. A kézírás olvashatóságának javítása.</span>
+                    </li>
+                </ul>
+
+                <h3>
+                    <span class="en">Social & Emotional Needs</span>
+                    <span class="hu">Szociális és érzelmi szükségletek</span>
+                </h3>
+                <ul>
+                    <li>
+                        <span class="en">Developing empathy and understanding others' perspectives.</span>
+                        <span class="hu">Empátia fejlesztése és mások nézőpontjának megértése.</span>
+                    </li>
+                    <li>
+                        <span class="en">Increased need for independence in completing tasks.</span>
+                        <span class="hu">Megnövekedett igény az önállóságra a feladatok elvégzésében.</span>
+                    </li>
+                    <li>
+                        <span class="en">Sensitivity to fairness and rules during group play.</span>
+                        <span class="hu">Érzékenység a méltányosságra és a szabályokra a csoportos játék során.</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="books-section">
+                <h3>
+                    📚 <span class="en">Assigned Books & Materials</span><span class="hu">Kijelölt tankönyvek és eszközök</span>
+                </h3>
+                <ul class="book-list">
+                    <li>Hétszínvarázs olvasókönyv 2.</li>
+                    <li>Hétszínvarázs munkafüzet 2.</li>
+                    <li>Nyelvtan és helyesírás tankönyv 2.</li>
+                    <li>Nyelvtan és helyesírás munkafüzet 2.</li>
+                    <li>Technika és tervezés tankönyv 2.</li>
+                    <li>Ének-zene 2.</li>
+                    <li>Etika 2.</li>
+                    <li>Sokszínű matematika 2. – I. félév</li>
+                    <li>Sokszínű matematika 2. – II. félév</li>
+                    <li>Számolófüzet 2.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- GRADE 3 CONTENT -->
+        <div id="grade3" class="grade-content">
+            <h2>
+                <span class="en">Grade 3: Reading to Learn</span>
+                <span class="hu">3. Osztály: Olvasás a tanulásért</span>
+            </h2>
+            <p>
+                <span class="en">Grade 3 is a major pivot point. The focus shifts from "learning to read" to "reading to learn." Students are expected to handle more abstract concepts and manage a wider variety of subjects.</span>
+                <span class="hu">A 3. osztály jelentős fordulópont. A fókusz az "olvasni tanulásról" az "olvasás a tanulásért" fázisra tolódik. A tanulóktól elvárják, hogy elvontabb fogalmakat kezeljenek, és többféle tantárggyal boldoguljanak.</span>
+            </p>
+            
+            <div class="needs-list">
+                <h3>
+                    <span class="en">Cognitive & Academic Needs</span>
+                    <span class="hu">Kognitív és tanulmányi szükségletek</span>
+                </h3>
+                <ul>
+                    <li>
+                        <span class="en"><strong>Subject Expansion:</strong> Introduction to formalized Environmental Studies and Digital Culture.</span>
+                        <span class="hu"><strong>Tantárgyi bővülés:</strong> A formális Környezetismeret és Digitális kultúra bevezetése.</span>
+                    </li>
+                    <li>
+                        <span class="en"><strong>Complex Comprehension:</strong> Extracting information from informative texts, not just narratives.</span>
+                        <span class="hu"><strong>Komplex szövegértés:</strong> Információk kinyerése ismeretterjesztő szövegekből, nem csak elbeszélésekből.</span>
+                    </li>
+                    <li>
+                        <span class="en"><strong>Advanced Math:</strong> Number range up to 10,000. Mastering the multiplication tables and basic geometry.</span>
+                        <span class="hu"><strong>Haladó matematika:</strong> Számkör 10 000-ig. A szorzótábla és az alapvető geometria elsajátítása.</span>
+                    </li>
+                    <li>
+                        <span class="en"><strong>Critical Thinking:</strong> Beginning to ask "why" and "how" rather than just "what."</span>
+                        <span class="hu"><strong>Kritikai gondolkodás:</strong> A "mit" helyett egyre inkább a "miért" és a "hogyan" kérdések megfogalmazása.</span>
+                    </li>
+                </ul>
+
+                <h3>
+                    <span class="en">Social & Emotional Needs</span>
+                    <span class="hu">Szociális és érzelmi szükségletek</span>
+                </h3>
+                <ul>
+                    <li>
+                        <span class="en">Forming closer, more complex friendships (often gender-segregated at this age).</span>
+                        <span class="hu">Szorosabb, összetettebb barátságok kialakítása (ebben a korban gyakran nemek szerint elkülönülve).</span>
+                    </li>
+                    <li>
+                        <span class="en">Developing a sense of competence and pride in their work.</span>
+                        <span class="hu">A kompetenciaérzés és a munkájukra való büszkeség kialakulása.</span>
+                    </li>
+                    <li>
+                        <span class="en">Need for structured organizational skills (keeping track of homework and multiple notebooks).</span>
+                        <span class="hu">Strukturált szervezési készségek iránti igény (házi feladatok és több füzet nyomon követése).</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="books-section">
+                <h3>
+                    📚 <span class="en">Assigned Books & Materials</span><span class="hu">Kijelölt tankönyvek és eszközök</span>
+                </h3>
+                <ul class="book-list">
+                    <li>Hétszínvirág olvasókönyv 3.</li>
+                    <li>Hétszínvirág munkafüzet 3.</li>
+                    <li>Nyelvtan és helyesírás tankönyv 3.</li>
+                    <li>Nyelvtan és helyesírás / Szövegalkotás munkafüzet 3.</li>
+                    <li>Technika és tervezés tankönyv 3.</li>
+                    <li>Ének-zene 3.</li>
+                    <li>Etika 3. Beszélgessünk!</li>
+                    <li>Édes anyanyelvem – Nyelvhasználat–szövegalkotás munkatankönyv 3. I. kötet</li>
+                    <li>Környezetismeret tankönyv 3.</li>
+                    <li>Sokszínű matematika 3. – I. félév</li>
+                    <li>Sokszínű matematika 3. – II. félév</li>
+                    <li>Számolófüzet 3.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- GRADE 4 CONTENT -->
+        <div id="grade4" class="grade-content">
+            <h2>
+                <span class="en">Grade 4: Preparing for Upper Primary</span>
+                <span class="hu">4. Osztály: Felkészülés a felső tagozatra</span>
+            </h2>
+            <p>
+                <span class="en">Fourth graders are the leaders of the lower primary school. They need to develop strong independent study habits and prepare for the transition to specialized subject teachers in Grade 5.</span>
+                <span class="hu">A negyedikesek az alsó tagozat vezetői. Erős önálló tanulási szokásokat kell kialakítaniuk, és fel kell készülniük az 5. osztályos szaktanárokra való átállásra.</span>
+            </p>
+            
+            <div class="needs-list">
+                <h3>
+                    <span class="en">Cognitive & Academic Needs</span>
+                    <span class="hu">Kognitív és tanulmányi szükségletek</span>
+                </h3>
+                <ul>
+                    <li>
+                        <span class="en"><strong>Independent Study:</strong> Ability to do homework and research with minimal adult supervision.</span>
+                        <span class="hu"><strong>Önálló tanulás:</strong> Házi feladatok és kutatómunka elvégzése minimális felnőtt felügyelettel.</span>
+                    </li>
+                    <li>
+                        <span class="en"><strong>Foreign Language:</strong> Formal introduction to modern foreign languages (English/German).</span>
+                        <span class="hu"><strong>Idegen nyelv:</strong> A modern idegen nyelvek (angol/német) formális bevezetése.</span>
+                    </li>
+                    <li>
+                        <span class="en"><strong>Math Mastery:</strong> Number range up to 100,000. Proficient in all four basic operations and multi-step word problems.</span>
+                        <span class="hu"><strong>Matematikai magabiztosság:</strong> Számkör 100 000-ig. Mind a négy alapművelet és a több lépéses szöveges feladatok magabiztos használata.</span>
+                    </li>
+                    <li>
+                        <span class="en"><strong>Complex Writing:</strong> Structuring essays with introductions, body paragraphs, and conclusions.</span>
+                        <span class="hu"><strong>Komplex írás:</strong> Fogalmazások strukturálása bevezetéssel, tárgyalással és befejezéssel.</span>
+                    </li>
+                </ul>
+
+                <h3>
+                    <span class="en">Social & Emotional Needs</span>
+                    <span class="hu">Szociális és érzelmi szükségletek</span>
+                </h3>
+                <ul>
+                    <li>
+                        <span class="en">Strong desire for peer acceptance and social belonging.</span>
+                        <span class="hu">Erős vágy a kortársak általi elfogadásra és a társadalmi hovatartozásra.</span>
+                    </li>
+                    <li>
+                        <span class="en">Developing a stronger moral compass and sense of justice.</span>
+                        <span class="hu">Erősebb erkölcsi iránytű és igazságérzet kialakulása.</span>
+                    </li>
+                    <li>
+                        <span class="en">Needing physical outlets for energy as bodies prepare for pre-adolescent growth.</span>
+                        <span class="hu">Fizikai levezetés szükségessége az energiák levezetésére, ahogy a testük felkészül a serdülőkor előtti növekedésre.</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="books-section">
+                <h3>
+                    📚 <span class="en">Assigned Books & Materials</span><span class="hu">Kijelölt tankönyvek és eszközök</span>
+                </h3>
+                <ul class="book-list">
+                    <li>Környezetismeret tankönyv 4.</li>
+                    <li>Etika 4. Beszélgessünk!</li>
+                    <li>Technika és tervezés tankönyv 4.</li>
+                    <li>Ének-zene tankönyv 4.</li>
+                    <li>Magyar nyelv / Nyelvtan tankönyv 4.</li>
+                    <li>Magyar nyelv / Nyelvtan munkafüzet 4.</li>
+                    <li>Olvasókönyv 4. – Hétszín sorozat</li>
+                    <li>Olvasás munkafüzet 4. – Hétszín sorozat</li>
+                    <li>Édes anyanyelvem – Nyelvhasználat–szövegalkotás munkatankönyv 4. I. kötet</li>
+                    <li>Édes anyanyelvem – Nyelvhasználat–szövegalkotás munkatankönyv 4. II. kötet</li>
+                    <li>Sokszínű matematika 4. – I. félév</li>
+                    <li>Sokszínű matematika 4. – II. félév</li>
+                    <li>Számolófüzet 4.</li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        function showGrade(gradeId, btnElement) {
+            // Hide all grade content
+            const contents = document.querySelectorAll('.grade-content');
+            contents.forEach(content => {
+                content.classList.remove('active');
+            });
+
+            // Remove active class from all buttons
+            const buttons = document.querySelectorAll('.grade-btn');
+            buttons.forEach(button => {
+                button.classList.remove('active');
+            });
+
+            // Show the selected grade content
+            document.getElementById(gradeId).classList.add('active');
+            
+            // Add active class to the clicked button
+            btnElement.classList.add('active');
+        }
+
+        function toggleLanguage() {
+            const body = document.body;
+            if (body.classList.contains('lang-en')) {
+                body.classList.remove('lang-en');
+                body.classList.add('lang-hu');
+            } else {
+                body.classList.remove('lang-hu');
+                body.classList.add('lang-en');
+            }
+        }
+    </script>
+</body>
+</html>

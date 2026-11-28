@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AngolOn Level Test — Reading &amp; Listening</title>
+<meta name="description" content="AngolOn Level Test: a short practical Reading and Listening check in the world of Bobul. Approximately 25–30 minutes.">
+<meta name="theme-color" content="#141a24">
+<link rel="icon" href="assets/img/01-AngolOn-Level-Test-Banner.jpeg">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<!-- progress bar (hidden on the opening and result screens) -->
+<div class="topbar" id="topbar" hidden>
+  <div class="topbar-inner">
+    <div class="topbar-row">
+      <strong id="stepLabel">Introduction</strong>
+      <span id="stepCount">Step 1 of 8</span>
+    </div>
+    <div class="bar"><i id="barFill"></i></div>
+  </div>
+</div>
+
+<!-- ===================== OPENING ===================== -->
+<div id="opening" class="screen active">
+  <header class="hero">
+    <div class="hero-inner">
+      <img src="assets/img/01-AngolOn-Level-Test-Banner.jpeg"
+           alt="AngolOn Level Test — a watchtower, a valley and a glowing portal beside a castle at sunset."
+           fetchpriority="high">
+    </div>
+    <div class="hero-tag">
+      Read. Listen. Understand. Discover your current range.
+      <div class="rule"></div>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <div class="start-card">
+      <label for="learnerName">Your name</label>
+      <input type="text" id="learnerName" name="learnerName" placeholder="e.g. Anna Kovács"
+             autocomplete="name" autocapitalize="words" spellcheck="false" maxlength="60">
+      <div class="validation" id="nameWarn"></div>
+
+      <div class="btn-row">
+        <button type="button" id="startBtn" class="btn btn-primary">Start Test</button>
+      </div>
+
+      <ul class="facts">
+        <li>3 reading passages and 4 short recordings</li>
+        <li>29 multiple-choice questions · about 25–30 minutes</li>
+        <li>Headphones recommended for the listening parts</li>
+        <li>Your result appears on screen at the end</li>
+      </ul>
+
+      <p class="note">
+        This is a practical diagnostic to estimate your current Reading and Listening range.
+        It is <strong>not</strong> an official CEFR certificate. Speaking and Writing are assessed
+        separately with Chris.
+      </p>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== TEST + RESULT ===================== -->
+<main id="app" class="screen" role="main"></main>
+
+<footer>
+  AngolOn · Level Test V2 — Reading &amp; Listening<br>
+  Artwork and story from <em>The Legend of Novara Prime</em>.
+</footer>
+
+<script src="assets/js/content.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
