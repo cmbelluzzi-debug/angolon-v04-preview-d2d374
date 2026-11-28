@@ -7,6 +7,11 @@
   const app = () => document.getElementById('app');
   const hu = txt => HU() && txt ? AP.huLine(txt) : null;
   AP.routes = AP.routes || {};
+  const WORDS_APP = '../../words/app/index.html';
+  const wordsBox = links => (links && links.length) ? h('div',{class:'v53-wordsbox'},
+      h('b',{}, '🔤 '+tr('Already taught in AngolOn Words (Mini Lessons):','Már szerepel az AngolOn Words minileckéi között:')), ' ', links.map(l=>'„'+l.title+'”').join(', '),
+      h('p',{class:'meta'}, tr('Do that 60-second Mini Lesson first. This page does not repeat it: it reinforces the topic with new scenarios and different activities.','Előbb csináld meg azt az egyperces minileckét. Ez az oldal nem ismétli meg, hanem új helyzetekkel és más feladatokkal erősíti a témát.')),
+      h('a',{class:'btn small alt',href:WORDS_APP}, tr('Open AngolOn Words → Mini Lessons','AngolOn Words megnyitása → Minileckék'))) : null;
   const shuffle = a => { a = a.slice(); for (let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; };
   const pick = a => a[Math.floor(Math.random()*a.length)];
   const norm = s => String(s||'').toLowerCase().replace(/[’‘`]/g,"'").replace(/can't/g,'can not').replace(/won't/g,'will not').replace(/cannot/g,'can not')
@@ -30,6 +35,7 @@
     const card = (icon, title, sub, href) => h('a',{class:'card link v53-card',href}, h('div',{style:'font-size:2rem'},icon), h('h3',{},title), h('div',{class:'meta'},sub));
     const nW = d.vocab.reduce((a,s)=>a+s.words.length,0);
     root.append(h('div',{class:'grid'},
+      card('🔤', tr('AngolOn Words · Mini Lessons','AngolOn Words · Minileckék'), (d.words_minilessons||[]).length+tr(' existing 30–90 second lessons (open the app, then Mini Lessons). Start here; the labs reinforce them.',' meglévő 30–90 másodperces lecke (nyisd meg az appot, majd a Minileckéket). Itt kezdd; a laborok ezeket erősítik.'), WORDS_APP),
       card('🔬', tr('Language Lab','Nyelvi labor'), d.lab.length+tr(' topics: confusing words and grammar, 5 activity types each',' téma: összekevert szavak és nyelvtan, mindegyikben 5 feladattípus'), '#/lab'),
       card('🔊', tr('Sound Lab · Pre-A1','Hanglabor · Pre-A1'), d.sound.length+tr(' sets: alphabet, W/V, pan/pen, numbers, colors, time…',' csomag: ábécé, W/V, pan/pen, számok, színek, idő…'), '#/sound'),
       card('📚', tr('Vocabulary collections','Szókincs-gyűjtemények'), d.vocab.length+tr(' sets · ',' csomag · ')+nW+tr(' words · AngolOn Words format',' szó · AngolOn Words formátum'), '#/vocab-sets'),
@@ -39,6 +45,7 @@
       card('🛠️', tr('Lessons (33)','Leckék (33)'), tr('Including the 14 Expansion Pack lessons (draft)','Benne a 14 bővítőcsomag-lecke (vázlat)'), '#/'),
       card('🖨', tr('Printables and 3D models','Nyomtatható anyagok és 3D modellek'), tr('PDF, SVG posters, 8 untested models','PDF, SVG poszterek, 8 nem tesztelt modell'), '#/library'),
       card('🤖', AP.t('titan.knowledge','TITAN knowledge'), tr('What TITAN knows about the site, EN and HU','Amit TITAN tud az oldalról, angolul és magyarul'), '#/titan-knowledge')));
+    if (d.words_minilessons) root.append(h('details',{class:'section'}, h('summary',{}, tr('What the AngolOn Words Mini Lessons already cover','Amit az AngolOn Words minileckéi már lefednek')), h('ul',{}, d.words_minilessons.map(m=>h('li',{}, m.title)))));
     root.append(h('h2',{}, tr('Planned, not built yet','Tervezett, még nem elkészült')));
     root.append(h('p',{class:'note'}, tr('These parts of the specification are not published as activities yet (no buttons, so nothing pretends to work):','A specifikáció ezen részei még nincsenek feladatként közzétéve (nincs gomb, így semmi nem tesz úgy, mintha működne):')));
     root.append(h('ul',{class:'v53-planned'}, ['English in Action role-plays (restaurant, hotel, airport, job interview, meetings, customer service…)','Interest collections beyond the existing lessons (horses, terrarium, farming, pottery, music, maps, biographies…)','Reading Library: graded adaptations of the original stories and the Bobül universe, mini-books','Exam Preparation: original B1/B2/C1 and IELTS-style practice (existing level tests are unchanged)','More games: Guess Who?, Who Am I?, Twenty Questions, Describe It Draw It, Guess That Movie, Sell Me This, Pretend Store, Collaborative Story, Creature Designer, Vocabulary Adventure, Classroom Inventory Challenge'].map(x=>h('li',{},x))));
@@ -57,7 +64,7 @@
     const render = () => { list.innerHTML='';
       [['contrast',tr('Confusing words','Összekevert szavak')],['grammar',tr('Grammar','Nyelvtan')]].forEach(([g,label]) => {
         const items = d.lab.filter(t=>t.group===g && (!sel.value || t.level===sel.value)); if (!items.length) return;
-        list.append(h('h2',{}, label+' ('+items.length+')'), h('div',{class:'v53-topics'}, items.map(t => h('a',{class:'v53-topic',href:'#/lab/'+t.id,'data-id':t.id}, h('b',{},t.title), h('span',{class:'meta'}, ' '+t.level+(done[t.id]?' · ✅ '+done[t.id]:'')), t.real.length? h('span',{class:'v53-real'}, tr('real learner example','valódi tanulói példa')):null)))); }); };
+        list.append(h('h2',{}, label+' ('+items.length+')'), h('div',{class:'v53-topics'}, items.map(t => h('a',{class:'v53-topic',href:'#/lab/'+t.id,'data-id':t.id}, h('b',{},t.title), h('span',{class:'meta'}, ' '+t.level+(done[t.id]?' · ✅ '+done[t.id]:'')), t.real.length? h('span',{class:'v53-real'}, tr('real learner example','valódi tanulói példa')):null, t.words_links? h('span',{class:'v53-real v53-reinf'}, tr('reinforces AngolOn Words','az AngolOn Words-öt erősíti')):null)))); }); };
     sel.onchange = render; root.append(h('div',{class:'pl-filters'}, sel), list); render();
   };
   function labTopic(id){
@@ -68,6 +75,7 @@
     const upd = () => { scoreEl.textContent = tr('Score: ','Pontszám: ')+score+' / '+total; const s=AP.state.get('v53lab',{}); s[t.id]=score+'/'+total; AP.state.set('v53lab',s); };
     const mark = ok => { total++; if (ok) score++; upd(); };
     root.append(h('div',{class:'meta'}, t.level+' · '+(t.group==='contrast'?tr('Confusing words','Összekevert szavak'):tr('Grammar','Nyelvtan'))), h('h1',{}, t.title));
+    if (t.words_links) root.append(wordsBox(t.words_links));
     const s1 = h('div',{class:'section'}, h('h2',{}, AP.playBtn(null, t.explain, t.title), ' 1. '+tr('Explanation','Magyarázat')), h('div',{class:'body'}, t.explain), hu(t.hu));
     if (t.real.length) s1.append(h('div',{class:'v53-realbox'}, h('b',{}, tr('Real learner difficulty (anonymized):','Valódi tanulói nehézség (anonim):')), t.real.map(r => h('div',{}, h('s',{class:'badc'}, r[0]), ' → ', h('b',{class:'good'}, r[1])))));
     root.append(s1);
@@ -121,7 +129,7 @@
     const d = D(); const s = d.sound.find(x=>x.id===id); const root = app();
     root.append(back('#/sound', tr('Sound Lab','Hanglabor')));
     if (!s) { root.append(h('p',{}, 'Not found: '+id)); return; }
-    root.append(h('h1',{}, s.title), hu(s.hu), voiceNote()); if (s.note) root.append(h('p',{class:'note'}, s.note));
+    root.append(h('h1',{}, s.title), wordsBox(s.words_links), hu(s.hu), voiceNote()); if (s.note) root.append(h('p',{class:'note'}, s.note));
     const play = it => say(it.s, it.t, it.a);
     root.append(h('div',{class:'section'}, h('h2',{}, '👂 '+tr('Tap and listen','Koppints és hallgasd')), h('div',{class:'v53-tiles'}, s.items.map(it => tile(it, s.kind, ()=>play(it))))));
     if (s.kind==='repeat') {

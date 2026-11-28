@@ -42,3 +42,5 @@
 .v53-vs .v53-tile{min-width:120px;font-size:1.1rem}
 .v53-planned li{margin:4px 0}
 .v53-card{text-decoration:none;color:inherit}
+.v53-wordsbox{border:1px solid #9fd3c7;background:#eefaf6;border-radius:12px;padding:10px 12px;margin:8px 0;overflow-wrap:anywhere}
+.v53-reinf{background:#e6f0ff;color:#1f4f9c}
