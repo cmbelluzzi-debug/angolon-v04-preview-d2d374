@@ -774,5 +774,20 @@
  "nav.practice": "Gyakorlás",
  "practice.title": "Gyakorlótár",
  "titan.knowledge": "TITAN tudástár",
- "nav.hub": "Tanulási könyvtár"
+ "nav.hub": "Tanulási könyvtár",
+ "home4.book": "Tankönyv",
+ "home4.book.d": "33 illusztrált lecke, A1–C1",
+ "home4.lib": "Tanulási könyvtár",
+ "home4.lib.d": "Nyelvi labor, Hanglabor, Napi ötös, szókincs",
+ "home4.games": "Játékok és feladatok",
+ "home4.games.d": "Beszélgetős játékok és 150 gyakorlófeladat",
+ "home4.lab": "Nyelvi labor",
+ "home4.sound": "Hanglabor",
+ "home4.daily5": "Napi angol ötös",
+ "home4.dl": "Letöltések",
+ "tb.book": "Tankönyv",
+ "tb.hub": "Tanulási könyvtár",
+ "tb.games": "Játékok és feladatok",
+ "tb.dl": "Letöltések",
+ "tb.words": "Leckeszavak"
 }

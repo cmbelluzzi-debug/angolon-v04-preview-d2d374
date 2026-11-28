@@ -774,5 +774,20 @@
  "nav.practice": "Practice",
  "practice.title": "Practice Library",
  "titan.knowledge": "TITAN knowledge",
- "nav.hub": "Learning Library"
+ "nav.hub": "Learning Library",
+ "home4.book": "Textbook",
+ "home4.book.d": "33 illustrated lessons, A1 to C1",
+ "home4.lib": "Learning Library",
+ "home4.lib.d": "Language Lab, Sound Lab, Daily Five, vocabulary",
+ "home4.games": "Games & Activities",
+ "home4.games.d": "Conversation games and 150 practice activities",
+ "home4.lab": "Language Lab",
+ "home4.sound": "Sound Lab",
+ "home4.daily5": "Daily English Five",
+ "home4.dl": "Downloads",
+ "tb.book": "Textbook",
+ "tb.hub": "Learning Library",
+ "tb.games": "Games & Activities",
+ "tb.dl": "Downloads",
+ "tb.words": "Lesson words"
 }

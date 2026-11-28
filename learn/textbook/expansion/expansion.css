@@ -44,3 +44,14 @@
 .v53-card{text-decoration:none;color:inherit}
 .v53-wordsbox{border:1px solid #9fd3c7;background:#eefaf6;border-radius:12px;padding:10px 12px;margin:8px 0;overflow-wrap:anywhere}
 .v53-reinf{background:#e6f0ff;color:#1f4f9c}
+
+/* V5.4 navigation */
+.v54-h{margin:22px 0 10px;font-size:1.25rem}
+.v54-also{margin-top:16px;font-weight:700}
+.v54-practice{margin:10px 0 6px;max-width:560px}
+@media (max-width:700px){
+ .subnav{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;gap:6px;padding-bottom:6px;mask-image:linear-gradient(90deg,#000 88%,transparent);-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent)}
+ .subnav::-webkit-scrollbar{display:none}
+ .subnav a{flex:0 0 auto;padding:7px 12px;font-size:.92rem}
+ .subnav .chip{flex:0 0 auto}
+}

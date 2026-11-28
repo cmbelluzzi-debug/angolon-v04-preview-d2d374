@@ -34,17 +34,15 @@
     root.append(h('p',{class:'meta'}, tr('Everything that is ready to use, in one place. English is the learning language; switch to HU for Hungarian help.','Minden kész anyag egy helyen. A tanulás nyelve az angol; HU módban magyar segítséget kapsz.')));
     const card = (icon, title, sub, href) => h('a',{class:'card link v53-card',href}, h('div',{style:'font-size:2rem'},icon), h('h3',{},title), h('div',{class:'meta'},sub));
     const nW = d.vocab.reduce((a,s)=>a+s.words.length,0);
+    root.append(h('h2',{class:'v54-h'}, tr('Labs and daily practice','Laborok és napi gyakorlás')));
     root.append(h('div',{class:'grid'},
-      card('🔤', tr('AngolOn Words · Mini Lessons','AngolOn Words · Minileckék'), (d.words_minilessons||[]).length+tr(' existing 30–90 second lessons (open the app, then Mini Lessons). Start here; the labs reinforce them.',' meglévő 30–90 másodperces lecke (nyisd meg az appot, majd a Minileckéket). Itt kezdd; a laborok ezeket erősítik.'), WORDS_APP),
       card('🔬', tr('Language Lab','Nyelvi labor'), d.lab.length+tr(' topics: confusing words and grammar, 5 activity types each',' téma: összekevert szavak és nyelvtan, mindegyikben 5 feladattípus'), '#/lab'),
       card('🔊', tr('Sound Lab · Pre-A1','Hanglabor · Pre-A1'), d.sound.length+tr(' sets: alphabet, W/V, pan/pen, numbers, colors, time…',' csomag: ábécé, W/V, pan/pen, számok, színek, idő…'), '#/sound'),
-      card('📚', tr('Vocabulary collections','Szókincs-gyűjtemények'), d.vocab.length+tr(' sets · ',' csomag · ')+nW+tr(' words · AngolOn Words format',' szó · AngolOn Words formátum'), '#/vocab-sets'),
       card('5️⃣', tr('Daily English Five','Napi angol ötös'), tr('5 new words a day, listening, reading, recall, speaking, writing, review','Napi 5 új szó, hallás, olvasás, felidézés, beszéd, írás, ismétlés'), '#/daily5'),
-      card('🎲', tr('Conversation games','Beszélgetős játékok'), tr('Fix the Mistake, This or That (4 levels), Would You Rather','Javítsd ki!, Ez vagy az? (4 szint), Mit választanál?'), '#/games'),
-      card('🧩', AP.t('practice.title','Practice Library'), tr('150 daily activities, A1 to C1+','150 napi feladat, A1–C1+'), '#/practice'),
-      card('🛠️', tr('Lessons (33)','Leckék (33)'), tr('Including the 14 Expansion Pack lessons (draft)','Benne a 14 bővítőcsomag-lecke (vázlat)'), '#/'),
-      card('🖨', tr('Printables and 3D models','Nyomtatható anyagok és 3D modellek'), tr('PDF, SVG posters, 8 untested models','PDF, SVG poszterek, 8 nem tesztelt modell'), '#/library'),
+      card('📚', tr('Vocabulary collections','Szókincs-gyűjtemények'), d.vocab.length+tr(' sets · ',' csomag · ')+nW+tr(' words · AngolOn Words format',' szó · AngolOn Words formátum'), '#/vocab-sets'),
+      card('🔤', tr('AngolOn Words · Mini Lessons','AngolOn Words · Minileckék'), (d.words_minilessons||[]).length+tr(' existing 30–90 second lessons in the vocabulary app. The labs reinforce them.',' meglévő 30–90 másodperces lecke a szótanuló appban. A laborok ezeket erősítik.'), WORDS_APP),
       card('🤖', AP.t('titan.knowledge','TITAN knowledge'), tr('What TITAN knows about the site, EN and HU','Amit TITAN tud az oldalról, angolul és magyarul'), '#/titan-knowledge')));
+    root.append(h('p',{class:'v54-also'}, tr('Also: ','Még: '), h('a',{href:'#/'}, AP.t('nav.home','Textbook')), ' · ', h('a',{href:'#/games'}, AP.t('nav.games','Games & Activities')), ' · ', h('a',{href:'#/downloads'}, AP.t('nav.library','Downloads'))));
     if (d.words_minilessons) root.append(h('details',{class:'section'}, h('summary',{}, tr('What the AngolOn Words Mini Lessons already cover','Amit az AngolOn Words minileckéi már lefednek')), h('ul',{}, d.words_minilessons.map(m=>h('li',{}, m.title)))));
     root.append(h('h2',{}, tr('Planned, not built yet','Tervezett, még nem elkészült')));
     root.append(h('p',{class:'note'}, tr('These parts of the specification are not published as activities yet (no buttons, so nothing pretends to work):','A specifikáció ezen részei még nincsenek feladatként közzétéve (nincs gomb, így semmi nem tesz úgy, mintha működne):')));
@@ -224,8 +222,10 @@
   /* ---------- Conversation games ---------- */
   AP.routes.games = function(g){
     const d = D(); const root = app(); root.innerHTML='';
-    root.append(back(g? '#/games':'#/hub', g? tr('Conversation games','Beszélgetős játékok') : tr('Learning Library','Tanulási könyvtár')));
-    if (!g) { root.append(h('h1',{}, '🎲 '+tr('Conversation games','Beszélgetős játékok')), draftNote());
+    root.append(back(g? '#/games':'#/', g? AP.t('nav.games','Games & Activities') : AP.t('nav.home','Textbook')));
+    if (!g) { root.append(h('h1',{}, '🎲 '+AP.t('nav.games','Games & Activities')));
+      root.append(h('a',{class:'card link v53-card v54-practice',href:'#/practice'}, h('div',{style:'font-size:2rem'},'🧩'), h('h3',{}, AP.t('practice.title','Practice Library')), h('div',{class:'meta'}, tr('150 short activities, A1 to C1+, filter by level, type and interest','150 rövid feladat, A1–C1+, szűrés szint, típus és érdeklődés szerint'))));
+      root.append(h('h2',{class:'v54-h'}, tr('Conversation games','Beszélgetős játékok')), draftNote());
       root.append(h('div',{class:'v53-topics'}, [['fix','Fix the Mistake','Javítsd ki!'],['this-or-that','This or That?','Ez vagy az?'],['would-you-rather','Would You Rather?','Mit választanál?']].map(([id,en,hh])=>h('a',{class:'v53-topic',href:'#/games/'+id,'data-id':id}, h('b',{}, tr(en,hh))))));
       root.append(h('p',{class:'note'}, tr('More games from the specification are planned but not built yet; see the Learning Library page.','A specifikáció további játékai tervezettek, de még nem készültek el; lásd a Tanulási könyvtár oldalt.'))); return; }
     if (g==='fix') {

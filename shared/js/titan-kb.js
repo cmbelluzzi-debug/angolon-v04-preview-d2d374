@@ -112,6 +112,131 @@ window.TITAN_KB = {
  },
  "intents": [
   {
+   "id": "nav-lab",
+   "keys": [
+    "language lab",
+    "nyelvi labor",
+    "grammar",
+    "nyelvtan",
+    "confusing words",
+    "osszekevert",
+    "make or do",
+    "since or for"
+   ],
+   "en": "The Language Lab is in the Learning Library: 38 grammar and confusing-word topics, each with an explanation, multiple choice, a correction task, sentence building and a context gap.",
+   "hu": "A Nyelvi labor a Tanulási könyvtárban van: 38 nyelvtani és összekevert szavas téma, mindegyikben magyarázat, feleletválasztós, javítós, mondatépítő és szövegkörnyezetes feladat.",
+   "links": [
+    [
+     "Language Lab / Nyelvi labor",
+     "learn/textbook/index.html#/lab"
+    ],
+    [
+     "Learning Library / Tanulási könyvtár",
+     "learn/textbook/index.html#/hub"
+    ]
+   ]
+  },
+  {
+   "id": "nav-sound",
+   "keys": [
+    "sound lab",
+    "hanglabor",
+    "pronunciation",
+    "kiejtes",
+    "alphabet",
+    "abece",
+    "pre-a1",
+    "phonics",
+    "w and v"
+   ],
+   "en": "The Sound Lab (Pre-A1) is in the Learning Library: the alphabet, W and V, pan and pen, numbers, colours, time and more. Tap a word to hear it, then say it.",
+   "hu": "A Hanglabor (Pre-A1) a Tanulási könyvtárban van: ábécé, W és V, pan és pen, számok, színek, idő és még sok más. Koppints egy szóra, hallgasd meg, aztán mondd ki.",
+   "links": [
+    [
+     "Sound Lab / Hanglabor",
+     "learn/textbook/index.html#/sound"
+    ],
+    [
+     "Learning Library / Tanulási könyvtár",
+     "learn/textbook/index.html#/hub"
+    ]
+   ]
+  },
+  {
+   "id": "nav-daily5",
+   "keys": [
+    "daily five",
+    "daily 5",
+    "napi otos",
+    "napi angol",
+    "five words",
+    "5 words",
+    "every day"
+   ],
+   "en": "Daily English Five gives you five words a day with listening, reading, recall, speaking and writing. It is in the Learning Library.",
+   "hu": "A Napi angol ötös naponta öt szót ad hallással, olvasással, felidézéssel, beszéddel és írással. A Tanulási könyvtárban találod.",
+   "links": [
+    [
+     "Daily English Five / Napi angol ötös",
+     "learn/textbook/index.html#/daily5"
+    ]
+   ]
+  },
+  {
+   "id": "nav-downloads",
+   "keys": [
+    "download",
+    "letolt",
+    "printable",
+    "nyomtathato",
+    "pdf",
+    "poster",
+    "stl",
+    "worksheet"
+   ],
+   "en": "Downloads has the printables, posters, 3D model files, lesson audio and badges. Open the Textbook and choose Downloads.",
+   "hu": "A Letöltések oldalon vannak a nyomtatható anyagok, poszterek, 3D modellfájlok, a leckék hangjai és a jelvények. Nyisd meg a Tankönyvet, és válaszd a Letöltéseket.",
+   "links": [
+    [
+     "Downloads / Letöltések",
+     "learn/textbook/index.html#/downloads"
+    ]
+   ]
+  },
+  {
+   "id": "nav-library",
+   "keys": [
+    "learning library",
+    "tanulasi konyvtar",
+    "library",
+    "konyvtar",
+    "where is",
+    "hol van",
+    "menu",
+    "navigation"
+   ],
+   "en": "The site has four learning areas: the Textbook (33 lessons), the Learning Library (Language Lab, Sound Lab, Daily Five, vocabulary), Games & Activities, and Downloads. AngolOn Words is the vocabulary app.",
+   "hu": "Az oldalon négy tanulási terület van: a Tankönyv (33 lecke), a Tanulási könyvtár (Nyelvi labor, Hanglabor, Napi ötös, szókincs), a Játékok és feladatok, valamint a Letöltések. Az AngolOn Words a szótanuló app.",
+   "links": [
+    [
+     "Textbook / Tankönyv",
+     "learn/textbook/index.html"
+    ],
+    [
+     "Learning Library / Tanulási könyvtár",
+     "learn/textbook/index.html#/hub"
+    ],
+    [
+     "Games & Activities / Játékok",
+     "learn/textbook/index.html#/games"
+    ],
+    [
+     "Downloads / Letöltések",
+     "learn/textbook/index.html#/downloads"
+    ]
+   ]
+  },
+  {
    "id": "parents",
    "keys": [
     "parent",
@@ -640,6 +765,10 @@ window.TITAN_KB = {
     [
      "t:nav.worlds",
      "worlds/"
+    ],
+    [
+     "Games & Activities / Játékok és feladatok",
+     "learn/textbook/index.html#/games"
     ]
    ]
   },

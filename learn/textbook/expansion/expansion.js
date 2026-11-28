@@ -16,7 +16,7 @@
   /* Practice Library: 150 activities with level / type / interest filters */
   AP.routes.practice = function(){
     const P = window.AP_PRACTICE || {items:[]}; const root = app(); root.innerHTML='';
-    root.append(h('p',{}, h('a',{href:'#/'},'← '+AP.t('nav.home','Home'))));
+    root.append(h('p',{}, h('a',{href:'#/games'},'← '+AP.t('nav.games','Games & Activities'))));
     root.append(h('h1',{}, '🧩 '+AP.t('practice.title','Practice Library')));
     root.append(h('p',{class:'meta'}, isHU() ? 'AngolOn Plus napi gyakorlótár: 5–15 perces feladatok A1–C1+ szinten. Az utasítás angolul van, a magyar sor csak segít.' : 'AngolOn Plus daily practice: 5–15 minute activities from A1 to C1+. Habit over Duty: same time, every day.'));
     root.append(h('span',{class:'draft-tag'}, isHU() ? 'Vázlat: gépi előkészítés, tanári ellenőrzésre vár' : 'Draft: machine-drafted, teacher review pending'));
@@ -38,7 +38,7 @@
   /* TITAN knowledge (expanded, bilingual, scripted — not a live AI) */
   AP.routes['titan-knowledge'] = function(){
     const K = window.TITAN_KNOWLEDGE || {}; const L = isHU() ? 'hu' : 'en'; const root = app(); root.innerHTML='';
-    root.append(h('p',{}, h('a',{href:'#/library'},'← '+AP.t('nav.library','Library'))));
+    root.append(h('p',{}, h('a',{href:'#/downloads'},'← '+AP.t('nav.library','Downloads'))));
     root.append(h('h1',{}, '🤖 '+AP.t('titan.knowledge','TITAN knowledge')));
     if (K.rules) root.append(h('p',{class:'note'}, K.rules[L]));
     if (K.about) root.append(h('div',{class:'tk-section'}, K.about[L]));

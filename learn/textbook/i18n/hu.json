@@ -1,9 +1,9 @@
 {
  "app.title": "Angolon Plus",
- "nav.home": "Leckék",
- "nav.words": "Szavak",
+ "nav.home": "Tankönyv",
+ "nav.words": "Leckeszavak",
  "nav.portal": "Haladásom",
- "nav.library": "Könyvtár",
+ "nav.library": "Letöltések",
  "nav.prev": "Vissza",
  "nav.next": "Tovább",
  "foot.note": "Angolon Plus · offline tankönyv · csak bemutató adatok",
@@ -54,7 +54,7 @@
  "words.all": "Angolon Words – a leckék teljes szókincse",
  "words.export": "Lista letöltése (angol = magyar)",
  "words.openin": "Szavak hozzáadása az Angolon Words-höz",
- "library.title": "Könyvtár – hangok, modellek és jelvények",
+ "library.title": "Letöltések – nyomtatható anyagok, 3D modellek, hangok és jelvények",
  "pathway.A.d": "Szókincs, hallás, beszéd, olvasás, írás – minden leckében.",
  "pathway.B.d": "Mérés, CAD, mechanizmusok és a Bambu Lab P1S.",
  "pathway.C.d": "Hogyan működnek a dolgok, karbantartás és biztonságos javítás.",
@@ -75,5 +75,11 @@
  "nav.practice": "Gyakorlás",
  "practice.title": "Gyakorlótár",
  "titan.knowledge": "TITAN tudástár",
- "nav.hub": "Tanulási könyvtár"
+ "nav.hub": "Tanulási könyvtár",
+ "nav.games": "Játékok és feladatok",
+ "tb.book": "Tankönyv",
+ "tb.hub": "Tanulási könyvtár",
+ "tb.games": "Játékok és feladatok",
+ "tb.dl": "Letöltések",
+ "tb.words": "Leckeszavak"
 }

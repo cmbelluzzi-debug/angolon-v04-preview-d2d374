@@ -1,6 +1,6 @@
 {
  "schema": "angolon-titan-knowledge/1",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "sources": [
   "site content (site/*, learn/textbook/data/curriculum.json)",
   "docs/PUBLIC_KNOWLEDGE_SUMMARY.md"
@@ -35,6 +35,14 @@
    "path": "learn/",
    "en": "Lessons by theme: Engineering, Gaming, Storytelling, Business, AI, Travel, Everyday life. The Angolon Plus textbook is at learn/textbook/.",
    "hu": "Leckék témák szerint: mérnöki, játék, történetmesélés, üzlet, MI, utazás, hétköznapi élet. Az Angolon Plus tankönyv a learn/textbook/ helyen van."
+  },
+  {
+   "id": "v54-nav",
+   "name_en": "Learning areas (V5.4 navigation)",
+   "name_hu": "Tanulási területek (V5.4 navigáció)",
+   "path": "learn/textbook/index.html",
+   "en": "Textbook = 33 lessons (#/). Learning Library = Language Lab, Sound Lab, Daily English Five, vocabulary collections (#/hub). Games & Activities = conversation games and the 150-activity Practice Library (#/games). Downloads = printables, posters, 3D models, audio, badges (#/downloads; the old #/library link still works). Lesson words = the textbook word list (#/words). AngolOn Words (words/) is the separate vocabulary app.",
+   "hu": "Tankönyv = 33 lecke (#/). Tanulási könyvtár = Nyelvi labor, Hanglabor, Napi angol ötös, szókincs-gyűjtemények (#/hub). Játékok és feladatok = beszélgetős játékok és a 150 feladatos Gyakorlótár (#/games). Letöltések = nyomtatható anyagok, poszterek, 3D modellek, hangok, jelvények (#/downloads; a régi #/library link is működik). Leckeszavak = a tankönyv szólistája (#/words). Az AngolOn Words (words/) a külön szótanuló app."
   },
   {
    "id": "levels",

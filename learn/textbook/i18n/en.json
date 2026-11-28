@@ -1,9 +1,9 @@
 {
  "app.title": "Angolon Plus",
- "nav.home": "Lessons",
- "nav.words": "Words",
+ "nav.home": "Textbook",
+ "nav.words": "Lesson words",
  "nav.portal": "My progress",
- "nav.library": "Library",
+ "nav.library": "Downloads",
  "nav.prev": "Back",
  "nav.next": "Next",
  "foot.note": "Angolon Plus · offline textbook · demo data only",
@@ -53,7 +53,7 @@
  "words.all": "Angolon Words – all lesson vocabulary",
  "words.export": "Download list (English = Hungarian)",
  "words.openin": "Add these words to Angolon Words",
- "library.title": "Library – audio, models and badges",
+ "library.title": "Downloads – printables, 3D models, audio and badges",
  "pathway.A.d": "Vocabulary, listening, speaking, reading and writing – in every lesson.",
  "pathway.B.d": "Measurement, CAD, mechanisms and the Bambu Lab P1S.",
  "pathway.C.d": "How things work, maintenance and safe repair.",
@@ -74,5 +74,11 @@
  "nav.practice": "Practice",
  "practice.title": "Practice Library",
  "titan.knowledge": "TITAN knowledge",
- "nav.hub": "Learning Library"
+ "nav.hub": "Learning Library",
+ "nav.games": "Games & Activities",
+ "tb.book": "Textbook",
+ "tb.hub": "Learning Library",
+ "tb.games": "Games & Activities",
+ "tb.dl": "Downloads",
+ "tb.words": "Lesson words"
 }

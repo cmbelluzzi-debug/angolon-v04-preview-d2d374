@@ -127,7 +127,7 @@
   function route(){
     const hash = location.hash || '#/'; setNav(hash); AP.audio && AP.audio.stop();
     const [, page, a, b] = hash.split('/');
-    if (page==='lesson') lesson(a, b); else if (page==='pathway') pathway(a); else if (page==='words') words(); else if (page==='portal') portal(); else if (page==='library') library(); else if (AP.routes && AP.routes[page]) AP.routes[page](a,b); else home();
+    if (page==='lesson') lesson(a, b); else if (page==='pathway') pathway(a); else if (page==='words') words(); else if (page==='portal') portal(); else if (page==='library'||page==='downloads') library(); else if (AP.routes && AP.routes[page]) AP.routes[page](a,b); else home();
     window.scrollTo(0,0);
   }
   document.addEventListener('DOMContentLoaded', () => {
