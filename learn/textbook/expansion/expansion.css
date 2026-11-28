@@ -8,9 +8,9 @@
 .pl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
 .pl-item{border:1px solid #dde3ef;border-radius:12px;padding:12px;background:#fff;min-width:0;overflow-wrap:anywhere}
 .pl-item .meta{font-size:.8rem}
-.exp-svg-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.exp-svg-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:10px}
 .exp-svg-grid a{display:block;border:1px solid #dde3ef;border-radius:10px;padding:6px;background:#fff;text-align:center;font-size:.75rem;overflow-wrap:anywhere}
-.exp-svg-grid img{width:100%;height:110px;object-fit:contain}
+.exp-svg-grid img{width:100%;height:90px;object-fit:contain}
 .exp-models{width:100%;border-collapse:collapse}
 .exp-models td{padding:6px;border-bottom:1px solid #eee;vertical-align:top;overflow-wrap:anywhere}
 .tk-section{border-left:4px solid #2b7de9;padding:6px 10px;margin:8px 0;background:#f7f9ff;overflow-wrap:anywhere}

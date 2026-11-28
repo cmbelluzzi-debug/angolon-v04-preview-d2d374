@@ -65,6 +65,6 @@
     box.append(h('h3',{}, '🧱 '+(isHU()?'8 új 3D modell':'8 new 3D models')));
     box.append(h('p',{}, h('span',{class:'untested-tag'}, isHU()?'Nem tesztelt modellek, nincs próbanyomtatás':'Untested models, not print-verified'), ' ', h('span',{class:'meta'}, isHU()?'Az STL fájlok durva, automatikus exportok. Nyomtatás előtt ellenőrizd a szeletelőben.':'STL files are rough automatic exports. Check them in your slicer before printing.')));
     box.append(h('table',{class:'exp-models'}, R.models.map(m => h('tr',{}, h('td',{}, h('b',{}, m.id.replace(/^C_/,'').replace(/_/g,' ')), h('br'), h('span',{class:'untested-tag'}, 'Untested model, not print-verified')), h('td',{}, h('a',{class:'btn small alt',href:m.scad,download:''}, '⬇ .scad'), ' ', h('a',{class:'btn small alt',href:m.stl,download:''}, '⬇ .stl'))))));
-    root.append(box);
+    root.insertBefore(box, root.children[1] || null); /* shown right under the Library title so it is easy to find on phones */
   };
 })();
