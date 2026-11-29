@@ -135,31 +135,21 @@
     document.querySelectorAll('[data-href]').forEach(a => { a.href = A.href(a.dataset.href); });
   }
 
-  /* ---------- audio: real files first, browser voice only as a labelled fallback ---------- */
+  /* ---------- audio (V5.4 standard): approved recorded/generated files only. NO browser text-to-speech. ----------
+     Lookup order: explicit file -> AUDIO ASSET REGISTRY (shared/js/audio-registry.js, exact text) -> "Audio coming soon". */
   let current = null;
-  A.stop = () => { if (current) { current.pause(); current = null; } if (window.speechSynthesis) speechSynthesis.cancel(); };
-  const GOOD = /natural|neural|online|premium|enhanced|siri|google/i;
-  const PREF = {hu:/tünde|tunde|noémi|noemi|tamás|tamas|google magyar/i, en:/daniel|serena|libby|ryan|sonia|google uk english|arthur|martha/i};
-  A.pickVoice = (l) => {
-    const want = l === 'hu' ? 'hu' : 'en';
-    const vs = (window.speechSynthesis ? speechSynthesis.getVoices() : []).filter(v => (v.lang||'').toLowerCase().startsWith(want));
-    if (!vs.length) return null;
-    const rank = v => (PREF[want].test(v.name) ? 4 : 0) + (GOOD.test(v.name) ? 2 : 0) + (/en-GB|hu-HU/i.test(v.lang) ? 1 : 0) + (v.localService ? 0 : .5);
-    return vs.slice().sort((a,b) => rank(b) - rank(a))[0];
-  };
-  A.speak = (text, l) => {
-    if (!('speechSynthesis' in window)) return false;
-    speechSynthesis.cancel();
-    const L = l || lang; const u = new SpeechSynthesisUtterance(text); u.lang = L === 'hu' ? 'hu-HU' : 'en-GB'; u.rate = L === 'hu' ? 1 : .96;
-    const v = A.pickVoice(L); if (v) u.voice = v;
-    speechSynthesis.speak(u); return true;
-  };
-  if (window.speechSynthesis) speechSynthesis.onvoiceschanged = () => {};
+  (function loadRegistry(){ if (window.ANGOLON_AUDIO || document.querySelector('script[data-angolon-audio]')) return; const sc = document.createElement('script'); sc.src = ROOT + 'shared/js/audio-registry.js'; sc.dataset.angolonAudio = 1; document.head.appendChild(sc); })();
+  A.fnv = (s) => { let h = 0x811c9dc5; for (const x of new TextEncoder().encode(s)) { h ^= x; h = Math.imul(h, 0x01000193) >>> 0; } return ('0000000' + h.toString(16)).slice(-8); };
+  A.findAudio = (text, l) => { if (!text) return null; const m = window.ANGOLON_AUDIO || {}; const k = String(text).trim(); const f = m[A.fnv((l || 'en') + '|' + k)] || m[A.fnv('en|' + k)]; return f ? ROOT + f : null; };
+  A.stop = () => { if (current) { current.pause(); current = null; } };
+  A.soon = (btn) => { const msg = lang === 'hu' ? 'Hang hamarosan' : 'Audio coming soon'; if (btn) { const o = btn.textContent; btn.textContent = '🔇'; btn.title = msg; setTimeout(() => { btn.textContent = o; }, 1600); } let t = document.getElementById('ao-soon'); if (!t) { t = document.createElement('div'); t.id = 'ao-soon'; t.setAttribute('role', 'status'); t.style.cssText = 'position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:#1d2b4f;color:#fff;padding:8px 14px;border-radius:10px;font:600 14px system-ui;z-index:9999'; document.body.appendChild(t); } t.textContent = '🔇 ' + msg; t.hidden = false; clearTimeout(A._soonT); A._soonT = setTimeout(() => { t.hidden = true; }, 1800); return false; };
+  /* kept for compatibility: "speak" now means "play the registered clip for this exact text" */
+  A.speak = (text, l, btn) => { const f = A.findAudio(text, l || 'en'); if (!f) return A.soon(btn); A.play(f, null, btn); return true; };
   A.play = (src, fallbackText, btn) => {
     A.stop();
-    if (!src) { A.speak(fallbackText); return; }
+    if (!src) { const f = A.findAudio(fallbackText, 'en'); if (!f) { A.soon(btn); return null; } src = f; }
     const a = new Audio(src); current = a;
-    a.play().catch(() => { if (fallbackText) A.speak(fallbackText); });
+    a.play().catch(() => { const f = A.findAudio(fallbackText, 'en'); if (f && f !== src) { const b = new Audio(f); current = b; b.play().catch(() => A.soon(btn)); } else A.soon(btn); });
     if (btn) { btn.textContent = '■'; a.onended = a.onpause = () => { btn.textContent = '▶'; }; }
     return a;
   };

@@ -843,7 +843,7 @@ function __eqA(p) { return (window.EQ_ASSETS && window.EQ_ASSETS[p]) || p; }
   }
 
   // ---------- chest (letter challenge) ----------
-  function speakV6(text) { try { if (window.speechSynthesis) { var u = new SpeechSynthesisUtterance(text); u.lang = 'en-GB'; u.rate = 0.8; speechSynthesis.cancel(); speechSynthesis.speak(u); } } catch (e) {} }
+  function speakV6(text) { /* V5.4: browser text-to-speech removed – audio coming soon */ return false; }
   function chestChallenge() {
     if (S.flags.chestOpened) { S.ignore = { x:CHEST.x + 0.5, y:CHEST.y + 0.5 }; S.cooldown = 0.3; toast('💎 The chest is open. Your treasure is in the 🎒 bag. Keep exploring!'); return; }
     S.mode = 'challenge'; keys = {}; padDirs = {}; clearPadUi();
@@ -7036,7 +7036,9 @@ function __eqA(p) { return (window.EQ_ASSETS && window.EQ_ASSETS[p]) || p; }
   //  * settings (ON/OFF, speed, voice, volumes, teacher "reading-only questions") are saved per character + as the browser default.
   // =====================================================================
   var VOICE_KEY = 'angolonEnglishQuest.v08.voice';
-  var V8TTS = !!(window.speechSynthesis && typeof window.SpeechSynthesisUtterance !== 'undefined');
+  /* V5.4 AngolOn audio standard (Chris t236u): no robotic browser text-to-speech. Narration stays OFF until approved
+     recorded/generated clips are registered (see docs/AUDIO_ASSET_REGISTRY.md). The game's built-in no-voice path is used. */
+  var V8TTS = false;
   var VV = { q:[], cur:null, speaking:false, gen:0, panelGen:0, log:[], lastGoal:null, lastBanner:'', lastToast:'', lastToastT:0, goalT:0, unlocked:false, set:null, lastPanelText:'', voices:[] };
   function v8VoiceDefaultsV9() { return { on:true, rate:0.9, vol:1, voice:'', sfx:0.8, music:0.6, readingOnly:false }; }
   function v8VoiceMerge(o) { var d = v8VoiceDefaults(); if (o && typeof o === 'object') Object.keys(d).forEach(function (k) { if (o[k] !== undefined && typeof o[k] === typeof d[k]) d[k] = o[k]; }); d.rate = Math.max(0.5, Math.min(1.4, d.rate)); d.vol = Math.max(0, Math.min(1, d.vol)); d.sfx = Math.max(0, Math.min(1, d.sfx)); d.music = Math.max(0, Math.min(1, d.music)); return d; }
@@ -7185,14 +7187,14 @@ function __eqA(p) { return (window.EQ_ASSETS && window.EQ_ASSETS[p]) || p; }
     if (VV.lastGoal === null || VV.lastGoalSlot !== curSlot) { VV.lastGoal = g; VV.lastGoalSlot = curSlot; return; }
     if (g !== VV.lastGoal) { VV.lastGoal = g; STATS.voiceGoals = (STATS.voiceGoals || 0) + 1; if (v8AutoOk() && S.mode === 'explore') v8Speak('New goal! ' + v8GoalText(), { kind:'goal', queue:!!VV.speaking }); }
   }
-  function v8VoiceHud() { var b = document.getElementById('btn-voice'); if (!b) return; b.innerHTML = !V8TTS ? '🔇<span class="v8-hl"> No voice</span>' : (VV.speaking ? '🗣️' : (VV.set.on ? '🔊' : '🔈')) + '<span class="v8-hl"> Hear</span>'; b.classList.toggle('on', !!VV.set.on && V8TTS); b.classList.toggle('talking', !!VV.speaking); }
+  function v8VoiceHud() { var b = document.getElementById('btn-voice'); if (!b) return; b.innerHTML = !V8TTS ? '🔇<span class="v8-hl"> Audio coming soon</span>' : (VV.speaking ? '🗣️' : (VV.set.on ? '🔊' : '🔈')) + '<span class="v8-hl"> Hear</span>'; b.classList.toggle('on', !!VV.set.on && V8TTS); b.classList.toggle('talking', !!VV.speaking); }
   function v8FillVoices(sel) {
     v8PickVoice(); sel.innerHTML = '<option value="">Automatic (best English voice)</option>' + VV.voices.map(function (v) { return '<option value="' + esc(v.voiceURI || v.name) + '"' + ((VV.set.voice === v.voiceURI || VV.set.voice === v.name) ? ' selected' : '') + '>' + esc(v.name + ' (' + v.lang + ')') + '</option>'; }).join('');
   }
   function openVoicePanelV9() {
     if (['explore', 'title'].indexOf(S.mode) < 0) { var t = VV.lastPanelText; if (t) v8Speak(t, { kind:'listen' }); return; }
     var back = S.mode; if (back === 'explore') S.mode = 'voice'; clearPath(); var gtxt = v8GoalText();
-    showPanelV6('<h2>🔊 Read Aloud</h2>' + (!V8TTS ? '<div class="hint" id="v8-no-tts">This browser or device has no read-aloud voice. On Windows use Chrome or Edge; on iPhone/iPad use Safari, and turn the volume up. All text stays on screen.</div>' : '') +
+    showPanelV6('<h2>🔊 Read Aloud</h2>' + (!V8TTS ? '<div class="hint" id="v8-no-tts">Audio coming soon: approved narration recordings are being prepared. All text stays on screen.</div>' : '') +
       (gtxt ? '<div class="prompt v8-read" id="v8-goal-say"><b>My mission:</b> ' + esc(gtxt) + '</div><button class="big" id="btn-hear-goal">🔊 Hear my mission again</button>' : '') +
       '<button class="big v8-voice-big" id="btn-voice-toggle" aria-pressed="' + (VV.set.on ? 'true' : 'false') + '">' + (VV.set.on ? '🔊 Read Aloud: ON' : '🔇 Read Aloud: OFF') + '</button>' +
       '<label class="v8-set">🐢 Speed <input type="range" id="v8-rate" min="0.6" max="1.2" step="0.05" value="' + VV.set.rate + '"> 🐇 <span id="v8-rate-v">' + VV.set.rate.toFixed(2) + '</span></label>' +
@@ -8158,7 +8160,7 @@ function __eqA(p) { return (window.EQ_ASSETS && window.EQ_ASSETS[p]) || p; }
   function v10HkListen(j, msg) {
     var L = V10_LISTEN[j], opts = L._o || (L._o = shuffle([L.a].concat(L.d))); S.mode = 'english';
     showPanel('<h2>👂 Stage 1: Listening (' + (j + 1) + '/2)</h2><p class="small">Listen to the sentence. Then choose the sentence you heard.</p>' +
-      '<button class="big alt" id="btn-hk-listen">🔊 Listen again</button>' + (!V8TTS ? '<div class="hint">This device has no voice. Ask your teacher to read it, or read it here: <b>' + esc(L.say) + '</b></div>' : '') + (msg || '') +
+      '<button class="big alt" id="btn-hk-listen">🔊 Listen again</button>' + (!V8TTS ? '<div class="hint">Audio coming soon. Ask your teacher to read it, or read it here: <b>' + esc(L.say) + '</b></div>' : '') + (msg || '') +
       opts.map(function (o, k) { return '<button class="big choice hk-opt" data-i="' + k + '">' + (k + 1) + '. ' + esc(o) + '</button>'; }).join('') + '<button class="big ghost" id="btn-hk-run">🏃 Back away</button>', 'v8-noread');
     VV.panelGen++; // no automatic panel narration here: only the listening sentence is spoken
     function say() { v8Unlock(); v8Speak(L.say, { kind:'listen' }); }

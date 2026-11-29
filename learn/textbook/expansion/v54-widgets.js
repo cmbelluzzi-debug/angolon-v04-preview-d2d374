@@ -1,6 +1,6 @@
 /* V5.4: working interactive activities for the 14 Expansion Pack lessons (replace the V5.2 "Demo, unfinished" placeholders).
    All offline. Nothing is sent anywhere. Saved data (habit tracker, packing list) stays in this browser's localStorage under "angolon.v54.*".
-   Listening uses recorded audio when it exists, otherwise the browser voice (AP.audio.play fallback). */
+   Listening uses registered audio files only (shared/js/audio-registry.js). No browser text-to-speech: missing audio shows 'Audio coming soon'. */
 (function(){
   const {h} = AP; const HU = () => AP.lang()==='hu'; const tr = (en, hu) => HU() ? hu : en;
   const say = (t) => AP.audio && AP.audio.play(null, t, t);
@@ -36,7 +36,7 @@
     const ins = {}; const wrap = box();
     parts.forEach(([k,lab]) => { const [l,i]=field(lab,{rows:2,placeholder:bank[k][0]}); ins[k]=i; wrap.append(l, h('div',{class:'v54-chips'}, bank[k].map(p=>h('button',{class:'chip',type:'button',onclick:()=>{ i.value = (i.value? i.value+' ' : '')+p; i.focus(); }}, p)))); });
     const f = fb(); const all = () => parts.map(([k,lab])=>lab+': '+ins[k].value.trim()).join('\n');
-    wrap.append(h('p',{}, timer(60), ' ', btn('🔊 '+tr('Read my notes','Olvasd fel a jegyzetem'),()=>say(parts.map(([k])=>ins[k].value).join(' ')||bank.o[0])), ' ', btn('📋 '+tr('Copy notes','Jegyzet másolása'),()=>copy(all(), f))), f, h('p',{class:'meta'}, tr('Speak, do not only read. No recording is made or uploaded.','Beszélj, ne csak olvass. Semmi nem kerül rögzítésre vagy feltöltésre.')));
+    wrap.append(h('p',{}, timer(60), ' ', btn('📋 '+tr('Copy notes','Jegyzet másolása'),()=>copy(all(), f))), f, h('p',{class:'meta'}, tr('Speak, do not only read. No recording is made or uploaded.','Beszélj, ne csak olvass. Semmi nem kerül rögzítésre vagy feltöltésre.')));
     el.append(wrap);
   });
 
@@ -82,7 +82,7 @@
     const save = () => { D.habit=i1.value; D.time=i2.value; store.set('habit', D); const s=streak(), n=D.days.filter(Boolean).length; f.textContent = tr(`Days done: ${n}/7 · best streak: ${s}. `,`Kész napok: ${n}/7 · leghosszabb sorozat: ${s}. `) + (n && n<7 && D.days.indexOf(0) < D.days.lastIndexOf(1) ? tr('Missed a day? Restart small: do 2 minutes today.','Kimaradt egy nap? Kezdd újra kicsiben: ma 2 perc.') : ''); };
     days.forEach((d,k)=>{ const c=h('input',{type:'checkbox','aria-label':d}); c.checked=!!D.days[k]; c.onchange=()=>{ D.days[k]=c.checked?1:0; save(); }; row.append(h('label',{class:'v54-day'}, c, d)); });
     i1.oninput=save; i2.oninput=save; save();
-    el.append(box(l1,l2,row,f, h('p',{}, btn(tr('Say it in English','Mondd angolul'),()=>say(`I ${i1.value||'read English for ten minutes'} ${i2.value||'after breakfast'}.`)), ' ', btn(tr('Reset week','Hét törlése'),()=>{ D.days=[0,0,0,0,0,0,0]; store.set('habit',D); el.innerHTML=''; AP.mount('v54-habit', el, {}); })), h('p',{class:'meta'}, tr('Saved only in this browser. No data leaves the device.','Csak ebben a böngészőben mentődik. Semmi nem hagyja el az eszközt.'))));
+    el.append(box(l1,l2,row,f, h('p',{}, btn(tr('Show my sentence','Mutasd a mondatom'),()=>{ f.textContent = tr('Say it aloud: ','Mondd ki hangosan: ')+`I ${i1.value||'read English for ten minutes'} ${i2.value||'after breakfast'}.`; }), ' ', btn(tr('Reset week','Hét törlése'),()=>{ D.days=[0,0,0,0,0,0,0]; store.set('habit',D); el.innerHTML=''; AP.mount('v54-habit', el, {}); })), h('p',{class:'meta'}, tr('Saved only in this browser. No data leaves the device.','Csak ebben a böngészőben mentődik. Semmi nem hagyja el az eszközt.'))));
   });
 
   /* B-LIFE-02 */
@@ -153,7 +153,7 @@
     const shuffle = () => { cur = {hero:pick(D.hero), place:pick(D.place), prob:pick(D.prob)}; card.innerHTML=''; card.append(h('p',{}, '🦸 ', h('b',{}, cur.hero)), h('p',{}, '🗺 ', h('b',{}, cur.place)), h('p',{}, '⚡ ', h('b',{}, cur.prob))); };
     const [lt,ta]=field(tr('Your first sentences','Az első mondataid'),{rows:3,placeholder:'Once there was …'}); const wc=h('span',{class:'meta'}, '0 '+tr('words','szó')); const f=fb();
     ta.oninput=()=>{ wc.textContent = (ta.value.trim()? ta.value.trim().split(/\s+/).length : 0)+' '+tr('words','szó'); };
-    shuffle(); el.append(box(card, h('p',{}, btn('🔀 '+tr('Shuffle','Keverés'), shuffle), ' ', btn('🔊 '+tr('Hear a model','Minta meghallgatása'),()=>say(`Once there was ${cur.hero} ${cur.place}. One day, ${cur.prob}.`))), lt, wc, h('p',{}, btn('📋 '+tr('Copy my story','Történet másolása'),()=>copy(ta.value, f))), f));
+    shuffle(); el.append(box(card, h('p',{}, btn('🔀 '+tr('Shuffle','Keverés'), shuffle), ' ', btn('🔊 '+tr('Hear a model','Minta meghallgatása'),()=>{ const M=['Once there was a clever fox in a forest school. One day, the bridge is broken.','Once there was a shy inventor in a mountain village. One day, the lights go out.','Once there was a young map-maker on a stormy island. One day, a storm is coming.']; const m=M[Math.floor(Math.random()*M.length)]; f.textContent='🔊 '+m; say(m); })), lt, wc, h('p',{}, btn('📋 '+tr('Copy my story','Történet másolása'),()=>copy(ta.value, f))), f));
   });
 
   /* B-STORY-02 */

@@ -1,7 +1,8 @@
 /* TITAN, the AngolOn guide. SCRIPTED guidance (no AI service, no API key, no cost):
    - answers come from shared/js/titan-kb.js (intents, EN+HU) and data/site-index.js (lessons, places)
    - speech output: pre-rendered natural voice clips for every fixed answer (shared/js/titan-audio.js, built by
-     tools/build_titan_voice.py: EN Kokoro am_onyx, HU Piper hu_HU-imre); other text falls back to the best browser voice; microphone: browser speech recognition where the browser offers it
+     tools/build_titan_voice.py: EN Kokoro am_onyx, HU Piper hu_HU-imre). Any text WITHOUT an approved clip is shown as TEXT ONLY –
+     browser speechSynthesis is never used (AngolOn audio standard V5.4, Chris t236u/t237u). Microphone: browser speech recognition (input only) where offered
    - optional: if ANGOLON_CONFIG.external.titanAiEndpoint is set later, a real backend can be wired in askBackend()
    TITAN never claims to be a live AI. */
 (function(){
@@ -12,7 +13,8 @@
   // natural voice clips (loaded lazily so pages stay light)
   (function(){ if (window.TITAN_AUDIO) return; const sc = document.createElement('script'); sc.src = A.root + 'shared/js/titan-audio.js'; document.head.append(sc); })();
   function fnv(s){ let h = 0x811c9dc5; for (const b of new TextEncoder().encode(s)) { h ^= b; h = Math.imul(h, 0x01000193) >>> 0; } return ('0000000' + h.toString(16)).slice(-8); }
-  function say(text){ const clip = (window.TITAN_AUDIO || {})[fnv(A.lang() + '|' + text)]; if (clip) A.play(A.root + clip, text); else A.speak(text); }
+  function clipFor(text){ return (window.TITAN_AUDIO || {})[fnv(A.lang() + '|' + text)] || null; }
+  function say(text){ const clip = clipFor(text); if (clip) { A.play(A.root + clip, null); return true; } return false; /* text only – no browser voice */ }
 
   const norm = s => (s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
   function score(q, words){ let s = 0; for (const w of words) if (q.includes(norm(w))) s += w.length > 4 ? 2 : 1; return s; }
@@ -49,7 +51,7 @@
       c.onclick = () => A.copy(prompt, c); p.append(c); m.append(p);
     }
     log.append(m); log.scrollTop = log.scrollHeight;
-    if (who === 'bot' && speakOn) say(text);
+    if (who === 'bot' && speakOn && !say(text)) { const n = document.createElement('div'); n.className = 'titan-textonly'; n.textContent = A.lang() === 'hu' ? '🔇 csak szöveg' : '🔇 text only'; n.style.cssText = 'font-size:12px;opacity:.7;margin-top:4px'; m.append(n); }
   }
   function ask(q){ if (!q.trim()) return; add('me', q); const r = answer(q); setTimeout(() => add('bot', r.text, r.links, r.prompt), 200); }
 

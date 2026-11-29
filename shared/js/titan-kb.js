@@ -237,6 +237,397 @@ window.TITAN_KB = {
    ]
   },
   {
+   "id": "rec-beginner",
+   "keys": [
+    "beginner",
+    "kezdo",
+    "just starting",
+    "where do i begin",
+    "easy lesson",
+    "konnyu",
+    "a1",
+    "elso lecke"
+   ],
+   "en": "New to English? Start with Welcome to AngolOn Plus in the Textbook, then try Daily English Five for five minutes a day. The Sound Lab helps with tricky sounds.",
+   "hu": "Most kezded az angolt? Kezdd a Tankönyvben a Welcome to AngolOn Plus leckével, aztán napi öt percben próbáld ki a Daily English Five-ot. A Hanglabor a nehéz hangokban segít.",
+   "links": [
+    [
+     "Welcome to AngolOn Plus",
+     "learn/textbook/index.html#/lesson/AP-A-01"
+    ],
+    [
+     "Daily English Five",
+     "learn/textbook/index.html#/daily5"
+    ],
+    [
+     "Sound Lab / Hanglabor",
+     "learn/textbook/index.html#/sound"
+    ]
+   ]
+  },
+  {
+   "id": "rec-intermediate",
+   "keys": [
+    "intermediate",
+    "kozephalado",
+    "b1",
+    "b2",
+    "next level",
+    "harder",
+    "nehezebb",
+    "challenge",
+    "kihivas"
+   ],
+   "en": "Ready for more? Try Explain How It Works, Price It Right or the 3D printing lessons. Then pick a Language Lab topic you find confusing.",
+   "hu": "Készen állsz a többre? Próbáld ki az Explain How It Works, a Price It Right vagy a 3D nyomtatós leckéket. Utána válassz egy olyan Nyelvi labor témát, ami összezavar.",
+   "links": [
+    [
+     "Textbook / Tankönyv",
+     "learn/textbook/index.html"
+    ],
+    [
+     "Language Lab / Nyelvi labor",
+     "learn/textbook/index.html#/lab"
+    ]
+   ]
+  },
+  {
+   "id": "rec-speaking",
+   "keys": [
+    "speaking",
+    "speak",
+    "beszed",
+    "beszelni",
+    "talk",
+    "conversation",
+    "beszelgetes",
+    "fluency",
+    "folyekony"
+   ],
+   "en": "For speaking, try Ordering, Asking and Helping, or Tell, Describe, Present. Each has a role-play and a talk planner. Say your answers aloud, then compare with the model.",
+   "hu": "A beszédhez próbáld ki az Ordering, Asking and Helping vagy a Tell, Describe, Present leckét. Mindkettőben van szerepjáték és beszédtervező. Mondd ki hangosan a válaszaidat, aztán hasonlítsd össze a mintával.",
+   "links": [
+    [
+     "Ordering, Asking and Helping",
+     "learn/textbook/index.html#/lesson/B-COMM-01"
+    ],
+    [
+     "Tell, Describe, Present",
+     "learn/textbook/index.html#/lesson/B-COMM-02"
+    ]
+   ]
+  },
+  {
+   "id": "rec-pronunciation",
+   "keys": [
+    "pronunciation",
+    "kiejtes",
+    "pronounce",
+    "kiejteni",
+    "accent",
+    "akcentus",
+    "sounds",
+    "hangok",
+    "th sound"
+   ],
+   "en": "The Sound Lab practises sounds that Hungarian speakers often find hard. Listen to each model clip, then repeat it slowly. Where a clip is not ready yet, you will see Audio coming soon.",
+   "hu": "A Hanglabor azokat a hangokat gyakoroltatja, amelyek a magyar anyanyelvűeknek gyakran nehezek. Hallgasd meg a mintát, aztán ismételd lassan. Ahol még nincs kész hangfájl, ott a Hang hamarosan felirat látható.",
+   "links": [
+    [
+     "Sound Lab / Hanglabor",
+     "learn/textbook/index.html#/sound"
+    ]
+   ]
+  },
+  {
+   "id": "rec-grammar-help",
+   "keys": [
+    "tense",
+    "igeido",
+    "present perfect",
+    "past simple",
+    "articles",
+    "nevelo",
+    "a or the",
+    "prepositions",
+    "elolj"
+   ],
+   "en": "Grammar questions live in the Language Lab. Each topic has a short explanation, then four kinds of practice. Start with the one that confuses you most.",
+   "hu": "A nyelvtani kérdések a Nyelvi laborban vannak. Minden témában van egy rövid magyarázat, utána négyféle gyakorlás. Azzal kezdd, ami a legjobban összezavar.",
+   "links": [
+    [
+     "Language Lab / Nyelvi labor",
+     "learn/textbook/index.html#/lab"
+    ]
+   ]
+  },
+  {
+   "id": "rec-vocab",
+   "keys": [
+    "vocabulary",
+    "szokincs",
+    "new words",
+    "uj szavak",
+    "remember words",
+    "megjegyezni",
+    "memorise",
+    "flashcard",
+    "szokartya"
+   ],
+   "en": "Every lesson has a word list with audio. The vocabulary sets group words by topic. For daily spaced review, AngolOn Words is the best tool.",
+   "hu": "Minden leckében van szólista hanggal. A szókincs-csomagok téma szerint csoportosítják a szavakat. A napi, ismétlésre épülő gyakorláshoz az AngolOn Words a legjobb eszköz.",
+   "links": [
+    [
+     "Vocabulary sets / Szókincs-csomagok",
+     "learn/textbook/index.html#/vocab-sets"
+    ],
+    [
+     "AngolOn Words",
+     "words/"
+    ]
+   ]
+  },
+  {
+   "id": "diff-words-textbook",
+   "keys": [
+    "difference",
+    "kulonbseg",
+    "textbook or words",
+    "tankonyv vagy",
+    "which tool",
+    "melyik eszkoz",
+    "what is the textbook"
+   ],
+   "en": "The Textbook teaches through projects: read, build, speak and check. AngolOn Words is for remembering words with short daily review. Use both: a lesson for new ideas, Words to keep them.",
+   "hu": "A Tankönyv projekteken keresztül tanít: olvasás, építés, beszéd és ellenőrzés. Az AngolOn Words a szavak megjegyzésére való, rövid napi ismétléssel. Használd mindkettőt: lecke az új dolgokhoz, Words a megtartásukhoz.",
+   "links": [
+    [
+     "Textbook / Tankönyv",
+     "learn/textbook/index.html"
+    ],
+    [
+     "AngolOn Words",
+     "words/"
+    ]
+   ]
+  },
+  {
+   "id": "how-lesson",
+   "keys": [
+    "how do lessons work",
+    "hogyan mukodik",
+    "use a lesson",
+    "lesson steps",
+    "lecke lepesei",
+    "how long",
+    "mennyi ideig"
+   ],
+   "en": "A lesson takes about twenty to forty minutes. Read each short step, press play to listen, try the activity, then check yourself in the quiz. Your progress is saved on this device.",
+   "hu": "Egy lecke körülbelül húsz-negyven perc. Olvasd el a rövid lépéseket, nyomd meg a lejátszást a meghallgatáshoz, próbáld ki a feladatot, aztán ellenőrizd magad a kvízben. A haladásod ezen az eszközön mentődik.",
+   "links": [
+    [
+     "Textbook / Tankönyv",
+     "learn/textbook/index.html"
+    ]
+   ]
+  },
+  {
+   "id": "progress",
+   "keys": [
+    "progress",
+    "haladas",
+    "saved",
+    "mentes",
+    "lost my",
+    "elveszett",
+    "another device",
+    "masik eszkoz",
+    "account",
+    "fiok"
+   ],
+   "en": "Your progress is saved in this browser on this device. There is no account, so nothing is sent anywhere. If you change device or clear the browser, the progress starts again.",
+   "hu": "A haladásod ebben a böngészőben, ezen az eszközön mentődik. Nincs fiók, így semmi sem kerül el sehova. Ha eszközt váltasz vagy törlöd a böngészőt, a haladás elölről indul.",
+   "links": [
+    [
+     "My progress / Haladásom",
+     "learn/textbook/index.html#/portal"
+    ]
+   ]
+  },
+  {
+   "id": "audio-soon",
+   "keys": [
+    "no sound",
+    "nincs hang",
+    "audio coming soon",
+    "hang hamarosan",
+    "cant hear",
+    "nem hallom",
+    "audio not working",
+    "voice"
+   ],
+   "en": "AngolOn only plays approved recordings and prepared voice clips. Where a clip is not ready yet, you will see Audio coming soon instead of a robot voice. Check that your device volume is on.",
+   "hu": "Az AngolOn csak jóváhagyott felvételeket és előre elkészített hangfájlokat játszik le. Ahol még nincs kész hangfájl, ott robothang helyett a Hang hamarosan felirat jelenik meg. Nézd meg, hogy be van-e kapcsolva a hangerő.",
+   "links": []
+  },
+  {
+   "id": "ai-lessons",
+   "keys": [
+    "artificial intelligence",
+    "mesterseges intelligencia",
+    "chatgpt",
+    "ai lesson",
+    "prompt",
+    "safe with ai"
+   ],
+   "en": "Two lessons teach smart AI use: Smart and Safe With AI, and Prompts and Checking. You learn to write clear prompts, check facts and never share private details.",
+   "hu": "Két lecke tanítja az okos MI-használatot: a Smart and Safe With AI és a Prompts and Checking. Megtanulod a világos promptírást, a tények ellenőrzését, és hogy soha ne ossz meg személyes adatot.",
+   "links": [
+    [
+     "Smart and Safe With AI",
+     "learn/textbook/index.html#/lesson/AP-D-02"
+    ],
+    [
+     "Prompts and Checking",
+     "learn/textbook/index.html#/lesson/B-AI-01"
+    ]
+   ]
+  },
+  {
+   "id": "money-lessons",
+   "keys": [
+    "money",
+    "penz",
+    "price",
+    "ar ",
+    "profit",
+    "budget",
+    "koltsegvetes",
+    "shop",
+    "bolt",
+    "market"
+   ],
+   "en": "For money English, try Price It Right, Mini Market or Save, Spend, Share. You practise prices, costs and polite shop language.",
+   "hu": "A pénzzel kapcsolatos angolhoz próbáld ki a Price It Right, a Mini Market vagy a Save, Spend, Share leckét. Árakat, költségeket és udvarias bolti kifejezéseket gyakorolsz.",
+   "links": [
+    [
+     "Price It Right",
+     "learn/textbook/index.html#/lesson/AP-F-01"
+    ],
+    [
+     "Mini Market",
+     "learn/textbook/index.html#/lesson/B-MONEY-01"
+    ],
+    [
+     "Save, Spend, Share",
+     "learn/textbook/index.html#/lesson/B-MONEY-02"
+    ]
+   ]
+  },
+  {
+   "id": "science-lessons",
+   "keys": [
+    "science",
+    "tudomany",
+    "experiment",
+    "kiserlet",
+    "engineering",
+    "mernok",
+    "gears",
+    "fogaskerek",
+    "lever",
+    "emelo",
+    "measure",
+    "meres"
+   ],
+   "en": "Science and engineering lessons include Bicycle Gears and Chains, Levers, Fair Tests and Measure Twice. You explain how things work in clear English.",
+   "hu": "A tudományos és mérnöki leckék között van a Bicycle Gears and Chains, a Levers, a Fair Tests és a Measure Twice. Világos angolsággal magyarázod el, hogyan működnek a dolgok.",
+   "links": [
+    [
+     "Bicycle Gears and Chains",
+     "learn/textbook/index.html#/lesson/AP-C-01"
+    ],
+    [
+     "Fair Tests",
+     "learn/textbook/index.html#/lesson/B-SCI-01"
+    ]
+   ]
+  },
+  {
+   "id": "story-lessons",
+   "keys": [
+    "write a story",
+    "tortenetet irni",
+    "writing",
+    "iras",
+    "comic",
+    "kepregeny",
+    "dialogue",
+    "parbeszed",
+    "creative"
+   ],
+   "en": "For writing, try Hero, Problem, Solution, then Dialogue, Pictures, Comic Panels. You plan a story step by step and turn it into comic panels.",
+   "hu": "Az íráshoz próbáld ki a Hero, Problem, Solution, majd a Dialogue, Pictures, Comic Panels leckét. Lépésről lépésre megtervezel egy történetet, és képregénykockákká alakítod.",
+   "links": [
+    [
+     "Hero, Problem, Solution",
+     "learn/textbook/index.html#/lesson/B-STORY-01"
+    ],
+    [
+     "Comic Panels",
+     "learn/textbook/index.html#/lesson/B-STORY-02"
+    ]
+   ]
+  },
+  {
+   "id": "daily-plan",
+   "keys": [
+    "how often",
+    "milyen gyakran",
+    "every day",
+    "minden nap",
+    "study plan",
+    "tanulasi terv",
+    "routine",
+    "rutin",
+    "motivation",
+    "motivacio"
+   ],
+   "en": "A good rhythm: Daily English Five every day, one lesson a week, and a few minutes of AngolOn Words. Small and regular beats long and rare.",
+   "hu": "Jó ritmus: minden nap Daily English Five, hetente egy lecke, és néhány perc AngolOn Words. A kicsi és rendszeres többet ér, mint a hosszú és ritka.",
+   "links": [
+    [
+     "Daily English Five",
+     "learn/textbook/index.html#/daily5"
+    ],
+    [
+     "AngolOn Words",
+     "words/"
+    ]
+   ]
+  },
+  {
+   "id": "titan-limits",
+   "keys": [
+    "are you ai",
+    "mesterseges vagy",
+    "are you real",
+    "valodi vagy",
+    "chatbot",
+    "can you understand",
+    "erted",
+    "robot"
+   ],
+   "en": "I am TITAN, a scripted guide. I match your question to prepared answers about AngolOn. I am not a live AI, so for other questions I show text only or point you to a teacher.",
+   "hu": "TITAN vagyok, egy előre megírt útmutató. A kérdésedet előkészített AngolOn-válaszokhoz illesztem. Nem vagyok élő MI, ezért más kérdéseknél csak szöveget mutatok, vagy tanárhoz irányítalak.",
+   "links": [
+    [
+     "Contact / Kapcsolat",
+     "about/#contact"
+    ]
+   ]
+  },
+  {
    "id": "parents",
    "keys": [
     "parent",

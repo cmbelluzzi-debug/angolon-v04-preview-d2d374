@@ -1,6 +1,258 @@
 [
  {
   "lang": "en",
+  "text": "The Language Lab is in the Learning Library: 38 grammar and confusing-word topics, each with an explanation, multiple choice, a correction task, sentence building and a context gap.",
+  "spoken": "The Language Lab is in the Learning Library: 38 grammar and confusing-word topics, each with an explanation, multiple choice, a correction task, sentence building and a context gap.",
+  "file": "shared/audio/titan/b38dddab.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "A Nyelvi labor a Tanulási könyvtárban van: 38 nyelvtani és összekevert szavas téma, mindegyikben magyarázat, feleletválasztós, javítós, mondatépítő és szövegkörnyezetes feladat.",
+  "spoken": "A Nyelvi labor a Tanulási könyvtárban van: 38 nyelvtani és összekevert szavas téma, mindegyikben magyarázat, feleletválasztós, javítós, mondatépítő és szövegkörnyezetes feladat.",
+  "file": "shared/audio/titan/571dad45.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "The Sound Lab (Pre-A1) is in the Learning Library: the alphabet, W and V, pan and pen, numbers, colours, time and more. Tap a word to hear it, then say it.",
+  "spoken": "The Sound Lab (Pre-A1) is in the Learning Library: the alphabet, W and V, pan and pen, numbers, colours, time and more. Tap a word to hear it, then say it.",
+  "file": "shared/audio/titan/115e2a6d.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "A Hanglabor (Pre-A1) a Tanulási könyvtárban van: ábécé, W és V, pan és pen, számok, színek, idő és még sok más. Koppints egy szóra, hallgasd meg, aztán mondd ki.",
+  "spoken": "A Hanglabor (Pre-A1) a Tanulási könyvtárban van: ábécé, W és V, pan és pen, számok, színek, idő és még sok más. Koppints egy szóra, hallgasd meg, aztán mondd ki.",
+  "file": "shared/audio/titan/2393e925.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "Daily English Five gives you five words a day with listening, reading, recall, speaking and writing. It is in the Learning Library.",
+  "spoken": "Daily English Five gives you five words a day with listening, reading, recall, speaking and writing. It is in the Learning Library.",
+  "file": "shared/audio/titan/53937ef7.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "A Napi angol ötös naponta öt szót ad hallással, olvasással, felidézéssel, beszéddel és írással. A Tanulási könyvtárban találod.",
+  "spoken": "A Napi angol ötös naponta öt szót ad hallással, olvasással, felidézéssel, beszéddel és írással. A Tanulási könyvtárban találod.",
+  "file": "shared/audio/titan/7a832a1a.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "Downloads has the printables, posters, 3D model files, lesson audio and badges. Open the Textbook and choose Downloads.",
+  "spoken": "Downloads has the printables, posters, 3D model files, lesson audio and badges. Open the Textbook and choose Downloads.",
+  "file": "shared/audio/titan/c2459ba6.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "A Letöltések oldalon vannak a nyomtatható anyagok, poszterek, 3D modellfájlok, a leckék hangjai és a jelvények. Nyisd meg a Tankönyvet, és válaszd a Letöltéseket.",
+  "spoken": "A Letöltések oldalon vannak a nyomtatható anyagok, poszterek, háromdés modellfájlok, a leckék hangjai és a jelvények. Nyisd meg a Tankönyvet, és válaszd a Letöltéseket.",
+  "file": "shared/audio/titan/8df9cd78.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "The site has four learning areas: the Textbook (33 lessons), the Learning Library (Language Lab, Sound Lab, Daily Five, vocabulary), Games & Activities, and Downloads. AngolOn Words is the vocabulary app.",
+  "spoken": "The site has four learning areas: the Textbook (33 lessons), the Learning Library (Language Lab, Sound Lab, Daily Five, vocabulary), Games & Activities, and Downloads. Angolon Words is the vocabulary app.",
+  "file": "shared/audio/titan/3bdf81fb.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "Az oldalon négy tanulási terület van: a Tankönyv (33 lecke), a Tanulási könyvtár (Nyelvi labor, Hanglabor, Napi ötös, szókincs), a Játékok és feladatok, valamint a Letöltések. Az AngolOn Words a szótanuló app.",
+  "spoken": "Az oldalon négy tanulási terület van: a Tankönyv (33 lecke), a Tanulási könyvtár (Nyelvi labor, Hanglabor, Napi ötös, szókincs), a Játékok és feladatok, valamint a Letöltések. Az Angolon Vördsz a szótanuló app.",
+  "file": "shared/audio/titan/21939783.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "New to English? Start with Welcome to AngolOn Plus in the Textbook, then try Daily English Five for five minutes a day. The Sound Lab helps with tricky sounds.",
+  "spoken": "New to English? Start with Welcome to Angolon Plus in the Textbook, then try Daily English Five for five minutes a day. The Sound Lab helps with tricky sounds.",
+  "file": "shared/audio/titan/310668c4.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "Most kezded az angolt? Kezdd a Tankönyvben a Welcome to AngolOn Plus leckével, aztán napi öt percben próbáld ki a Daily English Five-ot. A Hanglabor a nehéz hangokban segít.",
+  "spoken": "Most kezded az angolt? Kezdd a Tankönyvben a Welcome to Angolon Plassz leckével, aztán napi öt percben próbáld ki a Daily English Five-ot. A Hanglabor a nehéz hangokban segít.",
+  "file": "shared/audio/titan/ea1b59d7.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "Ready for more? Try Explain How It Works, Price It Right or the 3D printing lessons. Then pick a Language Lab topic you find confusing.",
+  "spoken": "Ready for more? Try Explain How It Works, Price It Right or the 3D printing lessons. Then pick a Language Lab topic you find confusing.",
+  "file": "shared/audio/titan/65af2f11.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "Készen állsz a többre? Próbáld ki az Explain How It Works, a Price It Right vagy a 3D nyomtatós leckéket. Utána válassz egy olyan Nyelvi labor témát, ami összezavar.",
+  "spoken": "Készen állsz a többre? Próbáld ki az Explain How It Works, a Price It Right vagy a háromdés nyomtatós leckéket. Utána válassz egy olyan Nyelvi labor témát, ami összezavar.",
+  "file": "shared/audio/titan/18e76b3b.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "For speaking, try Ordering, Asking and Helping, or Tell, Describe, Present. Each has a role-play and a talk planner. Say your answers aloud, then compare with the model.",
+  "spoken": "For speaking, try Ordering, Asking and Helping, or Tell, Describe, Present. Each has a role-play and a talk planner. Say your answers aloud, then compare with the model.",
+  "file": "shared/audio/titan/a7fd37d4.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "A beszédhez próbáld ki az Ordering, Asking and Helping vagy a Tell, Describe, Present leckét. Mindkettőben van szerepjáték és beszédtervező. Mondd ki hangosan a válaszaidat, aztán hasonlítsd össze a mintával.",
+  "spoken": "A beszédhez próbáld ki az Ordering, Asking and Helping vagy a Tell, Describe, Present leckét. Mindkettőben van szerepjáték és beszédtervező. Mondd ki hangosan a válaszaidat, aztán hasonlítsd össze a mintával.",
+  "file": "shared/audio/titan/7f1340df.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "The Sound Lab practises sounds that Hungarian speakers often find hard. Listen to each model clip, then repeat it slowly. Where a clip is not ready yet, you will see Audio coming soon.",
+  "spoken": "The Sound Lab practises sounds that Hungarian speakers often find hard. Listen to each model clip, then repeat it slowly. Where a clip is not ready yet, you will see Audio coming soon.",
+  "file": "shared/audio/titan/7eea7cd0.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "A Hanglabor azokat a hangokat gyakoroltatja, amelyek a magyar anyanyelvűeknek gyakran nehezek. Hallgasd meg a mintát, aztán ismételd lassan. Ahol még nincs kész hangfájl, ott a Hang hamarosan felirat látható.",
+  "spoken": "A Hanglabor azokat a hangokat gyakoroltatja, amelyek a magyar anyanyelvűeknek gyakran nehezek. Hallgasd meg a mintát, aztán ismételd lassan. Ahol még nincs kész hangfájl, ott a Hang hamarosan felirat látható.",
+  "file": "shared/audio/titan/13c586bb.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "Grammar questions live in the Language Lab. Each topic has a short explanation, then four kinds of practice. Start with the one that confuses you most.",
+  "spoken": "Grammar questions live in the Language Lab. Each topic has a short explanation, then four kinds of practice. Start with the one that confuses you most.",
+  "file": "shared/audio/titan/445620e9.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "A nyelvtani kérdések a Nyelvi laborban vannak. Minden témában van egy rövid magyarázat, utána négyféle gyakorlás. Azzal kezdd, ami a legjobban összezavar.",
+  "spoken": "A nyelvtani kérdések a Nyelvi laborban vannak. Minden témában van egy rövid magyarázat, utána négyféle gyakorlás. Azzal kezdd, ami a legjobban összezavar.",
+  "file": "shared/audio/titan/351a6b55.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "Every lesson has a word list with audio. The vocabulary sets group words by topic. For daily spaced review, AngolOn Words is the best tool.",
+  "spoken": "Every lesson has a word list with audio. The vocabulary sets group words by topic. For daily spaced review, Angolon Words is the best tool.",
+  "file": "shared/audio/titan/16f86d84.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "Minden leckében van szólista hanggal. A szókincs-csomagok téma szerint csoportosítják a szavakat. A napi, ismétlésre épülő gyakorláshoz az AngolOn Words a legjobb eszköz.",
+  "spoken": "Minden leckében van szólista hanggal. A szókincs-csomagok téma szerint csoportosítják a szavakat. A napi, ismétlésre épülő gyakorláshoz az Angolon Vördsz a legjobb eszköz.",
+  "file": "shared/audio/titan/51c895c1.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "The Textbook teaches through projects: read, build, speak and check. AngolOn Words is for remembering words with short daily review. Use both: a lesson for new ideas, Words to keep them.",
+  "spoken": "The Textbook teaches through projects: read, build, speak and check. Angolon Words is for remembering words with short daily review. Use both: a lesson for new ideas, Words to keep them.",
+  "file": "shared/audio/titan/bd60d4da.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "A Tankönyv projekteken keresztül tanít: olvasás, építés, beszéd és ellenőrzés. Az AngolOn Words a szavak megjegyzésére való, rövid napi ismétléssel. Használd mindkettőt: lecke az új dolgokhoz, Words a megtartásukhoz.",
+  "spoken": "A Tankönyv projekteken keresztül tanít: olvasás, építés, beszéd és ellenőrzés. Az Angolon Vördsz a szavak megjegyzésére való, rövid napi ismétléssel. Használd mindkettőt: lecke az új dolgokhoz, Vördsz a megtartásukhoz.",
+  "file": "shared/audio/titan/aa76d2ed.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "A lesson takes about twenty to forty minutes. Read each short step, press play to listen, try the activity, then check yourself in the quiz. Your progress is saved on this device.",
+  "spoken": "A lesson takes about twenty to forty minutes. Read each short step, press play to listen, try the activity, then check yourself in the quiz. Your progress is saved on this device.",
+  "file": "shared/audio/titan/2d90a139.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "Egy lecke körülbelül húsz-negyven perc. Olvasd el a rövid lépéseket, nyomd meg a lejátszást a meghallgatáshoz, próbáld ki a feladatot, aztán ellenőrizd magad a kvízben. A haladásod ezen az eszközön mentődik.",
+  "spoken": "Egy lecke körülbelül húsz-negyven perc. Olvasd el a rövid lépéseket, nyomd meg a lejátszást a meghallgatáshoz, próbáld ki a feladatot, aztán ellenőrizd magad a kvízben. A haladásod ezen az eszközön mentődik.",
+  "file": "shared/audio/titan/71821718.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "Your progress is saved in this browser on this device. There is no account, so nothing is sent anywhere. If you change device or clear the browser, the progress starts again.",
+  "spoken": "Your progress is saved in this browser on this device. There is no account, so nothing is sent anywhere. If you change device or clear the browser, the progress starts again.",
+  "file": "shared/audio/titan/41376c11.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "A haladásod ebben a böngészőben, ezen az eszközön mentődik. Nincs fiók, így semmi sem kerül el sehova. Ha eszközt váltasz vagy törlöd a böngészőt, a haladás elölről indul.",
+  "spoken": "A haladásod ebben a böngészőben, ezen az eszközön mentődik. Nincs fiók, így semmi sem kerül el sehova. Ha eszközt váltasz vagy törlöd a böngészőt, a haladás elölről indul.",
+  "file": "shared/audio/titan/d5db664b.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "AngolOn only plays approved recordings and prepared voice clips. Where a clip is not ready yet, you will see Audio coming soon instead of a robot voice. Check that your device volume is on.",
+  "spoken": "Angolon only plays approved recordings and prepared voice clips. Where a clip is not ready yet, you will see Audio coming soon instead of a robot voice. Check that your device volume is on.",
+  "file": "shared/audio/titan/3e795c64.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "Az AngolOn csak jóváhagyott felvételeket és előre elkészített hangfájlokat játszik le. Ahol még nincs kész hangfájl, ott robothang helyett a Hang hamarosan felirat jelenik meg. Nézd meg, hogy be van-e kapcsolva a hangerő.",
+  "spoken": "Az Angolon csak jóváhagyott felvételeket és előre elkészített hangfájlokat játszik le. Ahol még nincs kész hangfájl, ott robothang helyett a Hang hamarosan felirat jelenik meg. Nézd meg, hogy be van-e kapcsolva a hangerő.",
+  "file": "shared/audio/titan/95bd376e.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "Two lessons teach smart AI use: Smart and Safe With AI, and Prompts and Checking. You learn to write clear prompts, check facts and never share private details.",
+  "spoken": "Two lessons teach smart AI use: Smart and Safe With AI, and Prompts and Checking. You learn to write clear prompts, check facts and never share private details.",
+  "file": "shared/audio/titan/d1bc00c7.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "Két lecke tanítja az okos MI-használatot: a Smart and Safe With AI és a Prompts and Checking. Megtanulod a világos promptírást, a tények ellenőrzését, és hogy soha ne ossz meg személyes adatot.",
+  "spoken": "Két lecke tanítja az okos em-i használatot: a Smart and Safe With AI és a Prompts and Checking. Megtanulod a világos promptírást, a tények ellenőrzését, és hogy soha ne ossz meg személyes adatot.",
+  "file": "shared/audio/titan/72f0d0c9.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "For money English, try Price It Right, Mini Market or Save, Spend, Share. You practise prices, costs and polite shop language.",
+  "spoken": "For money English, try Price It Right, Mini Market or Save, Spend, Share. You practise prices, costs and polite shop language.",
+  "file": "shared/audio/titan/a1ce93be.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "A pénzzel kapcsolatos angolhoz próbáld ki a Price It Right, a Mini Market vagy a Save, Spend, Share leckét. Árakat, költségeket és udvarias bolti kifejezéseket gyakorolsz.",
+  "spoken": "A pénzzel kapcsolatos angolhoz próbáld ki a Price It Right, a Mini Market vagy a Save, Spend, Share leckét. Árakat, költségeket és udvarias bolti kifejezéseket gyakorolsz.",
+  "file": "shared/audio/titan/c34c2bb7.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "Science and engineering lessons include Bicycle Gears and Chains, Levers, Fair Tests and Measure Twice. You explain how things work in clear English.",
+  "spoken": "Science and engineering lessons include Bicycle Gears and Chains, Levers, Fair Tests and Measure Twice. You explain how things work in clear English.",
+  "file": "shared/audio/titan/94f3e19e.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "A tudományos és mérnöki leckék között van a Bicycle Gears and Chains, a Levers, a Fair Tests és a Measure Twice. Világos angolsággal magyarázod el, hogyan működnek a dolgok.",
+  "spoken": "A tudományos és mérnöki leckék között van a Bicycle Gears and Chains, a Levers, a Fair Tests és a Measure Twice. Világos angolsággal magyarázod el, hogyan működnek a dolgok.",
+  "file": "shared/audio/titan/41aa1c6f.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "For writing, try Hero, Problem, Solution, then Dialogue, Pictures, Comic Panels. You plan a story step by step and turn it into comic panels.",
+  "spoken": "For writing, try Hero, Problem, Solution, then Dialogue, Pictures, Comic Panels. You plan a story step by step and turn it into comic panels.",
+  "file": "shared/audio/titan/8bc1bbe6.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "Az íráshoz próbáld ki a Hero, Problem, Solution, majd a Dialogue, Pictures, Comic Panels leckét. Lépésről lépésre megtervezel egy történetet, és képregénykockákká alakítod.",
+  "spoken": "Az íráshoz próbáld ki a Hero, Problem, Solution, majd a Dialogue, Pictures, Comic Panels leckét. Lépésről lépésre megtervezel egy történetet, és képregénykockákká alakítod.",
+  "file": "shared/audio/titan/b2ce6ae5.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "A good rhythm: Daily English Five every day, one lesson a week, and a few minutes of AngolOn Words. Small and regular beats long and rare.",
+  "spoken": "A good rhythm: Daily English Five every day, one lesson a week, and a few minutes of Angolon Words. Small and regular beats long and rare.",
+  "file": "shared/audio/titan/e5f275f4.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "Jó ritmus: minden nap Daily English Five, hetente egy lecke, és néhány perc AngolOn Words. A kicsi és rendszeres többet ér, mint a hosszú és ritka.",
+  "spoken": "Jó ritmus: minden nap Daily English Five, hetente egy lecke, és néhány perc Angolon Vördsz. A kicsi és rendszeres többet ér, mint a hosszú és ritka.",
+  "file": "shared/audio/titan/e2cfc1a7.mp3"
+ },
+ {
+  "lang": "en",
+  "text": "I am TITAN, a scripted guide. I match your question to prepared answers about AngolOn. I am not a live AI, so for other questions I show text only or point you to a teacher.",
+  "spoken": "I am TITAN, a scripted guide. I match your question to prepared answers about Angolon. I am not a live AI, so for other questions I show text only or point you to a teacher.",
+  "file": "shared/audio/titan/6d600489.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "TITAN vagyok, egy előre megírt útmutató. A kérdésedet előkészített AngolOn-válaszokhoz illesztem. Nem vagyok élő MI, ezért más kérdéseknél csak szöveget mutatok, vagy tanárhoz irányítalak.",
+  "spoken": "Tájten vagyok, egy előre megírt útmutató. A kérdésedet előkészített Angolon-válaszokhoz illesztem. Nem vagyok élő MI, ezért más kérdéseknél csak szöveget mutatok, vagy tanárhoz irányítalak.",
+  "file": "shared/audio/titan/8c2ce14d.mp3"
+ },
+ {
+  "lang": "en",
   "text": "On the For Parents page you can read how AngolOn works and fill in an optional questionnaire about your child. Nothing is sent automatically. After that, your child can take the level test.",
   "spoken": "On the For Parents page you can read how Angolon works and fill in an optional questionnaire about your child. Nothing is sent automatically. After that, your child can take the level test.",
   "file": "shared/audio/titan/8522336d.mp3"
