@@ -1,290 +1,291 @@
 {
-  "id": "AP-X-01",
-  "title": "Christmas Maker Workshop",
-  "subtitle": "Make meaningful gifts — 4 sessions",
-  "pathways": [
-    "B",
-    "E",
-    "F",
-    "A"
-  ],
-  "age": "7–adult",
-  "cefr": "A1–B2",
-  "minutes": 240,
-  "hero": "hero_christmas.svg",
-  "objective": "Design, print and give a personalised gift, practising measuring, CAD, English and teamwork — with modest print times and filament.",
-  "prior": [
-    "AP-B-BL1 Safety (for everyone)",
-    "AP-B-BL3 for designers"
-  ],
-  "sections": [
-    {
-      "type": "text",
-      "title": "The plan",
-      "body": "Over four sessions every student designs one personal gift, the class makes one shared creation, and an adult prints everything on a fair schedule. We choose designs that print in under one hour and use less than 15 grams each.",
-      "id": "s1",
-      "audio": "audio/lessons/ap_x_01/s1.mp3",
-      "narration": "The plan. Over four sessions every student designs one personal gift, the class makes one shared creation, and an adult prints everything on a fair schedule. We choose designs that print in under one hour and use less than 15 grams each."
-    },
-    {
-      "type": "steps",
-      "title": "Session 1 — Ideas and measuring (60 min)",
-      "steps": [
-        "Warm-up: Christmas vocabulary game (Angolon Words list).",
-        "Who is your gift for? Write: 'I am making a … for my … because …'",
-        "Choose: name tag, star ornament, snowflake, gift box or a character miniature.",
-        "Measure: where will it hang or stand? Write the sizes.",
-        "Sign the print request form."
-      ],
-      "id": "s2",
-      "audio": "audio/lessons/ap_x_01/s2.mp3",
-      "narration": "Session 1 — Ideas and measuring (60 min). Step 1. Warm-up: Christmas vocabulary game (Angolon Words list). Step 2. Who is your gift for? Write: 'I am making a … for my … because …' Step 3. Choose: name tag, star ornament, snowflake, gift box or a character miniature. Step 4. Measure: where will it hang or stand? Write the sizes. Step 5. Sign the print request form."
-    },
-    {
-      "type": "steps",
-      "title": "Session 2 — Design (60 min)",
-      "steps": [
-        "Open the parametric file (name_tag / star_ornament / snowflake_ornament / gift_box).",
-        "Change the name or the numbers.",
-        "Check size: under 70 mm, thickness 2–4 mm.",
-        "Teacher checks and slices; record time and grams.",
-        "Collaborative creation: each student designs one snowflake for a class garland or tree."
-      ],
-      "id": "s3",
-      "audio": "audio/lessons/ap_x_01/s3.mp3",
-      "narration": "Session 2 — Design (60 min). Step 1. Open the parametric file (name_tag / star_ornament / snowflake_ornament / gift_box). Step 2. Change the name or the numbers. Step 3. Check size: under 70 mm, thickness 2–4 mm. Step 4. Teacher checks and slices; record time and grams. Step 5. Collaborative creation: each student designs one snowflake for a class garland or tree."
-    },
-    {
-      "type": "steps",
-      "title": "Session 3 — Printing and English (60 min)",
-      "steps": [
-        "Watch the camera / printer at a safe distance with the adult.",
-        "Listening: the narrated 'How a printer works' audio.",
-        "Write a gift card in English (template).",
-        "Quality control: check edges and hole."
-      ],
-      "id": "s4",
-      "audio": "audio/lessons/ap_x_01/s4.mp3",
-      "narration": "Session 3 — Printing and English (60 min). Step 1. Watch the camera / printer at a safe distance with the adult. Step 2. Listening: the narrated 'How a printer works' audio. Step 3. Write a gift card in English (template). Step 4. Quality control: check edges and hole."
-    },
-    {
-      "type": "steps",
-      "title": "Session 4 — Finish, present and give (60 min)",
-      "steps": [
-        "Paint or add ribbon.",
-        "Present your gift in English: what, for whom, how you made it.",
-        "Wrap the gift.",
-        "Reflection: what would you improve?"
-      ],
-      "id": "s5",
-      "audio": "audio/lessons/ap_x_01/s5.mp3",
-      "narration": "Session 4 — Finish, present and give (60 min). Step 1. Paint or add ribbon. Step 2. Present your gift in English: what, for whom, how you made it. Step 3. Wrap the gift. Step 4. Reflection: what would you improve?"
-    },
-    {
-      "type": "interactive",
-      "title": "Print schedule planner",
-      "component": "schedule-planner",
-      "body": "Add the class's jobs. The planner packs them onto plates and shows the total time and grams.",
-      "id": "s6",
-      "audio": "audio/lessons/ap_x_01/s6.mp3",
-      "narration": "Print schedule planner. Add the class's jobs. The planner packs them onto plates and shows the total time and grams."
-    }
-  ],
-  "vocab": [
-    {
-      "en": "ornament",
-      "hu": "(karácsonyfa)dísz",
-      "definition": "a decoration that hangs on a tree",
-      "example": "I printed a star ornament.",
-      "audio": "audio/vocab/ornament.mp3",
-      "example_audio": "audio/vocab/ornament__ex.mp3"
-    },
-    {
-      "en": "decoration",
-      "hu": "díszítés, dekoráció",
-      "definition": "something that makes a place beautiful",
-      "example": "We made decorations.",
-      "audio": "audio/vocab/decoration.mp3",
-      "example_audio": "audio/vocab/decoration__ex.mp3"
-    },
-    {
-      "en": "gift",
-      "hu": "ajándék",
-      "definition": "something you give",
-      "example": "This gift is for my grandma.",
-      "audio": "audio/vocab/gift.mp3",
-      "example_audio": "audio/vocab/gift__ex.mp3"
-    },
-    {
-      "en": "wrap",
-      "hu": "becsomagol",
-      "definition": "cover a present with paper",
-      "example": "Wrap the gift carefully.",
-      "audio": "audio/vocab/wrap.mp3",
-      "example_audio": "audio/vocab/wrap__ex.mp3"
-    },
-    {
-      "en": "personalised",
-      "hu": "személyre szabott",
-      "definition": "made for one person",
-      "example": "It is a personalised name tag.",
-      "audio": "audio/vocab/personalised.mp3",
-      "example_audio": "audio/vocab/personalised__ex.mp3"
-    },
-    {
-      "en": "ribbon",
-      "hu": "szalag",
-      "definition": "a thin strip used for tying",
-      "example": "Thread a ribbon through the hole.",
-      "audio": "audio/vocab/ribbon.mp3",
-      "example_audio": "audio/vocab/ribbon__ex.mp3"
-    },
-    {
-      "en": "snowflake",
-      "hu": "hópehely",
-      "definition": "a small piece of snow",
-      "example": "Every snowflake is different.",
-      "audio": "audio/vocab/snowflake.mp3",
-      "example_audio": "audio/vocab/snowflake__ex.mp3"
-    },
-    {
-      "en": "grateful",
-      "hu": "hálás",
-      "definition": "feeling thanks",
-      "example": "I am grateful for my family.",
-      "audio": "audio/vocab/grateful.mp3",
-      "example_audio": "audio/vocab/grateful__ex.mp3"
-    },
-    {
-      "en": "celebrate",
-      "hu": "ünnepel",
-      "definition": "do something special for an occasion",
-      "example": "We celebrate Christmas together.",
-      "audio": "audio/vocab/celebrate.mp3",
-      "example_audio": "audio/vocab/celebrate__ex.mp3"
-    },
-    {
-      "en": "handmade",
-      "hu": "kézzel készített",
-      "definition": "made by a person, not a factory",
-      "example": "Handmade gifts are special.",
-      "audio": "audio/vocab/handmade.mp3",
-      "example_audio": "audio/vocab/handmade__ex.mp3"
-    }
-  ],
-  "quiz": [
-    {
-      "q": "Our ornament limit is…",
-      "options": [
-        "under 1 hour and under 15 g",
-        "as big as possible"
-      ],
-      "answer": 0,
-      "explain": "Small ornaments print quickly and use little filament, so everyone gets a turn."
-    },
-    {
-      "q": "'I am making a star ___ my grandma.'",
-      "options": [
-        "for",
-        "at"
-      ],
-      "answer": 0,
-      "explain": "We make something for a person: 'for my grandma'."
-    },
-    {
-      "q": "Who starts the printer?",
-      "options": [
-        "an authorised adult",
-        "the student"
-      ],
-      "answer": 0,
-      "explain": "Only an authorised adult starts the printer."
-    },
-    {
-      "q": "What does “celebrate” mean in Hungarian?",
-      "options": [
-        "hálás",
-        "hópehely",
-        "ünnepel"
-      ],
-      "answer": 2,
-      "explain": "celebrate = ünnepel. Example: We celebrate Christmas together.",
-      "gen": "vocab"
-    },
-    {
-      "q": "Which word means “something that makes a place beautiful”?",
-      "options": [
-        "decoration",
-        "ornament",
-        "wrap"
-      ],
-      "answer": 0,
-      "explain": "decoration = díszítés, dekoráció. Example: We made decorations.",
-      "gen": "vocab"
-    },
-    {
-      "q": "Which word means “something you give”?",
-      "options": [
-        "personalised",
-        "celebrate",
-        "gift"
-      ],
-      "answer": 2,
-      "explain": "gift = ajándék. Example: This gift is for my grandma.",
-      "gen": "vocab"
-    },
-    {
-      "q": "What does “snowflake” mean in Hungarian?",
-      "options": [
-        "hópehely",
-        "szalag",
-        "kézzel készített"
-      ],
-      "answer": 0,
-      "explain": "snowflake = hópehely. Example: Every snowflake is different.",
-      "gen": "vocab"
-    }
-  ],
-  "teacher": [
-    "Printing schedule (example for 12 students): star ornaments ~4–5 g each and snowflakes ~2 g each (solid-volume estimates from the models; real values depend on slicer settings). Many fit on one 256×256 mm plate. Always confirm time and grams in Bambu Studio and use the schedule planner.",
-    "Fair access: every student gets one baseline gift print; extra prints are earned with credits (see Printing Operations).",
-    "Assessment: the rubric in 04 — Printing Operations / assessment sheets.",
-    "Small parts: miniatures and tokens are not for children under 3."
-  ],
-  "student": [
-    "Choose and personalise one gift.",
-    "Write and present a gift card in English."
-  ],
-  "exercises": [
-    "Gift card: Dear …, I made this … for you because … Merry Christmas, …"
-  ],
-  "speaking": [
-    "30-second gift presentation."
-  ],
-  "competence": "The student designs a personalised object within size/time limits and presents it in English (rubric).",
-  "badges": [
-    "gift-maker",
-    "team-builder"
-  ],
-  "challenge": "Class garland: every student adds one unique snowflake.",
-  "followup": [
-    "Angolon Words: Christmas list",
-    "AP-F-01 Price It Right (Christmas fair)"
-  ],
-  "connections": [
-    "models: name_tag, star_ornament, snowflake_ornament, gift_box, character miniatures",
-    "Printing operations",
-    "Badges"
-  ],
-  "nat": [
-    "Idegen nyelv (English) — NAT 2020 subject area",
-    "Technika és tervezés",
-    "Vizuális kultúra"
-  ],
-  "audio": {
-    "intro": "audio/lessons/ap_x_01/intro.mp3"
+ "id": "AP-X-01",
+ "title": "Christmas Maker Workshop",
+ "subtitle": "Make meaningful gifts — 4 sessions",
+ "pathways": [
+  "B",
+  "E",
+  "F",
+  "A"
+ ],
+ "age": "7–adult",
+ "cefr": "A1–B2",
+ "minutes": 240,
+ "hero": "covers/AP-X-01.webp",
+ "objective": "Design, print and give a personalised gift, practising measuring, CAD, English and teamwork — with modest print times and filament.",
+ "prior": [
+  "AP-B-BL1 Safety (for everyone)",
+  "AP-B-BL3 for designers"
+ ],
+ "sections": [
+  {
+   "type": "text",
+   "title": "The plan",
+   "body": "Over four sessions every student designs one personal gift, the class makes one shared creation, and an adult prints everything on a fair schedule. We choose designs that print in under one hour and use less than 15 grams each.",
+   "id": "s1",
+   "audio": "audio/lessons/ap_x_01/s1.mp3",
+   "narration": "The plan. Over four sessions every student designs one personal gift, the class makes one shared creation, and an adult prints everything on a fair schedule. We choose designs that print in under one hour and use less than 15 grams each."
   },
-  "safety": "",
-  "sources": [],
-  "i18n_key": "lesson.AP-X-01"
+  {
+   "type": "steps",
+   "title": "Session 1 — Ideas and measuring (60 min)",
+   "steps": [
+    "Warm-up: Christmas vocabulary game (Angolon Words list).",
+    "Who is your gift for? Write: 'I am making a … for my … because …'",
+    "Choose: name tag, star ornament, snowflake, gift box or a character miniature.",
+    "Measure: where will it hang or stand? Write the sizes.",
+    "Sign the print request form."
+   ],
+   "id": "s2",
+   "audio": "audio/lessons/ap_x_01/s2.mp3",
+   "narration": "Session 1 — Ideas and measuring (60 min). Step 1. Warm-up: Christmas vocabulary game (Angolon Words list). Step 2. Who is your gift for? Write: 'I am making a … for my … because …' Step 3. Choose: name tag, star ornament, snowflake, gift box or a character miniature. Step 4. Measure: where will it hang or stand? Write the sizes. Step 5. Sign the print request form."
+  },
+  {
+   "type": "steps",
+   "title": "Session 2 — Design (60 min)",
+   "steps": [
+    "Open the parametric file (name_tag / star_ornament / snowflake_ornament / gift_box).",
+    "Change the name or the numbers.",
+    "Check size: under 70 mm, thickness 2–4 mm.",
+    "Teacher checks and slices; record time and grams.",
+    "Collaborative creation: each student designs one snowflake for a class garland or tree."
+   ],
+   "id": "s3",
+   "audio": "audio/lessons/ap_x_01/s3.mp3",
+   "narration": "Session 2 — Design (60 min). Step 1. Open the parametric file (name_tag / star_ornament / snowflake_ornament / gift_box). Step 2. Change the name or the numbers. Step 3. Check size: under 70 mm, thickness 2–4 mm. Step 4. Teacher checks and slices; record time and grams. Step 5. Collaborative creation: each student designs one snowflake for a class garland or tree."
+  },
+  {
+   "type": "steps",
+   "title": "Session 3 — Printing and English (60 min)",
+   "steps": [
+    "Watch the camera / printer at a safe distance with the adult.",
+    "Listening: the narrated 'How a printer works' audio.",
+    "Write a gift card in English (template).",
+    "Quality control: check edges and hole."
+   ],
+   "id": "s4",
+   "audio": "audio/lessons/ap_x_01/s4.mp3",
+   "narration": "Session 3 — Printing and English (60 min). Step 1. Watch the camera / printer at a safe distance with the adult. Step 2. Listening: the narrated 'How a printer works' audio. Step 3. Write a gift card in English (template). Step 4. Quality control: check edges and hole."
+  },
+  {
+   "type": "steps",
+   "title": "Session 4 — Finish, present and give (60 min)",
+   "steps": [
+    "Paint or add ribbon.",
+    "Present your gift in English: what, for whom, how you made it.",
+    "Wrap the gift.",
+    "Reflection: what would you improve?"
+   ],
+   "id": "s5",
+   "audio": "audio/lessons/ap_x_01/s5.mp3",
+   "narration": "Session 4 — Finish, present and give (60 min). Step 1. Paint or add ribbon. Step 2. Present your gift in English: what, for whom, how you made it. Step 3. Wrap the gift. Step 4. Reflection: what would you improve?"
+  },
+  {
+   "type": "interactive",
+   "title": "Print schedule planner",
+   "component": "schedule-planner",
+   "body": "Add the class's jobs. The planner packs them onto plates and shows the total time and grams.",
+   "id": "s6",
+   "audio": "audio/lessons/ap_x_01/s6.mp3",
+   "narration": "Print schedule planner. Add the class's jobs. The planner packs them onto plates and shows the total time and grams."
+  }
+ ],
+ "vocab": [
+  {
+   "en": "ornament",
+   "hu": "(karácsonyfa)dísz",
+   "definition": "a decoration that hangs on a tree",
+   "example": "I printed a star ornament.",
+   "audio": "audio/vocab/ornament.mp3",
+   "example_audio": "audio/vocab/ornament__ex.mp3"
+  },
+  {
+   "en": "decoration",
+   "hu": "díszítés, dekoráció",
+   "definition": "something that makes a place beautiful",
+   "example": "We made decorations.",
+   "audio": "audio/vocab/decoration.mp3",
+   "example_audio": "audio/vocab/decoration__ex.mp3"
+  },
+  {
+   "en": "gift",
+   "hu": "ajándék",
+   "definition": "something you give",
+   "example": "This gift is for my grandma.",
+   "audio": "audio/vocab/gift.mp3",
+   "example_audio": "audio/vocab/gift__ex.mp3"
+  },
+  {
+   "en": "wrap",
+   "hu": "becsomagol",
+   "definition": "cover a present with paper",
+   "example": "Wrap the gift carefully.",
+   "audio": "audio/vocab/wrap.mp3",
+   "example_audio": "audio/vocab/wrap__ex.mp3"
+  },
+  {
+   "en": "personalised",
+   "hu": "személyre szabott",
+   "definition": "made for one person",
+   "example": "It is a personalised name tag.",
+   "audio": "audio/vocab/personalised.mp3",
+   "example_audio": "audio/vocab/personalised__ex.mp3"
+  },
+  {
+   "en": "ribbon",
+   "hu": "szalag",
+   "definition": "a thin strip used for tying",
+   "example": "Thread a ribbon through the hole.",
+   "audio": "audio/vocab/ribbon.mp3",
+   "example_audio": "audio/vocab/ribbon__ex.mp3"
+  },
+  {
+   "en": "snowflake",
+   "hu": "hópehely",
+   "definition": "a small piece of snow",
+   "example": "Every snowflake is different.",
+   "audio": "audio/vocab/snowflake.mp3",
+   "example_audio": "audio/vocab/snowflake__ex.mp3"
+  },
+  {
+   "en": "grateful",
+   "hu": "hálás",
+   "definition": "feeling thanks",
+   "example": "I am grateful for my family.",
+   "audio": "audio/vocab/grateful.mp3",
+   "example_audio": "audio/vocab/grateful__ex.mp3"
+  },
+  {
+   "en": "celebrate",
+   "hu": "ünnepel",
+   "definition": "do something special for an occasion",
+   "example": "We celebrate Christmas together.",
+   "audio": "audio/vocab/celebrate.mp3",
+   "example_audio": "audio/vocab/celebrate__ex.mp3"
+  },
+  {
+   "en": "handmade",
+   "hu": "kézzel készített",
+   "definition": "made by a person, not a factory",
+   "example": "Handmade gifts are special.",
+   "audio": "audio/vocab/handmade.mp3",
+   "example_audio": "audio/vocab/handmade__ex.mp3"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Our ornament limit is…",
+   "options": [
+    "under 1 hour and under 15 g",
+    "as big as possible"
+   ],
+   "answer": 0,
+   "explain": "Small ornaments print quickly and use little filament, so everyone gets a turn."
+  },
+  {
+   "q": "'I am making a star ___ my grandma.'",
+   "options": [
+    "for",
+    "at"
+   ],
+   "answer": 0,
+   "explain": "We make something for a person: 'for my grandma'."
+  },
+  {
+   "q": "Who starts the printer?",
+   "options": [
+    "an authorised adult",
+    "the student"
+   ],
+   "answer": 0,
+   "explain": "Only an authorised adult starts the printer."
+  },
+  {
+   "q": "What does “celebrate” mean in Hungarian?",
+   "options": [
+    "hálás",
+    "hópehely",
+    "ünnepel"
+   ],
+   "answer": 2,
+   "explain": "celebrate = ünnepel. Example: We celebrate Christmas together.",
+   "gen": "vocab"
+  },
+  {
+   "q": "Which word means “something that makes a place beautiful”?",
+   "options": [
+    "decoration",
+    "ornament",
+    "wrap"
+   ],
+   "answer": 0,
+   "explain": "decoration = díszítés, dekoráció. Example: We made decorations.",
+   "gen": "vocab"
+  },
+  {
+   "q": "Which word means “something you give”?",
+   "options": [
+    "personalised",
+    "celebrate",
+    "gift"
+   ],
+   "answer": 2,
+   "explain": "gift = ajándék. Example: This gift is for my grandma.",
+   "gen": "vocab"
+  },
+  {
+   "q": "What does “snowflake” mean in Hungarian?",
+   "options": [
+    "hópehely",
+    "szalag",
+    "kézzel készített"
+   ],
+   "answer": 0,
+   "explain": "snowflake = hópehely. Example: Every snowflake is different.",
+   "gen": "vocab"
+  }
+ ],
+ "teacher": [
+  "Printing schedule (example for 12 students): star ornaments ~4–5 g each and snowflakes ~2 g each (solid-volume estimates from the models; real values depend on slicer settings). Many fit on one 256×256 mm plate. Always confirm time and grams in Bambu Studio and use the schedule planner.",
+  "Fair access: every student gets one baseline gift print; extra prints are earned with credits (see Printing Operations).",
+  "Assessment: the rubric in 04 — Printing Operations / assessment sheets.",
+  "Small parts: miniatures and tokens are not for children under 3."
+ ],
+ "student": [
+  "Choose and personalise one gift.",
+  "Write and present a gift card in English."
+ ],
+ "exercises": [
+  "Gift card: Dear …, I made this … for you because … Merry Christmas, …"
+ ],
+ "speaking": [
+  "30-second gift presentation."
+ ],
+ "competence": "The student designs a personalised object within size/time limits and presents it in English (rubric).",
+ "badges": [
+  "gift-maker",
+  "team-builder"
+ ],
+ "challenge": "Class garland: every student adds one unique snowflake.",
+ "followup": [
+  "Angolon Words: Christmas list",
+  "AP-F-01 Price It Right (Christmas fair)"
+ ],
+ "connections": [
+  "models: name_tag, star_ornament, snowflake_ornament, gift_box, character miniatures",
+  "Printing operations",
+  "Badges"
+ ],
+ "nat": [
+  "Idegen nyelv (English) — NAT 2020 subject area",
+  "Technika és tervezés",
+  "Vizuális kultúra"
+ ],
+ "audio": {
+  "intro": "audio/lessons/ap_x_01/intro.mp3"
+ },
+ "safety": "",
+ "sources": [],
+ "i18n_key": "lesson.AP-X-01",
+ "diagram": "hero_christmas.svg"
 }

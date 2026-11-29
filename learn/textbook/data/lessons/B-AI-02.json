@@ -9,7 +9,7 @@
  "age": "9–adult",
  "cefr": "A2–C1+",
  "minutes": 45,
- "hero": "hero_ai.svg",
+ "hero": "covers/B-AI-02.webp",
  "objective": "Write a clear image or layout prompt, make a simple digital poster, and add an honest credit line about what is yours and what is generated or copied.",
  "prior": [
   "Lesson B-AI-01 (prompts and checking) is useful"
@@ -238,5 +238,6 @@
  },
  "status": "DRAFT v1 – new, not yet reviewed by a teacher; audio not generated; interactive demo needs component 'spec-demo' (see props.spec).",
  "methodology": "Habit over Duty: 10–15 minute repeatable routine; learn through English; Hungarian only as support.",
- "draft": true
+ "draft": true,
+ "diagram": "hero_ai.svg"
 }

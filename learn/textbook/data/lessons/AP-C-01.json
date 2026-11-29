@@ -1,288 +1,289 @@
 {
-  "id": "AP-C-01",
-  "title": "Bicycle Gears and Chains",
-  "subtitle": "Why some gears are easy and some are fast",
-  "pathways": [
-    "C",
-    "G",
-    "A",
-    "B"
-  ],
-  "age": "9–adult",
-  "cefr": "A2–B2",
-  "minutes": 45,
-  "hero": "hero_bike_gears.svg",
-  "objective": "Explain how gear size changes speed and effort, calculate a gear ratio and do a supervised chain check on a real bicycle.",
-  "prior": [
-    "Counting and simple division",
-    "Basic bicycle parts in Hungarian"
-  ],
-  "sections": [
-    {
-      "type": "text",
-      "title": "The drivetrain",
-      "body": "The drivetrain moves your bicycle forward. Your feet push the pedals. The pedals turn the crank and the front chainring. The chain carries the movement to the rear cog, and the rear cog turns the back wheel.",
-      "id": "s1",
-      "audio": "audio/lessons/ap_c_01/s1.mp3",
-      "narration": "The drivetrain. The drivetrain moves your bicycle forward. Your feet push the pedals. The pedals turn the crank and the front chainring. The chain carries the movement to the rear cog, and the rear cog turns the back wheel."
-    },
-    {
-      "type": "interactive",
-      "title": "Try the gears",
-      "component": "gear-sim",
-      "props": {
-        "a": 40,
-        "b": 20
-      },
-      "body": "Change the number of teeth. Watch how many times the small gear turns for one turn of the big gear. This number is the gear ratio.",
-      "id": "s2",
-      "audio": "audio/lessons/ap_c_01/s2.mp3",
-      "narration": "Try the gears. Change the number of teeth. Watch how many times the small gear turns for one turn of the big gear. This number is the gear ratio."
-    },
-    {
-      "type": "text",
-      "title": "Easy or fast?",
-      "body": "A big chainring at the front and a small cog at the back give a high ratio: every pedal turn moves you far, but pushing is hard. A small chainring and a big cog give a low ratio: pushing is easy, so it is good for climbing hills.",
-      "id": "s3",
-      "audio": "audio/lessons/ap_c_01/s3.mp3",
-      "narration": "Easy or fast?. A big chainring at the front and a small cog at the back give a high ratio: every pedal turn moves you far, but pushing is hard. A small chainring and a big cog give a low ratio: pushing is easy, so it is good for climbing hills."
-    },
-    {
-      "type": "steps",
-      "title": "Supervised chain check",
-      "safety": "Do this only with an adult. Keep fingers away from the chainring teeth. Turn the pedals by hand, slowly.",
-      "steps": [
-        "Put the bike on a stand or turn it upside down on a mat.",
-        "Look at the chain: is it dry, rusty or very dirty?",
-        "Turn the pedals backwards slowly and listen for clicking.",
-        "Wipe the chain with a cloth.",
-        "Put one small drop of chain oil on each link while turning the pedals.",
-        "Wipe off the extra oil so dirt does not stick.",
-        "Shift through the gears and say the gear ratio aloud."
-      ],
-      "id": "s4",
-      "audio": "audio/lessons/ap_c_01/s4.mp3",
-      "narration": "Supervised chain check. Safety: Do this only with an adult. Keep fingers away from the chainring teeth. Turn the pedals by hand, slowly. Step 1. Put the bike on a stand or turn it upside down on a mat. Step 2. Look at the chain: is it dry, rusty or very dirty? Step 3. Turn the pedals backwards slowly and listen for clicking. Step 4. Wipe the chain with a cloth. Step 5. Put one small drop of chain oil on each link while turning the pedals. Step 6. Wipe off the extra oil so dirt does not stick. Step 7. Shift through the gears and say the gear ratio aloud."
-    },
-    {
-      "type": "speak",
-      "title": "Explain it",
-      "prompts": [
-        "When I use a small cog, the bike goes … but pedalling is …",
-        "I use a low gear when …",
-        "The gear ratio of 40 to 20 is … because …"
-      ],
-      "id": "s5",
-      "audio": "audio/lessons/ap_c_01/s5.mp3",
-      "narration": "Explain it. Try these: When I use a small cog, the bike goes something but pedalling is something I use a low gear when something The gear ratio of 40 to 20 is something because something"
-    },
-    {
-      "type": "make",
-      "title": "Print a gear demonstrator",
-      "model": "gear_pair",
-      "body": "Print the gear pair (12 and 24 teeth). Mark one tooth on each gear and count the turns. Prediction first, then test.",
-      "id": "s6",
-      "audio": "audio/lessons/ap_c_01/s6.mp3",
-      "narration": "Print a gear demonstrator. Print the gear pair (12 and 24 teeth). Mark one tooth on each gear and count the turns. Prediction first, then test."
-    }
-  ],
-  "vocab": [
-    {
-      "en": "gear",
-      "hu": "fogaskerék / sebesség (kerékpáron)",
-      "definition": "a wheel with teeth",
-      "example": "I changed to a lower gear on the hill.",
-      "audio": "audio/vocab/gear.mp3",
-      "example_audio": "audio/vocab/gear__ex.mp3"
-    },
-    {
-      "en": "chain",
-      "hu": "lánc",
-      "definition": "metal links that connect the gears",
-      "example": "The chain needs oil.",
-      "audio": "audio/vocab/chain.mp3",
-      "example_audio": "audio/vocab/chain__ex.mp3"
-    },
-    {
-      "en": "chainring",
-      "hu": "első lánckerék",
-      "definition": "the big gear at the pedals",
-      "example": "My chainring has 40 teeth.",
-      "audio": "audio/vocab/chainring.mp3",
-      "example_audio": "audio/vocab/chainring__ex.mp3"
-    },
-    {
-      "en": "cog",
-      "hu": "hátsó fogaskerék (racsni)",
-      "definition": "a small gear on the back wheel",
-      "example": "The smallest cog makes me fast.",
-      "audio": "audio/vocab/cog.mp3",
-      "example_audio": "audio/vocab/cog__ex.mp3"
-    },
-    {
-      "en": "pedal",
-      "hu": "pedál",
-      "definition": "the part you push with your foot",
-      "example": "Push the pedal down.",
-      "audio": "audio/vocab/pedal.mp3",
-      "example_audio": "audio/vocab/pedal__ex.mp3"
-    },
-    {
-      "en": "ratio",
-      "hu": "arány",
-      "definition": "how many times bigger one number is than another",
-      "example": "The ratio is 2 to 1.",
-      "audio": "audio/vocab/ratio.mp3",
-      "example_audio": "audio/vocab/ratio__ex.mp3"
-    },
-    {
-      "en": "teeth",
-      "hu": "fogak",
-      "definition": "the points on a gear",
-      "example": "Count the teeth on the cog.",
-      "audio": "audio/vocab/teeth.mp3",
-      "example_audio": "audio/vocab/teeth__ex.mp3"
-    },
-    {
-      "en": "lubricate",
-      "hu": "olajoz, ken",
-      "definition": "to put oil on moving parts",
-      "example": "Lubricate the chain once a month.",
-      "audio": "audio/vocab/lubricate.mp3",
-      "example_audio": "audio/vocab/lubricate__ex.mp3"
-    },
-    {
-      "en": "derailleur",
-      "hu": "váltó",
-      "definition": "the part that moves the chain to another cog",
-      "example": "The derailleur moves the chain.",
-      "audio": "audio/vocab/derailleur.mp3",
-      "example_audio": "audio/vocab/derailleur__ex.mp3"
-    },
-    {
-      "en": "effort",
-      "hu": "erőkifejtés",
-      "definition": "how hard you have to work",
-      "example": "A low gear needs less effort.",
-      "audio": "audio/vocab/effort.mp3",
-      "example_audio": "audio/vocab/effort__ex.mp3"
-    }
-  ],
-  "quiz": [
-    {
-      "q": "A chainring has 40 teeth and the cog has 20. What is the gear ratio?",
-      "options": [
-        "1 : 2",
-        "2 : 1",
-        "20 : 1"
-      ],
-      "answer": 1,
-      "explain": "40 ÷ 20 = 2, so the wheel turns twice for each pedal turn."
-    },
-    {
-      "q": "Which gear is best for a steep hill?",
-      "options": [
-        "Big chainring, small cog",
-        "Small chainring, big cog"
-      ],
-      "answer": 1,
-      "explain": "A small chainring and a big cog give a low gear: pedalling is easier on a hill."
-    },
-    {
-      "q": "After oiling the chain you should…",
-      "options": [
-        "leave the extra oil",
-        "wipe off the extra oil"
-      ],
-      "answer": 1,
-      "explain": "Extra oil collects dirt."
-    },
-    {
-      "q": "Which part moves the chain between cogs?",
-      "options": [
-        "derailleur",
-        "pedal",
-        "saddle"
-      ],
-      "answer": 0,
-      "explain": "The derailleur pushes the chain from one cog to another when you change gear."
-    },
-    {
-      "q": "What does “effort” mean in Hungarian?",
-      "options": [
-        "pedál",
-        "erőkifejtés",
-        "fogaskerék / sebesség (kerékpáron)"
-      ],
-      "answer": 1,
-      "explain": "effort = erőkifejtés. Example: A low gear needs less effort.",
-      "gen": "vocab"
-    },
-    {
-      "q": "Complete the sentence: “Push the _____ down.”",
-      "options": [
-        "teeth",
-        "pedal",
-        "derailleur"
-      ],
-      "answer": 1,
-      "explain": "“Push the pedal down.” – pedal = pedál.",
-      "gen": "vocab"
-    },
-    {
-      "q": "Which word means “how many times bigger one number is than another”?",
-      "options": [
-        "effort",
-        "ratio",
-        "lubricate"
-      ],
-      "answer": 1,
-      "explain": "ratio = arány. Example: The ratio is 2 to 1.",
-      "gen": "vocab"
-    }
-  ],
-  "teacher": [
-    "Bring one real bicycle; a stand or an upside-down bike on a mat is enough.",
-    "Do the gear-sim on the projector first: students predict, then press play.",
-    "Safety: one student turns pedals, everyone else keeps hands away. No brake adjustment in this lesson — brakes are safety-critical and are for a qualified adult."
-  ],
-  "student": [
-    "Watch the gear simulator and say what you notice.",
-    "Calculate two ratios.",
-    "Help with the chain check and describe each step in English."
-  ],
-  "exercises": [
-    "Calculate: 36/18, 48/16, 32/32. Which is fastest? Which is easiest?",
-    "Label the drivetrain diagram: pedal, crank, chainring, chain, cog, derailleur, wheel."
-  ],
-  "speaking": [
-    "Explain to a younger student why you use a low gear on a hill (1 minute).",
-    "Role-play: a customer at a bike shop says 'My chain clicks.' You give advice."
-  ],
-  "competence": "The student correctly calculates a gear ratio, explains easy vs fast gears in English, and performs the chain-cleaning steps safely under supervision.",
-  "badges": [
-    "repair-apprentice",
-    "precision-master"
-  ],
-  "challenge": "Design a poster 'Which gear when?' for the school bike rack, or print and test the gear demonstrator.",
-  "followup": [
-    "Lesson AP-G-01 Levers (the crank is a lever!)",
-    "Angolon Words list: Bicycle"
-  ],
-  "connections": [
-    "Angolon Words",
-    "3D printer (gear_pair model)",
-    "Pathway G: ratios and fractions"
-  ],
-  "nat": [
-    "Idegen nyelv (English) — NAT 2020 subject area",
-    "Technika és tervezés",
-    "Matematika (arányok)"
-  ],
-  "safety": "Educational demonstration only. Never adjust brakes or steering without a qualified adult; printed gears are models, not replacement bicycle parts.",
-  "audio": {
-    "intro": "audio/lessons/ap_c_01/intro.mp3"
+ "id": "AP-C-01",
+ "title": "Bicycle Gears and Chains",
+ "subtitle": "Why some gears are easy and some are fast",
+ "pathways": [
+  "C",
+  "G",
+  "A",
+  "B"
+ ],
+ "age": "9–adult",
+ "cefr": "A2–B2",
+ "minutes": 45,
+ "hero": "covers/AP-C-01.webp",
+ "objective": "Explain how gear size changes speed and effort, calculate a gear ratio and do a supervised chain check on a real bicycle.",
+ "prior": [
+  "Counting and simple division",
+  "Basic bicycle parts in Hungarian"
+ ],
+ "sections": [
+  {
+   "type": "text",
+   "title": "The drivetrain",
+   "body": "The drivetrain moves your bicycle forward. Your feet push the pedals. The pedals turn the crank and the front chainring. The chain carries the movement to the rear cog, and the rear cog turns the back wheel.",
+   "id": "s1",
+   "audio": "audio/lessons/ap_c_01/s1.mp3",
+   "narration": "The drivetrain. The drivetrain moves your bicycle forward. Your feet push the pedals. The pedals turn the crank and the front chainring. The chain carries the movement to the rear cog, and the rear cog turns the back wheel."
   },
-  "sources": [],
-  "i18n_key": "lesson.AP-C-01"
+  {
+   "type": "interactive",
+   "title": "Try the gears",
+   "component": "gear-sim",
+   "props": {
+    "a": 40,
+    "b": 20
+   },
+   "body": "Change the number of teeth. Watch how many times the small gear turns for one turn of the big gear. This number is the gear ratio.",
+   "id": "s2",
+   "audio": "audio/lessons/ap_c_01/s2.mp3",
+   "narration": "Try the gears. Change the number of teeth. Watch how many times the small gear turns for one turn of the big gear. This number is the gear ratio."
+  },
+  {
+   "type": "text",
+   "title": "Easy or fast?",
+   "body": "A big chainring at the front and a small cog at the back give a high ratio: every pedal turn moves you far, but pushing is hard. A small chainring and a big cog give a low ratio: pushing is easy, so it is good for climbing hills.",
+   "id": "s3",
+   "audio": "audio/lessons/ap_c_01/s3.mp3",
+   "narration": "Easy or fast?. A big chainring at the front and a small cog at the back give a high ratio: every pedal turn moves you far, but pushing is hard. A small chainring and a big cog give a low ratio: pushing is easy, so it is good for climbing hills."
+  },
+  {
+   "type": "steps",
+   "title": "Supervised chain check",
+   "safety": "Do this only with an adult. Keep fingers away from the chainring teeth. Turn the pedals by hand, slowly.",
+   "steps": [
+    "Put the bike on a stand or turn it upside down on a mat.",
+    "Look at the chain: is it dry, rusty or very dirty?",
+    "Turn the pedals backwards slowly and listen for clicking.",
+    "Wipe the chain with a cloth.",
+    "Put one small drop of chain oil on each link while turning the pedals.",
+    "Wipe off the extra oil so dirt does not stick.",
+    "Shift through the gears and say the gear ratio aloud."
+   ],
+   "id": "s4",
+   "audio": "audio/lessons/ap_c_01/s4.mp3",
+   "narration": "Supervised chain check. Safety: Do this only with an adult. Keep fingers away from the chainring teeth. Turn the pedals by hand, slowly. Step 1. Put the bike on a stand or turn it upside down on a mat. Step 2. Look at the chain: is it dry, rusty or very dirty? Step 3. Turn the pedals backwards slowly and listen for clicking. Step 4. Wipe the chain with a cloth. Step 5. Put one small drop of chain oil on each link while turning the pedals. Step 6. Wipe off the extra oil so dirt does not stick. Step 7. Shift through the gears and say the gear ratio aloud."
+  },
+  {
+   "type": "speak",
+   "title": "Explain it",
+   "prompts": [
+    "When I use a small cog, the bike goes … but pedalling is …",
+    "I use a low gear when …",
+    "The gear ratio of 40 to 20 is … because …"
+   ],
+   "id": "s5",
+   "audio": "audio/lessons/ap_c_01/s5.mp3",
+   "narration": "Explain it. Try these: When I use a small cog, the bike goes something but pedalling is something I use a low gear when something The gear ratio of 40 to 20 is something because something"
+  },
+  {
+   "type": "make",
+   "title": "Print a gear demonstrator",
+   "model": "gear_pair",
+   "body": "Print the gear pair (12 and 24 teeth). Mark one tooth on each gear and count the turns. Prediction first, then test.",
+   "id": "s6",
+   "audio": "audio/lessons/ap_c_01/s6.mp3",
+   "narration": "Print a gear demonstrator. Print the gear pair (12 and 24 teeth). Mark one tooth on each gear and count the turns. Prediction first, then test."
+  }
+ ],
+ "vocab": [
+  {
+   "en": "gear",
+   "hu": "fogaskerék / sebesség (kerékpáron)",
+   "definition": "a wheel with teeth",
+   "example": "I changed to a lower gear on the hill.",
+   "audio": "audio/vocab/gear.mp3",
+   "example_audio": "audio/vocab/gear__ex.mp3"
+  },
+  {
+   "en": "chain",
+   "hu": "lánc",
+   "definition": "metal links that connect the gears",
+   "example": "The chain needs oil.",
+   "audio": "audio/vocab/chain.mp3",
+   "example_audio": "audio/vocab/chain__ex.mp3"
+  },
+  {
+   "en": "chainring",
+   "hu": "első lánckerék",
+   "definition": "the big gear at the pedals",
+   "example": "My chainring has 40 teeth.",
+   "audio": "audio/vocab/chainring.mp3",
+   "example_audio": "audio/vocab/chainring__ex.mp3"
+  },
+  {
+   "en": "cog",
+   "hu": "hátsó fogaskerék (racsni)",
+   "definition": "a small gear on the back wheel",
+   "example": "The smallest cog makes me fast.",
+   "audio": "audio/vocab/cog.mp3",
+   "example_audio": "audio/vocab/cog__ex.mp3"
+  },
+  {
+   "en": "pedal",
+   "hu": "pedál",
+   "definition": "the part you push with your foot",
+   "example": "Push the pedal down.",
+   "audio": "audio/vocab/pedal.mp3",
+   "example_audio": "audio/vocab/pedal__ex.mp3"
+  },
+  {
+   "en": "ratio",
+   "hu": "arány",
+   "definition": "how many times bigger one number is than another",
+   "example": "The ratio is 2 to 1.",
+   "audio": "audio/vocab/ratio.mp3",
+   "example_audio": "audio/vocab/ratio__ex.mp3"
+  },
+  {
+   "en": "teeth",
+   "hu": "fogak",
+   "definition": "the points on a gear",
+   "example": "Count the teeth on the cog.",
+   "audio": "audio/vocab/teeth.mp3",
+   "example_audio": "audio/vocab/teeth__ex.mp3"
+  },
+  {
+   "en": "lubricate",
+   "hu": "olajoz, ken",
+   "definition": "to put oil on moving parts",
+   "example": "Lubricate the chain once a month.",
+   "audio": "audio/vocab/lubricate.mp3",
+   "example_audio": "audio/vocab/lubricate__ex.mp3"
+  },
+  {
+   "en": "derailleur",
+   "hu": "váltó",
+   "definition": "the part that moves the chain to another cog",
+   "example": "The derailleur moves the chain.",
+   "audio": "audio/vocab/derailleur.mp3",
+   "example_audio": "audio/vocab/derailleur__ex.mp3"
+  },
+  {
+   "en": "effort",
+   "hu": "erőkifejtés",
+   "definition": "how hard you have to work",
+   "example": "A low gear needs less effort.",
+   "audio": "audio/vocab/effort.mp3",
+   "example_audio": "audio/vocab/effort__ex.mp3"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A chainring has 40 teeth and the cog has 20. What is the gear ratio?",
+   "options": [
+    "1 : 2",
+    "2 : 1",
+    "20 : 1"
+   ],
+   "answer": 1,
+   "explain": "40 ÷ 20 = 2, so the wheel turns twice for each pedal turn."
+  },
+  {
+   "q": "Which gear is best for a steep hill?",
+   "options": [
+    "Big chainring, small cog",
+    "Small chainring, big cog"
+   ],
+   "answer": 1,
+   "explain": "A small chainring and a big cog give a low gear: pedalling is easier on a hill."
+  },
+  {
+   "q": "After oiling the chain you should…",
+   "options": [
+    "leave the extra oil",
+    "wipe off the extra oil"
+   ],
+   "answer": 1,
+   "explain": "Extra oil collects dirt."
+  },
+  {
+   "q": "Which part moves the chain between cogs?",
+   "options": [
+    "derailleur",
+    "pedal",
+    "saddle"
+   ],
+   "answer": 0,
+   "explain": "The derailleur pushes the chain from one cog to another when you change gear."
+  },
+  {
+   "q": "What does “effort” mean in Hungarian?",
+   "options": [
+    "pedál",
+    "erőkifejtés",
+    "fogaskerék / sebesség (kerékpáron)"
+   ],
+   "answer": 1,
+   "explain": "effort = erőkifejtés. Example: A low gear needs less effort.",
+   "gen": "vocab"
+  },
+  {
+   "q": "Complete the sentence: “Push the _____ down.”",
+   "options": [
+    "teeth",
+    "pedal",
+    "derailleur"
+   ],
+   "answer": 1,
+   "explain": "“Push the pedal down.” – pedal = pedál.",
+   "gen": "vocab"
+  },
+  {
+   "q": "Which word means “how many times bigger one number is than another”?",
+   "options": [
+    "effort",
+    "ratio",
+    "lubricate"
+   ],
+   "answer": 1,
+   "explain": "ratio = arány. Example: The ratio is 2 to 1.",
+   "gen": "vocab"
+  }
+ ],
+ "teacher": [
+  "Bring one real bicycle; a stand or an upside-down bike on a mat is enough.",
+  "Do the gear-sim on the projector first: students predict, then press play.",
+  "Safety: one student turns pedals, everyone else keeps hands away. No brake adjustment in this lesson — brakes are safety-critical and are for a qualified adult."
+ ],
+ "student": [
+  "Watch the gear simulator and say what you notice.",
+  "Calculate two ratios.",
+  "Help with the chain check and describe each step in English."
+ ],
+ "exercises": [
+  "Calculate: 36/18, 48/16, 32/32. Which is fastest? Which is easiest?",
+  "Label the drivetrain diagram: pedal, crank, chainring, chain, cog, derailleur, wheel."
+ ],
+ "speaking": [
+  "Explain to a younger student why you use a low gear on a hill (1 minute).",
+  "Role-play: a customer at a bike shop says 'My chain clicks.' You give advice."
+ ],
+ "competence": "The student correctly calculates a gear ratio, explains easy vs fast gears in English, and performs the chain-cleaning steps safely under supervision.",
+ "badges": [
+  "repair-apprentice",
+  "precision-master"
+ ],
+ "challenge": "Design a poster 'Which gear when?' for the school bike rack, or print and test the gear demonstrator.",
+ "followup": [
+  "Lesson AP-G-01 Levers (the crank is a lever!)",
+  "Angolon Words list: Bicycle"
+ ],
+ "connections": [
+  "Angolon Words",
+  "3D printer (gear_pair model)",
+  "Pathway G: ratios and fractions"
+ ],
+ "nat": [
+  "Idegen nyelv (English) — NAT 2020 subject area",
+  "Technika és tervezés",
+  "Matematika (arányok)"
+ ],
+ "safety": "Educational demonstration only. Never adjust brakes or steering without a qualified adult; printed gears are models, not replacement bicycle parts.",
+ "audio": {
+  "intro": "audio/lessons/ap_c_01/intro.mp3"
+ },
+ "sources": [],
+ "i18n_key": "lesson.AP-C-01",
+ "diagram": "hero_bike_gears.svg"
 }

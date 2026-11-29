@@ -1,247 +1,248 @@
 {
-  "id": "AP-B-BL4",
-  "title": "Slicing Choices: Layers, Infill, Walls, Supports, Orientation",
-  "subtitle": "Bambu Lab Level 2",
-  "pathways": [
-    "B",
-    "G"
-  ],
-  "age": "10–adult",
-  "cefr": "A2–B2",
-  "minutes": 60,
-  "hero": "hero_slicing.svg",
-  "objective": "Choose layer height, infill, walls, supports and orientation for a given object and predict how each choice changes time, strength and quality.",
-  "prior": [
-    "AP-B-BL3"
-  ],
-  "sections": [
-    {
-      "type": "text",
-      "title": "Every choice is a trade-off",
-      "body": "Thinner layers look smoother but take longer. More infill is stronger but uses more plastic. Supports let you print overhangs but leave marks and waste. A good maker chooses on purpose.",
-      "id": "s1",
-      "audio": "audio/lessons/ap_b_bl4/s1.mp3",
-      "narration": "Every choice is a trade-off. Thinner layers look smoother but take longer. More infill is stronger but uses more plastic. Supports let you print overhangs but leave marks and waste. A good maker chooses on purpose."
-    },
-    {
-      "type": "interactive",
-      "title": "Slicer simulator",
-      "component": "slicer-sim",
-      "body": "Move the sliders and watch the estimated time, grams and strength change. This is a teaching model, not Bambu Studio — always check the real numbers in Bambu Studio.",
-      "id": "s2",
-      "audio": "audio/lessons/ap_b_bl4/s2.mp3",
-      "narration": "Slicer simulator. Move the sliders and watch the estimated time, grams and strength change. This is a teaching model, not Bambu Studio — always check the real numbers in Bambu Studio."
-    },
-    {
-      "type": "text",
-      "title": "Orientation and overhangs",
-      "body": "Plastic cannot be printed in the air. Parts that lean out more than about 45 degrees usually need support. Turn the model so that the flattest, largest face is on the plate, and so that the strongest direction matches how it will be used: layers are weakest when pulled apart.",
-      "id": "s3",
-      "audio": "audio/lessons/ap_b_bl4/s3.mp3",
-      "narration": "Orientation and overhangs. Plastic cannot be printed in the air. Parts that lean out more than about 45 degrees usually need support. Turn the model so that the flattest, largest face is on the plate, and so that the strongest direction matches how it will be used: layers are weakest when pulled apart."
-    },
-    {
-      "type": "steps",
-      "title": "Decide like an engineer",
-      "steps": [
-        "What is it for? Decoration, toy, tool?",
-        "Choose orientation: big flat face down; fewest overhangs.",
-        "Choose layer height: 0.2 mm standard; 0.12–0.16 mm for miniatures; 0.28 mm for quick drafts.",
-        "Choose walls and infill: decoration 2 walls / 10–15%; useful object 3–4 walls / 15–25%.",
-        "Supports: only where needed; try tree supports for miniatures.",
-        "Slice, read time and grams, adjust."
-      ],
-      "id": "s4",
-      "audio": "audio/lessons/ap_b_bl4/s4.mp3",
-      "narration": "Decide like an engineer. Step 1. What is it for? Decoration, toy, tool? Step 2. Choose orientation: big flat face down; fewest overhangs. Step 3. Choose layer height: 0.2 mm standard; 0.12–0.16 mm for miniatures; 0.28 mm for quick drafts. Step 4. Choose walls and infill: decoration 2 walls / 10–15%; useful object 3–4 walls / 15–25%. Step 5. Supports: only where needed; try tree supports for miniatures. Step 6. Slice, read time and grams, adjust."
-    },
-    {
-      "type": "speak",
-      "title": "Justify your settings",
-      "prompts": [
-        "I chose 0.12 mm layers because …",
-        "I didn't use supports because …",
-        "If I increase the infill, the print will be …"
-      ],
-      "id": "s5",
-      "audio": "audio/lessons/ap_b_bl4/s5.mp3",
-      "narration": "Justify your settings. Try these: I chose 0.12 mm layers because something I didn't use supports because something If I increase the infill, the print will be something"
-    }
-  ],
-  "vocab": [
-    {
-      "en": "layer height",
-      "hu": "rétegvastagság",
-      "definition": "how thick each layer is",
-      "example": "The layer height is 0.2 mm.",
-      "audio": "audio/vocab/layer_height.mp3",
-      "example_audio": "audio/vocab/layer_height__ex.mp3"
-    },
-    {
-      "en": "infill",
-      "hu": "kitöltés",
-      "definition": "the pattern inside a print",
-      "example": "15% infill is enough.",
-      "audio": "audio/vocab/infill.mp3",
-      "example_audio": "audio/vocab/infill__ex.mp3"
-    },
-    {
-      "en": "wall",
-      "hu": "fal (külső héj)",
-      "definition": "the outside lines of a print",
-      "example": "Use three walls for strength.",
-      "audio": "audio/vocab/wall.mp3",
-      "example_audio": "audio/vocab/wall__ex.mp3"
-    },
-    {
-      "en": "overhang",
-      "hu": "túlnyúlás",
-      "definition": "a part that sticks out over nothing",
-      "example": "This overhang needs support.",
-      "audio": "audio/vocab/overhang.mp3",
-      "example_audio": "audio/vocab/overhang__ex.mp3"
-    },
-    {
-      "en": "orientation",
-      "hu": "tájolás",
-      "definition": "how the model is turned on the plate",
-      "example": "Change the orientation.",
-      "audio": "audio/vocab/orientation.mp3",
-      "example_audio": "audio/vocab/orientation__ex.mp3"
-    },
-    {
-      "en": "strength",
-      "hu": "szilárdság",
-      "definition": "how hard it is to break",
-      "example": "More walls increase strength.",
-      "audio": "audio/vocab/strength.mp3",
-      "example_audio": "audio/vocab/strength__ex.mp3"
-    },
-    {
-      "en": "trade-off",
-      "hu": "kompromisszum",
-      "definition": "getting one thing but losing another",
-      "example": "Speed versus quality is a trade-off.",
-      "audio": "audio/vocab/trade_off.mp3",
-      "example_audio": "audio/vocab/trade_off__ex.mp3"
-    },
-    {
-      "en": "draft",
-      "hu": "vázlat(nyomat), próba",
-      "definition": "a quick first version",
-      "example": "Print a draft first.",
-      "audio": "audio/vocab/draft.mp3",
-      "example_audio": "audio/vocab/draft__ex.mp3"
-    }
-  ],
-  "quiz": [
-    {
-      "q": "0.12 mm layers compared with 0.28 mm are…",
-      "options": [
-        "faster and rougher",
-        "slower and smoother"
-      ],
-      "answer": 1,
-      "explain": "Thinner layers mean more layers: the print is slower, but the surface is smoother."
-    },
-    {
-      "q": "An overhang of 70° usually needs…",
-      "options": [
-        "supports",
-        "more colours"
-      ],
-      "answer": 0,
-      "explain": "A steep overhang like 70° has nothing under it, so the plastic sags. Supports hold it up."
-    },
-    {
-      "q": "A printed hook will be pulled downwards. Layers are weakest…",
-      "options": [
-        "when pulled apart",
-        "when pressed together"
-      ],
-      "answer": 0,
-      "explain": "Layers stick together less strongly than the plastic inside one layer, so pulling them apart breaks them first."
-    },
-    {
-      "q": "What does “overhang” mean in Hungarian?",
-      "options": [
-        "kompromisszum",
-        "rétegvastagság",
-        "túlnyúlás"
-      ],
-      "answer": 2,
-      "explain": "overhang = túlnyúlás. Example: This overhang needs support.",
-      "gen": "vocab"
-    },
-    {
-      "q": "Which word means “the outside lines of a print”?",
-      "options": [
-        "wall",
-        "layer height",
-        "trade-off"
-      ],
-      "answer": 0,
-      "explain": "wall = fal (külső héj). Example: Use three walls for strength.",
-      "gen": "vocab"
-    },
-    {
-      "q": "Which word means “how the model is turned on the plate”?",
-      "options": [
-        "orientation",
-        "layer height",
-        "overhang"
-      ],
-      "answer": 0,
-      "explain": "orientation = tájolás. Example: Change the orientation.",
-      "gen": "vocab"
-    },
-    {
-      "q": "What does “strength” mean in Hungarian?",
-      "options": [
-        "fal (külső héj)",
-        "szilárdság",
-        "kitöltés"
-      ],
-      "answer": 1,
-      "explain": "strength = szilárdság. Example: More walls increase strength.",
-      "gen": "vocab"
-    }
-  ],
-  "teacher": [
-    "The simulator uses a simplified formula (labelled in the source code). Calibrate against your real Bambu Studio results.",
-    "Typical starting values above are common practice; follow Bambu Studio's system presets for the P1S and the filament."
-  ],
-  "student": [
-    "Try three settings in the simulator.",
-    "Slice one model twice with different settings and compare."
-  ],
-  "exercises": [
-    "Table: setting / time / grams / why."
-  ],
-  "speaking": [
-    "Convince your team which settings to use."
-  ],
-  "competence": "Chooses and justifies settings for 2 different objects; predictions match Bambu Studio direction.",
-  "badges": [
-    "precision-master",
-    "3d-designer"
-  ],
-  "challenge": "Print the same tag at 0.28 and 0.12 mm; compare under a magnifier.",
-  "followup": [
-    "AP-B-BL5"
-  ],
-  "connections": [
-    "slicer-sim component"
-  ],
-  "nat": [
-    "Idegen nyelv (English) — NAT 2020 subject area",
-    "Technika és tervezés",
-    "Matematika"
-  ],
-  "audio": {
-    "intro": "audio/lessons/ap_b_bl4/intro.mp3"
+ "id": "AP-B-BL4",
+ "title": "Slicing Choices: Layers, Infill, Walls, Supports, Orientation",
+ "subtitle": "Bambu Lab Level 2",
+ "pathways": [
+  "B",
+  "G"
+ ],
+ "age": "10–adult",
+ "cefr": "A2–B2",
+ "minutes": 60,
+ "hero": "covers/AP-B-BL4.webp",
+ "objective": "Choose layer height, infill, walls, supports and orientation for a given object and predict how each choice changes time, strength and quality.",
+ "prior": [
+  "AP-B-BL3"
+ ],
+ "sections": [
+  {
+   "type": "text",
+   "title": "Every choice is a trade-off",
+   "body": "Thinner layers look smoother but take longer. More infill is stronger but uses more plastic. Supports let you print overhangs but leave marks and waste. A good maker chooses on purpose.",
+   "id": "s1",
+   "audio": "audio/lessons/ap_b_bl4/s1.mp3",
+   "narration": "Every choice is a trade-off. Thinner layers look smoother but take longer. More infill is stronger but uses more plastic. Supports let you print overhangs but leave marks and waste. A good maker chooses on purpose."
   },
-  "safety": "",
-  "sources": [],
-  "i18n_key": "lesson.AP-B-BL4"
+  {
+   "type": "interactive",
+   "title": "Slicer simulator",
+   "component": "slicer-sim",
+   "body": "Move the sliders and watch the estimated time, grams and strength change. This is a teaching model, not Bambu Studio — always check the real numbers in Bambu Studio.",
+   "id": "s2",
+   "audio": "audio/lessons/ap_b_bl4/s2.mp3",
+   "narration": "Slicer simulator. Move the sliders and watch the estimated time, grams and strength change. This is a teaching model, not Bambu Studio — always check the real numbers in Bambu Studio."
+  },
+  {
+   "type": "text",
+   "title": "Orientation and overhangs",
+   "body": "Plastic cannot be printed in the air. Parts that lean out more than about 45 degrees usually need support. Turn the model so that the flattest, largest face is on the plate, and so that the strongest direction matches how it will be used: layers are weakest when pulled apart.",
+   "id": "s3",
+   "audio": "audio/lessons/ap_b_bl4/s3.mp3",
+   "narration": "Orientation and overhangs. Plastic cannot be printed in the air. Parts that lean out more than about 45 degrees usually need support. Turn the model so that the flattest, largest face is on the plate, and so that the strongest direction matches how it will be used: layers are weakest when pulled apart."
+  },
+  {
+   "type": "steps",
+   "title": "Decide like an engineer",
+   "steps": [
+    "What is it for? Decoration, toy, tool?",
+    "Choose orientation: big flat face down; fewest overhangs.",
+    "Choose layer height: 0.2 mm standard; 0.12–0.16 mm for miniatures; 0.28 mm for quick drafts.",
+    "Choose walls and infill: decoration 2 walls / 10–15%; useful object 3–4 walls / 15–25%.",
+    "Supports: only where needed; try tree supports for miniatures.",
+    "Slice, read time and grams, adjust."
+   ],
+   "id": "s4",
+   "audio": "audio/lessons/ap_b_bl4/s4.mp3",
+   "narration": "Decide like an engineer. Step 1. What is it for? Decoration, toy, tool? Step 2. Choose orientation: big flat face down; fewest overhangs. Step 3. Choose layer height: 0.2 mm standard; 0.12–0.16 mm for miniatures; 0.28 mm for quick drafts. Step 4. Choose walls and infill: decoration 2 walls / 10–15%; useful object 3–4 walls / 15–25%. Step 5. Supports: only where needed; try tree supports for miniatures. Step 6. Slice, read time and grams, adjust."
+  },
+  {
+   "type": "speak",
+   "title": "Justify your settings",
+   "prompts": [
+    "I chose 0.12 mm layers because …",
+    "I didn't use supports because …",
+    "If I increase the infill, the print will be …"
+   ],
+   "id": "s5",
+   "audio": "audio/lessons/ap_b_bl4/s5.mp3",
+   "narration": "Justify your settings. Try these: I chose 0.12 mm layers because something I didn't use supports because something If I increase the infill, the print will be something"
+  }
+ ],
+ "vocab": [
+  {
+   "en": "layer height",
+   "hu": "rétegvastagság",
+   "definition": "how thick each layer is",
+   "example": "The layer height is 0.2 mm.",
+   "audio": "audio/vocab/layer_height.mp3",
+   "example_audio": "audio/vocab/layer_height__ex.mp3"
+  },
+  {
+   "en": "infill",
+   "hu": "kitöltés",
+   "definition": "the pattern inside a print",
+   "example": "15% infill is enough.",
+   "audio": "audio/vocab/infill.mp3",
+   "example_audio": "audio/vocab/infill__ex.mp3"
+  },
+  {
+   "en": "wall",
+   "hu": "fal (külső héj)",
+   "definition": "the outside lines of a print",
+   "example": "Use three walls for strength.",
+   "audio": "audio/vocab/wall.mp3",
+   "example_audio": "audio/vocab/wall__ex.mp3"
+  },
+  {
+   "en": "overhang",
+   "hu": "túlnyúlás",
+   "definition": "a part that sticks out over nothing",
+   "example": "This overhang needs support.",
+   "audio": "audio/vocab/overhang.mp3",
+   "example_audio": "audio/vocab/overhang__ex.mp3"
+  },
+  {
+   "en": "orientation",
+   "hu": "tájolás",
+   "definition": "how the model is turned on the plate",
+   "example": "Change the orientation.",
+   "audio": "audio/vocab/orientation.mp3",
+   "example_audio": "audio/vocab/orientation__ex.mp3"
+  },
+  {
+   "en": "strength",
+   "hu": "szilárdság",
+   "definition": "how hard it is to break",
+   "example": "More walls increase strength.",
+   "audio": "audio/vocab/strength.mp3",
+   "example_audio": "audio/vocab/strength__ex.mp3"
+  },
+  {
+   "en": "trade-off",
+   "hu": "kompromisszum",
+   "definition": "getting one thing but losing another",
+   "example": "Speed versus quality is a trade-off.",
+   "audio": "audio/vocab/trade_off.mp3",
+   "example_audio": "audio/vocab/trade_off__ex.mp3"
+  },
+  {
+   "en": "draft",
+   "hu": "vázlat(nyomat), próba",
+   "definition": "a quick first version",
+   "example": "Print a draft first.",
+   "audio": "audio/vocab/draft.mp3",
+   "example_audio": "audio/vocab/draft__ex.mp3"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "0.12 mm layers compared with 0.28 mm are…",
+   "options": [
+    "faster and rougher",
+    "slower and smoother"
+   ],
+   "answer": 1,
+   "explain": "Thinner layers mean more layers: the print is slower, but the surface is smoother."
+  },
+  {
+   "q": "An overhang of 70° usually needs…",
+   "options": [
+    "supports",
+    "more colours"
+   ],
+   "answer": 0,
+   "explain": "A steep overhang like 70° has nothing under it, so the plastic sags. Supports hold it up."
+  },
+  {
+   "q": "A printed hook will be pulled downwards. Layers are weakest…",
+   "options": [
+    "when pulled apart",
+    "when pressed together"
+   ],
+   "answer": 0,
+   "explain": "Layers stick together less strongly than the plastic inside one layer, so pulling them apart breaks them first."
+  },
+  {
+   "q": "What does “overhang” mean in Hungarian?",
+   "options": [
+    "kompromisszum",
+    "rétegvastagság",
+    "túlnyúlás"
+   ],
+   "answer": 2,
+   "explain": "overhang = túlnyúlás. Example: This overhang needs support.",
+   "gen": "vocab"
+  },
+  {
+   "q": "Which word means “the outside lines of a print”?",
+   "options": [
+    "wall",
+    "layer height",
+    "trade-off"
+   ],
+   "answer": 0,
+   "explain": "wall = fal (külső héj). Example: Use three walls for strength.",
+   "gen": "vocab"
+  },
+  {
+   "q": "Which word means “how the model is turned on the plate”?",
+   "options": [
+    "orientation",
+    "layer height",
+    "overhang"
+   ],
+   "answer": 0,
+   "explain": "orientation = tájolás. Example: Change the orientation.",
+   "gen": "vocab"
+  },
+  {
+   "q": "What does “strength” mean in Hungarian?",
+   "options": [
+    "fal (külső héj)",
+    "szilárdság",
+    "kitöltés"
+   ],
+   "answer": 1,
+   "explain": "strength = szilárdság. Example: More walls increase strength.",
+   "gen": "vocab"
+  }
+ ],
+ "teacher": [
+  "The simulator uses a simplified formula (labelled in the source code). Calibrate against your real Bambu Studio results.",
+  "Typical starting values above are common practice; follow Bambu Studio's system presets for the P1S and the filament."
+ ],
+ "student": [
+  "Try three settings in the simulator.",
+  "Slice one model twice with different settings and compare."
+ ],
+ "exercises": [
+  "Table: setting / time / grams / why."
+ ],
+ "speaking": [
+  "Convince your team which settings to use."
+ ],
+ "competence": "Chooses and justifies settings for 2 different objects; predictions match Bambu Studio direction.",
+ "badges": [
+  "precision-master",
+  "3d-designer"
+ ],
+ "challenge": "Print the same tag at 0.28 and 0.12 mm; compare under a magnifier.",
+ "followup": [
+  "AP-B-BL5"
+ ],
+ "connections": [
+  "slicer-sim component"
+ ],
+ "nat": [
+  "Idegen nyelv (English) — NAT 2020 subject area",
+  "Technika és tervezés",
+  "Matematika"
+ ],
+ "audio": {
+  "intro": "audio/lessons/ap_b_bl4/intro.mp3"
+ },
+ "safety": "",
+ "sources": [],
+ "i18n_key": "lesson.AP-B-BL4",
+ "diagram": "hero_slicing.svg"
 }

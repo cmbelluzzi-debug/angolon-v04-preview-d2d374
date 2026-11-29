@@ -1,253 +1,254 @@
 {
-  "id": "AP-A-01",
-  "title": "Welcome to Angolon Plus",
-  "subtitle": "How this textbook works — and your learning map",
-  "pathways": [
-    "A"
-  ],
-  "age": "8–adult",
-  "cefr": "A1–B2",
-  "minutes": 30,
-  "hero": "hero_welcome.svg",
-  "objective": "Find your English level, choose a learning pathway and set one real goal you can show in 4 weeks.",
-  "prior": [
-    "None — this is the starting lesson."
-  ],
-  "sections": [
-    {
-      "type": "text",
-      "title": "One textbook, many skills",
-      "body": "In Angolon Plus you learn English while you learn real skills: how a bicycle works, how to design and 3D-print an object, how to tell a story, how to use AI safely and how to sell a product. English is the language you use to do all of it.",
-      "id": "s1",
-      "audio": "audio/lessons/ap_a_01/s1.mp3",
-      "narration": "One textbook, many skills. In Angolon Plus you learn English while you learn real skills: how a bicycle works, how to design and 3D-print an object, how to tell a story, how to use AI safely and how to sell a product. English is the language you use to do all of it."
-    },
-    {
-      "type": "interactive",
-      "title": "Choose your pathway",
-      "component": "pathway-picker",
-      "body": "Tap a pathway to see the lessons inside. The pathways overlap — a bicycle lesson is also a science and an English lesson.",
-      "id": "s2",
-      "audio": "audio/lessons/ap_a_01/s2.mp3",
-      "narration": "Choose your pathway. Tap a pathway to see the lessons inside. The pathways overlap — a bicycle lesson is also a science and an English lesson."
-    },
-    {
-      "type": "interactive",
-      "title": "Quick level check",
-      "component": "level-check",
-      "body": "Answer eight short questions. This is a quick guide only. Your teacher uses the full Angolon level test for your official level.",
-      "id": "s3",
-      "audio": "audio/lessons/ap_a_01/s3.mp3",
-      "narration": "Quick level check. Answer eight short questions. This is a quick guide only. Your teacher uses the full Angolon level test for your official level."
-    },
-    {
-      "type": "steps",
-      "title": "How every lesson works",
-      "steps": [
-        "Listen: press ▶ to hear each part read aloud.",
-        "Learn the words: every lesson has an Angolon Words list (English = Hungarian).",
-        "Try it: use the interactive model.",
-        "Speak: explain it in your own words.",
-        "Show it: complete the challenge and earn a badge."
-      ],
-      "id": "s4",
-      "audio": "audio/lessons/ap_a_01/s4.mp3",
-      "narration": "How every lesson works. Step 1. Listen: press ▶ to hear each part read aloud. Step 2. Learn the words: every lesson has an Angolon Words list (English = Hungarian). Step 3. Try it: use the interactive model. Step 4. Speak: explain it in your own words. Step 5. Show it: complete the challenge and earn a badge."
-    },
-    {
-      "type": "speak",
-      "title": "Set your goal",
-      "prompts": [
-        "I want to learn how to …",
-        "In four weeks I will be able to …",
-        "I will show my teacher by …"
-      ],
-      "body": "Say your goal out loud, then write it in your notebook.",
-      "id": "s5",
-      "audio": "audio/lessons/ap_a_01/s5.mp3",
-      "narration": "Set your goal. Say your goal out loud, then write it in your notebook. Try these: I want to learn how to something In four weeks I will be able to something I will show my teacher by something"
-    }
-  ],
-  "vocab": [
-    {
-      "en": "pathway",
-      "hu": "tanulási útvonal",
-      "definition": "a route of lessons that belong together",
-      "example": "I chose the engineering pathway.",
-      "audio": "audio/vocab/pathway.mp3",
-      "example_audio": "audio/vocab/pathway__ex.mp3"
-    },
-    {
-      "en": "goal",
-      "hu": "cél",
-      "definition": "something you want to achieve",
-      "example": "My goal is to print my own name tag.",
-      "audio": "audio/vocab/goal.mp3",
-      "example_audio": "audio/vocab/goal__ex.mp3"
-    },
-    {
-      "en": "skill",
-      "hu": "készség",
-      "definition": "something you can do well after practice",
-      "example": "Measuring is a useful skill.",
-      "audio": "audio/vocab/skill.mp3",
-      "example_audio": "audio/vocab/skill__ex.mp3"
-    },
-    {
-      "en": "level",
-      "hu": "szint",
-      "definition": "how advanced you are",
-      "example": "My English level is A2.",
-      "audio": "audio/vocab/level.mp3",
-      "example_audio": "audio/vocab/level__ex.mp3"
-    },
-    {
-      "en": "badge",
-      "hu": "jelvény",
-      "definition": "a symbol that shows what you achieved",
-      "example": "I earned the Safety Certified badge.",
-      "audio": "audio/vocab/badge.mp3",
-      "example_audio": "audio/vocab/badge__ex.mp3"
-    },
-    {
-      "en": "progress",
-      "hu": "haladás",
-      "definition": "moving forward in learning",
-      "example": "My teacher can see my progress.",
-      "audio": "audio/vocab/progress.mp3",
-      "example_audio": "audio/vocab/progress__ex.mp3"
-    },
-    {
-      "en": "challenge",
-      "hu": "kihívás",
-      "definition": "a difficult task that tests you",
-      "example": "The challenge is to explain it in English.",
-      "audio": "audio/vocab/challenge.mp3",
-      "example_audio": "audio/vocab/challenge__ex.mp3"
-    },
-    {
-      "en": "achieve",
-      "hu": "elér",
-      "definition": "to succeed in doing something",
-      "example": "I achieved my goal.",
-      "audio": "audio/vocab/achieve.mp3",
-      "example_audio": "audio/vocab/achieve__ex.mp3"
-    }
-  ],
-  "quiz": [
-    {
-      "q": "What is the language you use for every activity in Angolon Plus?",
-      "options": [
-        "Hungarian",
-        "English",
-        "Code"
-      ],
-      "answer": 1,
-      "explain": "In Angolon Plus you use English for every activity – that is how you learn through English."
-    },
-    {
-      "q": "What do you do after you learn the words?",
-      "options": [
-        "Try the interactive model",
-        "Go home",
-        "Skip the lesson"
-      ],
-      "answer": 0,
-      "explain": "First learn the words, then use them: try the interactive model and explain what you see."
-    },
-    {
-      "q": "Is the quick level check your official level?",
-      "options": [
-        "Yes",
-        "No — the teacher uses the full level test"
-      ],
-      "answer": 1,
-      "explain": "It is only a guide."
-    },
-    {
-      "q": "What does “pathway” mean in Hungarian?",
-      "options": [
-        "cél",
-        "tanulási útvonal",
-        "jelvény"
-      ],
-      "answer": 1,
-      "explain": "pathway = tanulási útvonal. Example: I chose the engineering pathway.",
-      "gen": "vocab"
-    },
-    {
-      "q": "Complete the sentence: “My _____ is to print my own name tag.”",
-      "options": [
-        "level",
-        "goal",
-        "skill"
-      ],
-      "answer": 1,
-      "explain": "“My goal is to print my own name tag.” – goal = cél.",
-      "gen": "vocab"
-    },
-    {
-      "q": "Which word means “a difficult task that tests you”?",
-      "options": [
-        "challenge",
-        "pathway",
-        "goal"
-      ],
-      "answer": 0,
-      "explain": "challenge = kihívás. Example: The challenge is to explain it in English.",
-      "gen": "vocab"
-    },
-    {
-      "q": "What does “level” mean in Hungarian?",
-      "options": [
-        "szint",
-        "haladás",
-        "elér"
-      ],
-      "answer": 0,
-      "explain": "level = szint. Example: My English level is A2.",
-      "gen": "vocab"
-    }
-  ],
-  "teacher": [
-    "Run the level check on the projector as a whole-class warm-up; students note their own answers.",
-    "Use the result only to group students, never to label them. The official level comes from the existing Angolon level assessment.",
-    "Collect each student's written goal; it becomes their first Portal goal."
-  ],
-  "student": [
-    "Listen to each part.",
-    "Pick ONE pathway that excites you.",
-    "Write one goal with a date."
-  ],
-  "exercises": [
-    "Match each pathway letter (A–G) with one thing you would like to make or do.",
-    "Write three sentences: I can … / I can't … yet / I want to …"
-  ],
-  "speaking": [
-    "Tell a partner which pathway you chose and why (30 seconds).",
-    "Ask your partner: What is your goal? How will you show it?"
-  ],
-  "competence": "The student states a personal goal in a full English sentence and names the pathway and the evidence they will show.",
-  "badges": [
-    "english-engineer"
-  ],
-  "challenge": "Draw your learning map: put your goal in the centre and connect three lessons to it.",
-  "followup": [
-    "Import this lesson's words into Angolon Words.",
-    "Start the lesson that matches your goal."
-  ],
-  "connections": [
-    "Angolon Words",
-    "Existing Angolon level assessments",
-    "Prime Portal (student goals)"
-  ],
-  "nat": [
-    "Idegen nyelv (English) — NAT 2020 subject area"
-  ],
-  "audio": {
-    "intro": "audio/lessons/ap_a_01/intro.mp3"
+ "id": "AP-A-01",
+ "title": "Welcome to Angolon Plus",
+ "subtitle": "How this textbook works — and your learning map",
+ "pathways": [
+  "A"
+ ],
+ "age": "8–adult",
+ "cefr": "A1–B2",
+ "minutes": 30,
+ "hero": "covers/AP-A-01.webp",
+ "objective": "Find your English level, choose a learning pathway and set one real goal you can show in 4 weeks.",
+ "prior": [
+  "None — this is the starting lesson."
+ ],
+ "sections": [
+  {
+   "type": "text",
+   "title": "One textbook, many skills",
+   "body": "In Angolon Plus you learn English while you learn real skills: how a bicycle works, how to design and 3D-print an object, how to tell a story, how to use AI safely and how to sell a product. English is the language you use to do all of it.",
+   "id": "s1",
+   "audio": "audio/lessons/ap_a_01/s1.mp3",
+   "narration": "One textbook, many skills. In Angolon Plus you learn English while you learn real skills: how a bicycle works, how to design and 3D-print an object, how to tell a story, how to use AI safely and how to sell a product. English is the language you use to do all of it."
   },
-  "safety": "",
-  "sources": [],
-  "i18n_key": "lesson.AP-A-01"
+  {
+   "type": "interactive",
+   "title": "Choose your pathway",
+   "component": "pathway-picker",
+   "body": "Tap a pathway to see the lessons inside. The pathways overlap — a bicycle lesson is also a science and an English lesson.",
+   "id": "s2",
+   "audio": "audio/lessons/ap_a_01/s2.mp3",
+   "narration": "Choose your pathway. Tap a pathway to see the lessons inside. The pathways overlap — a bicycle lesson is also a science and an English lesson."
+  },
+  {
+   "type": "interactive",
+   "title": "Quick level check",
+   "component": "level-check",
+   "body": "Answer eight short questions. This is a quick guide only. Your teacher uses the full Angolon level test for your official level.",
+   "id": "s3",
+   "audio": "audio/lessons/ap_a_01/s3.mp3",
+   "narration": "Quick level check. Answer eight short questions. This is a quick guide only. Your teacher uses the full Angolon level test for your official level."
+  },
+  {
+   "type": "steps",
+   "title": "How every lesson works",
+   "steps": [
+    "Listen: press ▶ to hear each part read aloud.",
+    "Learn the words: every lesson has an Angolon Words list (English = Hungarian).",
+    "Try it: use the interactive model.",
+    "Speak: explain it in your own words.",
+    "Show it: complete the challenge and earn a badge."
+   ],
+   "id": "s4",
+   "audio": "audio/lessons/ap_a_01/s4.mp3",
+   "narration": "How every lesson works. Step 1. Listen: press ▶ to hear each part read aloud. Step 2. Learn the words: every lesson has an Angolon Words list (English = Hungarian). Step 3. Try it: use the interactive model. Step 4. Speak: explain it in your own words. Step 5. Show it: complete the challenge and earn a badge."
+  },
+  {
+   "type": "speak",
+   "title": "Set your goal",
+   "prompts": [
+    "I want to learn how to …",
+    "In four weeks I will be able to …",
+    "I will show my teacher by …"
+   ],
+   "body": "Say your goal out loud, then write it in your notebook.",
+   "id": "s5",
+   "audio": "audio/lessons/ap_a_01/s5.mp3",
+   "narration": "Set your goal. Say your goal out loud, then write it in your notebook. Try these: I want to learn how to something In four weeks I will be able to something I will show my teacher by something"
+  }
+ ],
+ "vocab": [
+  {
+   "en": "pathway",
+   "hu": "tanulási útvonal",
+   "definition": "a route of lessons that belong together",
+   "example": "I chose the engineering pathway.",
+   "audio": "audio/vocab/pathway.mp3",
+   "example_audio": "audio/vocab/pathway__ex.mp3"
+  },
+  {
+   "en": "goal",
+   "hu": "cél",
+   "definition": "something you want to achieve",
+   "example": "My goal is to print my own name tag.",
+   "audio": "audio/vocab/goal.mp3",
+   "example_audio": "audio/vocab/goal__ex.mp3"
+  },
+  {
+   "en": "skill",
+   "hu": "készség",
+   "definition": "something you can do well after practice",
+   "example": "Measuring is a useful skill.",
+   "audio": "audio/vocab/skill.mp3",
+   "example_audio": "audio/vocab/skill__ex.mp3"
+  },
+  {
+   "en": "level",
+   "hu": "szint",
+   "definition": "how advanced you are",
+   "example": "My English level is A2.",
+   "audio": "audio/vocab/level.mp3",
+   "example_audio": "audio/vocab/level__ex.mp3"
+  },
+  {
+   "en": "badge",
+   "hu": "jelvény",
+   "definition": "a symbol that shows what you achieved",
+   "example": "I earned the Safety Certified badge.",
+   "audio": "audio/vocab/badge.mp3",
+   "example_audio": "audio/vocab/badge__ex.mp3"
+  },
+  {
+   "en": "progress",
+   "hu": "haladás",
+   "definition": "moving forward in learning",
+   "example": "My teacher can see my progress.",
+   "audio": "audio/vocab/progress.mp3",
+   "example_audio": "audio/vocab/progress__ex.mp3"
+  },
+  {
+   "en": "challenge",
+   "hu": "kihívás",
+   "definition": "a difficult task that tests you",
+   "example": "The challenge is to explain it in English.",
+   "audio": "audio/vocab/challenge.mp3",
+   "example_audio": "audio/vocab/challenge__ex.mp3"
+  },
+  {
+   "en": "achieve",
+   "hu": "elér",
+   "definition": "to succeed in doing something",
+   "example": "I achieved my goal.",
+   "audio": "audio/vocab/achieve.mp3",
+   "example_audio": "audio/vocab/achieve__ex.mp3"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What is the language you use for every activity in Angolon Plus?",
+   "options": [
+    "Hungarian",
+    "English",
+    "Code"
+   ],
+   "answer": 1,
+   "explain": "In Angolon Plus you use English for every activity – that is how you learn through English."
+  },
+  {
+   "q": "What do you do after you learn the words?",
+   "options": [
+    "Try the interactive model",
+    "Go home",
+    "Skip the lesson"
+   ],
+   "answer": 0,
+   "explain": "First learn the words, then use them: try the interactive model and explain what you see."
+  },
+  {
+   "q": "Is the quick level check your official level?",
+   "options": [
+    "Yes",
+    "No — the teacher uses the full level test"
+   ],
+   "answer": 1,
+   "explain": "It is only a guide."
+  },
+  {
+   "q": "What does “pathway” mean in Hungarian?",
+   "options": [
+    "cél",
+    "tanulási útvonal",
+    "jelvény"
+   ],
+   "answer": 1,
+   "explain": "pathway = tanulási útvonal. Example: I chose the engineering pathway.",
+   "gen": "vocab"
+  },
+  {
+   "q": "Complete the sentence: “My _____ is to print my own name tag.”",
+   "options": [
+    "level",
+    "goal",
+    "skill"
+   ],
+   "answer": 1,
+   "explain": "“My goal is to print my own name tag.” – goal = cél.",
+   "gen": "vocab"
+  },
+  {
+   "q": "Which word means “a difficult task that tests you”?",
+   "options": [
+    "challenge",
+    "pathway",
+    "goal"
+   ],
+   "answer": 0,
+   "explain": "challenge = kihívás. Example: The challenge is to explain it in English.",
+   "gen": "vocab"
+  },
+  {
+   "q": "What does “level” mean in Hungarian?",
+   "options": [
+    "szint",
+    "haladás",
+    "elér"
+   ],
+   "answer": 0,
+   "explain": "level = szint. Example: My English level is A2.",
+   "gen": "vocab"
+  }
+ ],
+ "teacher": [
+  "Run the level check on the projector as a whole-class warm-up; students note their own answers.",
+  "Use the result only to group students, never to label them. The official level comes from the existing Angolon level assessment.",
+  "Collect each student's written goal; it becomes their first Portal goal."
+ ],
+ "student": [
+  "Listen to each part.",
+  "Pick ONE pathway that excites you.",
+  "Write one goal with a date."
+ ],
+ "exercises": [
+  "Match each pathway letter (A–G) with one thing you would like to make or do.",
+  "Write three sentences: I can … / I can't … yet / I want to …"
+ ],
+ "speaking": [
+  "Tell a partner which pathway you chose and why (30 seconds).",
+  "Ask your partner: What is your goal? How will you show it?"
+ ],
+ "competence": "The student states a personal goal in a full English sentence and names the pathway and the evidence they will show.",
+ "badges": [
+  "english-engineer"
+ ],
+ "challenge": "Draw your learning map: put your goal in the centre and connect three lessons to it.",
+ "followup": [
+  "Import this lesson's words into Angolon Words.",
+  "Start the lesson that matches your goal."
+ ],
+ "connections": [
+  "Angolon Words",
+  "Existing Angolon level assessments",
+  "Prime Portal (student goals)"
+ ],
+ "nat": [
+  "Idegen nyelv (English) — NAT 2020 subject area"
+ ],
+ "audio": {
+  "intro": "audio/lessons/ap_a_01/intro.mp3"
+ },
+ "safety": "",
+ "sources": [],
+ "i18n_key": "lesson.AP-A-01",
+ "diagram": "hero_welcome.svg"
 }

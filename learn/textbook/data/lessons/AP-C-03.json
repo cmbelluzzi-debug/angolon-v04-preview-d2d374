@@ -1,247 +1,248 @@
 {
-  "id": "AP-C-03",
-  "title": "Hinges and Household Mechanisms",
-  "subtitle": "Doors, cupboards and how to fix a squeak",
-  "pathways": [
-    "C",
-    "A"
-  ],
-  "age": "9–adult",
-  "cefr": "A2–B1",
-  "minutes": 35,
-  "hero": "hero_hinge.svg",
-  "objective": "Name the parts of a hinge, explain how it rotates and safely fix a squeaky or loose cupboard door.",
-  "prior": [
-    "AP-C-02 Screws, Bolts and Nuts"
-  ],
-  "sections": [
-    {
-      "type": "text",
-      "title": "How a hinge works",
-      "body": "A hinge has two leaves joined by a pin. The leaves are screwed to the door and the frame. The door rotates around the pin, like a lever turning around a fulcrum.",
-      "id": "s1",
-      "audio": "audio/lessons/ap_c_03/s1.mp3",
-      "narration": "How a hinge works. A hinge has two leaves joined by a pin. The leaves are screwed to the door and the frame. The door rotates around the pin, like a lever turning around a fulcrum."
-    },
-    {
-      "type": "interactive",
-      "title": "Open and close",
-      "component": "hinge-demo",
-      "body": "Drag the slider to open the door. Watch the angle. Most cupboard doors open to about 95 to 110 degrees.",
-      "id": "s2",
-      "audio": "audio/lessons/ap_c_03/s2.mp3",
-      "narration": "Open and close. Drag the slider to open the door. Watch the angle. Most cupboard doors open to about 95 to 110 degrees."
-    },
-    {
-      "type": "steps",
-      "title": "Fix a squeaky or loose door",
-      "safety": "Ask an adult. Keep fingers away from the gap on the hinge side.",
-      "steps": [
-        "Open the door and listen: where is the squeak?",
-        "Check the screws on both leaves.",
-        "Tighten loose screws clockwise — snug, not too tight.",
-        "If it squeaks, put one drop of oil on the pin.",
-        "Open and close the door ten times.",
-        "Wipe off extra oil."
-      ],
-      "id": "s3",
-      "audio": "audio/lessons/ap_c_03/s3.mp3",
-      "narration": "Fix a squeaky or loose door. Safety: Ask an adult. Keep fingers away from the gap on the hinge side. Step 1. Open the door and listen: where is the squeak? Step 2. Check the screws on both leaves. Step 3. Tighten loose screws clockwise — snug, not too tight. Step 4. If it squeaks, put one drop of oil on the pin. Step 5. Open and close the door ten times. Step 6. Wipe off extra oil."
-    },
-    {
-      "type": "speak",
-      "title": "Explain it",
-      "prompts": [
-        "The door squeaks because …",
-        "First I … then I …",
-        "The hinge works like a lever because …"
-      ],
-      "id": "s4",
-      "audio": "audio/lessons/ap_c_03/s4.mp3",
-      "narration": "Explain it. Try these: The door squeaks because something First I something then I something The hinge works like a lever because something"
-    },
-    {
-      "type": "make",
-      "title": "Print the hinge demonstrator",
-      "model": "hinge_demo",
-      "body": "Print the two leaves and the pin. Assemble them and measure the opening angle with a protractor.",
-      "id": "s5",
-      "audio": "audio/lessons/ap_c_03/s5.mp3",
-      "narration": "Print the hinge demonstrator. Print the two leaves and the pin. Assemble them and measure the opening angle with a protractor."
-    }
-  ],
-  "vocab": [
-    {
-      "en": "hinge",
-      "hu": "zsanér, pánt",
-      "definition": "a metal joint that lets a door turn",
-      "example": "The hinge is loose.",
-      "audio": "audio/vocab/hinge.mp3",
-      "example_audio": "audio/vocab/hinge__ex.mp3"
-    },
-    {
-      "en": "leaf",
-      "hu": "(zsanér)szárny",
-      "definition": "one flat side of a hinge",
-      "example": "Each leaf has two screws.",
-      "audio": "audio/vocab/leaf.mp3",
-      "example_audio": "audio/vocab/leaf__ex.mp3"
-    },
-    {
-      "en": "pin",
-      "hu": "csap",
-      "definition": "the rod in the middle of a hinge",
-      "example": "Oil the pin.",
-      "audio": "audio/vocab/pin.mp3",
-      "example_audio": "audio/vocab/pin__ex.mp3"
-    },
-    {
-      "en": "squeak",
-      "hu": "nyikorog",
-      "definition": "to make a high noise",
-      "example": "The door squeaks.",
-      "audio": "audio/vocab/squeak.mp3",
-      "example_audio": "audio/vocab/squeak__ex.mp3"
-    },
-    {
-      "en": "rotate",
-      "hu": "forog, elfordul",
-      "definition": "to turn around a point",
-      "example": "The door rotates on the hinge.",
-      "audio": "audio/vocab/rotate.mp3",
-      "example_audio": "audio/vocab/rotate__ex.mp3"
-    },
-    {
-      "en": "angle",
-      "hu": "szög",
-      "definition": "the space between two lines, in degrees",
-      "example": "The angle is 90 degrees.",
-      "audio": "audio/vocab/angle.mp3",
-      "example_audio": "audio/vocab/angle__ex.mp3"
-    },
-    {
-      "en": "frame",
-      "hu": "keret, (ajtó)tok",
-      "definition": "the fixed part around a door",
-      "example": "The hinge is screwed to the frame.",
-      "audio": "audio/vocab/frame.mp3",
-      "example_audio": "audio/vocab/frame__ex.mp3"
-    },
-    {
-      "en": "handle",
-      "hu": "kilincs, fogantyú",
-      "definition": "the part you hold to open a door",
-      "example": "Turn the handle.",
-      "audio": "audio/vocab/handle.mp3",
-      "example_audio": "audio/vocab/handle__ex.mp3"
-    }
-  ],
-  "quiz": [
-    {
-      "q": "What does a door rotate around?",
-      "options": [
-        "the pin",
-        "the handle"
-      ],
-      "answer": 0,
-      "explain": "A hinge has a pin. The door rotates around the pin."
-    },
-    {
-      "q": "A squeaky hinge needs…",
-      "options": [
-        "a drop of oil",
-        "more paint"
-      ],
-      "answer": 0,
-      "explain": "A drop of oil on the pin stops the squeak. Paint does not help."
-    },
-    {
-      "q": "How tight should the screws be?",
-      "options": [
-        "snug, not too tight",
-        "as tight as possible"
-      ],
-      "answer": 0,
-      "explain": "Snug is enough. Screws that are too tight can damage the wood or the thread."
-    },
-    {
-      "q": "What does “hinge” mean in Hungarian?",
-      "options": [
-        "zsanér, pánt",
-        "nyikorog",
-        "forog, elfordul"
-      ],
-      "answer": 0,
-      "explain": "hinge = zsanér, pánt. Example: The hinge is loose.",
-      "gen": "vocab"
-    },
-    {
-      "q": "Complete the sentence: “Each _____ has two screws.”",
-      "options": [
-        "squeak",
-        "frame",
-        "leaf"
-      ],
-      "answer": 2,
-      "explain": "“Each leaf has two screws.” – leaf = (zsanér)szárny.",
-      "gen": "vocab"
-    },
-    {
-      "q": "Which word means “the space between two lines, in degrees”?",
-      "options": [
-        "angle",
-        "rotate",
-        "hinge"
-      ],
-      "answer": 0,
-      "explain": "angle = szög. Example: The angle is 90 degrees.",
-      "gen": "vocab"
-    },
-    {
-      "q": "What does “squeak” mean in Hungarian?",
-      "options": [
-        "(zsanér)szárny",
-        "nyikorog",
-        "zsanér, pánt"
-      ],
-      "answer": 1,
-      "explain": "squeak = nyikorog. Example: The door squeaks.",
-      "gen": "vocab"
-    }
-  ],
-  "teacher": [
-    "Use any classroom cupboard door as the real example.",
-    "Show the hinge-demo on the projector, then the real hinge."
-  ],
-  "student": [
-    "Find three hinges at school.",
-    "Describe each in English."
-  ],
-  "exercises": [
-    "Label a hinge diagram: leaf, pin, knuckle, screw hole."
-  ],
-  "speaking": [
-    "Give a 6-step repair instruction to a partner using First, Then, Next, Finally."
-  ],
-  "competence": "The student names hinge parts and gives correct ordered repair instructions in English.",
-  "badges": [
-    "repair-apprentice"
-  ],
-  "challenge": "Make a 'Home Fix-it' video script (Gemini or phone) explaining one repair.",
-  "followup": [
-    "AP-A-02 Explain How It Works"
-  ],
-  "connections": [
-    "3D printer (hinge_demo)"
-  ],
-  "nat": [
-    "Idegen nyelv (English) — NAT 2020 subject area",
-    "Technika és tervezés"
-  ],
-  "audio": {
-    "intro": "audio/lessons/ap_c_03/intro.mp3"
+ "id": "AP-C-03",
+ "title": "Hinges and Household Mechanisms",
+ "subtitle": "Doors, cupboards and how to fix a squeak",
+ "pathways": [
+  "C",
+  "A"
+ ],
+ "age": "9–adult",
+ "cefr": "A2–B1",
+ "minutes": 35,
+ "hero": "covers/AP-C-03.webp",
+ "objective": "Name the parts of a hinge, explain how it rotates and safely fix a squeaky or loose cupboard door.",
+ "prior": [
+  "AP-C-02 Screws, Bolts and Nuts"
+ ],
+ "sections": [
+  {
+   "type": "text",
+   "title": "How a hinge works",
+   "body": "A hinge has two leaves joined by a pin. The leaves are screwed to the door and the frame. The door rotates around the pin, like a lever turning around a fulcrum.",
+   "id": "s1",
+   "audio": "audio/lessons/ap_c_03/s1.mp3",
+   "narration": "How a hinge works. A hinge has two leaves joined by a pin. The leaves are screwed to the door and the frame. The door rotates around the pin, like a lever turning around a fulcrum."
   },
-  "safety": "",
-  "sources": [],
-  "i18n_key": "lesson.AP-C-03"
+  {
+   "type": "interactive",
+   "title": "Open and close",
+   "component": "hinge-demo",
+   "body": "Drag the slider to open the door. Watch the angle. Most cupboard doors open to about 95 to 110 degrees.",
+   "id": "s2",
+   "audio": "audio/lessons/ap_c_03/s2.mp3",
+   "narration": "Open and close. Drag the slider to open the door. Watch the angle. Most cupboard doors open to about 95 to 110 degrees."
+  },
+  {
+   "type": "steps",
+   "title": "Fix a squeaky or loose door",
+   "safety": "Ask an adult. Keep fingers away from the gap on the hinge side.",
+   "steps": [
+    "Open the door and listen: where is the squeak?",
+    "Check the screws on both leaves.",
+    "Tighten loose screws clockwise — snug, not too tight.",
+    "If it squeaks, put one drop of oil on the pin.",
+    "Open and close the door ten times.",
+    "Wipe off extra oil."
+   ],
+   "id": "s3",
+   "audio": "audio/lessons/ap_c_03/s3.mp3",
+   "narration": "Fix a squeaky or loose door. Safety: Ask an adult. Keep fingers away from the gap on the hinge side. Step 1. Open the door and listen: where is the squeak? Step 2. Check the screws on both leaves. Step 3. Tighten loose screws clockwise — snug, not too tight. Step 4. If it squeaks, put one drop of oil on the pin. Step 5. Open and close the door ten times. Step 6. Wipe off extra oil."
+  },
+  {
+   "type": "speak",
+   "title": "Explain it",
+   "prompts": [
+    "The door squeaks because …",
+    "First I … then I …",
+    "The hinge works like a lever because …"
+   ],
+   "id": "s4",
+   "audio": "audio/lessons/ap_c_03/s4.mp3",
+   "narration": "Explain it. Try these: The door squeaks because something First I something then I something The hinge works like a lever because something"
+  },
+  {
+   "type": "make",
+   "title": "Print the hinge demonstrator",
+   "model": "hinge_demo",
+   "body": "Print the two leaves and the pin. Assemble them and measure the opening angle with a protractor.",
+   "id": "s5",
+   "audio": "audio/lessons/ap_c_03/s5.mp3",
+   "narration": "Print the hinge demonstrator. Print the two leaves and the pin. Assemble them and measure the opening angle with a protractor."
+  }
+ ],
+ "vocab": [
+  {
+   "en": "hinge",
+   "hu": "zsanér, pánt",
+   "definition": "a metal joint that lets a door turn",
+   "example": "The hinge is loose.",
+   "audio": "audio/vocab/hinge.mp3",
+   "example_audio": "audio/vocab/hinge__ex.mp3"
+  },
+  {
+   "en": "leaf",
+   "hu": "(zsanér)szárny",
+   "definition": "one flat side of a hinge",
+   "example": "Each leaf has two screws.",
+   "audio": "audio/vocab/leaf.mp3",
+   "example_audio": "audio/vocab/leaf__ex.mp3"
+  },
+  {
+   "en": "pin",
+   "hu": "csap",
+   "definition": "the rod in the middle of a hinge",
+   "example": "Oil the pin.",
+   "audio": "audio/vocab/pin.mp3",
+   "example_audio": "audio/vocab/pin__ex.mp3"
+  },
+  {
+   "en": "squeak",
+   "hu": "nyikorog",
+   "definition": "to make a high noise",
+   "example": "The door squeaks.",
+   "audio": "audio/vocab/squeak.mp3",
+   "example_audio": "audio/vocab/squeak__ex.mp3"
+  },
+  {
+   "en": "rotate",
+   "hu": "forog, elfordul",
+   "definition": "to turn around a point",
+   "example": "The door rotates on the hinge.",
+   "audio": "audio/vocab/rotate.mp3",
+   "example_audio": "audio/vocab/rotate__ex.mp3"
+  },
+  {
+   "en": "angle",
+   "hu": "szög",
+   "definition": "the space between two lines, in degrees",
+   "example": "The angle is 90 degrees.",
+   "audio": "audio/vocab/angle.mp3",
+   "example_audio": "audio/vocab/angle__ex.mp3"
+  },
+  {
+   "en": "frame",
+   "hu": "keret, (ajtó)tok",
+   "definition": "the fixed part around a door",
+   "example": "The hinge is screwed to the frame.",
+   "audio": "audio/vocab/frame.mp3",
+   "example_audio": "audio/vocab/frame__ex.mp3"
+  },
+  {
+   "en": "handle",
+   "hu": "kilincs, fogantyú",
+   "definition": "the part you hold to open a door",
+   "example": "Turn the handle.",
+   "audio": "audio/vocab/handle.mp3",
+   "example_audio": "audio/vocab/handle__ex.mp3"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What does a door rotate around?",
+   "options": [
+    "the pin",
+    "the handle"
+   ],
+   "answer": 0,
+   "explain": "A hinge has a pin. The door rotates around the pin."
+  },
+  {
+   "q": "A squeaky hinge needs…",
+   "options": [
+    "a drop of oil",
+    "more paint"
+   ],
+   "answer": 0,
+   "explain": "A drop of oil on the pin stops the squeak. Paint does not help."
+  },
+  {
+   "q": "How tight should the screws be?",
+   "options": [
+    "snug, not too tight",
+    "as tight as possible"
+   ],
+   "answer": 0,
+   "explain": "Snug is enough. Screws that are too tight can damage the wood or the thread."
+  },
+  {
+   "q": "What does “hinge” mean in Hungarian?",
+   "options": [
+    "zsanér, pánt",
+    "nyikorog",
+    "forog, elfordul"
+   ],
+   "answer": 0,
+   "explain": "hinge = zsanér, pánt. Example: The hinge is loose.",
+   "gen": "vocab"
+  },
+  {
+   "q": "Complete the sentence: “Each _____ has two screws.”",
+   "options": [
+    "squeak",
+    "frame",
+    "leaf"
+   ],
+   "answer": 2,
+   "explain": "“Each leaf has two screws.” – leaf = (zsanér)szárny.",
+   "gen": "vocab"
+  },
+  {
+   "q": "Which word means “the space between two lines, in degrees”?",
+   "options": [
+    "angle",
+    "rotate",
+    "hinge"
+   ],
+   "answer": 0,
+   "explain": "angle = szög. Example: The angle is 90 degrees.",
+   "gen": "vocab"
+  },
+  {
+   "q": "What does “squeak” mean in Hungarian?",
+   "options": [
+    "(zsanér)szárny",
+    "nyikorog",
+    "zsanér, pánt"
+   ],
+   "answer": 1,
+   "explain": "squeak = nyikorog. Example: The door squeaks.",
+   "gen": "vocab"
+  }
+ ],
+ "teacher": [
+  "Use any classroom cupboard door as the real example.",
+  "Show the hinge-demo on the projector, then the real hinge."
+ ],
+ "student": [
+  "Find three hinges at school.",
+  "Describe each in English."
+ ],
+ "exercises": [
+  "Label a hinge diagram: leaf, pin, knuckle, screw hole."
+ ],
+ "speaking": [
+  "Give a 6-step repair instruction to a partner using First, Then, Next, Finally."
+ ],
+ "competence": "The student names hinge parts and gives correct ordered repair instructions in English.",
+ "badges": [
+  "repair-apprentice"
+ ],
+ "challenge": "Make a 'Home Fix-it' video script (Gemini or phone) explaining one repair.",
+ "followup": [
+  "AP-A-02 Explain How It Works"
+ ],
+ "connections": [
+  "3D printer (hinge_demo)"
+ ],
+ "nat": [
+  "Idegen nyelv (English) — NAT 2020 subject area",
+  "Technika és tervezés"
+ ],
+ "audio": {
+  "intro": "audio/lessons/ap_c_03/intro.mp3"
+ },
+ "safety": "",
+ "sources": [],
+ "i18n_key": "lesson.AP-C-03",
+ "diagram": "hero_hinge.svg"
 }

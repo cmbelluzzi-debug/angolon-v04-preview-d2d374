@@ -1,238 +1,239 @@
 {
-  "id": "AP-B-BL2",
-  "title": "Meet the P1S: Parts and What They Do",
-  "subtitle": "Bambu Lab Level 1",
-  "pathways": [
-    "B",
-    "A"
-  ],
-  "age": "9–adult",
-  "cefr": "A2–B2",
-  "minutes": 40,
-  "hero": "hero_p1s.svg",
-  "objective": "Name the main parts of the P1S and AMS and explain the job of each part in English.",
-  "prior": [
-    "AP-B-BL1"
-  ],
-  "sections": [
-    {
-      "type": "text",
-      "title": "How an FDM printer builds",
-      "body": "The P1S is an FDM printer: Fused Deposition Modelling. Plastic filament is pushed into a hot nozzle, melted and drawn in thin lines, layer by layer, until the object is complete.",
-      "id": "s1",
-      "audio": "audio/lessons/ap_b_bl2/s1.mp3",
-      "narration": "How an FDM printer builds. The P1S is an FDM printer: Fused Deposition Modelling. Plastic filament is pushed into a hot nozzle, melted and drawn in thin lines, layer by layer, until the object is complete."
-    },
-    {
-      "type": "interactive",
-      "title": "Explore the parts",
-      "component": "parts-explorer",
-      "body": "Tap each part of the printer to hear its name and job.",
-      "id": "s2",
-      "audio": "audio/lessons/ap_b_bl2/s2.mp3",
-      "narration": "Explore the parts. Tap each part of the printer to hear its name and job."
-    },
-    {
-      "type": "text",
-      "title": "The AMS",
-      "body": "The AMS — Automatic Material System — holds four spools of filament. The printer can switch between them automatically, so one print can have up to four colours, or more with extra AMS units. Every colour change pushes some waste plastic out, so multicolour prints use more filament and more time.",
-      "id": "s3",
-      "audio": "audio/lessons/ap_b_bl2/s3.mp3",
-      "narration": "The AMS. The AMS — Automatic Material System — holds four spools of filament. The printer can switch between them automatically, so one print can have up to four colours, or more with extra AMS units. Every colour change pushes some waste plastic out, so multicolour prints use more filament and more time."
-    },
-    {
-      "type": "speak",
-      "title": "Explain it",
-      "prompts": [
-        "The … is used for …",
-        "Filament goes from the … to the … and then …",
-        "The AMS lets us …"
-      ],
-      "id": "s4",
-      "audio": "audio/lessons/ap_b_bl2/s4.mp3",
-      "narration": "Explain it. Try these: The something is used for something Filament goes from the something to the something and then something The AMS lets us something"
-    }
-  ],
-  "vocab": [
-    {
-      "en": "filament",
-      "hu": "filament (nyomtatószál)",
-      "definition": "the plastic thread a printer uses",
-      "example": "The filament is 1.75 mm thick.",
-      "audio": "audio/vocab/filament.mp3",
-      "example_audio": "audio/vocab/filament__ex.mp3"
-    },
-    {
-      "en": "spool",
-      "hu": "tekercs, orsó",
-      "definition": "the reel the filament is on",
-      "example": "Put the spool in the AMS.",
-      "audio": "audio/vocab/spool.mp3",
-      "example_audio": "audio/vocab/spool__ex.mp3"
-    },
-    {
-      "en": "extruder",
-      "hu": "extruder, adagoló",
-      "definition": "the motor that pushes filament",
-      "example": "The extruder pushes the filament.",
-      "audio": "audio/vocab/extruder.mp3",
-      "example_audio": "audio/vocab/extruder__ex.mp3"
-    },
-    {
-      "en": "hot end",
-      "hu": "hotend, olvasztófej",
-      "definition": "the part that melts filament",
-      "example": "The hot end is all metal.",
-      "audio": "audio/vocab/hot_end.mp3",
-      "example_audio": "audio/vocab/hot_end__ex.mp3"
-    },
-    {
-      "en": "tool head",
-      "hu": "nyomtatófej",
-      "definition": "the moving part with the nozzle",
-      "example": "The tool head moves fast.",
-      "audio": "audio/vocab/tool_head.mp3",
-      "example_audio": "audio/vocab/tool_head__ex.mp3"
-    },
-    {
-      "en": "build plate",
-      "hu": "nyomtatótálca",
-      "definition": "the surface the print is built on",
-      "example": "Clean the build plate.",
-      "audio": "audio/vocab/build_plate.mp3",
-      "example_audio": "audio/vocab/build_plate__ex.mp3"
-    },
-    {
-      "en": "layer",
-      "hu": "réteg",
-      "definition": "one thin level of the print",
-      "example": "Each layer is 0.2 mm.",
-      "audio": "audio/vocab/layer.mp3",
-      "example_audio": "audio/vocab/layer__ex.mp3"
-    },
-    {
-      "en": "camera",
-      "hu": "kamera",
-      "definition": "it watches the print",
-      "example": "Check the camera in the app.",
-      "audio": "audio/vocab/camera.mp3",
-      "example_audio": "audio/vocab/camera__ex.mp3"
-    },
-    {
-      "en": "cooling fan",
-      "hu": "hűtőventilátor",
-      "definition": "blows air to cool the plastic",
-      "example": "The cooling fan is loud.",
-      "audio": "audio/vocab/cooling_fan.mp3",
-      "example_audio": "audio/vocab/cooling_fan__ex.mp3"
-    }
-  ],
-  "quiz": [
-    {
-      "q": "What does the hot end do?",
-      "options": [
-        "melts filament",
-        "holds the spools"
-      ],
-      "answer": 0,
-      "explain": "The hot end heats and melts the filament so the nozzle can draw each layer."
-    },
-    {
-      "q": "How many spools does one AMS hold?",
-      "options": [
-        "4",
-        "10"
-      ],
-      "answer": 0,
-      "explain": "One AMS unit holds 4 spools, so you can print with up to 4 colours."
-    },
-    {
-      "q": "FDM builds objects…",
-      "options": [
-        "layer by layer",
-        "all at once"
-      ],
-      "answer": 0,
-      "explain": "FDM printers build the object layer by layer, from the bottom up."
-    },
-    {
-      "q": "Why do multicolour prints use more filament?",
-      "options": [
-        "Colour changes purge waste plastic",
-        "Colours are heavier"
-      ],
-      "answer": 0,
-      "explain": "Every colour change pushes out (purges) some plastic, and that plastic is waste."
-    },
-    {
-      "q": "What does “build plate” mean in Hungarian?",
-      "options": [
-        "réteg",
-        "nyomtatótálca",
-        "kamera"
-      ],
-      "answer": 1,
-      "explain": "build plate = nyomtatótálca. Example: Clean the build plate.",
-      "gen": "vocab"
-    },
-    {
-      "q": "Complete the sentence: “Each _____ is 0.2 mm.”",
-      "options": [
-        "spool",
-        "layer",
-        "extruder"
-      ],
-      "answer": 1,
-      "explain": "“Each layer is 0.2 mm.” – layer = réteg.",
-      "gen": "vocab"
-    },
-    {
-      "q": "Which word means “the reel the filament is on”?",
-      "options": [
-        "camera",
-        "filament",
-        "spool"
-      ],
-      "answer": 2,
-      "explain": "spool = tekercs, orsó. Example: Put the spool in the AMS.",
-      "gen": "vocab"
-    }
-  ],
-  "teacher": [
-    "Point to the real parts with the printer OFF and cool.",
-    "AMS facts: 4 slots per unit (Bambu official). Keep this lesson visual; the parts explorer works on the projector."
-  ],
-  "student": [
-    "Name 8 parts.",
-    "Draw the filament path."
-  ],
-  "exercises": [
-    "Label the printer diagram."
-  ],
-  "speaking": [
-    "Guided tour: explain the printer to a visitor in 1 minute."
-  ],
-  "competence": "Names and explains 8 parts correctly.",
-  "badges": [
-    "3d-designer"
-  ],
-  "challenge": "Make a labelled printer poster.",
-  "followup": [
-    "AP-B-BL3"
-  ],
-  "connections": [
-    "Bambu Lab P1S Combo"
-  ],
-  "nat": [
-    "Idegen nyelv (English) — NAT 2020 subject area",
-    "Technika és tervezés"
-  ],
-  "sources": [
-    "https://wiki.bambulab.com/en/p1"
-  ],
-  "audio": {
-    "intro": "audio/lessons/ap_b_bl2/intro.mp3"
+ "id": "AP-B-BL2",
+ "title": "Meet the P1S: Parts and What They Do",
+ "subtitle": "Bambu Lab Level 1",
+ "pathways": [
+  "B",
+  "A"
+ ],
+ "age": "9–adult",
+ "cefr": "A2–B2",
+ "minutes": 40,
+ "hero": "covers/AP-B-BL2.webp",
+ "objective": "Name the main parts of the P1S and AMS and explain the job of each part in English.",
+ "prior": [
+  "AP-B-BL1"
+ ],
+ "sections": [
+  {
+   "type": "text",
+   "title": "How an FDM printer builds",
+   "body": "The P1S is an FDM printer: Fused Deposition Modelling. Plastic filament is pushed into a hot nozzle, melted and drawn in thin lines, layer by layer, until the object is complete.",
+   "id": "s1",
+   "audio": "audio/lessons/ap_b_bl2/s1.mp3",
+   "narration": "How an FDM printer builds. The P1S is an FDM printer: Fused Deposition Modelling. Plastic filament is pushed into a hot nozzle, melted and drawn in thin lines, layer by layer, until the object is complete."
   },
-  "safety": "",
-  "i18n_key": "lesson.AP-B-BL2"
+  {
+   "type": "interactive",
+   "title": "Explore the parts",
+   "component": "parts-explorer",
+   "body": "Tap each part of the printer to hear its name and job.",
+   "id": "s2",
+   "audio": "audio/lessons/ap_b_bl2/s2.mp3",
+   "narration": "Explore the parts. Tap each part of the printer to hear its name and job."
+  },
+  {
+   "type": "text",
+   "title": "The AMS",
+   "body": "The AMS — Automatic Material System — holds four spools of filament. The printer can switch between them automatically, so one print can have up to four colours, or more with extra AMS units. Every colour change pushes some waste plastic out, so multicolour prints use more filament and more time.",
+   "id": "s3",
+   "audio": "audio/lessons/ap_b_bl2/s3.mp3",
+   "narration": "The AMS. The AMS — Automatic Material System — holds four spools of filament. The printer can switch between them automatically, so one print can have up to four colours, or more with extra AMS units. Every colour change pushes some waste plastic out, so multicolour prints use more filament and more time."
+  },
+  {
+   "type": "speak",
+   "title": "Explain it",
+   "prompts": [
+    "The … is used for …",
+    "Filament goes from the … to the … and then …",
+    "The AMS lets us …"
+   ],
+   "id": "s4",
+   "audio": "audio/lessons/ap_b_bl2/s4.mp3",
+   "narration": "Explain it. Try these: The something is used for something Filament goes from the something to the something and then something The AMS lets us something"
+  }
+ ],
+ "vocab": [
+  {
+   "en": "filament",
+   "hu": "filament (nyomtatószál)",
+   "definition": "the plastic thread a printer uses",
+   "example": "The filament is 1.75 mm thick.",
+   "audio": "audio/vocab/filament.mp3",
+   "example_audio": "audio/vocab/filament__ex.mp3"
+  },
+  {
+   "en": "spool",
+   "hu": "tekercs, orsó",
+   "definition": "the reel the filament is on",
+   "example": "Put the spool in the AMS.",
+   "audio": "audio/vocab/spool.mp3",
+   "example_audio": "audio/vocab/spool__ex.mp3"
+  },
+  {
+   "en": "extruder",
+   "hu": "extruder, adagoló",
+   "definition": "the motor that pushes filament",
+   "example": "The extruder pushes the filament.",
+   "audio": "audio/vocab/extruder.mp3",
+   "example_audio": "audio/vocab/extruder__ex.mp3"
+  },
+  {
+   "en": "hot end",
+   "hu": "hotend, olvasztófej",
+   "definition": "the part that melts filament",
+   "example": "The hot end is all metal.",
+   "audio": "audio/vocab/hot_end.mp3",
+   "example_audio": "audio/vocab/hot_end__ex.mp3"
+  },
+  {
+   "en": "tool head",
+   "hu": "nyomtatófej",
+   "definition": "the moving part with the nozzle",
+   "example": "The tool head moves fast.",
+   "audio": "audio/vocab/tool_head.mp3",
+   "example_audio": "audio/vocab/tool_head__ex.mp3"
+  },
+  {
+   "en": "build plate",
+   "hu": "nyomtatótálca",
+   "definition": "the surface the print is built on",
+   "example": "Clean the build plate.",
+   "audio": "audio/vocab/build_plate.mp3",
+   "example_audio": "audio/vocab/build_plate__ex.mp3"
+  },
+  {
+   "en": "layer",
+   "hu": "réteg",
+   "definition": "one thin level of the print",
+   "example": "Each layer is 0.2 mm.",
+   "audio": "audio/vocab/layer.mp3",
+   "example_audio": "audio/vocab/layer__ex.mp3"
+  },
+  {
+   "en": "camera",
+   "hu": "kamera",
+   "definition": "it watches the print",
+   "example": "Check the camera in the app.",
+   "audio": "audio/vocab/camera.mp3",
+   "example_audio": "audio/vocab/camera__ex.mp3"
+  },
+  {
+   "en": "cooling fan",
+   "hu": "hűtőventilátor",
+   "definition": "blows air to cool the plastic",
+   "example": "The cooling fan is loud.",
+   "audio": "audio/vocab/cooling_fan.mp3",
+   "example_audio": "audio/vocab/cooling_fan__ex.mp3"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What does the hot end do?",
+   "options": [
+    "melts filament",
+    "holds the spools"
+   ],
+   "answer": 0,
+   "explain": "The hot end heats and melts the filament so the nozzle can draw each layer."
+  },
+  {
+   "q": "How many spools does one AMS hold?",
+   "options": [
+    "4",
+    "10"
+   ],
+   "answer": 0,
+   "explain": "One AMS unit holds 4 spools, so you can print with up to 4 colours."
+  },
+  {
+   "q": "FDM builds objects…",
+   "options": [
+    "layer by layer",
+    "all at once"
+   ],
+   "answer": 0,
+   "explain": "FDM printers build the object layer by layer, from the bottom up."
+  },
+  {
+   "q": "Why do multicolour prints use more filament?",
+   "options": [
+    "Colour changes purge waste plastic",
+    "Colours are heavier"
+   ],
+   "answer": 0,
+   "explain": "Every colour change pushes out (purges) some plastic, and that plastic is waste."
+  },
+  {
+   "q": "What does “build plate” mean in Hungarian?",
+   "options": [
+    "réteg",
+    "nyomtatótálca",
+    "kamera"
+   ],
+   "answer": 1,
+   "explain": "build plate = nyomtatótálca. Example: Clean the build plate.",
+   "gen": "vocab"
+  },
+  {
+   "q": "Complete the sentence: “Each _____ is 0.2 mm.”",
+   "options": [
+    "spool",
+    "layer",
+    "extruder"
+   ],
+   "answer": 1,
+   "explain": "“Each layer is 0.2 mm.” – layer = réteg.",
+   "gen": "vocab"
+  },
+  {
+   "q": "Which word means “the reel the filament is on”?",
+   "options": [
+    "camera",
+    "filament",
+    "spool"
+   ],
+   "answer": 2,
+   "explain": "spool = tekercs, orsó. Example: Put the spool in the AMS.",
+   "gen": "vocab"
+  }
+ ],
+ "teacher": [
+  "Point to the real parts with the printer OFF and cool.",
+  "AMS facts: 4 slots per unit (Bambu official). Keep this lesson visual; the parts explorer works on the projector."
+ ],
+ "student": [
+  "Name 8 parts.",
+  "Draw the filament path."
+ ],
+ "exercises": [
+  "Label the printer diagram."
+ ],
+ "speaking": [
+  "Guided tour: explain the printer to a visitor in 1 minute."
+ ],
+ "competence": "Names and explains 8 parts correctly.",
+ "badges": [
+  "3d-designer"
+ ],
+ "challenge": "Make a labelled printer poster.",
+ "followup": [
+  "AP-B-BL3"
+ ],
+ "connections": [
+  "Bambu Lab P1S Combo"
+ ],
+ "nat": [
+  "Idegen nyelv (English) — NAT 2020 subject area",
+  "Technika és tervezés"
+ ],
+ "sources": [
+  "https://wiki.bambulab.com/en/p1"
+ ],
+ "audio": {
+  "intro": "audio/lessons/ap_b_bl2/intro.mp3"
+ },
+ "safety": "",
+ "i18n_key": "lesson.AP-B-BL2",
+ "diagram": "hero_p1s.svg"
 }

@@ -12,7 +12,7 @@
   function lessonCard(m){
     const done = (AP.state.get('progress',{})[m.id]||{}).done;
     return h('div',{class:'card link lcard',onclick:()=>location.hash='#/lesson/'+m.id},
-      h('img',{src:'assets/illustrations/'+m.hero,alt:''}),
+      h('img',{src:'assets/illustrations/'+m.hero,alt:'',loading:'lazy',width:960,height:720}),
       h('div',{class:'meta'}, m.id+' · '+m.minutes+' min · '+m.cefr+(done?' · ✅':'')),
       h('h3',{}, m.title), m.draft? h('div',{class:'draft-tag'}, AP.t('draft.tag','New · Draft lesson · demo unfinished')):null, h('div',{class:'meta'}, m.subtitle), h('div',{}, AP.tags(m.pathways)));
   }
@@ -92,7 +92,7 @@
     const mode = AP.state.get('mode','student');
     root.append(h('p',{}, h('a',{href:'#/'},'← '+AP.t('nav.home','Home'))));
     root.append(h('div',{class:'lesson-head'}, h('div',{}, h('div',{class:'meta'}, L.id+' · '+L.age+' · '+L.cefr+' · '+L.minutes+' min'), h('h1',{style:'margin:.1em 0'}, L.title), L.draft? h('div',{class:'draft-tag'}, AP.t('draft.lesson','Draft lesson (Expansion Pack) · teacher review pending · no narration audio yet')):null, h('div',{class:'meta'},L.subtitle), HU() && (AP_HU.lessons[L.id]||{}).t ? huLine(AP_HU.lessons[L.id].t+' · '+AP_HU.lessons[L.id].st) : null, h('div',{}, AP.tags(L.pathways)),
-      h('div',{class:'objective',style:'margin-top:10px'}, AP.playBtn(L.audio.intro, L.title+'. '+L.objective, L.title), ' ', h('b',{},AP.t('lesson.goal','Goal')+': '), L.objective, HU() && (AP_HU.lessons[L.id]||{}).o ? huLine(AP_HU.lessons[L.id].o) : null)), h('img',{src:'assets/illustrations/'+L.hero,alt:''})));
+      h('div',{class:'objective',style:'margin-top:10px'}, AP.playBtn(L.audio.intro, L.title+'. '+L.objective, L.title), ' ', h('b',{},AP.t('lesson.goal','Goal')+': '), L.objective, HU() && (AP_HU.lessons[L.id]||{}).o ? huLine(AP_HU.lessons[L.id].o) : null)), h('img',{src:'assets/illustrations/'+L.hero,alt:'',width:960,height:720})));
     const tabs = h('div',{class:'tabs'}, h('button',{class: mode==='student'?'on':'', onclick:()=>{AP.state.set('mode','student'); lesson(id,i);}}, '🎒 '+AP.t('tab.lesson','Lesson')), h('button',{class: mode==='teacher'?'on':'', onclick:()=>{AP.state.set('mode','teacher'); lesson(id,i);}}, '👩‍🏫 '+AP.t('tab.teacher','Teacher')), h('button',{onclick:()=>printView(L)}, '🖨 '+AP.t('tab.print','Print / PDF')));
     root.append(tabs);
     if (mode==='teacher') { root.append(teacherView(L)); return; }

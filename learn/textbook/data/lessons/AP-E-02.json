@@ -1,251 +1,252 @@
 {
-  "id": "AP-E-02",
-  "title": "The Future Seven: Different Skills, One Team",
-  "subtitle": "Teamwork the Bobül way",
-  "pathways": [
-    "E",
-    "F",
-    "A"
-  ],
-  "age": "9–adult",
-  "cefr": "A2–B2",
-  "minutes": 45,
-  "hero": "hero_seven.svg",
-  "objective": "Form a project team of seven roles with different skills, agree a plan in English and divide the work fairly.",
-  "prior": [
-    "AP-E-01 Character Design Studio (recommended)"
-  ],
-  "sections": [
-    {
-      "type": "text",
-      "title": "Why the Seven are different",
-      "body": "In the Bobül stories, Hoofkoff's shadow spreads again. Beni and Titan travel through lands and times to gather people with different abilities: builders, scientists, explorers, historians, leaders, technologists and people who understand nature. They do not all know each other at first. Their strength is that they are different.",
-      "id": "s1",
-      "audio": "audio/lessons/ap_e_02/s1.mp3",
-      "narration": "Why the Seven are different. In the Bobül stories, Hoofkoff's shadow spreads again. Beni and Titan travel through lands and times to gather people with different abilities: builders, scientists, explorers, historians, leaders, technologists and people who understand nature. They do not all know each other at first. Their strength is that they are different."
-    },
-    {
-      "type": "interactive",
-      "title": "Build your team",
-      "component": "team-builder",
-      "body": "Drag a role to each of the seven places. Every project needs a builder, a researcher, a speaker, a designer, a tester, a planner and a helper.",
-      "id": "s2",
-      "audio": "audio/lessons/ap_e_02/s2.mp3",
-      "narration": "Build your team. Drag a role to each of the seven places. Every project needs a builder, a researcher, a speaker, a designer, a tester, a planner and a helper."
-    },
-    {
-      "type": "steps",
-      "title": "Run a team project",
-      "steps": [
-        "Agree the goal in one sentence.",
-        "Give everyone a role that uses their strength.",
-        "Make a plan with three steps and a date.",
-        "Check in: What did you do? What is next? Do you need help?",
-        "Test the result together.",
-        "Present it — everyone speaks."
-      ],
-      "id": "s3",
-      "audio": "audio/lessons/ap_e_02/s3.mp3",
-      "narration": "Run a team project. Step 1. Agree the goal in one sentence. Step 2. Give everyone a role that uses their strength. Step 3. Make a plan with three steps and a date. Step 4. Check in: What did you do? What is next? Do you need help? Step 5. Test the result together. Step 6. Present it — everyone speaks."
-    },
-    {
-      "type": "speak",
-      "title": "Team language",
-      "prompts": [
-        "I'm good at … so I can …",
-        "Could you help me with …?",
-        "I agree because … / I see it differently because …",
-        "Let's decide by …"
-      ],
-      "id": "s4",
-      "audio": "audio/lessons/ap_e_02/s4.mp3",
-      "narration": "Team language. Try these: I'm good at something so I can something Could you help me with something? I agree because something / I see it differently because something Let's decide by something"
-    },
-    {
-      "type": "make",
-      "title": "Make a team token set",
-      "model": "game_pawn",
-      "body": "Print seven pawns in different colours — one for each team role. Use them on the planning board.",
-      "id": "s5",
-      "audio": "audio/lessons/ap_e_02/s5.mp3",
-      "narration": "Make a team token set. Print seven pawns in different colours — one for each team role. Use them on the planning board."
-    }
-  ],
-  "vocab": [
-    {
-      "en": "team",
-      "hu": "csapat",
-      "definition": "a group working together",
-      "example": "Our team has seven members.",
-      "audio": "audio/vocab/team.mp3",
-      "example_audio": "audio/vocab/team__ex.mp3"
-    },
-    {
-      "en": "role",
-      "hu": "szerep",
-      "definition": "the job a person has in a group",
-      "example": "My role is tester.",
-      "audio": "audio/vocab/role.mp3",
-      "example_audio": "audio/vocab/role__ex.mp3"
-    },
-    {
-      "en": "strength",
-      "hu": "erősség",
-      "definition": "something you are good at",
-      "example": "Drawing is my strength.",
-      "audio": "audio/vocab/strength.mp3",
-      "example_audio": "audio/vocab/strength__ex.mp3"
-    },
-    {
-      "en": "agree",
-      "hu": "egyetért",
-      "definition": "to have the same opinion",
-      "example": "I agree with Anna.",
-      "audio": "audio/vocab/agree.mp3",
-      "example_audio": "audio/vocab/agree__ex.mp3"
-    },
-    {
-      "en": "disagree",
-      "hu": "nem ért egyet",
-      "definition": "to have a different opinion",
-      "example": "I disagree, because…",
-      "audio": "audio/vocab/disagree.mp3",
-      "example_audio": "audio/vocab/disagree__ex.mp3"
-    },
-    {
-      "en": "plan",
-      "hu": "terv",
-      "definition": "a list of steps to reach a goal",
-      "example": "Our plan has three steps.",
-      "audio": "audio/vocab/plan.mp3",
-      "example_audio": "audio/vocab/plan__ex.mp3"
-    },
-    {
-      "en": "responsible",
-      "hu": "felelős",
-      "definition": "in charge of something",
-      "example": "I am responsible for the poster.",
-      "audio": "audio/vocab/responsible.mp3",
-      "example_audio": "audio/vocab/responsible__ex.mp3"
-    },
-    {
-      "en": "cooperate",
-      "hu": "együttműködik",
-      "definition": "work together",
-      "example": "We cooperate to finish faster.",
-      "audio": "audio/vocab/cooperate.mp3",
-      "example_audio": "audio/vocab/cooperate__ex.mp3"
-    }
-  ],
-  "quiz": [
-    {
-      "q": "Why is the Seven strong?",
-      "options": [
-        "Everyone is the same",
-        "They have different skills"
-      ],
-      "answer": 1,
-      "explain": "The team is strong because everyone brings a different skill."
-    },
-    {
-      "q": "A polite way to disagree:",
-      "options": [
-        "You are wrong.",
-        "I see it differently because…"
-      ],
-      "answer": 1,
-      "explain": "'I see it differently because…' is polite and gives a reason."
-    },
-    {
-      "q": "What does “cooperate” mean in Hungarian?",
-      "options": [
-        "együttműködik",
-        "terv",
-        "nem ért egyet"
-      ],
-      "answer": 0,
-      "explain": "cooperate = együttműködik. Example: We cooperate to finish faster.",
-      "gen": "vocab"
-    },
-    {
-      "q": "Complete the sentence: “Our _____ has seven members.”",
-      "options": [
-        "plan",
-        "team",
-        "cooperate"
-      ],
-      "answer": 1,
-      "explain": "“Our team has seven members.” – team = csapat.",
-      "gen": "vocab"
-    },
-    {
-      "q": "Which word means “something you are good at”?",
-      "options": [
-        "strength",
-        "responsible",
-        "cooperate"
-      ],
-      "answer": 0,
-      "explain": "strength = erősség. Example: Drawing is my strength.",
-      "gen": "vocab"
-    },
-    {
-      "q": "What does “disagree” mean in Hungarian?",
-      "options": [
-        "együttműködik",
-        "nem ért egyet",
-        "szerep"
-      ],
-      "answer": 1,
-      "explain": "disagree = nem ért egyet. Example: I disagree, because…",
-      "gen": "vocab"
-    },
-    {
-      "q": "Complete the sentence: “I am _____ for the poster.”",
-      "options": [
-        "agree",
-        "team",
-        "responsible"
-      ],
-      "answer": 2,
-      "explain": "“I am responsible for the poster.” – responsible = felelős.",
-      "gen": "vocab"
-    }
-  ],
-  "teacher": [
-    "The 'future Seven' concept is [DEVELOPING] canon and its membership is [UNRESOLVED] (Bobül Encyclopedia §25, Register Q20–Q22). Use it as inspiration only; don't name members.",
-    "Rotate roles each project so every child leads once — this is how the printing credits stay fair."
-  ],
-  "student": [
-    "Choose a role that fits your strength.",
-    "Use the team language during the project."
-  ],
-  "exercises": [
-    "Write your role card: name, role, strength, task, deadline."
-  ],
-  "speaking": [
-    "Team stand-up: each member says what they did and what is next (30 s each)."
-  ],
-  "competence": "Each team member explains their role and contribution in English during the final presentation.",
-  "badges": [
-    "team-builder"
-  ],
-  "challenge": "Use a team to make a collaborative Christmas creation (see the Christmas workshop).",
-  "followup": [
-    "AP-X-01 Christmas Maker Workshop"
-  ],
-  "connections": [
-    "Bobül and The Seven",
-    "Printing operations (collaborative projects)"
-  ],
-  "nat": [
-    "Idegen nyelv (English) — NAT 2020 subject area",
-    "Közösségi nevelés (cross-curricular)"
-  ],
-  "audio": {
-    "intro": "audio/lessons/ap_e_02/intro.mp3"
+ "id": "AP-E-02",
+ "title": "The Future Seven: Different Skills, One Team",
+ "subtitle": "Teamwork the Bobül way",
+ "pathways": [
+  "E",
+  "F",
+  "A"
+ ],
+ "age": "9–adult",
+ "cefr": "A2–B2",
+ "minutes": 45,
+ "hero": "covers/AP-E-02.webp",
+ "objective": "Form a project team of seven roles with different skills, agree a plan in English and divide the work fairly.",
+ "prior": [
+  "AP-E-01 Character Design Studio (recommended)"
+ ],
+ "sections": [
+  {
+   "type": "text",
+   "title": "Why the Seven are different",
+   "body": "In the Bobül stories, Hoofkoff's shadow spreads again. Beni and Titan travel through lands and times to gather people with different abilities: builders, scientists, explorers, historians, leaders, technologists and people who understand nature. They do not all know each other at first. Their strength is that they are different.",
+   "id": "s1",
+   "audio": "audio/lessons/ap_e_02/s1.mp3",
+   "narration": "Why the Seven are different. In the Bobül stories, Hoofkoff's shadow spreads again. Beni and Titan travel through lands and times to gather people with different abilities: builders, scientists, explorers, historians, leaders, technologists and people who understand nature. They do not all know each other at first. Their strength is that they are different."
   },
-  "safety": "",
-  "sources": [],
-  "i18n_key": "lesson.AP-E-02"
+  {
+   "type": "interactive",
+   "title": "Build your team",
+   "component": "team-builder",
+   "body": "Drag a role to each of the seven places. Every project needs a builder, a researcher, a speaker, a designer, a tester, a planner and a helper.",
+   "id": "s2",
+   "audio": "audio/lessons/ap_e_02/s2.mp3",
+   "narration": "Build your team. Drag a role to each of the seven places. Every project needs a builder, a researcher, a speaker, a designer, a tester, a planner and a helper."
+  },
+  {
+   "type": "steps",
+   "title": "Run a team project",
+   "steps": [
+    "Agree the goal in one sentence.",
+    "Give everyone a role that uses their strength.",
+    "Make a plan with three steps and a date.",
+    "Check in: What did you do? What is next? Do you need help?",
+    "Test the result together.",
+    "Present it — everyone speaks."
+   ],
+   "id": "s3",
+   "audio": "audio/lessons/ap_e_02/s3.mp3",
+   "narration": "Run a team project. Step 1. Agree the goal in one sentence. Step 2. Give everyone a role that uses their strength. Step 3. Make a plan with three steps and a date. Step 4. Check in: What did you do? What is next? Do you need help? Step 5. Test the result together. Step 6. Present it — everyone speaks."
+  },
+  {
+   "type": "speak",
+   "title": "Team language",
+   "prompts": [
+    "I'm good at … so I can …",
+    "Could you help me with …?",
+    "I agree because … / I see it differently because …",
+    "Let's decide by …"
+   ],
+   "id": "s4",
+   "audio": "audio/lessons/ap_e_02/s4.mp3",
+   "narration": "Team language. Try these: I'm good at something so I can something Could you help me with something? I agree because something / I see it differently because something Let's decide by something"
+  },
+  {
+   "type": "make",
+   "title": "Make a team token set",
+   "model": "game_pawn",
+   "body": "Print seven pawns in different colours — one for each team role. Use them on the planning board.",
+   "id": "s5",
+   "audio": "audio/lessons/ap_e_02/s5.mp3",
+   "narration": "Make a team token set. Print seven pawns in different colours — one for each team role. Use them on the planning board."
+  }
+ ],
+ "vocab": [
+  {
+   "en": "team",
+   "hu": "csapat",
+   "definition": "a group working together",
+   "example": "Our team has seven members.",
+   "audio": "audio/vocab/team.mp3",
+   "example_audio": "audio/vocab/team__ex.mp3"
+  },
+  {
+   "en": "role",
+   "hu": "szerep",
+   "definition": "the job a person has in a group",
+   "example": "My role is tester.",
+   "audio": "audio/vocab/role.mp3",
+   "example_audio": "audio/vocab/role__ex.mp3"
+  },
+  {
+   "en": "strength",
+   "hu": "erősség",
+   "definition": "something you are good at",
+   "example": "Drawing is my strength.",
+   "audio": "audio/vocab/strength.mp3",
+   "example_audio": "audio/vocab/strength__ex.mp3"
+  },
+  {
+   "en": "agree",
+   "hu": "egyetért",
+   "definition": "to have the same opinion",
+   "example": "I agree with Anna.",
+   "audio": "audio/vocab/agree.mp3",
+   "example_audio": "audio/vocab/agree__ex.mp3"
+  },
+  {
+   "en": "disagree",
+   "hu": "nem ért egyet",
+   "definition": "to have a different opinion",
+   "example": "I disagree, because…",
+   "audio": "audio/vocab/disagree.mp3",
+   "example_audio": "audio/vocab/disagree__ex.mp3"
+  },
+  {
+   "en": "plan",
+   "hu": "terv",
+   "definition": "a list of steps to reach a goal",
+   "example": "Our plan has three steps.",
+   "audio": "audio/vocab/plan.mp3",
+   "example_audio": "audio/vocab/plan__ex.mp3"
+  },
+  {
+   "en": "responsible",
+   "hu": "felelős",
+   "definition": "in charge of something",
+   "example": "I am responsible for the poster.",
+   "audio": "audio/vocab/responsible.mp3",
+   "example_audio": "audio/vocab/responsible__ex.mp3"
+  },
+  {
+   "en": "cooperate",
+   "hu": "együttműködik",
+   "definition": "work together",
+   "example": "We cooperate to finish faster.",
+   "audio": "audio/vocab/cooperate.mp3",
+   "example_audio": "audio/vocab/cooperate__ex.mp3"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Why is the Seven strong?",
+   "options": [
+    "Everyone is the same",
+    "They have different skills"
+   ],
+   "answer": 1,
+   "explain": "The team is strong because everyone brings a different skill."
+  },
+  {
+   "q": "A polite way to disagree:",
+   "options": [
+    "You are wrong.",
+    "I see it differently because…"
+   ],
+   "answer": 1,
+   "explain": "'I see it differently because…' is polite and gives a reason."
+  },
+  {
+   "q": "What does “cooperate” mean in Hungarian?",
+   "options": [
+    "együttműködik",
+    "terv",
+    "nem ért egyet"
+   ],
+   "answer": 0,
+   "explain": "cooperate = együttműködik. Example: We cooperate to finish faster.",
+   "gen": "vocab"
+  },
+  {
+   "q": "Complete the sentence: “Our _____ has seven members.”",
+   "options": [
+    "plan",
+    "team",
+    "cooperate"
+   ],
+   "answer": 1,
+   "explain": "“Our team has seven members.” – team = csapat.",
+   "gen": "vocab"
+  },
+  {
+   "q": "Which word means “something you are good at”?",
+   "options": [
+    "strength",
+    "responsible",
+    "cooperate"
+   ],
+   "answer": 0,
+   "explain": "strength = erősség. Example: Drawing is my strength.",
+   "gen": "vocab"
+  },
+  {
+   "q": "What does “disagree” mean in Hungarian?",
+   "options": [
+    "együttműködik",
+    "nem ért egyet",
+    "szerep"
+   ],
+   "answer": 1,
+   "explain": "disagree = nem ért egyet. Example: I disagree, because…",
+   "gen": "vocab"
+  },
+  {
+   "q": "Complete the sentence: “I am _____ for the poster.”",
+   "options": [
+    "agree",
+    "team",
+    "responsible"
+   ],
+   "answer": 2,
+   "explain": "“I am responsible for the poster.” – responsible = felelős.",
+   "gen": "vocab"
+  }
+ ],
+ "teacher": [
+  "The 'future Seven' concept is [DEVELOPING] canon and its membership is [UNRESOLVED] (Bobül Encyclopedia §25, Register Q20–Q22). Use it as inspiration only; don't name members.",
+  "Rotate roles each project so every child leads once — this is how the printing credits stay fair."
+ ],
+ "student": [
+  "Choose a role that fits your strength.",
+  "Use the team language during the project."
+ ],
+ "exercises": [
+  "Write your role card: name, role, strength, task, deadline."
+ ],
+ "speaking": [
+  "Team stand-up: each member says what they did and what is next (30 s each)."
+ ],
+ "competence": "Each team member explains their role and contribution in English during the final presentation.",
+ "badges": [
+  "team-builder"
+ ],
+ "challenge": "Use a team to make a collaborative Christmas creation (see the Christmas workshop).",
+ "followup": [
+  "AP-X-01 Christmas Maker Workshop"
+ ],
+ "connections": [
+  "Bobül and The Seven",
+  "Printing operations (collaborative projects)"
+ ],
+ "nat": [
+  "Idegen nyelv (English) — NAT 2020 subject area",
+  "Közösségi nevelés (cross-curricular)"
+ ],
+ "audio": {
+  "intro": "audio/lessons/ap_e_02/intro.mp3"
+ },
+ "safety": "",
+ "sources": [],
+ "i18n_key": "lesson.AP-E-02",
+ "diagram": "hero_seven.svg"
 }

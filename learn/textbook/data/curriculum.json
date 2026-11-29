@@ -71,11 +71,12 @@
    "age": "8–adult",
    "cefr": "A1–B2",
    "minutes": 30,
-   "hero": "hero_welcome.svg",
+   "hero": "covers/AP-A-01.webp",
    "badges": [
     "english-engineer"
    ],
-   "file": "data/lessons/AP-A-01.json"
+   "file": "data/lessons/AP-A-01.json",
+   "diagram": "hero_welcome.svg"
   },
   {
    "id": "AP-C-01",
@@ -90,12 +91,13 @@
    "age": "9–adult",
    "cefr": "A2–B2",
    "minutes": 45,
-   "hero": "hero_bike_gears.svg",
+   "hero": "covers/AP-C-01.webp",
    "badges": [
     "repair-apprentice",
     "precision-master"
    ],
-   "file": "data/lessons/AP-C-01.json"
+   "file": "data/lessons/AP-C-01.json",
+   "diagram": "hero_bike_gears.svg"
   },
   {
    "id": "AP-C-02",
@@ -109,11 +111,12 @@
    "age": "8–adult",
    "cefr": "A2–B1",
    "minutes": 40,
-   "hero": "hero_threads.svg",
+   "hero": "covers/AP-C-02.webp",
    "badges": [
     "repair-apprentice"
    ],
-   "file": "data/lessons/AP-C-02.json"
+   "file": "data/lessons/AP-C-02.json",
+   "diagram": "hero_threads.svg"
   },
   {
    "id": "AP-G-01",
@@ -127,12 +130,13 @@
    "age": "8–adult",
    "cefr": "A2–B1",
    "minutes": 40,
-   "hero": "hero_lever.svg",
+   "hero": "covers/AP-G-01.webp",
    "badges": [
     "problem-solver",
     "precision-master"
    ],
-   "file": "data/lessons/AP-G-01.json"
+   "file": "data/lessons/AP-G-01.json",
+   "diagram": "hero_lever.svg"
   },
   {
    "id": "AP-B-01",
@@ -146,11 +150,12 @@
    "age": "9–adult",
    "cefr": "A2–B2",
    "minutes": 45,
-   "hero": "hero_measure.svg",
+   "hero": "covers/AP-B-01.webp",
    "badges": [
     "precision-master"
    ],
-   "file": "data/lessons/AP-B-01.json"
+   "file": "data/lessons/AP-B-01.json",
+   "diagram": "hero_measure.svg"
   },
   {
    "id": "AP-C-03",
@@ -163,11 +168,12 @@
    "age": "9–adult",
    "cefr": "A2–B1",
    "minutes": 35,
-   "hero": "hero_hinge.svg",
+   "hero": "covers/AP-C-03.webp",
    "badges": [
     "repair-apprentice"
    ],
-   "file": "data/lessons/AP-C-03.json"
+   "file": "data/lessons/AP-C-03.json",
+   "diagram": "hero_hinge.svg"
   },
   {
    "id": "AP-D-01",
@@ -181,12 +187,13 @@
    "age": "10–adult",
    "cefr": "A2–B2",
    "minutes": 45,
-   "hero": "hero_pipeline.svg",
+   "hero": "covers/AP-D-01.webp",
    "badges": [
     "digital-creator",
     "3d-designer"
    ],
-   "file": "data/lessons/AP-D-01.json"
+   "file": "data/lessons/AP-D-01.json",
+   "diagram": "hero_pipeline.svg"
   },
   {
    "id": "AP-E-01",
@@ -201,12 +208,13 @@
    "age": "8–adult",
    "cefr": "A1–B2",
    "minutes": 60,
-   "hero": "hero_bobul.svg",
+   "hero": "covers/AP-E-01.webp",
    "badges": [
     "digital-creator",
     "inventor"
    ],
-   "file": "data/lessons/AP-E-01.json"
+   "file": "data/lessons/AP-E-01.json",
+   "diagram": "hero_bobul.svg"
   },
   {
    "id": "AP-E-02",
@@ -220,11 +228,12 @@
    "age": "9–adult",
    "cefr": "A2–B2",
    "minutes": 45,
-   "hero": "hero_seven.svg",
+   "hero": "covers/AP-E-02.webp",
    "badges": [
     "team-builder"
    ],
-   "file": "data/lessons/AP-E-02.json"
+   "file": "data/lessons/AP-E-02.json",
+   "diagram": "hero_seven.svg"
   },
   {
    "id": "AP-D-02",
@@ -237,11 +246,12 @@
    "age": "10–adult",
    "cefr": "A2–B2",
    "minutes": 40,
-   "hero": "hero_ai.svg",
+   "hero": "covers/AP-D-02.webp",
    "badges": [
     "digital-creator"
    ],
-   "file": "data/lessons/AP-D-02.json"
+   "file": "data/lessons/AP-D-02.json",
+   "diagram": "hero_ai.svg"
   },
   {
    "id": "AP-F-01",
@@ -256,11 +266,12 @@
    "age": "11–adult",
    "cefr": "A2–B2",
    "minutes": 50,
-   "hero": "hero_price.svg",
+   "hero": "covers/AP-F-01.webp",
    "badges": [
     "entrepreneur"
    ],
-   "file": "data/lessons/AP-F-01.json"
+   "file": "data/lessons/AP-F-01.json",
+   "diagram": "hero_price.svg"
   },
   {
    "id": "AP-A-02",
@@ -272,11 +283,12 @@
    "age": "9–adult",
    "cefr": "A2–B2",
    "minutes": 40,
-   "hero": "hero_present.svg",
+   "hero": "covers/AP-A-02.webp",
    "badges": [
     "english-engineer"
    ],
-   "file": "data/lessons/AP-A-02.json"
+   "file": "data/lessons/AP-A-02.json",
+   "diagram": "hero_present.svg"
   },
   {
    "id": "AP-B-BL1",
@@ -288,11 +300,12 @@
    "age": "8–adult (operation: adults only)",
    "cefr": "A2–B2",
    "minutes": 45,
-   "hero": "hero_safety.svg",
+   "hero": "covers/AP-B-BL1.webp",
    "badges": [
     "safety-certified"
    ],
-   "file": "data/lessons/AP-B-BL1.json"
+   "file": "data/lessons/AP-B-BL1.json",
+   "diagram": "hero_safety.svg"
   },
   {
    "id": "AP-B-BL2",
@@ -305,11 +318,12 @@
    "age": "9–adult",
    "cefr": "A2–B2",
    "minutes": 40,
-   "hero": "hero_p1s.svg",
+   "hero": "covers/AP-B-BL2.webp",
    "badges": [
     "3d-designer"
    ],
-   "file": "data/lessons/AP-B-BL2.json"
+   "file": "data/lessons/AP-B-BL2.json",
+   "diagram": "hero_p1s.svg"
   },
   {
    "id": "AP-B-BL3",
@@ -322,11 +336,12 @@
    "age": "10–adult",
    "cefr": "A2–B2",
    "minutes": 60,
-   "hero": "hero_files.svg",
+   "hero": "covers/AP-B-BL3.webp",
    "badges": [
     "3d-designer"
    ],
-   "file": "data/lessons/AP-B-BL3.json"
+   "file": "data/lessons/AP-B-BL3.json",
+   "diagram": "hero_files.svg"
   },
   {
    "id": "AP-B-BL4",
@@ -339,12 +354,13 @@
    "age": "10–adult",
    "cefr": "A2–B2",
    "minutes": 60,
-   "hero": "hero_slicing.svg",
+   "hero": "covers/AP-B-BL4.webp",
    "badges": [
     "precision-master",
     "3d-designer"
    ],
-   "file": "data/lessons/AP-B-BL4.json"
+   "file": "data/lessons/AP-B-BL4.json",
+   "diagram": "hero_slicing.svg"
   },
   {
    "id": "AP-B-BL5",
@@ -358,12 +374,13 @@
    "age": "11–adult",
    "cefr": "B1–B2",
    "minutes": 50,
-   "hero": "hero_filament.svg",
+   "hero": "covers/AP-B-BL5.webp",
    "badges": [
     "precision-master",
     "entrepreneur"
    ],
-   "file": "data/lessons/AP-B-BL5.json"
+   "file": "data/lessons/AP-B-BL5.json",
+   "diagram": "hero_filament.svg"
   },
   {
    "id": "AP-B-BL6",
@@ -377,12 +394,13 @@
    "age": "12–adult (maintenance: adults)",
    "cefr": "B1–B2",
    "minutes": 60,
-   "hero": "hero_maintenance.svg",
+   "hero": "covers/AP-B-BL6.webp",
    "badges": [
     "problem-solver",
     "master-maker"
    ],
-   "file": "data/lessons/AP-B-BL6.json"
+   "file": "data/lessons/AP-B-BL6.json",
+   "diagram": "hero_maintenance.svg"
   },
   {
    "id": "AP-X-01",
@@ -397,12 +415,13 @@
    "age": "7–adult",
    "cefr": "A1–B2",
    "minutes": 240,
-   "hero": "hero_christmas.svg",
+   "hero": "covers/AP-X-01.webp",
    "badges": [
     "gift-maker",
     "team-builder"
    ],
-   "file": "data/lessons/AP-X-01.json"
+   "file": "data/lessons/AP-X-01.json",
+   "diagram": "hero_christmas.svg"
   },
   {
    "id": "B-AI-01",
@@ -415,12 +434,13 @@
    "age": "9–adult",
    "cefr": "A2–C1+",
    "minutes": 45,
-   "hero": "hero_ai.svg",
+   "hero": "covers/B-AI-01.webp",
    "badges": [
     "ai-checker"
    ],
    "file": "data/lessons/B-AI-01.json",
-   "draft": true
+   "draft": true,
+   "diagram": "hero_ai.svg"
   },
   {
    "id": "B-AI-02",
@@ -433,12 +453,13 @@
    "age": "9–adult",
    "cefr": "A2–C1+",
    "minutes": 45,
-   "hero": "hero_ai.svg",
+   "hero": "covers/B-AI-02.webp",
    "badges": [
     "honest-maker"
    ],
    "file": "data/lessons/B-AI-02.json",
-   "draft": true
+   "draft": true,
+   "diagram": "hero_ai.svg"
   },
   {
    "id": "B-COMM-01",

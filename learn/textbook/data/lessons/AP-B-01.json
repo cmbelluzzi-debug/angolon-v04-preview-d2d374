@@ -1,278 +1,279 @@
 {
-  "id": "AP-B-01",
-  "title": "Measure Like an Engineer",
-  "subtitle": "Rulers, calipers and tolerances",
-  "pathways": [
-    "B",
-    "G",
-    "A"
-  ],
-  "age": "9–adult",
-  "cefr": "A2–B2",
-  "minutes": 45,
-  "hero": "hero_measure.svg",
-  "objective": "Measure objects to 0.1 mm with a caliper, record measurements correctly and understand why tolerance matters for 3D printing.",
-  "prior": [
-    "Decimals",
-    "Millimetres and centimetres"
-  ],
-  "sections": [
-    {
-      "type": "text",
-      "title": "Why measure?",
-      "body": "Before you design anything, you need exact sizes. If a lid is 0.3 millimetres too small, it will not fit. Engineers measure carefully and write every size in millimetres.",
-      "id": "s1",
-      "audio": "audio/lessons/ap_b_01/s1.mp3",
-      "narration": "Why measure?. Before you design anything, you need exact sizes. If a lid is 0.3 millimetres too small, it will not fit. Engineers measure carefully and write every size in millimetres."
-    },
-    {
-      "type": "interactive",
-      "title": "Read the ruler",
-      "component": "ruler-trainer",
-      "body": "A red line appears on the ruler. Read the measurement in millimetres and type it in. Try five in a row.",
-      "id": "s2",
-      "audio": "audio/lessons/ap_b_01/s2.mp3",
-      "narration": "Read the ruler. A red line appears on the ruler. Read the measurement in millimetres and type it in. Try five in a row."
-    },
-    {
-      "type": "steps",
-      "title": "Using a digital caliper",
-      "steps": [
-        "Close the jaws and press ZERO.",
-        "Open the jaws and place the object between them.",
-        "Close gently — do not squeeze.",
-        "Read the number in millimetres.",
-        "Measure three times and write the average.",
-        "Measure the outside with the big jaws, the inside of a hole with the small top jaws, and the depth with the rod at the end."
-      ],
-      "id": "s3",
-      "audio": "audio/lessons/ap_b_01/s3.mp3",
-      "narration": "Using a digital caliper. Step 1. Close the jaws and press ZERO. Step 2. Open the jaws and place the object between them. Step 3. Close gently — do not squeeze. Step 4. Read the number in millimetres. Step 5. Measure three times and write the average. Step 6. Measure the outside with the big jaws, the inside of a hole with the small top jaws, and the depth with the rod at the end."
-    },
-    {
-      "type": "text",
-      "title": "Tolerance",
-      "body": "Tolerance is the small gap we plan so that parts fit. For a 3D-printed lid, we often add 0.2 to 0.4 millimetres. Our gift box model uses a tolerance of 0.35 millimetres.",
-      "id": "s4",
-      "audio": "audio/lessons/ap_b_01/s4.mp3",
-      "narration": "Tolerance. Tolerance is the small gap we plan so that parts fit. For a 3D-printed lid, we often add 0.2 to 0.4 millimetres. Our gift box model uses a tolerance of 0.35 millimetres."
-    },
-    {
-      "type": "speak",
-      "title": "Report a measurement",
-      "prompts": [
-        "The outside diameter is … millimetres.",
-        "I measured three times. The average is …",
-        "I added a tolerance of … so the parts fit."
-      ],
-      "id": "s5",
-      "audio": "audio/lessons/ap_b_01/s5.mp3",
-      "narration": "Report a measurement. Try these: The outside diameter is something millimetres. I measured three times. The average is something I added a tolerance of something so the parts fit."
-    },
-    {
-      "type": "make",
-      "title": "Print and measure the 20 mm cube",
-      "model": "calibration_cube",
-      "body": "Print the cube and measure X, Y and Z. Is each side exactly 20.0 mm? Record the error.",
-      "id": "s6",
-      "audio": "audio/lessons/ap_b_01/s6.mp3",
-      "narration": "Print and measure the 20 mm cube. Print the cube and measure X, Y and Z. Is each side exactly 20.0 mm? Record the error."
-    }
-  ],
-  "vocab": [
-    {
-      "en": "measure",
-      "hu": "mér",
-      "definition": "find the size of something",
-      "example": "Measure the width.",
-      "audio": "audio/vocab/measure.mp3",
-      "example_audio": "audio/vocab/measure__ex.mp3"
-    },
-    {
-      "en": "caliper",
-      "hu": "tolómérő",
-      "definition": "a tool that measures small sizes exactly",
-      "example": "Close the caliper jaws.",
-      "audio": "audio/vocab/caliper.mp3",
-      "example_audio": "audio/vocab/caliper__ex.mp3"
-    },
-    {
-      "en": "ruler",
-      "hu": "vonalzó",
-      "definition": "a straight tool with marks",
-      "example": "Use a ruler for long lines.",
-      "audio": "audio/vocab/ruler.mp3",
-      "example_audio": "audio/vocab/ruler__ex.mp3"
-    },
-    {
-      "en": "millimetre",
-      "hu": "milliméter",
-      "definition": "one thousandth of a metre",
-      "example": "It is 20 millimetres wide.",
-      "audio": "audio/vocab/millimetre.mp3",
-      "example_audio": "audio/vocab/millimetre__ex.mp3"
-    },
-    {
-      "en": "diameter",
-      "hu": "átmérő",
-      "definition": "the width of a circle through the centre",
-      "example": "The hole has a diameter of 5 mm.",
-      "audio": "audio/vocab/diameter.mp3",
-      "example_audio": "audio/vocab/diameter__ex.mp3"
-    },
-    {
-      "en": "width",
-      "hu": "szélesség",
-      "definition": "how wide something is",
-      "example": "The width is 70 mm.",
-      "audio": "audio/vocab/width.mp3",
-      "example_audio": "audio/vocab/width__ex.mp3"
-    },
-    {
-      "en": "depth",
-      "hu": "mélység",
-      "definition": "how deep something is",
-      "example": "Measure the depth of the hole.",
-      "audio": "audio/vocab/depth.mp3",
-      "example_audio": "audio/vocab/depth__ex.mp3"
-    },
-    {
-      "en": "tolerance",
-      "hu": "tűrés",
-      "definition": "the allowed difference in size",
-      "example": "Add a tolerance of 0.3 mm.",
-      "audio": "audio/vocab/tolerance.mp3",
-      "example_audio": "audio/vocab/tolerance__ex.mp3"
-    },
-    {
-      "en": "accurate",
-      "hu": "pontos",
-      "definition": "correct and exact",
-      "example": "My measurement is accurate.",
-      "audio": "audio/vocab/accurate.mp3",
-      "example_audio": "audio/vocab/accurate__ex.mp3"
-    },
-    {
-      "en": "average",
-      "hu": "átlag",
-      "definition": "total divided by the number of values",
-      "example": "The average is 19.9 mm.",
-      "audio": "audio/vocab/average.mp3",
-      "example_audio": "audio/vocab/average__ex.mp3"
-    }
-  ],
-  "quiz": [
-    {
-      "q": "What should you do before measuring with a digital caliper?",
-      "options": [
-        "Close the jaws and press ZERO",
-        "Squeeze hard"
-      ],
-      "answer": 0,
-      "explain": "Close the jaws and press ZERO first, so the caliper starts from 0.00 mm. Squeezing hard gives a wrong reading."
-    },
-    {
-      "q": "You measure 19.8, 20.0 and 20.2 mm. What is the average?",
-      "options": [
-        "20.0",
-        "19.8",
-        "60.0"
-      ],
-      "answer": 0,
-      "explain": "Add the three numbers (60.0) and divide by 3: the average is 20.0 mm."
-    },
-    {
-      "q": "Why do we add tolerance to a lid?",
-      "options": [
-        "So it fits",
-        "So it is heavier"
-      ],
-      "answer": 0,
-      "explain": "Tolerance is a small extra gap, so the lid fits and is not too tight."
-    },
-    {
-      "q": "What does “accurate” mean in Hungarian?",
-      "options": [
-        "pontos",
-        "mélység",
-        "mér"
-      ],
-      "answer": 0,
-      "explain": "accurate = pontos. Example: My measurement is accurate.",
-      "gen": "vocab"
-    },
-    {
-      "q": "Complete the sentence: “The _____ is 19.9 mm.”",
-      "options": [
-        "average",
-        "measure",
-        "caliper"
-      ],
-      "answer": 0,
-      "explain": "“The average is 19.9 mm.” – average = átlag.",
-      "gen": "vocab"
-    },
-    {
-      "q": "Which word means “the allowed difference in size”?",
-      "options": [
-        "measure",
-        "depth",
-        "tolerance"
-      ],
-      "answer": 2,
-      "explain": "tolerance = tűrés. Example: Add a tolerance of 0.3 mm.",
-      "gen": "vocab"
-    },
-    {
-      "q": "What does “depth” mean in Hungarian?",
-      "options": [
-        "szélesség",
-        "vonalzó",
-        "mélység"
-      ],
-      "answer": 2,
-      "explain": "depth = mélység. Example: Measure the depth of the hole.",
-      "gen": "vocab"
-    }
-  ],
-  "teacher": [
-    "One caliper per pair is ideal; plastic calipers are fine for children.",
-    "Show reading on the projector with the ruler trainer, then move to real objects.",
-    "Link: every Bambu lesson assumes millimetres."
-  ],
-  "student": [
-    "Measure five classroom objects.",
-    "Write a measurement table with units.",
-    "Report one measurement aloud."
-  ],
-  "exercises": [
-    "Measure: a coin, a pencil, a key, a bottle cap, a phone. Diameter or width?",
-    "Convert: 3.5 cm = ___ mm"
-  ],
-  "speaking": [
-    "Describe an object only with its measurements; your partner guesses what it is."
-  ],
-  "competence": "The student measures three objects to ±0.2 mm, records units and states the average in English.",
-  "badges": [
-    "precision-master"
-  ],
-  "challenge": "Measure your phone and change phone_stand.scad so the lip fits it.",
-  "followup": [
-    "AP-B-BL3 CAD and file formats",
-    "Christmas name tags"
-  ],
-  "connections": [
-    "3D printer (calibration_cube, gift_box)"
-  ],
-  "nat": [
-    "Idegen nyelv (English) — NAT 2020 subject area",
-    "Matematika (mérés)",
-    "Technika és tervezés"
-  ],
-  "audio": {
-    "intro": "audio/lessons/ap_b_01/intro.mp3"
+ "id": "AP-B-01",
+ "title": "Measure Like an Engineer",
+ "subtitle": "Rulers, calipers and tolerances",
+ "pathways": [
+  "B",
+  "G",
+  "A"
+ ],
+ "age": "9–adult",
+ "cefr": "A2–B2",
+ "minutes": 45,
+ "hero": "covers/AP-B-01.webp",
+ "objective": "Measure objects to 0.1 mm with a caliper, record measurements correctly and understand why tolerance matters for 3D printing.",
+ "prior": [
+  "Decimals",
+  "Millimetres and centimetres"
+ ],
+ "sections": [
+  {
+   "type": "text",
+   "title": "Why measure?",
+   "body": "Before you design anything, you need exact sizes. If a lid is 0.3 millimetres too small, it will not fit. Engineers measure carefully and write every size in millimetres.",
+   "id": "s1",
+   "audio": "audio/lessons/ap_b_01/s1.mp3",
+   "narration": "Why measure?. Before you design anything, you need exact sizes. If a lid is 0.3 millimetres too small, it will not fit. Engineers measure carefully and write every size in millimetres."
   },
-  "safety": "",
-  "sources": [],
-  "i18n_key": "lesson.AP-B-01"
+  {
+   "type": "interactive",
+   "title": "Read the ruler",
+   "component": "ruler-trainer",
+   "body": "A red line appears on the ruler. Read the measurement in millimetres and type it in. Try five in a row.",
+   "id": "s2",
+   "audio": "audio/lessons/ap_b_01/s2.mp3",
+   "narration": "Read the ruler. A red line appears on the ruler. Read the measurement in millimetres and type it in. Try five in a row."
+  },
+  {
+   "type": "steps",
+   "title": "Using a digital caliper",
+   "steps": [
+    "Close the jaws and press ZERO.",
+    "Open the jaws and place the object between them.",
+    "Close gently — do not squeeze.",
+    "Read the number in millimetres.",
+    "Measure three times and write the average.",
+    "Measure the outside with the big jaws, the inside of a hole with the small top jaws, and the depth with the rod at the end."
+   ],
+   "id": "s3",
+   "audio": "audio/lessons/ap_b_01/s3.mp3",
+   "narration": "Using a digital caliper. Step 1. Close the jaws and press ZERO. Step 2. Open the jaws and place the object between them. Step 3. Close gently — do not squeeze. Step 4. Read the number in millimetres. Step 5. Measure three times and write the average. Step 6. Measure the outside with the big jaws, the inside of a hole with the small top jaws, and the depth with the rod at the end."
+  },
+  {
+   "type": "text",
+   "title": "Tolerance",
+   "body": "Tolerance is the small gap we plan so that parts fit. For a 3D-printed lid, we often add 0.2 to 0.4 millimetres. Our gift box model uses a tolerance of 0.35 millimetres.",
+   "id": "s4",
+   "audio": "audio/lessons/ap_b_01/s4.mp3",
+   "narration": "Tolerance. Tolerance is the small gap we plan so that parts fit. For a 3D-printed lid, we often add 0.2 to 0.4 millimetres. Our gift box model uses a tolerance of 0.35 millimetres."
+  },
+  {
+   "type": "speak",
+   "title": "Report a measurement",
+   "prompts": [
+    "The outside diameter is … millimetres.",
+    "I measured three times. The average is …",
+    "I added a tolerance of … so the parts fit."
+   ],
+   "id": "s5",
+   "audio": "audio/lessons/ap_b_01/s5.mp3",
+   "narration": "Report a measurement. Try these: The outside diameter is something millimetres. I measured three times. The average is something I added a tolerance of something so the parts fit."
+  },
+  {
+   "type": "make",
+   "title": "Print and measure the 20 mm cube",
+   "model": "calibration_cube",
+   "body": "Print the cube and measure X, Y and Z. Is each side exactly 20.0 mm? Record the error.",
+   "id": "s6",
+   "audio": "audio/lessons/ap_b_01/s6.mp3",
+   "narration": "Print and measure the 20 mm cube. Print the cube and measure X, Y and Z. Is each side exactly 20.0 mm? Record the error."
+  }
+ ],
+ "vocab": [
+  {
+   "en": "measure",
+   "hu": "mér",
+   "definition": "find the size of something",
+   "example": "Measure the width.",
+   "audio": "audio/vocab/measure.mp3",
+   "example_audio": "audio/vocab/measure__ex.mp3"
+  },
+  {
+   "en": "caliper",
+   "hu": "tolómérő",
+   "definition": "a tool that measures small sizes exactly",
+   "example": "Close the caliper jaws.",
+   "audio": "audio/vocab/caliper.mp3",
+   "example_audio": "audio/vocab/caliper__ex.mp3"
+  },
+  {
+   "en": "ruler",
+   "hu": "vonalzó",
+   "definition": "a straight tool with marks",
+   "example": "Use a ruler for long lines.",
+   "audio": "audio/vocab/ruler.mp3",
+   "example_audio": "audio/vocab/ruler__ex.mp3"
+  },
+  {
+   "en": "millimetre",
+   "hu": "milliméter",
+   "definition": "one thousandth of a metre",
+   "example": "It is 20 millimetres wide.",
+   "audio": "audio/vocab/millimetre.mp3",
+   "example_audio": "audio/vocab/millimetre__ex.mp3"
+  },
+  {
+   "en": "diameter",
+   "hu": "átmérő",
+   "definition": "the width of a circle through the centre",
+   "example": "The hole has a diameter of 5 mm.",
+   "audio": "audio/vocab/diameter.mp3",
+   "example_audio": "audio/vocab/diameter__ex.mp3"
+  },
+  {
+   "en": "width",
+   "hu": "szélesség",
+   "definition": "how wide something is",
+   "example": "The width is 70 mm.",
+   "audio": "audio/vocab/width.mp3",
+   "example_audio": "audio/vocab/width__ex.mp3"
+  },
+  {
+   "en": "depth",
+   "hu": "mélység",
+   "definition": "how deep something is",
+   "example": "Measure the depth of the hole.",
+   "audio": "audio/vocab/depth.mp3",
+   "example_audio": "audio/vocab/depth__ex.mp3"
+  },
+  {
+   "en": "tolerance",
+   "hu": "tűrés",
+   "definition": "the allowed difference in size",
+   "example": "Add a tolerance of 0.3 mm.",
+   "audio": "audio/vocab/tolerance.mp3",
+   "example_audio": "audio/vocab/tolerance__ex.mp3"
+  },
+  {
+   "en": "accurate",
+   "hu": "pontos",
+   "definition": "correct and exact",
+   "example": "My measurement is accurate.",
+   "audio": "audio/vocab/accurate.mp3",
+   "example_audio": "audio/vocab/accurate__ex.mp3"
+  },
+  {
+   "en": "average",
+   "hu": "átlag",
+   "definition": "total divided by the number of values",
+   "example": "The average is 19.9 mm.",
+   "audio": "audio/vocab/average.mp3",
+   "example_audio": "audio/vocab/average__ex.mp3"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What should you do before measuring with a digital caliper?",
+   "options": [
+    "Close the jaws and press ZERO",
+    "Squeeze hard"
+   ],
+   "answer": 0,
+   "explain": "Close the jaws and press ZERO first, so the caliper starts from 0.00 mm. Squeezing hard gives a wrong reading."
+  },
+  {
+   "q": "You measure 19.8, 20.0 and 20.2 mm. What is the average?",
+   "options": [
+    "20.0",
+    "19.8",
+    "60.0"
+   ],
+   "answer": 0,
+   "explain": "Add the three numbers (60.0) and divide by 3: the average is 20.0 mm."
+  },
+  {
+   "q": "Why do we add tolerance to a lid?",
+   "options": [
+    "So it fits",
+    "So it is heavier"
+   ],
+   "answer": 0,
+   "explain": "Tolerance is a small extra gap, so the lid fits and is not too tight."
+  },
+  {
+   "q": "What does “accurate” mean in Hungarian?",
+   "options": [
+    "pontos",
+    "mélység",
+    "mér"
+   ],
+   "answer": 0,
+   "explain": "accurate = pontos. Example: My measurement is accurate.",
+   "gen": "vocab"
+  },
+  {
+   "q": "Complete the sentence: “The _____ is 19.9 mm.”",
+   "options": [
+    "average",
+    "measure",
+    "caliper"
+   ],
+   "answer": 0,
+   "explain": "“The average is 19.9 mm.” – average = átlag.",
+   "gen": "vocab"
+  },
+  {
+   "q": "Which word means “the allowed difference in size”?",
+   "options": [
+    "measure",
+    "depth",
+    "tolerance"
+   ],
+   "answer": 2,
+   "explain": "tolerance = tűrés. Example: Add a tolerance of 0.3 mm.",
+   "gen": "vocab"
+  },
+  {
+   "q": "What does “depth” mean in Hungarian?",
+   "options": [
+    "szélesség",
+    "vonalzó",
+    "mélység"
+   ],
+   "answer": 2,
+   "explain": "depth = mélység. Example: Measure the depth of the hole.",
+   "gen": "vocab"
+  }
+ ],
+ "teacher": [
+  "One caliper per pair is ideal; plastic calipers are fine for children.",
+  "Show reading on the projector with the ruler trainer, then move to real objects.",
+  "Link: every Bambu lesson assumes millimetres."
+ ],
+ "student": [
+  "Measure five classroom objects.",
+  "Write a measurement table with units.",
+  "Report one measurement aloud."
+ ],
+ "exercises": [
+  "Measure: a coin, a pencil, a key, a bottle cap, a phone. Diameter or width?",
+  "Convert: 3.5 cm = ___ mm"
+ ],
+ "speaking": [
+  "Describe an object only with its measurements; your partner guesses what it is."
+ ],
+ "competence": "The student measures three objects to ±0.2 mm, records units and states the average in English.",
+ "badges": [
+  "precision-master"
+ ],
+ "challenge": "Measure your phone and change phone_stand.scad so the lip fits it.",
+ "followup": [
+  "AP-B-BL3 CAD and file formats",
+  "Christmas name tags"
+ ],
+ "connections": [
+  "3D printer (calibration_cube, gift_box)"
+ ],
+ "nat": [
+  "Idegen nyelv (English) — NAT 2020 subject area",
+  "Matematika (mérés)",
+  "Technika és tervezés"
+ ],
+ "audio": {
+  "intro": "audio/lessons/ap_b_01/intro.mp3"
+ },
+ "safety": "",
+ "sources": [],
+ "i18n_key": "lesson.AP-B-01",
+ "diagram": "hero_measure.svg"
 }

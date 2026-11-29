@@ -68,7 +68,7 @@
     const box = document.getElementById('lessons'); box.innerHTML = '';
     list.forEach(l => {
       const a = document.createElement('a'); a.className = 'card'; a.href = A.href(l.href);
-      a.innerHTML = `<img class="thumb" src="${A.root}${l.hero}" alt="" style="object-fit:contain">
+      a.innerHTML = `<img class="thumb" src="${A.root}${l.hero}" alt="" loading="lazy" style="object-fit:${String(l.hero).includes('covers/')?'cover':'contain'}">
         <span class="tag">${A.esc(l.cefr)} · ${A.esc(l.minutes)} min</span>
         <h3>${A.esc(l.title)}</h3><p>${A.esc(l.subtitle)}</p><span class="go">${A.esc(A.t('learn.open'))}</span>`;
       box.append(a);
