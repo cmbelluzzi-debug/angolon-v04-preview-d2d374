@@ -134,7 +134,7 @@
     if (!s) { root.append(h('p',{}, 'Not found: '+id)); return; }
     root.append(...[h('h1',{}, s.title), wordsBox(s.words_links), hu(s.hu), voiceNote()].filter(x=>x!=null)); if (s.note) root.append(h('p',{class:'note'}, s.note));
     /* V5.6: phonics = letter-name clip + example-word clip (isolated letter SOUNDS cannot be produced cleanly by this TTS and need a human recording) */
-    const play = it => { if (s.id==='phonics') { const m=window.ANGOLON_AUDIO||{}, L=it.s.split(',')[0].trim().toUpperCase(), w=it.s.split(',').pop().trim(); const a=m[AngolonAudio.fnv('en|'+L)], b=m[AngolonAudio.fnv('en|'+w)]; return AP.audio.playSeq([a,b].filter(Boolean), it.t); } say(it.s, it.t, it.a); };
+    const play = it => { if (s.id==='phonics') { const m=window.ANGOLON_AUDIO||{}, L=it.s.split(',')[0].trim().toUpperCase(), w=it.s.split(',').pop().trim(); const a={L:L}, b=m[AngolonAudio.fnv('en|'+w)]; return AP.audio.playSeq([a,b].filter(Boolean), it.t); } say(it.s, it.t, it.a); };
     root.append(h('div',{class:'section'}, h('h2',{}, '👂 '+tr('Tap and listen','Koppints és hallgasd')), h('div',{class:'v53-tiles'}, s.items.map(it => tile(it, s.kind, ()=>play(it))))));
     if (s.kind==='repeat') {
       const box = h('div',{class:'section'}, h('h2',{}, '🔁 '+tr('Repeat after me','Ismételd utánam')), h('p',{class:'note'}, tr('Listen, say it aloud, then tick it yourself. Nobody records or scores your voice.','Hallgasd meg, mondd ki hangosan, majd pipáld ki magad. A hangodat senki nem rögzíti és nem értékeli.')));

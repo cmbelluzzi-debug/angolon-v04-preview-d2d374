@@ -14,6 +14,7 @@
     resolve(src, text){ if (src) return src; const f = window.AngolonAudio && AngolonAudio.find(text, 'en'); return f ? '../../' + f : null; },
     play(src, text, title, onEnd){
       onEndCb = onEnd || null;
+      if (!src && /^[A-Za-z]$/.test(String(text||'').trim())) return AP.audio.playSeq([{L:String(text).trim().toUpperCase()}], title, onEnd);
       if (!src) { const q = AP.audio.letterSeq(text); if (q) return AP.audio.playSeq(q, title, onEnd); }
       const s = AP.audio.resolve(src, text);
       if (current === s && s && !el.paused) { el.pause(); setPlaying(false); return; }
@@ -25,12 +26,20 @@
     },
     /* V5.6: spelling = sequence of the dedicated letter-name clips (never TTS of "C-A-T"). files = array of site-root paths. */
     playSeq(files, title, onEnd){
-      let i = 0; if (!files || !files.length) return soon(title); ui(title);
-      const next = () => { if (i >= files.length) { setPlaying(false); onEnd && onEnd(); return; } el.src = '../../' + files[i++]; el.onended = () => setTimeout(next, 280); el.onerror = () => soon(title); el.play().then(()=>setPlaying(true)).catch(()=>soon(title)); };
-      current = null; next();
+      /* items: site-root file path (recorded clip) OR {L:'A'} = letter NAME spoken by the device voice (Chris's explicit exception V5.9: letters only, same settings as AngolOn Words: first en voice, rate .72, pitch 1.05). Must start inside the tap handler (iOS). */
+      let i = 0; if (!files || !files.length) return soon(title); ui(title); current = null;
+      const SS = window.speechSynthesis, hasSpeech = !!(SS && window.SpeechSynthesisUtterance);
+      if (hasSpeech && files.some(f => f && f.L)) { try { SS.cancel(); } catch(e){} }
+      const next = () => {
+        if (i >= files.length) { setPlaying(false); onEnd && onEnd(); return; }
+        const f = files[i++];
+        if (f && f.L) { if (!hasSpeech) return soon(title); const u = new SpeechSynthesisUtterance(f.L); u.lang = 'en-US'; u.rate = .72; u.pitch = 1.05; const v = SS.getVoices().find(x => /^en[-_]/i.test(x.lang)); if (v) u.voice = v; u.onend = () => setTimeout(next, 280); u.onerror = () => soon(title); setPlaying(true); SS.speak(u); return; }
+        el.src = '../../' + f; el.onended = () => setTimeout(next, 280); el.onerror = () => soon(title); el.play().then(()=>setPlaying(true)).catch(()=>soon(title));
+      };
+      next();
     },
     /* spelling sequences: "A, N, N, A" or "tom, dot, green, at, o r g": single letters -> letter clips, other words -> registered word clips; null if any token has no clip */
-    letterSeq(text){ const t = String(text||'').trim(); if (!/^[A-Za-z0-9]+(\s*,\s*[A-Za-z0-9 ]+)+$/.test(t)) return null; const m = window.ANGOLON_AUDIO||{}; const f = []; for (const part of t.split(/\s*,\s*/)) { const toks = /^([A-Za-z] )+[A-Za-z]$/.test(part) ? part.split(' ') : [part]; for (const k of toks) { const c = k.length===1 ? m[AngolonAudio.fnv('en|'+k.toUpperCase())] : m[AngolonAudio.fnv('en|'+k)]; if (!c) return null; f.push(c); } } return f.length>1 && /^[A-Za-z](\s*,\s*[A-Za-z])+$|,/.test(t) ? f : null; },
+    letterSeq(text){ const t = String(text||'').trim(); if (!/^[A-Za-z0-9]+(\s*,\s*[A-Za-z0-9 ]+)+$/.test(t)) return null; const m = window.ANGOLON_AUDIO||{}; const f = []; for (const part of t.split(/\s*,\s*/)) { const toks = /^([A-Za-z] )+[A-Za-z]$/.test(part) ? part.split(' ') : [part]; for (const k of toks) { const c = k.length===1 ? (/[A-Za-z]/.test(k) ? {L:k.toUpperCase()} : null) : m[AngolonAudio.fnv('en|'+k)]; if (!c) return null; f.push(c); } } return f.length>1 && /^[A-Za-z](\s*,\s*[A-Za-z])+$|,/.test(t) ? f : null; },
 
     has(src, text){ return !!(src || AP.audio.letterSeq(text) || AP.audio.resolve(src, text)); },
     stop(){ el.pause(); setPlaying(false); }
