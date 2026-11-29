@@ -29,7 +29,8 @@
       const next = () => { if (i >= files.length) { setPlaying(false); onEnd && onEnd(); return; } el.src = '../../' + files[i++]; el.onended = () => setTimeout(next, 280); el.onerror = () => soon(title); el.play().then(()=>setPlaying(true)).catch(()=>soon(title)); };
       current = null; next();
     },
-    letterSeq(text){ const t = String(text||'').trim(); if (!/^[A-Za-z](\s*,\s*[A-Za-z])+$/.test(t)) return null; const m = window.ANGOLON_AUDIO||{}; const f = t.split(/\s*,\s*/).map(L => m[AngolonAudio.fnv('en|'+L.toUpperCase())]); return f.every(Boolean) ? f : null; },
+    /* spelling sequences: "A, N, N, A" or "tom, dot, green, at, o r g": single letters -> letter clips, other words -> registered word clips; null if any token has no clip */
+    letterSeq(text){ const t = String(text||'').trim(); if (!/^[A-Za-z0-9]+(\s*,\s*[A-Za-z0-9 ]+)+$/.test(t)) return null; const m = window.ANGOLON_AUDIO||{}; const f = []; for (const part of t.split(/\s*,\s*/)) { const toks = /^([A-Za-z] )+[A-Za-z]$/.test(part) ? part.split(' ') : [part]; for (const k of toks) { const c = k.length===1 ? m[AngolonAudio.fnv('en|'+k.toUpperCase())] : m[AngolonAudio.fnv('en|'+k)]; if (!c) return null; f.push(c); } } return f.length>1 && /^[A-Za-z](\s*,\s*[A-Za-z])+$|,/.test(t) ? f : null; },
 
     has(src, text){ return !!(src || AP.audio.letterSeq(text) || AP.audio.resolve(src, text)); },
     stop(){ el.pause(); setPlaying(false); }
