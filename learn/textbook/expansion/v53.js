@@ -21,7 +21,7 @@
   const say = (text, title, src) => AP.audio.play(src||null, text, title||text);
   const back = (href, label) => h('p',{}, h('a',{href}, '← '+label));
   const draftNote = () => h('p',{class:'note'}, h('span',{class:'draft-tag'}, tr('Draft V5.3 · original content · Hungarian help needs native review','Vázlat V5.3 · saját tartalom · a magyar segítséget anyanyelvi lektornak át kell néznie')));
-  const voiceNote = () => h('p',{class:'meta'}, tr('Audio: recorded clip where one already exists, otherwise your browser voice (labelled "browser voice"). There is no automatic pronunciation scoring.','Hang: ahol van felvett hang, azt hallod, máshol a böngésző hangját („browser voice”). Automatikus kiejtésértékelés nincs.'));
+  const voiceNote = () => h('p',{class:'meta'}, tr('Audio: prepared recordings only (no robotic browser voice). Where a clip is not ready you see "Audio coming soon". There is no automatic pronunciation scoring.','Hang: csak előre elkészített felvételek (nincs robothang). Ahol még nincs kész hangfájl, a „Hang hamarosan” felirat látható. Automatikus kiejtésértékelés nincs.'));
   const fb = () => h('div',{class:'note v53-fb','aria-live':'polite'});
   const good = (el, msg) => { el.innerHTML = '<span class="good">✓ '+AP.esc(msg||tr('Correct!','Helyes!'))+'</span>'; };
   const bad = (el, msg) => { el.innerHTML = '<span class="badc">✗</span> '+AP.esc(msg||tr('Try again.','Próbáld újra.')); };
@@ -132,8 +132,9 @@
     const d = D(); const s = d.sound.find(x=>x.id===id); const root = app();
     root.append(back('#/sound', tr('Sound Lab','Hanglabor')));
     if (!s) { root.append(h('p',{}, 'Not found: '+id)); return; }
-    root.append(h('h1',{}, s.title), wordsBox(s.words_links), hu(s.hu), voiceNote()); if (s.note) root.append(h('p',{class:'note'}, s.note));
-    const play = it => say(it.s, it.t, it.a);
+    root.append(...[h('h1',{}, s.title), wordsBox(s.words_links), hu(s.hu), voiceNote()].filter(x=>x!=null)); if (s.note) root.append(h('p',{class:'note'}, s.note));
+    /* V5.6: phonics = letter-name clip + example-word clip (isolated letter SOUNDS cannot be produced cleanly by this TTS and need a human recording) */
+    const play = it => { if (s.id==='phonics') { const m=window.ANGOLON_AUDIO||{}, L=it.s.split(',')[0].trim().toUpperCase(), w=it.s.split(',').pop().trim(); const a=m[AngolonAudio.fnv('en|'+L)], b=m[AngolonAudio.fnv('en|'+w)]; return AP.audio.playSeq([a,b].filter(Boolean), it.t); } say(it.s, it.t, it.a); };
     root.append(h('div',{class:'section'}, h('h2',{}, '👂 '+tr('Tap and listen','Koppints és hallgasd')), h('div',{class:'v53-tiles'}, s.items.map(it => tile(it, s.kind, ()=>play(it))))));
     if (s.kind==='repeat') {
       const box = h('div',{class:'section'}, h('h2',{}, '🔁 '+tr('Repeat after me','Ismételd utánam')), h('p',{class:'note'}, tr('Listen, say it aloud, then tick it yourself. Nobody records or scores your voice.','Hallgasd meg, mondd ki hangosan, majd pipáld ki magad. A hangodat senki nem rögzíti és nem értékeli.')));

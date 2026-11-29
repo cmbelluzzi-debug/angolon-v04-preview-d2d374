@@ -14,6 +14,7 @@
     resolve(src, text){ if (src) return src; const f = window.AngolonAudio && AngolonAudio.find(text, 'en'); return f ? '../../' + f : null; },
     play(src, text, title, onEnd){
       onEndCb = onEnd || null;
+      if (!src) { const q = AP.audio.letterSeq(text); if (q) return AP.audio.playSeq(q, title, onEnd); }
       const s = AP.audio.resolve(src, text);
       if (current === s && s && !el.paused) { el.pause(); setPlaying(false); return; }
       current = s; ui(title);
@@ -22,7 +23,15 @@
       el.onerror = () => { if (src && text) { const r = AP.audio.resolve(null, text); if (r && r !== s) { current = r; el.src = r; el.play().then(()=>setPlaying(true)).catch(()=>soon(title)); return; } } soon(title); };
       el.play().then(()=>setPlaying(true)).catch(()=>soon(title));
     },
-    has(src, text){ return !!AP.audio.resolve(src, text); },
+    /* V5.6: spelling = sequence of the dedicated letter-name clips (never TTS of "C-A-T"). files = array of site-root paths. */
+    playSeq(files, title, onEnd){
+      let i = 0; if (!files || !files.length) return soon(title); ui(title);
+      const next = () => { if (i >= files.length) { setPlaying(false); onEnd && onEnd(); return; } el.src = '../../' + files[i++]; el.onended = () => setTimeout(next, 280); el.onerror = () => soon(title); el.play().then(()=>setPlaying(true)).catch(()=>soon(title)); };
+      current = null; next();
+    },
+    letterSeq(text){ const t = String(text||'').trim(); if (!/^[A-Za-z](\s*,\s*[A-Za-z])+$/.test(t)) return null; const m = window.ANGOLON_AUDIO||{}; const f = t.split(/\s*,\s*/).map(L => m[AngolonAudio.fnv('en|'+L.toUpperCase())]); return f.every(Boolean) ? f : null; },
+
+    has(src, text){ return !!(src || AP.audio.letterSeq(text) || AP.audio.resolve(src, text)); },
     stop(){ el.pause(); setPlaying(false); }
   };
   el.ontimeupdate = () => { const f = document.getElementById('ab-fill'); if (el.duration) f.style.width = (100*el.currentTime/el.duration)+'%'; };
