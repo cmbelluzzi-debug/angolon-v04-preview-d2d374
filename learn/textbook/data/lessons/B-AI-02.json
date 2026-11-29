@@ -25,10 +25,10 @@
   {
    "type": "interactive",
    "title": "Poster brief builder",
-   "component": "spec-demo",
+   "component": "v54-poster",
    "props": {
-    "spec": "JS widget: fields for Subject, Style, Audience, Text on poster. Builds a prompt preview. A credit-line template: 'Made by [name]. Images: [drawn / generated / from a free source].' No image API; student draws on paper or uses a school-approved tool offline. Checkbox: 'I did not use a classmate's photo.'",
-    "needs_new_component": true,
+    "spec_v52": "JS widget: fields for Subject, Style, Audience, Text on poster. Builds a prompt preview. A credit-line template: 'Made by [name]. Images: [drawn / generated / from a free source].' No image API; student draws on paper or uses a school-approved tool offline. Checkbox: 'I did not use a classmate's photo.'",
+    "built": "V5.4",
     "fallback": "Run as a paper or whiteboard activity."
    },
    "body": "Fill the brief. Copy the prompt. Write a credit line before you start making.",

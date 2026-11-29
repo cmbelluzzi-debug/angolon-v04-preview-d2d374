@@ -25,10 +25,10 @@
   {
    "type": "interactive",
    "title": "Prompt improver",
-   "component": "spec-demo",
+   "component": "v54-prompt",
    "props": {
-    "spec": "JS widget: student types a vague prompt ('tell me about space'). Checklist shows 4 boxes: Role, Task, Details, Format. Each ticked box adds a sentence template to the prompt. Preview the improved prompt. No AI API call; fully offline.",
-    "needs_new_component": true,
+    "spec_v52": "JS widget: student types a vague prompt ('tell me about space'). Checklist shows 4 boxes: Role, Task, Details, Format. Each ticked box adds a sentence template to the prompt. Preview the improved prompt. No AI API call; fully offline.",
+    "built": "V5.4",
     "fallback": "Run as a paper or whiteboard activity."
    },
    "body": "Start with a vague prompt. Add who you are, what you want, details and format. Compare the two prompts.",

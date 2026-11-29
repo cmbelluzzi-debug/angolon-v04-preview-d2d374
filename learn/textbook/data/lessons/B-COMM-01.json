@@ -24,10 +24,10 @@
   {
    "type": "interactive",
    "title": "Café role-play cards",
-   "component": "spec-demo",
+   "component": "v54-roleplay",
    "props": {
-    "spec": "JS widget: random scenario card (café, shop, station, help desk) with a role card for each partner and 5 useful phrases; 'next card' button; timer 2 minutes; optional speechSynthesis to read phrases (fallback: silent).",
-    "needs_new_component": true,
+    "spec_v52": "JS widget: random scenario card (café, shop, station, help desk) with a role card for each partner and 5 useful phrases; 'next card' button; timer 2 minutes; optional speechSynthesis to read phrases (fallback: silent).",
+    "built": "V5.4",
     "fallback": "Run as a paper or whiteboard activity."
    },
    "body": "Pick a card. Play the roles for two minutes. Use at least three phrases.",

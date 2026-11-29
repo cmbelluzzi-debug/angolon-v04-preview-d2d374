@@ -25,10 +25,10 @@
   {
    "type": "interactive",
    "title": "Habit streak tracker",
-   "component": "spec-demo",
+   "component": "v54-habit",
    "props": {
-    "spec": "JS widget: student types habit + time; 7 checkboxes (Mon–Sun) stored in localStorage; streak counter; message 'Missed a day? Restart small, do 2 minutes.' No data leaves the device.",
-    "needs_new_component": true,
+    "spec_v52": "JS widget: student types habit + time; 7 checkboxes (Mon–Sun) stored in localStorage; streak counter; message 'Missed a day? Restart small, do 2 minutes.' No data leaves the device.",
+    "built": "V5.4",
     "fallback": "Run as a paper or whiteboard activity."
    },
    "body": "Type your habit and time. Tick each day you do it. Watch your streak grow.",

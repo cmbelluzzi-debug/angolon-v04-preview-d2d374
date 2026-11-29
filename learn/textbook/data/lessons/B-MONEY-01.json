@@ -25,10 +25,10 @@
   {
    "type": "interactive",
    "title": "Stall calculator",
-   "component": "spec-demo",
+   "component": "v54-stall",
    "props": {
-    "spec": "JS widget: inputs cost per item, price per item, number sold. Output: income, total cost, profit, break-even number. Bar chart of income vs cost. Use play money only (no real payments).",
-    "needs_new_component": true,
+    "spec_v52": "JS widget: inputs cost per item, price per item, number sold. Output: income, total cost, profit, break-even number. Bar chart of income vs cost. Use play money only (no real payments).",
+    "built": "V5.4",
     "fallback": "Run as a paper or whiteboard activity."
    },
    "body": "Change the price and number sold. When does your profit become positive?",

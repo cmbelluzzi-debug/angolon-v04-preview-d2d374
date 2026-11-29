@@ -25,10 +25,10 @@
   {
    "type": "interactive",
    "title": "Story builder cards",
-   "component": "spec-demo",
+   "component": "v54-story",
    "props": {
-    "spec": "JS widget: three drawers (Hero, Place, Problem) with 8 cards each; 'Shuffle' picks one of each; textarea for the first sentence; word counter; export as text. Offline.",
-    "needs_new_component": true,
+    "spec_v52": "JS widget: three drawers (Hero, Place, Problem) with 8 cards each; 'Shuffle' picks one of each; textarea for the first sentence; word counter; export as text. Offline.",
+    "built": "V5.4",
     "fallback": "Run as a paper or whiteboard activity."
    },
    "body": "Shuffle cards. Make one sentence: 'Once there was …'.",

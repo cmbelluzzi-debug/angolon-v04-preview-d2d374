@@ -81,5 +81,7 @@
  "tb.hub": "Tanulási könyvtár",
  "tb.games": "Játékok és feladatok",
  "tb.dl": "Letöltések",
- "tb.words": "Leckeszavak"
+ "tb.words": "Leckeszavak",
+ "draft.tag": "Új · Vázlat lecke · tanári ellenőrzésre vár",
+ "draft.lesson": "Vázlat lecke (bővítőcsomag) · tanári ellenőrzésre vár · a hallgatás a böngésző hangján szól (még nincs felvett narráció)"
 }

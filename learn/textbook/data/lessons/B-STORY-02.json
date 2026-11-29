@@ -26,10 +26,10 @@
   {
    "type": "interactive",
    "title": "Three-panel storyboard",
-   "component": "spec-demo",
+   "component": "v54-panels",
    "props": {
-    "spec": "JS widget: three empty panels; each has a picture-note box, a caption box and two speech-bubble fields. Buttons: add bubble, shuffle feeling word, export as text storyboard. Offline drawing stays on paper; this tool only plans.",
-    "needs_new_component": true,
+    "spec_v52": "JS widget: three empty panels; each has a picture-note box, a caption box and two speech-bubble fields. Buttons: add bubble, shuffle feeling word, export as text storyboard. Offline drawing stays on paper; this tool only plans.",
+    "built": "V5.4",
     "fallback": "Run as a paper or whiteboard activity."
    },
    "body": "Plan three panels: beginning, problem, solution. Keep each speech bubble under 8 words.",

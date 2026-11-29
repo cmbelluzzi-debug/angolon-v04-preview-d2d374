@@ -88,6 +88,18 @@
    "id": "s6",
    "audio": "audio/lessons/ap_x_01/s6.mp3",
    "narration": "Print schedule planner. Add the class's jobs. The planner packs them onto plates and shows the total time and grams."
+  },
+  {
+   "type": "speak",
+   "title": "Present your gift",
+   "id": "s7",
+   "prompts": [
+    "I made this for … because …",
+    "First I measured …, then I designed …",
+    "It took … minutes to print.",
+    "I hope you like it!"
+   ],
+   "narration": "Present your gift. I made this for … because … First I measured …, then I designed … It took … minutes to print. I hope you like it!"
   }
  ],
  "vocab": [

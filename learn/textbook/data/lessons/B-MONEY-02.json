@@ -26,10 +26,10 @@
   {
    "type": "interactive",
    "title": "Split-the-pot planner",
-   "component": "spec-demo",
+   "component": "v54-split",
    "props": {
-    "spec": "JS widget: input weekly play-money amount. Three sliders: save, spend, share (must add to 100%). Show amounts. Toggle Needs vs Wants on the spend list. No real payments, no bank details, no interest-rate claims presented as personal advice.",
-    "needs_new_component": true,
+    "spec_v52": "JS widget: input weekly play-money amount. Three sliders: save, spend, share (must add to 100%). Show amounts. Toggle Needs vs Wants on the spend list. No real payments, no bank details, no interest-rate claims presented as personal advice.",
+    "built": "V5.4",
     "fallback": "Run as a paper or whiteboard activity."
    },
    "body": "Move the sliders. Do save, spend and share add to 100%? Which spend items are needs?",

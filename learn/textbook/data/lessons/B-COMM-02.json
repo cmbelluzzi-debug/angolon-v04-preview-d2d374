@@ -25,10 +25,10 @@
   {
    "type": "interactive",
    "title": "Talk planner",
-   "component": "spec-demo",
+   "component": "v54-talk",
    "props": {
-    "spec": "JS widget: three boxes (Opening, Two points, Ending) with phrase banks. A 60-second timer. Optional speechSynthesis to read the student's typed notes (fallback: silent). Export notes as text. No recording upload.",
-    "needs_new_component": true,
+    "spec_v52": "JS widget: three boxes (Opening, Two points, Ending) with phrase banks. A 60-second timer. Optional speechSynthesis to read the student's typed notes (fallback: silent). Export notes as text. No recording upload.",
+    "built": "V5.4",
     "fallback": "Run as a paper or whiteboard activity."
    },
    "body": "Fill the three boxes. Practise with the timer. Speak, do not only read.",

@@ -26,10 +26,10 @@
   {
    "type": "interactive",
    "title": "Push the frame",
-   "component": "spec-demo",
+   "component": "v54-frame",
    "props": {
-    "spec": "Canvas demo: draw a square frame and a triangle frame with draggable pins. Student drags a corner; the square collapses, the triangle stays rigid. Show text 'rigid' / 'not rigid'. Add toggle for a diagonal brace on the square.",
-    "needs_new_component": true,
+    "spec_v52": "Canvas demo: draw a square frame and a triangle frame with draggable pins. Student drags a corner; the square collapses, the triangle stays rigid. Show text 'rigid' / 'not rigid'. Add toggle for a diagonal brace on the square.",
+    "built": "V5.4",
     "fallback": "Run as a paper or whiteboard activity."
    },
    "body": "Push the corner of each frame. Which one keeps its shape? Add a diagonal brace to the square and try again.",

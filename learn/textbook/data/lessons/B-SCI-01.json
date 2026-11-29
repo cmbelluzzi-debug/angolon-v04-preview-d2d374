@@ -26,10 +26,10 @@
   {
    "type": "interactive",
    "title": "Ramp race graph",
-   "component": "spec-demo",
+   "component": "v54-ramp",
    "props": {
-    "spec": "JS widget: student enters ramp height (5 values) and measured roll times; draws a bar chart and computes the mean. Warns 'Change only ONE thing' if two variables are changed in a checklist.",
-    "needs_new_component": true,
+    "spec_v52": "JS widget: student enters ramp height (5 values) and measured roll times; draws a bar chart and computes the mean. Warns 'Change only ONE thing' if two variables are changed in a checklist.",
+    "built": "V5.4",
     "fallback": "Run as a paper or whiteboard activity."
    },
    "body": "Enter your times. Look at the graph. Is the result clear?",

@@ -80,5 +80,7 @@
  "tb.hub": "Learning Library",
  "tb.games": "Games & Activities",
  "tb.dl": "Downloads",
- "tb.words": "Lesson words"
+ "tb.words": "Lesson words",
+ "draft.tag": "New · Draft lesson · teacher review pending",
+ "draft.lesson": "Draft lesson (Expansion Pack) · teacher review pending · listening uses the browser voice (no recorded narration yet)"
 }

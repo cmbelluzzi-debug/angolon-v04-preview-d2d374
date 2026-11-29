@@ -26,10 +26,10 @@
   {
    "type": "interactive",
    "title": "Slicer preview cards",
-   "component": "spec-demo",
+   "component": "v54-slicer",
    "props": {
-    "spec": "JS widget: student chooses a model (cube, hook, hollow cup), layer height (0.1 / 0.2 / 0.3 mm) and supports on/off. Show a simple side-view of layers and warn if an overhang needs supports. No real printer connection. Label: 'Demo only – not a real slicer.'",
-    "needs_new_component": true,
+    "spec_v52": "JS widget: student chooses a model (cube, hook, hollow cup), layer height (0.1 / 0.2 / 0.3 mm) and supports on/off. Show a simple side-view of layers and warn if an overhang needs supports. No real printer connection. Label: 'Demo only – not a real slicer.'",
+    "built": "V5.4",
     "fallback": "Run as a paper or whiteboard activity."
    },
    "body": "Choose a model, a layer height and supports. Look at the preview. Will this print stand up?",

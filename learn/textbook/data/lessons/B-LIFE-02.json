@@ -26,10 +26,10 @@
   {
    "type": "interactive",
    "title": "Packing checklist",
-   "component": "spec-demo",
+   "component": "v54-pack",
    "props": {
-    "spec": "JS widget: student picks a trip type (school day, sports, rain, overnight). A checklist of 12 items appears; student ticks what to take and what to leave. Warn if water or a ticket is missing; warn if a bank card or a large amount of play 'cash' is packed for a child trip. Save list in localStorage only.",
-    "needs_new_component": true,
+    "spec_v52": "JS widget: student picks a trip type (school day, sports, rain, overnight). A checklist of 12 items appears; student ticks what to take and what to leave. Warn if water or a ticket is missing; warn if a bank card or a large amount of play 'cash' is packed for a child trip. Save list in localStorage only.",
+    "built": "V5.4",
     "fallback": "Run as a paper or whiteboard activity."
    },
    "body": "Choose the trip. Tick what you need. What did you forget?",

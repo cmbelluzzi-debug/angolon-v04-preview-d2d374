@@ -41,7 +41,8 @@
     const box = h('div',{class:'section'});
     box.append(h('h2',{}, AP.playBtn(s.audio, s.narration, L.title+' — '+s.title), s.title));
     if (s.safety) box.append(h('div',{class:'safety'}, h('b',{},'⚠ '+AP.t('ui.safety','Safety')+': '), s.safety));
-    if (s.body) box.append(h('div',{class:'body'}, s.body));
+    if (s.body && !s.levels) { const bd = h('div',{class:'body'}, s.body); box.append(bd); AP.v54Expand && AP.v54Expand(bd); }
+    if (s.levels) { const w = h('div',{class:'widget'}); box.append(w); AP.mount('v54-levels', w, {levels:s.levels}); }
     if (HU()) { const LH = (AP_HU.lessons[L.id]||{}); const g = AP_HU.gen; const hs = (LH.s||{})[s.id] || (s.type==='interactive' ? (AP_HU.comp[s.component] || g.interactive) : g[s.type]) || g.text;
       if (s.safety) box.append(huLine(g.safety)); box.append(huLine(hs)); }
     if (s.type==='steps') { const ol = h('ol',{class:'steps'}); s.steps.forEach(st => { const li = h('li',{}, st); li.onclick=()=>li.classList.toggle('done'); ol.append(li); }); box.append(ol, h('p',{class:'note'}, AP.t('steps.tap','Tap a step when it is done.'))); }

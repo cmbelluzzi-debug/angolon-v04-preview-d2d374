@@ -26,10 +26,10 @@
   {
    "type": "interactive",
    "title": "Unit and scale checker",
-   "component": "spec-demo",
+   "component": "v54-scale",
    "props": {
-    "spec": "JS widget: student measures on-screen objects with a draggable ruler (px mapped to cm). Then places 5 given lengths on a number line / bar graph and chooses a scale (1 square = 1 cm or 5 cm). The tool flags missing units and uneven scales. Offline only.",
-    "needs_new_component": true,
+    "spec_v52": "JS widget: student measures on-screen objects with a draggable ruler (px mapped to cm). Then places 5 given lengths on a number line / bar graph and chooses a scale (1 square = 1 cm or 5 cm). The tool flags missing units and uneven scales. Offline only.",
+    "built": "V5.4",
     "fallback": "Run as a paper or whiteboard activity."
    },
    "body": "Measure the objects. Put the numbers on the graph. Is the scale even? Did you write the unit?",
