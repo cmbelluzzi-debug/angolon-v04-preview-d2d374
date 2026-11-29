@@ -9,7 +9,7 @@
  "age": "9–adult",
  "cefr": "A1–C1+",
  "minutes": 45,
- "hero": "hero_seven.svg",
+ "hero": "covers/B-STORY-02.webp",
  "objective": "Write short dialogue, plan three comic panels, and show a feeling without only telling it.",
  "prior": [
   "Simple present or past",
@@ -239,5 +239,6 @@
  },
  "status": "DRAFT v1 – new, not yet reviewed by a teacher; audio not generated; interactive demo needs component 'spec-demo' (see props.spec).",
  "methodology": "Habit over Duty: 10–15 minute repeatable routine; learn through English; Hungarian only as support.",
- "draft": true
+ "draft": true,
+ "diagram": "hero_seven.svg"
 }

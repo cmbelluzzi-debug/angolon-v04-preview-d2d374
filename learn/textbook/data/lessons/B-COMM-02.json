@@ -8,7 +8,7 @@
  "age": "9–adult",
  "cefr": "A1–C1+",
  "minutes": 40,
- "hero": "hero_welcome.svg",
+ "hero": "covers/B-COMM-02.webp",
  "objective": "Plan and give a short talk with a clear beginning, middle and end, and describe a person, place or object in English.",
  "prior": [
   "Basic adjectives",
@@ -236,5 +236,6 @@
  },
  "status": "DRAFT v1 – new, not yet reviewed by a teacher; audio not generated; interactive demo needs component 'spec-demo' (see props.spec).",
  "methodology": "Habit over Duty: 10–15 minute repeatable routine; learn through English; Hungarian only as support.",
- "draft": true
+ "draft": true,
+ "diagram": "hero_welcome.svg"
 }

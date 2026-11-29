@@ -9,7 +9,7 @@
  "age": "9–adult",
  "cefr": "A1–C1+",
  "minutes": 40,
- "hero": "hero_maintenance.svg",
+ "hero": "covers/B-LIFE-02.webp",
  "objective": "Make a packing list, explain choices in English, and check a bag before leaving.",
  "prior": [
   "Basic classroom objects",
@@ -239,5 +239,6 @@
  },
  "status": "DRAFT v1 – new, not yet reviewed by a teacher; audio not generated; interactive demo needs component 'spec-demo' (see props.spec).",
  "methodology": "Habit over Duty: 10–15 minute repeatable routine; learn through English; Hungarian only as support.",
- "draft": true
+ "draft": true,
+ "diagram": "hero_maintenance.svg"
 }

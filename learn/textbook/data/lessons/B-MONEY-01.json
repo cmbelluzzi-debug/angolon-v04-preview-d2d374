@@ -9,7 +9,7 @@
  "age": "9–adult",
  "cefr": "A2–C1+",
  "minutes": 45,
- "hero": "hero_price.svg",
+ "hero": "covers/B-MONEY-01.webp",
  "objective": "Calculate cost, price and profit for a small product, and explain saving and budgeting in English.",
  "prior": [
   "Addition and subtraction up to 1000"
@@ -238,5 +238,6 @@
  },
  "status": "DRAFT v1 – new, not yet reviewed by a teacher; audio not generated; interactive demo needs component 'spec-demo' (see props.spec).",
  "methodology": "Habit over Duty: 10–15 minute repeatable routine; learn through English; Hungarian only as support.",
- "draft": true
+ "draft": true,
+ "diagram": "hero_price.svg"
 }

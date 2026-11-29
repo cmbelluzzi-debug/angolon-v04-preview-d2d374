@@ -9,7 +9,7 @@
  "age": "9–adult",
  "cefr": "A1–C1+",
  "minutes": 40,
- "hero": "hero_maintenance.svg",
+ "hero": "covers/B-LIFE-01.webp",
  "objective": "Design one small daily habit, plan when and where to do it, and describe it in English using time expressions.",
  "prior": [
   "Telling the time"
@@ -237,5 +237,6 @@
  },
  "status": "DRAFT v1 – new, not yet reviewed by a teacher; audio not generated; interactive demo needs component 'spec-demo' (see props.spec).",
  "methodology": "Habit over Duty: 10–15 minute repeatable routine; learn through English; Hungarian only as support.",
- "draft": true
+ "draft": true,
+ "diagram": "hero_maintenance.svg"
 }

@@ -471,12 +471,13 @@
    "age": "9–adult",
    "cefr": "A1–C1+",
    "minutes": 40,
-   "hero": "hero_welcome.svg",
+   "hero": "covers/B-COMM-01.webp",
    "badges": [
     "confident-speaker"
    ],
    "file": "data/lessons/B-COMM-01.json",
-   "draft": true
+   "draft": true,
+   "diagram": "hero_welcome.svg"
   },
   {
    "id": "B-COMM-02",
@@ -488,12 +489,13 @@
    "age": "9–adult",
    "cefr": "A1–C1+",
    "minutes": 40,
-   "hero": "hero_welcome.svg",
+   "hero": "covers/B-COMM-02.webp",
    "badges": [
     "short-presenter"
    ],
    "file": "data/lessons/B-COMM-02.json",
-   "draft": true
+   "draft": true,
+   "diagram": "hero_welcome.svg"
   },
   {
    "id": "B-ENG-01",
@@ -506,12 +508,13 @@
    "age": "9–adult",
    "cefr": "A1–C1+",
    "minutes": 45,
-   "hero": "hero_lever.svg",
+   "hero": "covers/B-ENG-01.webp",
    "badges": [
     "maker-engineer"
    ],
    "file": "data/lessons/B-ENG-01.json",
-   "draft": true
+   "draft": true,
+   "diagram": "hero_lever.svg"
   },
   {
    "id": "B-ENG-02",
@@ -524,12 +527,13 @@
    "age": "9–adult",
    "cefr": "A1–C1+",
    "minutes": 45,
-   "hero": "hero_lever.svg",
+   "hero": "covers/B-ENG-02.webp",
    "badges": [
     "print-planner"
    ],
    "file": "data/lessons/B-ENG-02.json",
-   "draft": true
+   "draft": true,
+   "diagram": "hero_lever.svg"
   },
   {
    "id": "B-LIFE-01",
@@ -542,12 +546,13 @@
    "age": "9–adult",
    "cefr": "A1–C1+",
    "minutes": 40,
-   "hero": "hero_maintenance.svg",
+   "hero": "covers/B-LIFE-01.webp",
    "badges": [
     "habit-builder"
    ],
    "file": "data/lessons/B-LIFE-01.json",
-   "draft": true
+   "draft": true,
+   "diagram": "hero_maintenance.svg"
   },
   {
    "id": "B-LIFE-02",
@@ -560,12 +565,13 @@
    "age": "9–adult",
    "cefr": "A1–C1+",
    "minutes": 40,
-   "hero": "hero_maintenance.svg",
+   "hero": "covers/B-LIFE-02.webp",
    "badges": [
     "ready-planner"
    ],
    "file": "data/lessons/B-LIFE-02.json",
-   "draft": true
+   "draft": true,
+   "diagram": "hero_maintenance.svg"
   },
   {
    "id": "B-MONEY-01",
@@ -578,12 +584,13 @@
    "age": "9–adult",
    "cefr": "A2–C1+",
    "minutes": 45,
-   "hero": "hero_price.svg",
+   "hero": "covers/B-MONEY-01.webp",
    "badges": [
     "mini-entrepreneur"
    ],
    "file": "data/lessons/B-MONEY-01.json",
-   "draft": true
+   "draft": true,
+   "diagram": "hero_price.svg"
   },
   {
    "id": "B-MONEY-02",
@@ -596,12 +603,13 @@
    "age": "9–adult",
    "cefr": "A2–C1+",
    "minutes": 45,
-   "hero": "hero_price.svg",
+   "hero": "covers/B-MONEY-02.webp",
    "badges": [
     "careful-budgeter"
    ],
    "file": "data/lessons/B-MONEY-02.json",
-   "draft": true
+   "draft": true,
+   "diagram": "hero_price.svg"
   },
   {
    "id": "B-SCI-01",
@@ -614,12 +622,13 @@
    "age": "9–adult",
    "cefr": "A2–C1+",
    "minutes": 45,
-   "hero": "hero_measure.svg",
+   "hero": "covers/B-SCI-01.webp",
    "badges": [
     "young-scientist"
    ],
    "file": "data/lessons/B-SCI-01.json",
-   "draft": true
+   "draft": true,
+   "diagram": "hero_measure.svg"
   },
   {
    "id": "B-SCI-02",
@@ -632,12 +641,13 @@
    "age": "9–adult",
    "cefr": "A1–C1+",
    "minutes": 45,
-   "hero": "hero_measure.svg",
+   "hero": "covers/B-SCI-02.webp",
    "badges": [
     "careful-measurer"
    ],
    "file": "data/lessons/B-SCI-02.json",
-   "draft": true
+   "draft": true,
+   "diagram": "hero_measure.svg"
   },
   {
    "id": "B-STORY-01",
@@ -650,12 +660,13 @@
    "age": "9–adult",
    "cefr": "A1–C1+",
    "minutes": 45,
-   "hero": "hero_seven.svg",
+   "hero": "covers/B-STORY-01.webp",
    "badges": [
     "storyteller"
    ],
    "file": "data/lessons/B-STORY-01.json",
-   "draft": true
+   "draft": true,
+   "diagram": "hero_seven.svg"
   },
   {
    "id": "B-STORY-02",
@@ -668,12 +679,13 @@
    "age": "9–adult",
    "cefr": "A1–C1+",
    "minutes": 45,
-   "hero": "hero_seven.svg",
+   "hero": "covers/B-STORY-02.webp",
    "badges": [
     "comic-teller"
    ],
    "file": "data/lessons/B-STORY-02.json",
-   "draft": true
+   "draft": true,
+   "diagram": "hero_seven.svg"
   }
  ],
  "badges": [

@@ -9,7 +9,7 @@
  "age": "9–adult",
  "cefr": "A1–C1+",
  "minutes": 45,
- "hero": "hero_lever.svg",
+ "hero": "covers/B-ENG-02.webp",
  "objective": "Name the main 3D-printing steps, choose layer height and supports for a simple model, and explain a failed print in English.",
  "prior": [
   "Basic shapes",
@@ -239,5 +239,6 @@
  },
  "status": "DRAFT v1 – new, not yet reviewed by a teacher; audio not generated; interactive demo needs component 'spec-demo' (see props.spec).",
  "methodology": "Habit over Duty: 10–15 minute repeatable routine; learn through English; Hungarian only as support.",
- "draft": true
+ "draft": true,
+ "diagram": "hero_lever.svg"
 }
