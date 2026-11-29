@@ -237,6 +237,29 @@ window.TITAN_KB = {
    ]
   },
   {
+   "id": "badges-how",
+   "keys": [
+    "badge",
+    "jelveny",
+    "earn a badge",
+    "certificate",
+    "english engineer",
+    "verified"
+   ],
+   "en": "There are three kinds of recognition. Marking a lesson complete gives a checkmark only. A practice badge comes automatically when you score eighty percent or more in the quiz. Practical badges, like English Engineer, are checked by Chris: submit your work to him.",
+   "hu": "Háromféle elismerés van. A lecke befejezettnek jelölése csak pipát ad. A gyakorló jelvényt automatikusan megkapod, ha a kvízben legalább nyolcvan százalékot érsz el. A gyakorlati jelvényeket, például az English Engineert, Chris ellenőrzi: küldd el neki a munkádat.",
+   "links": [
+    [
+     "Lessons / Leckék",
+     "learn/textbook/index.html"
+    ],
+    [
+     "Contact / Kapcsolat",
+     "about/#contact"
+    ]
+   ]
+  },
+  {
    "id": "rec-beginner",
    "keys": [
     "beginner",

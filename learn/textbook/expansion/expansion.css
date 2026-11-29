@@ -86,3 +86,19 @@
 .v54-panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}.v54-panel{background:#fffaf0;border:1.5px solid #dcc9a2;border-radius:12px;padding:10px}
 .v54-q{padding:8px 0;border-bottom:1px solid #eee3cc}
 details.v54-more{margin-top:6px}details.v54-more summary{cursor:pointer;font-weight:800;color:var(--forest,#36584D)}
+
+/* V5.5 build-the-sentence chips (visible on light pages, 44px touch targets, iOS-safe) */
+.v53-line{min-height:56px;align-items:center}
+.v55-chip{-webkit-appearance:none;appearance:none;font:inherit;font-weight:700;font-size:1rem;color:#1d2b4f;background:#fff;border:2px solid #36584D;border-radius:12px;padding:8px 14px;min-height:44px;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;box-shadow:0 2px 0 #36584D33}
+.v55-chip.in-line{background:#eefaf6;border-color:#1f8f7a}
+.v55-chip:active{transform:translateY(1px)}
+.v55-ph{color:#6b7488;font-style:italic;padding:0 6px}
+.v55-hint{display:block;font-size:.85rem;color:#4b5670;margin:2px 0 8px}
+
+/* V5.5 recognition tiers */
+.v55-rec{margin-top:14px}
+.v55-tier{border:1px solid #dcc9a2;border-radius:12px;padding:10px 14px;margin:10px 0;background:#fffdf7}
+.v55-tier h4{margin:0 0 4px}
+.v55-verified{border-color:#1f6feb55;background:#f3f7ff}
+.v55-practice{font-weight:700;color:#4b5670}.v55-practice.on{color:#1f8f7a}
+.v55-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}

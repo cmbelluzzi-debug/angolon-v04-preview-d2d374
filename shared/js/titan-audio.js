@@ -10,6 +10,8 @@ window.TITAN_AUDIO = {
 "8df9cd78": "shared/audio/titan/8df9cd78.mp3",
 "3bdf81fb": "shared/audio/titan/3bdf81fb.mp3",
 "21939783": "shared/audio/titan/21939783.mp3",
+"428ae545": "shared/audio/titan/428ae545.mp3",
+"27813f2b": "shared/audio/titan/27813f2b.mp3",
 "310668c4": "shared/audio/titan/310668c4.mp3",
 "ea1b59d7": "shared/audio/titan/ea1b59d7.mp3",
 "65af2f11": "shared/audio/titan/65af2f11.mp3",

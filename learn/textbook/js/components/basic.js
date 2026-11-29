@@ -49,7 +49,9 @@ AP.register('quiz', (el, {questions, lesson}) => {
       end.innerHTML=''; end.append(h('div',{class:'card',style:'margin:14px 0;border-left:6px solid #f0b63a'},
         h('h3',{style:'margin:0'}, T('quiz.result','Your result')+': '+right+' / '+questions.length+' ('+pct+'%)'), h('p',{},msg),
         h('button',{class:'btn quiz-retry',type:'button',onclick:run}, '↻ '+T('quiz.retry','Try again'))));
-      if(lesson){ const p=AP.state.get('progress',{}); p[lesson]=Object.assign(p[lesson]||{}, {quiz:right+'/'+questions.length}); AP.state.set('progress',p); AP.emit&&AP.emit('quiz:complete',{lesson,score:right,total:questions.length}); }
+      const earned = pct >= (AP.PRACTICE_THRESHOLD||80);
+      if (lesson) { end.firstChild.append(h('p',{class:'v55-practice'+(earned?' on':'')}, earned ? '🏅 '+T('rec.practice.earned','Practice badge earned (automatic score of 80% or more).') : T('rec.practice.need','Practice badge: score 80% or more in this quiz.'))); }
+      if(lesson){ const p=AP.state.get('progress',{}); const prev=p[lesson]||{}; const best = (prev.best && prev.best.right/prev.best.total >= right/questions.length) ? prev.best : {right,total:questions.length}; p[lesson]=Object.assign(prev, {quiz:right+'/'+questions.length, best, practice: earned ? (prev.practice||new Date().toISOString().slice(0,10)) : (prev.practice||null)}); AP.state.set('progress',p); AP.emit&&AP.emit('quiz:complete',{lesson,score:right,total:questions.length}); }
     }
     el.append(box, sc, end);
   }

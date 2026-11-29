@@ -218,7 +218,7 @@
  "levels.b2.p": "Use the lessons as projects: present, explain and defend your choices.|Watch an English video on your hobby and summarize it.|Keep a daily English habit linked to work or a hobby.",
  "levels.b2.who": "You speak with confidence about many topics and can follow detailed explanations.",
  "levels.b2range": "Lessons that reach B2",
- "levels.c.none": "There are no dedicated C1 or C1+ lessons on this site yet. They are planned, with no date confirmed. Until then, the suggestions here use what already exists.",
+ "levels.c.none": "No dedicated C1 or C1+ lessons yet: none of the lessons is written only for this level. Dedicated advanced lessons are planned, with no date confirmed.",
  "levels.c1.n": "Personal work at this level fits private lessons or AngolOn Plus best. See Services.",
  "levels.c1.p": "Use the B2 range lessons as discussion and presentation projects.|Record a short work update or opinion every day and listen back.|Choose real English media in your field and respond to it.",
  "levels.c1.who": "You use English fluently for work, study or everyday life and want precision and style.",
@@ -241,7 +241,7 @@
  "levels.practise": "Practice",
  "levels.save": "This is my level",
  "levels.saved": "Saved in this browser",
- "levels.seeall": "All {n} lessons for {level}",
+ "levels.seeall": "All {n} lessons that include {level}",
  "levels.services": "Services",
  "levels.start": "Start here",
  "levels.title": "Where to go next?",
@@ -776,7 +776,7 @@
  "titan.knowledge": "TITAN knowledge",
  "nav.hub": "Learning Library",
  "home4.book": "Textbook",
- "home4.book.d": "33 illustrated lessons, A1 to C1",
+ "home4.book.d": "33 illustrated lessons, A1 to B2, 14 with C1+ challenges",
  "home4.lib": "Learning Library",
  "home4.lib.d": "Language Lab, Sound Lab, Daily Five, vocabulary",
  "home4.games": "Games & Activities",
@@ -789,5 +789,10 @@
  "tb.hub": "Learning Library",
  "tb.games": "Games & Activities",
  "tb.dl": "Downloads",
- "tb.words": "Lesson words"
+ "tb.words": "Lesson words",
+ "levels.fit2": "{n} lessons include this level: {d} dedicated (written for this level and its neighbour), {m} multilevel (a wide level range, with steps inside the lesson).",
+ "levels.fitc": "{n} multilevel lessons include a C1+ challenge level inside the lesson. They are not written only for C1.",
+ "levels.dedicated0": "0 dedicated lessons",
+ "levels.planned": "Planned",
+ "svc.img.alt": "Teaching services: a classroom with a teacher, learners and TITAN the guide (illustration)"
 }

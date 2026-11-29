@@ -218,7 +218,7 @@
  "levels.b2.p": "Használd a leckéket projektként: mutasd be, magyarázd el és érvelj a döntéseid mellett.|Nézz meg egy angol videót a hobbidról, és foglald össze.|Tarts fenn egy napi angol szokást a munkádhoz vagy a hobbidhoz kötve.",
  "levels.b2.who": "Magabiztosan beszélsz sok témáról, és követni tudod a részletes magyarázatokat.",
  "levels.b2range": "A B2-ig érő leckék",
- "levels.c.none": "Ezen az oldalon még nincsenek kifejezetten C1-es vagy C1+ szintű leckék. Tervben vannak, időpont még nincs. Addig az itt lévő javaslatok a már meglévő anyagokra épülnek.",
+ "levels.c.none": "Még nincs célzott C1 vagy C1+ lecke: egyik lecke sem készült kizárólag erre a szintre. A célzott haladó leckék tervben vannak, dátum nélkül.",
  "levels.c1.n": "Ezen a szinten a személyre szabott munka magánórán vagy az AngolOn Plusban működik a legjobban. Lásd a Szolgáltatásokat.",
  "levels.c1.p": "Használd a B2-es tartományú leckéket vita- és prezentációs projektként.|Rögzíts naponta egy rövid munkabeszámolót vagy véleményt, és hallgasd vissza.|Válassz valódi angol nyelvű anyagokat a saját területedről, és reagálj rájuk.",
  "levels.c1.who": "Folyékonyan használod az angolt a munkában, tanulásban vagy a hétköznapokban, és pontosságra, stílusra törekszel.",
@@ -241,7 +241,7 @@
  "levels.practise": "Gyakorolj",
  "levels.save": "Ez az én szintem",
  "levels.saved": "Elmentve ebben a böngészőben",
- "levels.seeall": "Összes {level} szintű lecke ({n})",
+ "levels.seeall": "Mind a {n} lecke, amely tartalmazza: {level}",
  "levels.services": "Szolgáltatások",
  "levels.start": "Itt kezdj",
  "levels.title": "Merre tovább?",
@@ -776,7 +776,7 @@
  "titan.knowledge": "TITAN tudástár",
  "nav.hub": "Tanulási könyvtár",
  "home4.book": "Tankönyv",
- "home4.book.d": "33 illusztrált lecke, A1–C1",
+ "home4.book.d": "33 illusztrált lecke, A1–B2, 14 C1+ kihívással",
  "home4.lib": "Tanulási könyvtár",
  "home4.lib.d": "Nyelvi labor, Hanglabor, Napi ötös, szókincs",
  "home4.games": "Játékok és feladatok",
@@ -789,5 +789,10 @@
  "tb.hub": "Tanulási könyvtár",
  "tb.games": "Játékok és feladatok",
  "tb.dl": "Letöltések",
- "tb.words": "Leckeszavak"
+ "tb.words": "Leckeszavak",
+ "levels.fit2": "{n} lecke tartalmazza ezt a szintet: {d} célzott (erre a szintre és a szomszédosra készült), {m} többszintű (széles szintsáv, a leckén belüli lépcsőkkel).",
+ "levels.fitc": "{n} többszintű lecke tartalmaz C1+ kihívás-szintet a leckén belül. Ezek nem csak C1-re készültek.",
+ "levels.dedicated0": "0 célzott lecke",
+ "levels.planned": "Tervben",
+ "svc.img.alt": "Oktatási szolgáltatások: tanterem tanárral, tanulókkal és TITAN útmutatóval (illusztráció)"
 }

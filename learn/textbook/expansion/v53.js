@@ -93,12 +93,17 @@
     const s4 = h('div',{class:'section'}, h('h2',{}, '4. '+tr('Build the sentence','Építsd fel a mondatot')), hu('Koppints a szavakra a helyes sorrendben. Ha tévedtél, koppints a mondatban a szóra, és visszakerül.'));
     t.build.forEach((target,bi) => { const words = target.replace(/[.!?]$/,'').split(' '); const end = (target.match(/[.!?]$/)||[''])[0];
       let pool = shuffle(words); if (pool.join(' ')===words.join(' ') && words.length>1) pool = pool.slice(1).concat(pool[0]);
-      const ans = []; const line = h('div',{class:'v53-line'}); const bank = h('div',{class:'v53-bank'}); const f = fb(); let closed=false;
+      const ans = []; const line = h('div',{class:'v53-line',role:'group','aria-label':tr('Your sentence','A te mondatod')}); const bank = h('div',{class:'v53-bank',role:'group','aria-label':tr('Word bank','Szavak')}); const f = fb(); let closed=false;
+      /* V5.5: tap-to-order. Chips use their own visible style (.v55-chip). The old shared .chip class is white-on-transparent (made for the dark header) and was invisible on the light lesson page. */
+      const mk = (w, inLine, i) => h('button',{type:'button',class:'v55-chip'+(inLine?' in-line':''),'aria-label':(inLine?tr('Remove word: ','Szó eltávolítása: '):tr('Add word: ','Szó hozzáadása: '))+w,onclick:()=>{ if(closed) return; if(inLine) pool.push(ans.splice(i,1)[0]); else ans.push(pool.splice(i,1)[0]); draw(); }}, w);
+      const hint = h('span',{class:'v55-hint'});
       const draw = () => { line.innerHTML=''; bank.innerHTML='';
-        ans.forEach((w,i)=> line.append(h('button',{class:'chip v53-w',onclick:()=>{ if(closed) return; pool.push(ans.splice(i,1)[0]); draw(); }}, w)));
-        pool.forEach((w,i)=> bank.append(h('button',{class:'chip v53-w',onclick:()=>{ if(closed) return; ans.push(pool.splice(i,1)[0]); draw(); }}, w))); };
+        ans.forEach((w,i)=> line.append(mk(w,true,i)));
+        pool.forEach((w,i)=> bank.append(mk(w,false,i)));
+        if (!ans.length) line.append(h('span',{class:'v55-ph'}, tr('Tap the words in order','Koppints a szavakra sorrendben')));
+        hint.textContent = pool.length ? pool.length+tr(' words left',' szó van hátra') : tr('All words used. Press Check.','Minden szó felhasználva. Nyomd meg az Ellenőrzést.'); };
       draw();
-      s4.append(h('div',{class:'v53-q','data-q':'build'+bi}, line, bank, h('button',{class:'btn small',onclick:()=>{ if(closed) return; if (pool.length) { bad(f, tr('Use all the words.','Használd az összes szót.')); return; } const ok = norm(ans.join(' '))===norm(target); closed=true; ok? good(f, target) : bad(f, tr('Correct order: ','Helyes sorrend: ')+target); mark(ok); }}, tr('Check','Ellenőrzés')), ' ', h('button',{class:'btn small alt',onclick:()=>{ pool = shuffle(words); ans.length=0; closed=false; f.innerHTML=''; draw(); }}, '↺'), f)); });
+      s4.append(h('div',{class:'v53-q','data-q':'build'+bi}, line, bank, hint, h('div',{}, h('button',{type:'button',class:'btn small',onclick:()=>{ if(closed) return; if (pool.length) { bad(f, tr('Use all the words: ','Használd az összes szót: ')+pool.length+tr(' left.',' maradt.')); return; } const ok = norm(ans.join(' ')+end)===norm(target); closed=true; ok? good(f, target) : bad(f, tr('Correct order: ','Helyes sorrend: ')+target); mark(ok); }}, tr('Check','Ellenőrzés')), ' ', h('button',{type:'button',class:'btn small alt','aria-label':tr('Reset','Újra'),onclick:()=>{ pool = shuffle(words); if (pool.join(' ')===words.join(' ') && words.length>1) pool = pool.slice(1).concat(pool[0]); ans.length=0; closed=false; f.innerHTML=''; draw(); }}, '↺ '+tr('Reset','Újra'))), f)); });
     root.append(s4);
     // 5 context
     const s5 = h('div',{class:'section'}, h('h2',{}, '5. '+tr('Practice in context','Gyakorlás szövegkörnyezetben')), hu('Válaszd ki a legördülő listából a mondatba illő változatot.'));

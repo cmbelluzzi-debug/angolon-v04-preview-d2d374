@@ -60,15 +60,44 @@
     return box;
   }
   function quizPage(L){ const box = h('div',{class:'section'}); box.append(h('h2',{}, '✅ '+AP.t('lesson.quiz','Check your understanding')), HU()?huLine(AP_HU.gen.quiz):null); const w=h('div',{}); box.append(w); AP.mount('quiz', w, {questions:L.quiz, lesson:L.id}); return box; }
+  /* V5.5 three-tier recognition (Chris t238u): (1) self-reported completion = checkmark, NO badge; (2) practice badge = automatic quiz score >= 80%;
+     (3) teacher-verified badge = only Chris can grant it; the site never shows it as earned (no backend, nothing secure can be done client-side). */
+  function recognition(L){
+    const T = (k,d) => AP.t(k,d); const cfg = window.ANGOLON_CONFIG||{}; const mail = (cfg.contact||{}).email, fb = (cfg.external||{}).facebook;
+    const wrap = h('div',{class:'v55-rec'}); const prog = () => (AP.state.get('progress',{})[L.id]||{});
+    wrap.append(h('h3',{}, '🏅 '+T('rec.title','Recognition: three different things')));
+    // tier 1
+    const t1 = h('div',{class:'v55-tier'}); const st1 = h('p',{class:'meta'});
+    const draw1 = () => { const d = prog().done; st1.textContent = d ? '✔ '+T('rec.done.on','Marked as finished on this device')+' ('+prog().date+')' : T('rec.done.off','Not marked yet.'); };
+    t1.append(h('h4',{}, '✔ '+T('rec.t1','1. Lesson finished (self-reported)')), h('p',{}, T('rec.t1.text','You tell the site you finished. This gives a checkmark only. It does not give a badge.')),
+      h('button',{class:'btn alt',type:'button',onclick:()=>{ const p=AP.state.get('progress',{}); p[L.id]=Object.assign(p[L.id]||{}, {done:true, date:new Date().toISOString().slice(0,10)}); AP.state.set('progress',p); AP.emit&&AP.emit('lesson:complete',{lesson:L.id,self_reported:true}); draw1(); }}, '✓ '+T('lesson.markdone','Mark lesson complete')+' ('+T('rec.selfrep','self-reported')+')'), st1);
+    draw1();
+    // tier 2
+    const t2 = h('div',{class:'v55-tier'}); const pr = prog().practice; const q = prog().best;
+    t2.append(h('h4',{}, '🥉 '+T('rec.t2','2. Practice badge (automatic score)')), h('p',{}, T('rec.t2.text','Earned automatically when you score 80% or more in the lesson quiz. Your score stays on this device.')),
+      h('p',{class:'v55-practice'+(pr?' on':'')}, pr ? '🏅 '+T('rec.practice.have','Practice badge earned')+' ('+(q?q.right+'/'+q.total:'')+', '+pr+')' : (q ? T('rec.practice.best','Best score so far')+': '+q.right+'/'+q.total+'. '+T('rec.practice.need','Practice badge: score 80% or more in this quiz.') : T('rec.practice.none','Do the quiz on the "Check" page to try for it.'))));
+    // tier 3
+    const t3 = h('div',{class:'v55-tier v55-verified'});
+    const badges = (L.badges||[]).map(id => D().curriculum.badges.find(x=>x.id===id)).filter(Boolean);
+    const sentKey = 'sent_'+L.id; const sent = () => (AP.state.get('submitted',{})[L.id]);
+    t3.append(h('h4',{}, '🎓 '+T('rec.t3','3. Teacher-verified badge')), h('p',{}, T('rec.t3.text','Practical achievements are checked by Chris. Submit your work or show your skill, and Chris decides. The site cannot award this badge by itself.')));
+    badges.forEach(b => { const sub = h('p',{class:'meta v55-status'}); const upd = () => { sub.textContent = sent() ? '⏳ '+T('rec.await','Awaiting teacher approval')+' ('+sent()+')' : '🔒 '+T('rec.notver','Not verified yet'); }; upd();
+      const subj = encodeURIComponent('AngolOn badge: '+b.title+' ('+L.id+')'); const body = encodeURIComponent(T('rec.mail.body','Hello Chris, here is my work for the badge. First name only, please: ')+'\n\n');
+      const actions = h('div',{class:'row v55-actions'});
+      if (mail) actions.append(h('a',{class:'btn small',href:'mailto:'+mail+'?subject='+subj+'&body='+body, onclick:()=>{ const s=AP.state.get('submitted',{}); s[L.id]=new Date().toISOString().slice(0,10); AP.state.set('submitted',s); upd(); }}, '✉ '+T('rec.submit.mail','Submit your work to Chris (email)')));
+      if (fb) actions.append(h('a',{class:'btn small alt',href:fb,target:'_blank',rel:'noopener', onclick:()=>{ const s=AP.state.get('submitted',{}); s[L.id]=new Date().toISOString().slice(0,10); AP.state.set('submitted',s); upd(); }}, T('rec.submit.fb','Message Chris on Facebook')));
+      t3.append(h('div',{class:'badge locked'}, h('img',{src:b.svg,alt:b.title}), h('div',{}, h('b',{},b.title)), h('div',{class:'meta'}, b.requirement), sub, actions)); });
+    t3.append(h('p',{class:'meta'}, T('rec.t3.note','Only for practical badges. Ordinary practice and self-study never need an email.')));
+    wrap.append(t1, t2, t3); return wrap;
+  }
   function showPage(L){
     const box = h('div',{class:'section'}); box.append(h('h2',{}, '🏆 '+AP.t('lesson.show','Show what you can do')), HU()?huLine(AP_HU.gen.show):null);
     box.append(h('div',{class:'objective'}, h('b',{},AP.t('show.competence','Competence')+': '), L.competence));
     box.append(h('h3',{}, '🗣 '+AP.t('show.speaking','Speaking')), h('ul',{}, L.speaking.map(x=>h('li',{},x))));
     box.append(h('h3',{}, '✏️ '+AP.t('show.practice','Practice')), h('ul',{}, L.exercises.map(x=>h('li',{},x))));
     box.append(h('h3',{}, '🚀 '+AP.t('show.challenge','Challenge')), h('p',{}, L.challenge));
-    box.append(h('h3',{}, '🏅 '+AP.t('show.badges','Badges')), h('div',{class:'badge-grid'}, L.badges.map(id => D().curriculum.badges.find(x=>x.id===id)).filter(Boolean).map(b => { return h('div',{class:'badge'}, h('img',{src:b.svg,alt:b.title}), h('div',{}, h('b',{},b.title)), h('div',{class:'meta'}, b.requirement)); })));
+    box.append(recognition(L));
     box.append(h('h3',{}, '➡️ '+AP.t('show.next','Next')), h('ul',{}, L.followup.map(x=>h('li',{},x))));
-    box.append(h('button',{class:'btn',onclick:()=>{ const p=AP.state.get('progress',{}); p[L.id]=Object.assign(p[L.id]||{}, {done:true, date:new Date().toISOString().slice(0,10)}); AP.state.set('progress',p); AP.emit&&AP.emit('lesson:complete',{lesson:L.id,badges:L.badges}); AP.audio.play('audio/ui/challenge.mp3','Here is your challenge. Plan it, make it and show it.','Challenge'); location.hash='#/portal'; }}, '✓ '+AP.t('lesson.markdone','Mark lesson complete')));
     return box;
   }
   function teacherView(L){

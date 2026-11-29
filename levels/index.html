@@ -58,7 +58,7 @@
   <div style="margin-top:12px"><button class="btn btn-small btn-light save-lv" data-lv="B2" data-i18n="levels.save"></button></div>
 </section><section class="card level-sec" id="c1" data-level="C1" style="margin-top:18px">
   <h2 style="margin:0">C1 · <span data-i18n="lvl.c1"></span></h2>
-  <p><b data-i18n="levels.who"></b>: <span data-i18n="levels.c1.who"></span></p><div class="note" style="margin:6px 0 10px"><span class="tag future" data-i18n="levels.future"></span> <span data-i18n="levels.c.none"></span></div>
+  <p><b data-i18n="levels.who"></b>: <span data-i18n="levels.c1.who"></span></p><div class="note" style="margin:6px 0 10px"><span class="tag future" data-i18n="levels.planned"></span> <span data-i18n="levels.c.none"></span></div>
   <div class="g3 odd-ok" style="gap:14px">
     <div><h3 data-i18n="levels.start"></h3><p class="muted lessons-note" data-lv="C1"></p><div class="chip-links lessons-for" data-lv="C1"></div></div>
     <div><h3 data-i18n="levels.practise"></h3><ul class="split" data-key="levels.c1.p"></ul></div>
@@ -68,7 +68,7 @@
   <div style="margin-top:12px"><button class="btn btn-small btn-light save-lv" data-lv="C1" data-i18n="levels.save"></button></div>
 </section><section class="card level-sec" id="c1p" data-level="C1+" style="margin-top:18px">
   <h2 style="margin:0">C1+ · <span data-i18n="lvl.c1p"></span></h2>
-  <p><b data-i18n="levels.who"></b>: <span data-i18n="levels.c1p.who"></span></p><div class="note" style="margin:6px 0 10px"><span class="tag future" data-i18n="levels.future"></span> <span data-i18n="levels.c.none"></span></div>
+  <p><b data-i18n="levels.who"></b>: <span data-i18n="levels.c1p.who"></span></p><div class="note" style="margin:6px 0 10px"><span class="tag future" data-i18n="levels.planned"></span> <span data-i18n="levels.c.none"></span></div>
   <div class="g3 odd-ok" style="gap:14px">
     <div><h3 data-i18n="levels.start"></h3><p class="muted lessons-note" data-lv="C1+"></p><div class="chip-links lessons-for" data-lv="C1+"></div></div>
     <div><h3 data-i18n="levels.practise"></h3><ul class="split" data-key="levels.c1p.p"></ul></div>
@@ -97,7 +97,8 @@
     document.querySelectorAll('.lessons-for').forEach(box => {
       const lv = box.dataset.lv, ls = IDX.lessons.filter(l => covers(l.cefr, lv));
       const note = document.querySelector('.lessons-note[data-lv="'+lv+'"]');
-      if (ls.length) { note.textContent = A.t('levels.lessonsfit', {n: ls.length}); const PICK = {A1:['AP-A-01','AP-E-01','AP-X-01'], A2:['AP-A-01','AP-C-02','AP-G-01','AP-E-02'], B1:['AP-A-02','AP-C-01','AP-F-01','AP-D-02'], B2:['AP-B-BL3','AP-B-BL6','AP-D-01','AP-F-01']}[lv] || [];
+      if (ls.length) { const span = l => { const m = String(l.cefr).split(/[–-]/).map(x => x.trim()); return pos(m[1]||m[0]) - pos(m[0]) + 1; }; const ded = ls.filter(l => span(l) <= 2).length, multi = ls.length - ded;
+        note.textContent = (lv === 'C1' || lv === 'C1+') && !ded ? A.t('levels.fitc', {n: multi}) : A.t('levels.fit2', {n: ls.length, d: ded, m: multi}); const PICK = {A1:['AP-A-01','AP-E-01','AP-X-01'], A2:['AP-A-01','AP-C-02','AP-G-01','AP-E-02'], B1:['AP-A-02','AP-C-01','AP-F-01','AP-D-02'], B2:['AP-B-BL3','AP-B-BL6','AP-D-01','AP-F-01']}[lv] || [];
         const pick = PICK.map(id => ls.find(l => l.id === id)).filter(Boolean);
         box.innerHTML = pick.map(l => '<a href="'+A.href(l.href)+'">'+A.esc(l.title)+'</a>').join('') + '<a href="'+A.href('learn/')+'?level='+encodeURIComponent(lv)+'"><b>'+A.esc(A.t('levels.seeall', {n: ls.length, level: lv}))+' ›</b></a>'; }
       else { note.innerHTML = '<span class="tag future">'+A.esc(A.t('levels.future'))+'</span>'; box.innerHTML = '<a href="'+A.href('learn/')+'?level=B2">'+A.esc(A.t('levels.b2range'))+' ›</a><a href="'+A.href('services/')+'">'+A.esc(A.t('levels.services'))+' ›</a>'; }

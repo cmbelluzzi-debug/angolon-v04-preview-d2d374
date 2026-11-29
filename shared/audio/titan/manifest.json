@@ -61,6 +61,18 @@
  },
  {
   "lang": "en",
+  "text": "There are three kinds of recognition. Marking a lesson complete gives a checkmark only. A practice badge comes automatically when you score eighty percent or more in the quiz. Practical badges, like English Engineer, are checked by Chris: submit your work to him.",
+  "spoken": "There are three kinds of recognition. Marking a lesson complete gives a checkmark only. A practice badge comes automatically when you score eighty percent or more in the quiz. Practical badges, like English Engineer, are checked by Chris: submit your work to him.",
+  "file": "shared/audio/titan/428ae545.mp3"
+ },
+ {
+  "lang": "hu",
+  "text": "Háromféle elismerés van. A lecke befejezettnek jelölése csak pipát ad. A gyakorló jelvényt automatikusan megkapod, ha a kvízben legalább nyolcvan százalékot érsz el. A gyakorlati jelvényeket, például az English Engineert, Chris ellenőrzi: küldd el neki a munkádat.",
+  "spoken": "Háromféle elismerés van. A lecke befejezettnek jelölése csak pipát ad. A gyakorló jelvényt automatikusan megkapod, ha a kvízben legalább nyolcvan százalékot érsz el. A gyakorlati jelvényeket, például az English Engineert, Krisz ellenőrzi: küldd el neki a munkádat.",
+  "file": "shared/audio/titan/27813f2b.mp3"
+ },
+ {
+  "lang": "en",
   "text": "New to English? Start with Welcome to AngolOn Plus in the Textbook, then try Daily English Five for five minutes a day. The Sound Lab helps with tricky sounds.",
   "spoken": "New to English? Start with Welcome to Angolon Plus in the Textbook, then try Daily English Five for five minutes a day. The Sound Lab helps with tricky sounds.",
   "file": "shared/audio/titan/310668c4.mp3"
